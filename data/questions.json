@@ -1,0 +1,652 @@
+[
+  {
+    "id": 1,
+    "topic": "Surat Al-Asr",
+    "q": "Surat Al-Asr terdiri dari berapa ayat?",
+    "options": [
+      "2 ayat",
+      "3 ayat",
+      "5 ayat",
+      "8 ayat"
+    ],
+    "answer": 1,
+    "explain": "Surat Al-Asr terdiri dari 3 ayat."
+  },
+  {
+    "id": 2,
+    "topic": "Surat Al-Asr",
+    "q": "Apa arti Al-Asr?",
+    "options": [
+      "Masa atau waktu",
+      "Malam",
+      "Subuh",
+      "Pertolongan"
+    ],
+    "answer": 0,
+    "explain": "Al-Asr artinya masa atau waktu."
+  },
+  {
+    "id": 3,
+    "topic": "Surat Al-Asr",
+    "q": "Surat Al-Asr adalah surat ke berapa?",
+    "options": [
+      "102",
+      "103",
+      "112",
+      "113"
+    ],
+    "answer": 1,
+    "explain": "Al-Asr adalah surat ke-103."
+  },
+  {
+    "id": 4,
+    "topic": "Surat Al-Asr",
+    "q": "Apa pesan Surat Al-Asr?",
+    "options": [
+      "Beriman, berbuat baik, berkata benar, dan bersabar",
+      "Suka pamer",
+      "Bermalas-malasan",
+      "Mengumpulkan mainan"
+    ],
+    "answer": 0,
+    "explain": "Kita diajak beriman, beramal saleh, saling menasihati dalam kebenaran dan kesabaran."
+  },
+  {
+    "id": 5,
+    "topic": "Surat Al-Asr",
+    "q": "Apa arti beramal saleh?",
+    "options": [
+      "Berbuat baik",
+      "Berbohong",
+      "Mengejek teman",
+      "Bermalas-malasan"
+    ],
+    "answer": 0,
+    "explain": "Amal saleh adalah perbuatan baik."
+  },
+  {
+    "id": 6,
+    "topic": "Surat Al-Asr",
+    "q": "Contoh amal saleh adalah ...",
+    "options": [
+      "Mengejek teman",
+      "Menolong teman yang jatuh",
+      "Berbohong",
+      "Berkelahi"
+    ],
+    "answer": 1,
+    "explain": "Menolong teman adalah perbuatan baik."
+  },
+  {
+    "id": 7,
+    "topic": "Surat Al-Asr",
+    "q": "Mengajak teman berkata jujur termasuk ...",
+    "options": [
+      "Saling menasihati dalam kebenaran",
+      "Bermegah-megahan",
+      "Bermain",
+      "Berlomba"
+    ],
+    "answer": 0,
+    "explain": "Mengajak teman berkata jujur berarti mengajak melakukan kebenaran."
+  },
+  {
+    "id": 8,
+    "topic": "Surat At-Takasur",
+    "q": "Surat At-Takasur terdiri dari berapa ayat?",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "10"
+    ],
+    "answer": 2,
+    "explain": "Surat At-Takasur terdiri dari 8 ayat."
+  },
+  {
+    "id": 9,
+    "topic": "Surat At-Takasur",
+    "q": "Apa arti At-Takasur?",
+    "options": [
+      "Bermegah-megahan",
+      "Waktu subuh",
+      "Kesabaran",
+      "Maha Pengasih"
+    ],
+    "answer": 0,
+    "explain": "At-Takasur berarti bermegah-megahan."
+  },
+  {
+    "id": 10,
+    "topic": "Surat At-Takasur",
+    "q": "Surat At-Takasur adalah surat ke ...",
+    "options": [
+      "101",
+      "102",
+      "103",
+      "113"
+    ],
+    "answer": 1,
+    "explain": "At-Takasur adalah surat ke-102."
+  },
+  {
+    "id": 11,
+    "topic": "Surat At-Takasur",
+    "q": "Apa pesan Surat At-Takasur?",
+    "options": [
+      "Jangan sombong dan jangan lupa kepada Allah",
+      "Suka pamer",
+      "Jangan berbagi",
+      "Lupa beribadah"
+    ],
+    "answer": 0,
+    "explain": "Jangan terlena oleh kebanggaan dan kesibukan mengumpulkan harta."
+  },
+  {
+    "id": 12,
+    "topic": "Surat At-Takasur",
+    "q": "Jika mendapat nikmat, kita sebaiknya ...",
+    "options": [
+      "Sombong",
+      "Bersyukur kepada Allah",
+      "Pamer",
+      "Mengejek teman"
+    ],
+    "answer": 1,
+    "explain": "Nikmat dari Allah harus disyukuri."
+  },
+  {
+    "id": 13,
+    "topic": "Surat Al-Falaq",
+    "q": "Surat Al-Falaq terdiri dari berapa ayat?",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "10"
+    ],
+    "answer": 1,
+    "explain": "Surat Al-Falaq terdiri dari 5 ayat."
+  },
+  {
+    "id": 14,
+    "topic": "Surat Al-Falaq",
+    "q": "Apa arti Al-Falaq?",
+    "options": [
+      "Masa",
+      "Fajar atau subuh",
+      "Malam",
+      "Harta"
+    ],
+    "answer": 1,
+    "explain": "Al-Falaq berarti waktu subuh atau fajar."
+  },
+  {
+    "id": 15,
+    "topic": "Surat Al-Falaq",
+    "q": "Surat Al-Falaq adalah surat ke ...",
+    "options": [
+      "102",
+      "103",
+      "112",
+      "113"
+    ],
+    "answer": 3,
+    "explain": "Al-Falaq adalah surat ke-113."
+  },
+  {
+    "id": 16,
+    "topic": "Surat Al-Falaq",
+    "q": "Apa isi pokok Surat Al-Falaq?",
+    "options": [
+      "Memohon perlindungan kepada Allah dari kejahatan",
+      "Ajakan pamer",
+      "Cerita permainan",
+      "Mengumpulkan harta"
+    ],
+    "answer": 0,
+    "explain": "Surat Al-Falaq mengajarkan kita memohon perlindungan kepada Allah."
+  },
+  {
+    "id": 17,
+    "topic": "Amal Saleh dan Sikap Terpuji",
+    "q": "Manakah contoh sikap terpuji?",
+    "options": [
+      "Jujur",
+      "Berbohong",
+      "Mengejek",
+      "Berkelahi"
+    ],
+    "answer": 0,
+    "explain": "Jujur adalah sikap terpuji."
+  },
+  {
+    "id": 18,
+    "topic": "Amal Saleh dan Sikap Terpuji",
+    "q": "Bagaimana sikap kepada orang tua?",
+    "options": [
+      "Membentak",
+      "Hormat dan patuh dalam kebaikan",
+      "Mengabaikan",
+      "Mengejek"
+    ],
+    "answer": 1,
+    "explain": "Kita harus menghormati orang tua."
+  },
+  {
+    "id": 19,
+    "topic": "Amal Saleh dan Sikap Terpuji",
+    "q": "Jika melakukan kesalahan, kita sebaiknya ...",
+    "options": [
+      "Menyalahkan teman",
+      "Meminta maaf",
+      "Berbohong",
+      "Marah"
+    ],
+    "answer": 1,
+    "explain": "Meminta maaf adalah sikap terpuji."
+  },
+  {
+    "id": 20,
+    "topic": "Amal Saleh dan Sikap Terpuji",
+    "q": "Jika teman berbagi makanan, kita mengucapkan ...",
+    "options": [
+      "Terima kasih",
+      "Pergi",
+      "Jangan",
+      "Diam"
+    ],
+    "answer": 0,
+    "explain": "Ucapkan terima kasih saat menerima kebaikan."
+  },
+  {
+    "id": 21,
+    "topic": "Huruf Hijaiyah",
+    "q": "Ada berapa huruf yang tidak menyambung ke huruf sesudahnya?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "explain": "Ada 6 huruf: Alif, Dal, Dzal, Ra, Zai, dan Wau."
+  },
+  {
+    "id": 22,
+    "topic": "Huruf Hijaiyah",
+    "q": "Manakah kelompok enam huruf tersebut?",
+    "options": [
+      "ا د ذ ر ز و",
+      "ب ت ث ج ح خ",
+      "س ش ص ض ط ظ",
+      "ع غ ف ق ك ل"
+    ],
+    "answer": 0,
+    "explain": "Enam hurufnya adalah ا د ذ ر ز و."
+  },
+  {
+    "id": 23,
+    "topic": "Huruf Hijaiyah",
+    "q": "Nama huruf د adalah ...",
+    "options": [
+      "Dal",
+      "Dzal",
+      "Ra",
+      "Zai"
+    ],
+    "answer": 0,
+    "explain": "Huruf د dibaca Dal."
+  },
+  {
+    "id": 24,
+    "topic": "Huruf Hijaiyah",
+    "q": "Nama huruf ذ adalah ...",
+    "options": [
+      "Dal",
+      "Dzal",
+      "Zai",
+      "Wau"
+    ],
+    "answer": 1,
+    "explain": "Huruf ذ dibaca Dzal."
+  },
+  {
+    "id": 25,
+    "topic": "Huruf Hijaiyah",
+    "q": "Huruf yang dapat menyambung ke huruf sesudahnya adalah ...",
+    "options": [
+      "ا",
+      "د",
+      "ب",
+      "و"
+    ],
+    "answer": 2,
+    "explain": "Ba (ب) dapat menyambung ke huruf sesudahnya."
+  },
+  {
+    "id": 26,
+    "topic": "Kebersihan dan Memotong Kuku",
+    "q": "Hari yang sering diajarkan sebagai waktu baik memotong kuku adalah ...",
+    "options": [
+      "Senin",
+      "Rabu",
+      "Jumat",
+      "Minggu"
+    ],
+    "answer": 2,
+    "explain": "Jawaban yang sering diajarkan di sekolah adalah Jumat. Kuku tetap perlu dijaga bersih kapan saja."
+  },
+  {
+    "id": 27,
+    "topic": "Kebersihan dan Memotong Kuku",
+    "q": "Mengapa kita perlu memotong kuku?",
+    "options": [
+      "Agar bersih dan tidak menyimpan kotoran",
+      "Agar panjang",
+      "Untuk menggaruk teman",
+      "Agar kotor"
+    ],
+    "answer": 0,
+    "explain": "Kuku yang bersih dan pendek membantu menjaga kebersihan."
+  },
+  {
+    "id": 28,
+    "topic": "Asmaul Husna",
+    "q": "Apa arti Asmaul Husna?",
+    "options": [
+      "Nama-nama Allah yang indah",
+      "Nama malaikat",
+      "Nama nabi",
+      "Nama kitab"
+    ],
+    "answer": 0,
+    "explain": "Asmaul Husna adalah nama-nama Allah yang indah dan baik."
+  },
+  {
+    "id": 29,
+    "topic": "Asmaul Husna",
+    "q": "Ar-Rahman artinya ...",
+    "options": [
+      "Maha Pengasih",
+      "Maha Pencipta",
+      "Maha Mendengar",
+      "Maha Mengetahui"
+    ],
+    "answer": 0,
+    "explain": "Ar-Rahman artinya Maha Pengasih."
+  },
+  {
+    "id": 30,
+    "topic": "Asmaul Husna",
+    "q": "Ar-Rahim artinya ...",
+    "options": [
+      "Maha Merajai",
+      "Maha Penyayang",
+      "Maha Suci",
+      "Maha Pemberi Rezeki"
+    ],
+    "answer": 1,
+    "explain": "Ar-Rahim artinya Maha Penyayang."
+  },
+  {
+    "id": 31,
+    "topic": "Asmaul Husna",
+    "q": "Al-Khaliq artinya ...",
+    "options": [
+      "Maha Pengampun",
+      "Maha Pencipta",
+      "Maha Mendengar",
+      "Maha Suci"
+    ],
+    "answer": 1,
+    "explain": "Al-Khaliq artinya Maha Pencipta."
+  },
+  {
+    "id": 32,
+    "topic": "Asmaul Husna",
+    "q": "Ar-Razzaq artinya ...",
+    "options": [
+      "Maha Pemberi Rezeki",
+      "Maha Mengetahui",
+      "Maha Pengasih",
+      "Maha Merajai"
+    ],
+    "answer": 0,
+    "explain": "Ar-Razzaq artinya Maha Pemberi Rezeki."
+  },
+  {
+    "id": 33,
+    "topic": "Asmaul Husna",
+    "q": "Al-Alim artinya ...",
+    "options": [
+      "Maha Mendengar",
+      "Maha Mengetahui",
+      "Maha Suci",
+      "Maha Pencipta"
+    ],
+    "answer": 1,
+    "explain": "Al-Alim artinya Maha Mengetahui."
+  },
+  {
+    "id": 34,
+    "topic": "Asmaul Husna",
+    "q": "As-Sami' artinya ...",
+    "options": [
+      "Maha Mendengar",
+      "Maha Pengampun",
+      "Maha Penyayang",
+      "Maha Merajai"
+    ],
+    "answer": 0,
+    "explain": "As-Sami' artinya Maha Mendengar."
+  },
+  {
+    "id": 35,
+    "topic": "Asmaul Husna",
+    "q": "Al-Quddus artinya ...",
+    "options": [
+      "Maha Suci",
+      "Maha Pemberi Rezeki",
+      "Maha Pencipta",
+      "Maha Pengasih"
+    ],
+    "answer": 0,
+    "explain": "Al-Quddus artinya Maha Suci."
+  },
+  {
+    "id": 36,
+    "topic": "Kebersihan Sekolah",
+    "q": "Di mana kita harus membuang sampah?",
+    "options": [
+      "Di lantai",
+      "Di laci",
+      "Di tempat sampah",
+      "Di bawah meja"
+    ],
+    "answer": 2,
+    "explain": "Sampah harus dibuang ke tempat sampah."
+  },
+  {
+    "id": 37,
+    "topic": "Kebersihan Sekolah",
+    "q": "Kapan sebaiknya kita mencuci tangan?",
+    "options": [
+      "Sebelum makan dan setelah dari toilet",
+      "Tidak perlu",
+      "Hanya sebelum tidur",
+      "Hanya saat mandi"
+    ],
+    "answer": 0,
+    "explain": "Cuci tangan sebelum makan dan setelah menggunakan toilet."
+  },
+  {
+    "id": 38,
+    "topic": "Kebersihan Sekolah",
+    "q": "Siapa yang menjaga kebersihan kelas?",
+    "options": [
+      "Guru saja",
+      "Petugas saja",
+      "Semua warga kelas",
+      "Ketua kelas saja"
+    ],
+    "answer": 2,
+    "explain": "Semua warga kelas ikut menjaga kebersihan."
+  },
+  {
+    "id": 39,
+    "topic": "Kebersihan Sekolah",
+    "q": "Jika melihat sampah di lantai kelas, kita ...",
+    "options": [
+      "Membiarkannya",
+      "Mengambil dan membuangnya",
+      "Menendangnya",
+      "Menutupinya"
+    ],
+    "answer": 1,
+    "explain": "Ambil sampah dan buang ke tempat sampah."
+  },
+  {
+    "id": 40,
+    "topic": "Salat Fardu",
+    "q": "Ada berapa salat fardu dalam sehari semalam?",
+    "options": [
+      "3 waktu",
+      "4 waktu",
+      "5 waktu",
+      "6 waktu"
+    ],
+    "answer": 2,
+    "explain": "Salat fardu ada lima waktu."
+  },
+  {
+    "id": 41,
+    "topic": "Salat Fardu",
+    "q": "Salat Subuh dikerjakan pada waktu ...",
+    "options": [
+      "Pagi atau fajar",
+      "Siang",
+      "Sore",
+      "Malam"
+    ],
+    "answer": 0,
+    "explain": "Subuh dikerjakan pada waktu fajar."
+  },
+  {
+    "id": 42,
+    "topic": "Salat Fardu",
+    "q": "Salat Zuhur dikerjakan pada waktu ...",
+    "options": [
+      "Pagi",
+      "Tengah hari",
+      "Malam",
+      "Sebelum subuh"
+    ],
+    "answer": 1,
+    "explain": "Zuhur dikerjakan pada waktu siang."
+  },
+  {
+    "id": 43,
+    "topic": "Salat Fardu",
+    "q": "Salat Asar dikerjakan pada waktu ...",
+    "options": [
+      "Pagi",
+      "Tengah malam",
+      "Sore",
+      "Fajar"
+    ],
+    "answer": 2,
+    "explain": "Asar dikerjakan pada waktu sore."
+  },
+  {
+    "id": 44,
+    "topic": "Salat Fardu",
+    "q": "Salat Magrib dimulai ketika ...",
+    "options": [
+      "Matahari terbit",
+      "Matahari terbenam",
+      "Tengah hari",
+      "Menjelang subuh"
+    ],
+    "answer": 1,
+    "explain": "Magrib dimulai setelah matahari terbenam."
+  },
+  {
+    "id": 45,
+    "topic": "Salat Fardu",
+    "q": "Salat Isya dikerjakan pada waktu ...",
+    "options": [
+      "Pagi",
+      "Siang",
+      "Sore",
+      "Malam"
+    ],
+    "answer": 3,
+    "explain": "Isya dikerjakan pada waktu malam."
+  },
+  {
+    "id": 46,
+    "topic": "Salat Fardu",
+    "q": "Salat Subuh terdiri dari ... rakaat.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "explain": "Subuh terdiri dari 2 rakaat."
+  },
+  {
+    "id": 47,
+    "topic": "Salat Fardu",
+    "q": "Salat Zuhur terdiri dari ... rakaat.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explain": "Zuhur terdiri dari 4 rakaat."
+  },
+  {
+    "id": 48,
+    "topic": "Salat Fardu",
+    "q": "Salat Asar terdiri dari ... rakaat.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explain": "Asar terdiri dari 4 rakaat."
+  },
+  {
+    "id": 49,
+    "topic": "Salat Fardu",
+    "q": "Salat Magrib terdiri dari ... rakaat.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explain": "Magrib terdiri dari 3 rakaat."
+  },
+  {
+    "id": 50,
+    "topic": "Salat Fardu",
+    "q": "Salat Isya terdiri dari ... rakaat.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explain": "Isya terdiri dari 4 rakaat."
+  }
+]
