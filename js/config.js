@@ -3,7 +3,7 @@
 // Contoh: https://script.google.com/macros/s/AKfycb.../exec
 
 const CONFIG = {
-  GAS_URL: "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec",  // <-- GANTI INI
+  GAS_URL: "https://script.google.com/macros/s/AKfycbyd_GEx0QdcBI-ZXcQKwbwvBQ_jEfWQiBaVkD48CET7qPBKQtp3GI4XBz6HpV1p7AhWag/exec",  // <-- GANTI INI
 
   // Subject yang tersedia
   SUBJECTS: [
