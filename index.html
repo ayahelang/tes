@@ -1,13 +1,162 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#176b55"><title>Petualangan Pintar Rizky</title><link rel="stylesheet" href="css/style.css"></head>
-<body><header class="top"><div class="brand">🌙 Petualangan Pintar <b>Rizky</b></div><button id="sound">🔊 Suara ON</button></header>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#176b55">
+  <meta name="description" content="Petualangan Pintar - Latihan soal PAI, Fiqih, dan Bahasa Indonesia untuk siswa">
+  <title>Petualangan Pintar</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Silverhawk Lock -->
+  <link rel="stylesheet" href="https://silverhawk.web.id/lock/lock.css">
+</head>
+<body
+  data-shlock-mode="ultimate"
+  data-shlock-domain="tes.silverhawk.web.id,localhost,127.0.0.1"
+  data-shlock-brand="Petualangan Pintar"
+  data-shlock-social="https://instagram.com/teddyskom63">
+
+<header class="top">
+  <div class="brand">🌙 Petualangan Pintar <b id="brandName">Siswa</b></div>
+  <div class="top-actions">
+    <button id="sound" class="light">🔊 Suara ON</button>
+    <button id="btnShare" class="light" title="Bagikan ke WhatsApp">📲 Share</button>
+    <button id="btnLogout" class="light">Keluar</button>
+  </div>
+</header>
+
 <main class="wrap">
-<section id="home" class="screen active"><div class="hero"><div><small>GAME BELAJAR ASAS • KELAS 2 SDIT</small><h1>Halo, Rizky!<br><em>Siap jadi bintang?</em></h1><p>Belajar sambil bermain. Salah tidak apa-apa, kita coba lagi sampai bisa! 💚</p><button class="primary" id="all">🚀 Mulai Petualangan</button> <button class="light" id="ten">⚡ Tantangan 10 Soal</button></div><div class="mascot">🦅<small>Kamu hebat!</small></div></div>
-<div class="stats"><div>🏆 <small>Nilai terbaik</small><b id="best">Belum ada</b></div><div>⭐ <small>Bintang</small><b id="stars">0</b></div><div>📚 <small>Bank soal</small><b>50 soal</b></div></div>
-<div class="panel"><h2>🌈 Pilih materi belajar</h2><div id="topics" class="topics"></div></div>
-<div class="note">💬 <b>Pesan untuk Rizky:</b> Kamu tidak harus langsung bisa. Terus mencoba adalah hal yang hebat!</div>
-<p class="fine">Daftar Asmaul Husna perlu dicocokkan dengan catatan guru. Aplikasi ini adalah alat latihan, bukan jaminan nilai ujian.</p></section>
-<section id="quiz" class="screen"><div class="quizbar"><button class="light" id="homeBtn">← Beranda</button><b id="counter">1 / 10</b></div><div class="track"><div id="fill"></div></div><article class="qcard"><div class="pills"><span id="topic"></span><span>⭐ +10 semangat</span></div><small id="number">PERTANYAAN 1</small><h2 id="question"></h2><div id="choices" class="choices"></div><div id="feedback" class="feedback"></div><button id="next" class="primary next" disabled>Pilih jawaban dulu ya 😊</button></article><p class="hint">🌟 Baca pelan-pelan, lalu pilih jawabanmu!</p></section>
-<section id="result" class="screen"><article class="result"><div id="party" class="party">🎉🏆🎉</div><small>PETUALANGAN SELESAI</small><h1 id="resultTitle">Hebat, Rizky!</h1><p id="message"></p><div class="score"><b id="score">100</b><small>NILAI</small></div><div class="summary"><div><b id="right">0</b>✅ Benar</div><div><b id="wrong">0</b>💪 Perlu latihan</div><div><b id="earned">0</b>⭐ Bintang</div></div><div class="actions"><button class="light" id="review">🔎 Lihat pembahasan</button><button class="primary" id="retry">💪 Coba soal yang salah</button><button class="outline" id="again">🔁 Main lagi</button></div></article></section>
-<section id="reviewPage" class="screen"><button class="light" id="back">← Hasil</button><h2>Yuk, kita periksa!</h2><div id="reviews" class="reviews"></div><button class="primary next" id="return">🏡 Kembali ke beranda</button></section>
-</main><div id="confetti"></div><footer>🌟 Belajar dengan gembira • Petualangan Pintar Rizky 🌟</footer><script src="js/app.js"></script></body></html>
+
+  <!-- AUTH -->
+  <section id="auth" class="screen">
+    <div class="auth-card">
+      <div class="mascot">🦅</div>
+      <h1 id="authTitle">Masuk</h1>
+      <p>Siapa saja boleh ikut belajar. Isi nama dan password sederhana.</p>
+      <label>Nama</label>
+      <input id="authName" type="text" placeholder="Contoh: Rizky" maxlength="30" autocomplete="username">
+      <label>Password (min. 4 karakter)</label>
+      <input id="authPass" type="password" placeholder="••••" maxlength="30" autocomplete="current-password">
+      <p id="authError" class="error"></p>
+      <button id="authBtn" class="primary">Masuk</button>
+      <p id="authSwitch" class="switch"></p>
+      <p class="fine">Data skor disimpan di Google Sheet. Password di-hash.</p>
+    </div>
+  </section>
+
+  <!-- HOME (pilih mapel) -->
+  <section id="home" class="screen">
+    <div class="hero">
+      <div>
+        <small>GAME BELAJAR MULTI MAPEL</small>
+        <h1>Halo, <span id="userName">Siswa</span>!<br><em>Siap jadi bintang?</em></h1>
+        <p>Pilih mata pelajaran di bawah. Salah tidak apa-apa, kita coba lagi sampai bisa! 💚</p>
+        <button class="light" id="btnHall">🏆 Hall of Fame</button>
+      </div>
+      <div class="mascot">🦅<small>Kamu hebat!</small></div>
+    </div>
+
+    <div class="panel">
+      <h2>📚 Pilih Mata Pelajaran</h2>
+      <div id="subjects" class="subjects"></div>
+    </div>
+
+    <div class="note">💬 <b>Pesan:</b> Kamu tidak harus langsung bisa. Terus mencoba adalah hal yang hebat!</div>
+    <p class="fine">Aplikasi latihan • Skor tersimpan di cloud • Share ke teman lewat WhatsApp</p>
+  </section>
+
+  <!-- SUBJECT HOME -->
+  <section id="subjectHome" class="screen">
+    <button class="light" id="btnBackSubject">← Semua Mapel</button>
+    <div class="hero small">
+      <div>
+        <h1 id="subjectTitle">Mapel</h1>
+        <p id="bankCount">0 soal</p>
+        <button class="primary" id="btnAll">🚀 Mulai Semua Soal</button>
+        <button class="light" id="btnTen">⚡ Tantangan 10 Soal</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>🌈 Pilih topik</h2>
+      <div id="topics" class="topics"></div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="screen">
+    <div class="quizbar">
+      <button class="light" id="homeBtn">← Beranda</button>
+      <b id="counter">1 / 10</b>
+    </div>
+    <div class="track"><div id="fill"></div></div>
+    <article class="qcard">
+      <div class="pills">
+        <span id="topic"></span>
+        <span>⭐ +10 semangat</span>
+      </div>
+      <small id="number">PERTANYAAN 1</small>
+      <h2 id="question"></h2>
+      <div id="choices" class="choices"></div>
+      <div id="feedback" class="feedback"></div>
+      <button id="next" class="primary next" disabled>Pilih jawaban dulu ya 😊</button>
+    </article>
+    <p class="hint">🌟 Baca pelan-pelan, lalu pilih jawabanmu!</p>
+  </section>
+
+  <!-- RESULT -->
+  <section id="result" class="screen">
+    <article class="result">
+      <div id="party" class="party">🎉🏆🎉</div>
+      <small>PETUALANGAN SELESAI</small>
+      <h1 id="resultTitle">Hebat!</h1>
+      <p id="message"></p>
+      <div class="score"><b id="score">100</b><small>NILAI</small></div>
+      <div class="summary">
+        <div><b id="right">0</b>✅ Benar</div>
+        <div><b id="wrong">0</b>💪 Perlu latihan</div>
+        <div><b id="earned">0</b>⭐ Bintang</div>
+      </div>
+      <div class="actions">
+        <button class="light" id="review">🔎 Lihat pembahasan</button>
+        <button class="primary" id="retry">💪 Coba soal yang salah</button>
+        <button class="outline" id="again">🔁 Main lagi</button>
+      </div>
+    </article>
+  </section>
+
+  <!-- REVIEW -->
+  <section id="reviewPage" class="screen">
+    <button class="light" id="back">← Hasil</button>
+    <h2>Yuk, kita periksa!</h2>
+    <div id="reviews" class="reviews"></div>
+    <button class="primary next" id="return">🏡 Kembali</button>
+  </section>
+
+  <!-- HALL OF FAME -->
+  <section id="hall" class="screen">
+    <button class="light" id="btnHallBack">← Beranda</button>
+    <h2>🏆 Hall of Fame</h2>
+    <p class="muted">Skor tertinggi yang pernah dicapai (tersimpan di Google Sheet)</p>
+    <div id="hallList" class="hall-list"></div>
+  </section>
+
+</main>
+
+<!-- Paid Modal -->
+<div id="paidModal" class="modal">
+  <div class="modal-card">
+    <h3 id="paidTitle">Materi Berbayar</h3>
+    <p id="paidInfo"></p>
+    <p>Setelah transfer, hubungi admin (Teddy Mulyana) agar akses dibuka.</p>
+    <button id="paidClose" class="primary">Mengerti</button>
+  </div>
+</div>
+
+<div id="confetti"></div>
+<footer>🌟 Belajar dengan gembira • Petualangan Pintar • Silverhawk Network 🌟</footer>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="https://silverhawk.web.id/lock/lock.js"></script>
+</body>
+</html>

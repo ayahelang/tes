@@ -1,0 +1,392 @@
+[
+  {
+    "id": 1,
+    "topic": "Pengertian Azan dan Ikamah",
+    "q": "Apa yang dimaksud dengan azan?",
+    "options": [
+      "Panggilan untuk salat",
+      "Bacaan doa sebelum tidur",
+      "Nyanyian di masjid",
+      "Pembelajaran Al-Qur'an"
+    ],
+    "answer": 0,
+    "explain": "Azan adalah panggilan atau seruan untuk memberitahu bahwa waktu salat telah tiba."
+  },
+  {
+    "id": 2,
+    "topic": "Pengertian Azan dan Ikamah",
+    "q": "Apa yang dimaksud dengan ikamah?",
+    "options": [
+      "Panggilan agar jamaah berdiri siap salat",
+      "Bacaan setelah salat",
+      "Doa sebelum makan",
+      "Pujian kepada nabi"
+    ],
+    "answer": 0,
+    "explain": "Ikamah adalah seruan yang dibaca agar jamaah segera berdiri dan bersiap melaksanakan salat berjamaah."
+  },
+  {
+    "id": 3,
+    "topic": "Tujuan Azan",
+    "q": "Apa tujuan utama dikumandangkannya azan?",
+    "options": [
+      "Memberitahu bahwa waktu salat telah tiba",
+      "Mengajak orang berolahraga",
+      "Mengumumkan berita desa",
+      "Memulai pelajaran sekolah"
+    ],
+    "answer": 0,
+    "explain": "Azan dikumandangkan untuk memberitahukan kepada umat bahwa waktu salat fardu sudah masuk."
+  },
+  {
+    "id": 4,
+    "topic": "Tujuan Azan",
+    "q": "Selain memberitahu waktu salat, azan juga berfungsi untuk ...",
+    "options": [
+      "Mengajak orang mengingat Allah",
+      "Mengajak bermain",
+      "Menyuruh tidur",
+      "Mengumumkan jual beli"
+    ],
+    "answer": 0,
+    "explain": "Azan mengajak umat untuk mengingat Allah dan segera menunaikan salat."
+  },
+  {
+    "id": 5,
+    "topic": "Bacaan Azan",
+    "q": "Bacaan azan yang pertama adalah ...",
+    "options": [
+      "Allahu Akbar (4 kali)",
+      "Asyhadu an la ilaha illallah",
+      "Hayya 'alas-salah",
+      "La ilaha illallah"
+    ],
+    "answer": 0,
+    "explain": "Azan dimulai dengan 'Allahu Akbar' yang dibaca empat kali."
+  },
+  {
+    "id": 6,
+    "topic": "Bacaan Azan",
+    "q": "Apa arti dari 'Hayya 'alas-salah'?",
+    "options": [
+      "Mari menuju salat",
+      "Mari menuju keselamatan",
+      "Allah Maha Besar",
+      "Tidak ada Tuhan selain Allah"
+    ],
+    "answer": 0,
+    "explain": "'Hayya 'alas-salah' artinya 'Mari menuju salat' atau 'Mari mengerjakan salat'."
+  },
+  {
+    "id": 7,
+    "topic": "Bacaan Azan",
+    "q": "Apa arti dari 'Hayya 'alal-falah'?",
+    "options": [
+      "Mari menuju keberuntungan/keselamatan",
+      "Mari menuju salat",
+      "Allah Maha Besar",
+      "Aku bersaksi"
+    ],
+    "answer": 0,
+    "explain": "'Hayya 'alal-falah' artinya 'Mari menuju keberuntungan' atau keselamatan."
+  },
+  {
+    "id": 8,
+    "topic": "Adab Mendengar Azan",
+    "q": "Apa yang sebaiknya dilakukan ketika mendengar azan?",
+    "options": [
+      "Berhenti sejenak dan mendengarkan dengan tenang",
+      "Terus bermain dan mengabaikan",
+      "Berteriak keras",
+      "Makan dengan buru-buru"
+    ],
+    "answer": 0,
+    "explain": "Adab ketika mendengar azan adalah berhenti sejenak, mendengarkan dengan khusyuk, dan menjawabnya."
+  },
+  {
+    "id": 9,
+    "topic": "Adab Mendengar Azan",
+    "q": "Ketika azan berkumandang, kita dianjurkan untuk ...",
+    "options": [
+      "Menjawab bacaan azan",
+      "Menyanyi bersama",
+      "Bermain HP",
+      "Tidur"
+    ],
+    "answer": 0,
+    "explain": "Sunnah menjawab bacaan azan sesuai dengan yang diucapkan muazin."
+  },
+  {
+    "id": 10,
+    "topic": "Tujuan Ikamah",
+    "q": "Apa tujuan dikumandangkannya ikamah?",
+    "options": [
+      "Agar jamaah segera berdiri dan melaksanakan salat",
+      "Memberitahu waktu istirahat",
+      "Mengajak pulang ke rumah",
+      "Memulai pelajaran"
+    ],
+    "answer": 0,
+    "explain": "Ikamah dikumandangkan agar jamaah segera berdiri rapi dan memulai salat berjamaah."
+  },
+  {
+    "id": 11,
+    "topic": "Rakaat Salat Fardu",
+    "q": "Berapa rakaat salat Subuh?",
+    "options": [
+      "2 rakaat",
+      "3 rakaat",
+      "4 rakaat",
+      "1 rakaat"
+    ],
+    "answer": 0,
+    "explain": "Salat Subuh terdiri dari 2 rakaat."
+  },
+  {
+    "id": 12,
+    "topic": "Rakaat Salat Fardu",
+    "q": "Berapa rakaat salat Maghrib?",
+    "options": [
+      "3 rakaat",
+      "2 rakaat",
+      "4 rakaat",
+      "5 rakaat"
+    ],
+    "answer": 0,
+    "explain": "Salat Maghrib terdiri dari 3 rakaat."
+  },
+  {
+    "id": 13,
+    "topic": "Rakaat Salat Fardu",
+    "q": "Salat mana yang memiliki 4 rakaat?",
+    "options": [
+      "Zuhur, Asar, dan Isya",
+      "Subuh dan Maghrib",
+      "Hanya Subuh",
+      "Hanya Isya"
+    ],
+    "answer": 0,
+    "explain": "Salat Zuhur, Asar, dan Isya masing-masing 4 rakaat."
+  },
+  {
+    "id": 14,
+    "topic": "Syarat Wajib Salat",
+    "q": "Salah satu syarat wajib salat adalah ...",
+    "options": [
+      "Islam, baligh, dan berakal",
+      "Bisa membaca dan menulis",
+      "Punya HP",
+      "Tinggi badan tertentu"
+    ],
+    "answer": 0,
+    "explain": "Syarat wajib salat antara lain: Islam, baligh (cukup umur), dan berakal sehat."
+  },
+  {
+    "id": 15,
+    "topic": "Syarat Wajib Salat",
+    "q": "Apakah anak kecil yang belum baligh wajib salat?",
+    "options": [
+      "Belum wajib, tetapi dilatih",
+      "Wajib sejak lahir",
+      "Tidak perlu sama sekali",
+      "Hanya pada hari Jumat"
+    ],
+    "answer": 0,
+    "explain": "Anak yang belum baligh belum wajib, tetapi sangat dianjurkan dilatih agar terbiasa."
+  },
+  {
+    "id": 16,
+    "topic": "Gerakan dalam Salat",
+    "q": "Gerakan pertama dalam salat setelah niat adalah ...",
+    "options": [
+      "Takbiratul ihram",
+      "Rukuk",
+      "Sujud",
+      "Duduk"
+    ],
+    "answer": 0,
+    "explain": "Setelah niat, gerakan pertama adalah takbiratul ihram (mengangkat tangan sambil mengucap Allahu Akbar)."
+  },
+  {
+    "id": 17,
+    "topic": "Gerakan dalam Salat",
+    "q": "Apa nama gerakan membungkuk dalam salat?",
+    "options": [
+      "Rukuk",
+      "Sujud",
+      "I'tidal",
+      "Tahiyat"
+    ],
+    "answer": 0,
+    "explain": "Gerakan membungkuk dengan tangan di lutut disebut rukuk."
+  },
+  {
+    "id": 18,
+    "topic": "Gerakan dalam Salat",
+    "q": "Gerakan meletakkan dahi di lantai disebut ...",
+    "options": [
+      "Sujud",
+      "Rukuk",
+      "I'tidal",
+      "Salam"
+    ],
+    "answer": 0,
+    "explain": "Sujud adalah gerakan meletakkan dahi, hidung, kedua tangan, lutut, dan kaki di lantai."
+  },
+  {
+    "id": 19,
+    "topic": "Bacaan dalam Salat",
+    "q": "Bacaan yang diucapkan saat takbiratul ihram adalah ...",
+    "options": [
+      "Allahu Akbar",
+      "Subhanallah",
+      "Alhamdulillah",
+      "Astaghfirullah"
+    ],
+    "answer": 0,
+    "explain": "Saat takbiratul ihram kita mengucapkan 'Allahu Akbar'."
+  },
+  {
+    "id": 20,
+    "topic": "Bacaan dalam Salat",
+    "q": "Surat yang wajib dibaca setelah Al-Fatihah pada rakaat pertama dan kedua adalah ...",
+    "options": [
+      "Surat pendek (seperti Al-Ikhlas)",
+      "Surat Al-Baqarah lengkap",
+      "Doa sebelum tidur",
+      "Tidak perlu membaca apa-apa"
+    ],
+    "answer": 0,
+    "explain": "Setelah Al-Fatihah, dianjurkan membaca surat atau ayat pendek."
+  },
+  {
+    "id": 21,
+    "topic": "Niat Salat Fardu",
+    "q": "Niat salat dilakukan ...",
+    "options": [
+      "Dalam hati sebelum atau saat takbiratul ihram",
+      "Setelah salat selesai",
+      "Hanya diucapkan keras-keras",
+      "Tidak perlu sama sekali"
+    ],
+    "answer": 0,
+    "explain": "Niat salat cukup dalam hati, biasanya bersamaan dengan takbiratul ihram."
+  },
+  {
+    "id": 22,
+    "topic": "Niat Salat Fardu",
+    "q": "Contoh niat salat Subuh adalah ...",
+    "options": [
+      "Niat salat Subuh dua rakaat karena Allah Ta'ala",
+      "Niat bermain",
+      "Niat tidur",
+      "Niat makan"
+    ],
+    "answer": 0,
+    "explain": "Niat menyebutkan jenis salat, jumlah rakaat, dan karena Allah."
+  },
+  {
+    "id": 23,
+    "topic": "Hal yang Membatalkan Salat",
+    "q": "Manakah yang dapat membatalkan salat?",
+    "options": [
+      "Berbicara sengaja di luar bacaan salat",
+      "Membaca Al-Fatihah",
+      "Rukuk dengan benar",
+      "Sujud dengan tenang"
+    ],
+    "answer": 0,
+    "explain": "Berbicara sengaja (bukan bacaan salat) membatalkan salat."
+  },
+  {
+    "id": 24,
+    "topic": "Hal yang Membatalkan Salat",
+    "q": "Apakah makan atau minum saat salat membatalkan salat?",
+    "options": [
+      "Ya, membatalkan",
+      "Tidak apa-apa",
+      "Hanya jika banyak",
+      "Hanya di salat Subuh"
+    ],
+    "answer": 0,
+    "explain": "Makan atau minum dengan sengaja membatalkan salat."
+  },
+  {
+    "id": 25,
+    "topic": "Hal yang Membatalkan Salat",
+    "q": "Jika seseorang tertawa terbahak-bahak saat salat, maka ...",
+    "options": [
+      "Salatnya batal",
+      "Salatnya tetap sah",
+      "Hanya dikurangi pahala",
+      "Tidak berpengaruh"
+    ],
+    "answer": 0,
+    "explain": "Tertawa terbahak-bahak membatalkan salat."
+  },
+  {
+    "id": 26,
+    "topic": "Rakaat Salat Fardu",
+    "q": "Salat fardu yang dikerjakan paling pagi adalah ...",
+    "options": [
+      "Subuh",
+      "Zuhur",
+      "Asar",
+      "Isya"
+    ],
+    "answer": 0,
+    "explain": "Salat Subuh dikerjakan di waktu fajar sebelum matahari terbit."
+  },
+  {
+    "id": 27,
+    "topic": "Adab Mendengar Azan",
+    "q": "Setelah azan selesai, dianjurkan untuk membaca ...",
+    "options": [
+      "Doa setelah azan",
+      "Surat Al-Baqarah",
+      "Nyanyian",
+      "Tidak perlu apa-apa"
+    ],
+    "answer": 0,
+    "explain": "Sunnah membaca doa setelah azan selesai dikumandangkan."
+  },
+  {
+    "id": 28,
+    "topic": "Pengertian Azan dan Ikamah",
+    "q": "Siapa yang biasanya mengumandangkan azan?",
+    "options": [
+      "Muazin",
+      "Imam saja",
+      "Semua jamaah",
+      "Anak-anak saja"
+    ],
+    "answer": 0,
+    "explain": "Orang yang mengumandangkan azan disebut muazin."
+  },
+  {
+    "id": 29,
+    "topic": "Gerakan dalam Salat",
+    "q": "Setelah rukuk, kita bangkit berdiri tegak. Gerakan ini disebut ...",
+    "options": [
+      "I'tidal",
+      "Sujud",
+      "Tahiyat",
+      "Salam"
+    ],
+    "answer": 0,
+    "explain": "I'tidal adalah berdiri tegak setelah rukuk."
+  },
+  {
+    "id": 30,
+    "topic": "Hal yang Membatalkan Salat",
+    "q": "Membelakangi kiblat dengan sengaja saat salat menyebabkan ...",
+    "options": [
+      "Salat batal",
+      "Salat tetap sah",
+      "Hanya kurang sempurna",
+      "Tidak masalah"
+    ],
+    "answer": 0,
+    "explain": "Membelakangi kiblat dengan sengaja membatalkan salat."
+  }
+]

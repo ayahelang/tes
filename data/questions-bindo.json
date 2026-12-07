@@ -1,0 +1,392 @@
+[
+  {
+    "id": 1,
+    "topic": "Mengenal Perasaan",
+    "q": "Ketika mendapat nilai bagus, perasaan kita biasanya ...",
+    "options": [
+      "Senang dan bangga",
+      "Marah",
+      "Sedih",
+      "Takut"
+    ],
+    "answer": 0,
+    "explain": "Mendapat nilai bagus membuat kita merasa senang dan bangga."
+  },
+  {
+    "id": 2,
+    "topic": "Mengenal Perasaan",
+    "q": "Jika mainan kesayangan rusak, perasaan yang muncul adalah ...",
+    "options": [
+      "Sedih",
+      "Senang",
+      "Bangga",
+      "Antusias"
+    ],
+    "answer": 0,
+    "explain": "Kehilangan atau rusaknya barang kesayangan biasanya membuat sedih."
+  },
+  {
+    "id": 3,
+    "topic": "Mengenal Perasaan",
+    "q": "Ketika diganggu teman, perasaan yang mungkin muncul adalah ...",
+    "options": [
+      "Kesal atau marah",
+      "Senang sekali",
+      "Bangga",
+      "Tenang"
+    ],
+    "answer": 0,
+    "explain": "Diganggu dapat membuat kita merasa kesal atau marah."
+  },
+  {
+    "id": 4,
+    "topic": "Mengenal Perasaan",
+    "q": "Perasaan takut biasanya muncul ketika ...",
+    "options": [
+      "Berada di tempat gelap sendirian",
+      "Makan es krim",
+      "Bermain dengan teman",
+      "Mendapat hadiah"
+    ],
+    "answer": 0,
+    "explain": "Tempat gelap atau situasi menakutkan dapat menimbulkan rasa takut."
+  },
+  {
+    "id": 5,
+    "topic": "Huruf Kapital dan Tanda Baca",
+    "q": "Huruf pertama pada awal kalimat harus ditulis dengan ...",
+    "options": [
+      "Huruf kapital",
+      "Huruf kecil",
+      "Angka",
+      "Tanda baca"
+    ],
+    "answer": 0,
+    "explain": "Setiap awal kalimat dimulai dengan huruf kapital."
+  },
+  {
+    "id": 6,
+    "topic": "Huruf Kapital dan Tanda Baca",
+    "q": "Nama orang harus diawali dengan ...",
+    "options": [
+      "Huruf kapital",
+      "Huruf kecil",
+      "Tanda petik",
+      "Angka"
+    ],
+    "answer": 0,
+    "explain": "Nama orang, tempat, dan hari ditulis dengan huruf kapital di awal."
+  },
+  {
+    "id": 7,
+    "topic": "Huruf Kapital dan Tanda Baca",
+    "q": "Tanda baca yang tepat di akhir kalimat berita adalah ...",
+    "options": [
+      "Titik (.)",
+      "Tanda tanya (?)",
+      "Tanda seru (!)",
+      "Koma (,)"
+    ],
+    "answer": 0,
+    "explain": "Kalimat berita diakhiri dengan tanda titik."
+  },
+  {
+    "id": 8,
+    "topic": "Huruf Kapital dan Tanda Baca",
+    "q": "Kalimat 'Kamu sudah makan' yang diubah menjadi pertanyaan yang benar adalah ...",
+    "options": [
+      "Kamu sudah makan?",
+      "Kamu sudah makan!",
+      "Kamu sudah makan,",
+      "Kamu sudah makan."
+    ],
+    "answer": 0,
+    "explain": "Kalimat tanya diakhiri dengan tanda tanya (?)."
+  },
+  {
+    "id": 9,
+    "topic": "Kata Kerja Aktif dan Pasif",
+    "q": "Manakah yang termasuk kata kerja aktif?",
+    "options": [
+      "Adi membaca buku",
+      "Buku dibaca Adi",
+      "Buku itu tebal",
+      "Adi adalah siswa"
+    ],
+    "answer": 0,
+    "explain": "Kata kerja aktif: subjek melakukan perbuatan (Adi membaca)."
+  },
+  {
+    "id": 10,
+    "topic": "Kata Kerja Aktif dan Pasif",
+    "q": "Manakah yang termasuk kata kerja pasif?",
+    "options": [
+      "Bola ditendang Andi",
+      "Andi menendang bola",
+      "Andi lari cepat",
+      "Bola itu bulat"
+    ],
+    "answer": 0,
+    "explain": "Kata kerja pasif: subjek dikenai perbuatan (bola ditendang)."
+  },
+  {
+    "id": 11,
+    "topic": "Kata Kerja Aktif dan Pasif",
+    "q": "Kalimat 'Ibu memasak nasi' adalah kalimat ...",
+    "options": [
+      "Aktif",
+      "Pasif",
+      "Tanya",
+      "Perintah"
+    ],
+    "answer": 0,
+    "explain": "Subjek (Ibu) melakukan pekerjaan, jadi kalimat aktif."
+  },
+  {
+    "id": 12,
+    "topic": "Kata Kerja Aktif dan Pasif",
+    "q": "Kalimat 'Nasi dimasak Ibu' adalah kalimat ...",
+    "options": [
+      "Pasif",
+      "Aktif",
+      "Seru",
+      "Berita biasa"
+    ],
+    "answer": 0,
+    "explain": "Subjek (Nasi) dikenai perbuatan, jadi kalimat pasif."
+  },
+  {
+    "id": 13,
+    "topic": "Rambu Lalu Lintas",
+    "q": "Rambu berbentuk lingkaran merah dengan garis miring biasanya berarti ...",
+    "options": [
+      "Dilarang",
+      "Harus jalan terus",
+      "Tempat parkir",
+      "Rumah sakit"
+    ],
+    "answer": 0,
+    "explain": "Lingkaran merah dengan garis miring menandakan larangan."
+  },
+  {
+    "id": 14,
+    "topic": "Rambu Lalu Lintas",
+    "q": "Rambu segitiga merah biasanya berfungsi sebagai ...",
+    "options": [
+      "Peringatan bahaya",
+      "Larangan masuk",
+      "Petunjuk arah",
+      "Tempat istirahat"
+    ],
+    "answer": 0,
+    "explain": "Rambu segitiga merah adalah rambu peringatan."
+  },
+  {
+    "id": 15,
+    "topic": "Rambu Lalu Lintas",
+    "q": "Rambu berwarna biru biasanya berisi ...",
+    "options": [
+      "Petunjuk atau perintah",
+      "Larangan",
+      "Peringatan bahaya",
+      "Denda"
+    ],
+    "answer": 0,
+    "explain": "Rambu biru umumnya berisi petunjuk atau perintah yang harus dipatuhi."
+  },
+  {
+    "id": 16,
+    "topic": "Rambu Lalu Lintas",
+    "q": "Jika melihat rambu 'Stop' atau 'Berhenti', kita harus ...",
+    "options": [
+      "Berhenti total",
+      "Jalan lebih cepat",
+      "Klakson keras",
+      "Menyalip"
+    ],
+    "answer": 0,
+    "explain": "Rambu Stop mengharuskan kendaraan berhenti sepenuhnya."
+  },
+  {
+    "id": 17,
+    "topic": "Kegiatan di Rumah",
+    "q": "Contoh kegiatan yang baik dilakukan di rumah adalah ...",
+    "options": [
+      "Membantu orang tua membersihkan rumah",
+      "Bermain HP seharian",
+      "Membiarkan kamar berantakan",
+      "Tidak belajar"
+    ],
+    "answer": 0,
+    "explain": "Membantu orang tua adalah kegiatan positif di rumah."
+  },
+  {
+    "id": 18,
+    "topic": "Kegiatan di Rumah",
+    "q": "Kegiatan yang dapat dilakukan di rumah untuk belajar adalah ...",
+    "options": [
+      "Membaca buku dan mengerjakan PR",
+      "Menonton TV terus-menerus",
+      "Tidur seharian",
+      "Bermain game tanpa batas"
+    ],
+    "answer": 0,
+    "explain": "Membaca dan mengerjakan tugas adalah kegiatan belajar di rumah."
+  },
+  {
+    "id": 19,
+    "topic": "Kegiatan di Rumah",
+    "q": "Menyapu halaman termasuk kegiatan ...",
+    "options": [
+      "Membersihkan lingkungan rumah",
+      "Bermain",
+      "Belajar matematika",
+      "Olahraga berat"
+    ],
+    "answer": 0,
+    "explain": "Menyapu adalah kegiatan menjaga kebersihan rumah."
+  },
+  {
+    "id": 20,
+    "topic": "Kegiatan di Rumah",
+    "q": "Kegiatan yang berguna untuk kesehatan di rumah adalah ...",
+    "options": [
+      "Olahraga ringan atau senam",
+      "Duduk diam seharian",
+      "Makan camilan terus",
+      "Tidak tidur siang"
+    ],
+    "answer": 0,
+    "explain": "Olahraga ringan di rumah baik untuk kesehatan tubuh."
+  },
+  {
+    "id": 21,
+    "topic": "Mengenal Perasaan",
+    "q": "Ketika membantu teman, perasaan kita biasanya ...",
+    "options": [
+      "Senang dan puas",
+      "Marah",
+      "Sedih",
+      "Takut"
+    ],
+    "answer": 0,
+    "explain": "Menolong orang lain membuat kita merasa senang dan berguna."
+  },
+  {
+    "id": 22,
+    "topic": "Huruf Kapital dan Tanda Baca",
+    "q": "Penulisan nama hari yang benar adalah ...",
+    "options": [
+      "Senin",
+      "senin",
+      "SENIN",
+      "sEnIn"
+    ],
+    "answer": 0,
+    "explain": "Nama hari ditulis dengan huruf kapital di awal."
+  },
+  {
+    "id": 23,
+    "topic": "Kata Kerja Aktif dan Pasif",
+    "q": "Ubah kalimat aktif 'Sinta menulis surat' menjadi pasif!",
+    "options": [
+      "Surat ditulis Sinta",
+      "Sinta menulis surat",
+      "Surat menulis Sinta",
+      "Sinta surat ditulis"
+    ],
+    "answer": 0,
+    "explain": "Bentuk pasif: objek menjadi subjek + di- + kata kerja."
+  },
+  {
+    "id": 24,
+    "topic": "Rambu Lalu Lintas",
+    "q": "Rambu yang menunjukkan tempat penyeberangan orang biasanya berwarna ...",
+    "options": [
+      "Biru atau hijau dengan gambar orang",
+      "Merah menyala",
+      "Hitam polos",
+      "Kuning saja"
+    ],
+    "answer": 0,
+    "explain": "Rambu penyeberangan biasanya biru/hijau dengan simbol pejalan kaki."
+  },
+  {
+    "id": 25,
+    "topic": "Kegiatan di Rumah",
+    "q": "Kegiatan yang dapat memperkuat hubungan keluarga di rumah adalah ...",
+    "options": [
+      "Makan bersama dan bercerita",
+      "Masing-masing di kamar dengan HP",
+      "Tidak saling tegur",
+      "Bertengkar"
+    ],
+    "answer": 0,
+    "explain": "Makan bersama dan berkomunikasi mempererat hubungan keluarga."
+  },
+  {
+    "id": 26,
+    "topic": "Mengenal Perasaan",
+    "q": "Perasaan 'bangga' biasanya muncul ketika ...",
+    "options": [
+      "Berhasil menyelesaikan tugas dengan baik",
+      "Gagal terus",
+      "Dimarahi",
+      "Kehilangan barang"
+    ],
+    "answer": 0,
+    "explain": "Keberhasilan membuat kita merasa bangga."
+  },
+  {
+    "id": 27,
+    "topic": "Huruf Kapital dan Tanda Baca",
+    "q": "Kalimat yang menggunakan tanda seru dengan tepat adalah ...",
+    "options": [
+      "Awas, ada lubang!",
+      "Awas, ada lubang.",
+      "Awas, ada lubang?",
+      "Awas ada lubang"
+    ],
+    "answer": 0,
+    "explain": "Tanda seru digunakan untuk kalimat perintah, seruan, atau kejutan."
+  },
+  {
+    "id": 28,
+    "topic": "Kata Kerja Aktif dan Pasif",
+    "q": "Kata 'dibaca' menunjukkan kalimat ...",
+    "options": [
+      "Pasif",
+      "Aktif",
+      "Tanya",
+      "Perintah"
+    ],
+    "answer": 0,
+    "explain": "Awalan 'di-' biasanya menandai kata kerja pasif."
+  },
+  {
+    "id": 29,
+    "topic": "Rambu Lalu Lintas",
+    "q": "Mengapa kita harus mematuhi rambu lalu lintas?",
+    "options": [
+      "Agar aman dan tertib di jalan",
+      "Agar bisa menyalip sesuka hati",
+      "Agar lebih cepat sampai",
+      "Tidak ada alasan"
+    ],
+    "answer": 0,
+    "explain": "Rambu lalu lintas ada untuk menjaga keselamatan dan ketertiban."
+  },
+  {
+    "id": 30,
+    "topic": "Kegiatan di Rumah",
+    "q": "Contoh kegiatan kreatif di rumah adalah ...",
+    "options": [
+      "Menggambar atau membuat kerajinan",
+      "Membiarkan sampah menumpuk",
+      "Tidak membantu sama sekali",
+      "Hanya tidur"
+    ],
+    "answer": 0,
+    "explain": "Menggambar dan kerajinan adalah kegiatan kreatif yang bermanfaat."
+  }
+]

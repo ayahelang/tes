@@ -1,1 +1,1 @@
-Aplikasi ini membantu latihan, bukan jaminan nilai ujian. Cocokkan daftar Asmaul Husna dan penekanan materi dengan buku/catatan guru Rizky. Data nilai disimpan di browser perangkat.
+Aplikasi latihan multi-mapel. Skor disimpan di Google Sheet. Password di-hash. Cocokkan materi dengan catatan guru. Bukan jaminan nilai ujian.
