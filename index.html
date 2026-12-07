@@ -129,6 +129,11 @@
       <small id="number">PERTANYAAN 1</small>
       <h2 id="question"></h2>
       <div id="choices" class="choices"></div>
+      <!-- Countdown kecil (Mode Hati-hati) — tidak menutupi soal -->
+      <div id="countdownBar" class="countdown-bar" hidden aria-live="polite">
+        <span class="cd-ring"><b id="countdownNum">5</b></span>
+        <span class="cd-text">Kunci muncul sebentar lagi… boleh ganti jawaban. Tekan 2× untuk langsung.</span>
+      </div>
       <div id="feedback" class="feedback"></div>
       <button id="next" class="primary next" disabled>Pilih jawaban dulu ya 😊</button>
     </article>
@@ -317,18 +322,10 @@
 
 <div id="confetti"></div>
 
-<!-- Countdown overlay (Mode Hati-hati) -->
-<div id="countdownOverlay" class="countdown-overlay" aria-live="polite">
-  <div class="countdown-box">
-    <div id="countdownNum" class="countdown-num">5</div>
-    <p>Detik lagi kunci jawaban muncul…<br><small>Boleh ganti jawaban sekarang!</small></p>
-  </div>
-</div>
-
-<!-- Reaksi selebrasi / penyemangat singkat -->
+<!-- Reaksi selebrasi / penyemangat singkat (tidak menutupi soal) -->
 <div id="reactOverlay" class="react-overlay" aria-hidden="true"></div>
 
-<!-- Floating toggles (bisa digeser) -->
+<!-- Floating toggles — default KIRI bawah biar tidak ketutup Follow Us di kanan -->
 <div id="floatCareful" class="float-toggle" title="Geser untuk pindah posisi">
   <button id="toggleCareful" class="tg-btn" type="button" aria-pressed="false">
     <span class="tg-icon">🛡️</span>

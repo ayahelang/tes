@@ -263,8 +263,11 @@ function clearCountdown() {
   pendingAnswer = null;
   countdownLeft = 0;
   lastTappedIndex = null;
-  const cd = $("countdownOverlay");
-  if (cd) cd.classList.remove("show");
+  const bar = $("countdownBar");
+  if (bar) {
+    bar.hidden = true;
+    bar.classList.remove("show");
+  }
 }
 
 function draw() {
@@ -315,14 +318,15 @@ function onChoiceTap(i) {
     if (+b.dataset.i === i) b.classList.add("selected");
   });
 
-  const cd = $("countdownOverlay");
+  const bar = $("countdownBar");
   const num = $("countdownNum");
-  if (cd && num) {
+  if (bar && num) {
     num.textContent = countdownLeft;
-    cd.classList.add("show");
+    bar.hidden = false;
+    bar.classList.add("show");
   }
   $("feedback").className = "feedback";
-  $("feedback").textContent = "⏳ Tunggu sebentar… boleh ganti jawaban kalau berubah pikiran!";
+  $("feedback").textContent = "";
   $("next").disabled = true;
   $("next").textContent = "Menunggu konfirmasi…";
 
@@ -712,7 +716,7 @@ function makeDraggable(el) {
     el.style.transition = "";
     if (moved) {
       try {
-        localStorage.setItem("pp_float_" + el.id, JSON.stringify({
+        localStorage.setItem("pp_float_v2_" + el.id, JSON.stringify({
           left: el.style.left, top: el.style.top
         }));
       } catch (err) {}
@@ -728,7 +732,7 @@ function makeDraggable(el) {
   window.addEventListener("touchend", onEnd);
 
   try {
-    const saved = JSON.parse(localStorage.getItem("pp_float_" + el.id) || "null");
+    const saved = JSON.parse(localStorage.getItem("pp_float_v2_" + el.id) || "null");
     if (saved && saved.left && saved.top) {
       el.style.left = saved.left;
       el.style.top = saved.top;
