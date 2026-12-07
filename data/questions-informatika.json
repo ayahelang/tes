@@ -1,242 +1,242 @@
 [
   {
     "id": 1,
-    "topic": "Perangkat Komputer",
-    "q": "Alat yang dipakai untuk mengetik huruf di komputer disebut ...",
-    "options": ["Keyboard", "Monitor", "Mouse", "Speaker"],
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Alat elektronik di rumah yang digunakan untuk menyimpan makanan agar tetap dingin adalah ...",
+    "options": ["Kulkas", "Setrika", "Kipas angin", "Lampu"],
     "answer": 0,
-    "explain": "Keyboard atau papan ketik digunakan untuk mengetik huruf dan angka."
+    "explain": "Kulkas (lemari es) menyimpan makanan agar tetap dingin dan awet."
   },
   {
     "id": 2,
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Alat yang digunakan untuk menyetrika baju adalah ...",
+    "options": ["Setrika", "Kulkas", "Televisi", "Blender"],
+    "answer": 0,
+    "explain": "Setrika dipakai untuk merapikan pakaian dengan panas."
+  },
+  {
+    "id": 3,
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Alat elektronik yang menampilkan gambar dan suara untuk menonton adalah ...",
+    "options": ["Televisi", "Kipas angin", "Rice cooker", "Setrika"],
+    "answer": 0,
+    "explain": "Televisi menampilkan siaran gambar dan suara."
+  },
+  {
+    "id": 4,
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Alat yang membuat ruangan menjadi sejuk dengan angin adalah ...",
+    "options": ["Kipas angin atau AC", "Kulkas", "Lampu", "Radio"],
+    "answer": 0,
+    "explain": "Kipas angin atau AC membantu mendinginkan ruangan."
+  },
+  {
+    "id": 5,
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Alat untuk memasak nasi secara otomatis disebut ...",
+    "options": ["Rice cooker / magic com", "Blender", "Setrika", "Televisi"],
+    "answer": 0,
+    "explain": "Rice cooker (magic com) digunakan untuk memasak nasi."
+  },
+  {
+    "id": 6,
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Alat yang menghancurkan buah atau membuat jus adalah ...",
+    "options": ["Blender", "Kulkas", "Kipas angin", "Lampu"],
+    "answer": 0,
+    "explain": "Blender digunakan untuk menghaluskan bahan makanan atau membuat jus."
+  },
+  {
+    "id": 7,
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Alat elektronik yang memberi penerangan di rumah adalah ...",
+    "options": ["Lampu", "Kulkas", "Televisi", "Setrika"],
+    "answer": 0,
+    "explain": "Lampu memberikan cahaya agar rumah terang."
+  },
+  {
+    "id": 8,
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Alat yang mengeluarkan suara lagu atau berita tanpa gambar biasanya disebut ...",
+    "options": ["Radio", "Televisi", "Kipas angin", "Kulkas"],
+    "answer": 0,
+    "explain": "Radio menghasilkan suara (lagu, berita) tanpa tampilan gambar."
+  },
+  {
+    "id": 9,
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Mengapa kita harus hati-hati memakai alat elektronik di rumah?",
+    "options": ["Agar tidak tersengat listrik dan tetap aman", "Agar alat cepat rusak", "Supaya boros listrik", "Tidak ada alasan"],
+    "answer": 0,
+    "explain": "Alat elektronik memakai listrik, jadi harus dipakai dengan hati-hati supaya aman."
+  },
+  {
+    "id": 10,
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Sebelum membersihkan alat elektronik, sebaiknya kita ...",
+    "options": ["Mematikan dan mencabut colokan dari stopkontak", "Menyiram dengan air", "Membiarkan tetap menyala", "Menekan semua tombol"],
+    "answer": 0,
+    "explain": "Matikan dan cabut colokan dulu agar tidak terkena aliran listrik."
+  },
+  {
+    "id": 11,
     "topic": "Perangkat Komputer",
-    "q": "Layar yang menampilkan gambar dan tulisan di komputer disebut ...",
-    "options": ["Monitor", "Keyboard", "CPU", "Printer"],
+    "q": "Bagian komputer yang berupa layar untuk menampilkan tulisan dan gambar disebut ...",
+    "options": ["Monitor", "Keyboard", "Mouse", "Printer"],
     "answer": 0,
     "explain": "Monitor adalah layar tempat kita melihat hasil kerja di komputer."
   },
   {
-    "id": 3,
-    "topic": "Perangkat Komputer",
-    "q": "Alat yang digeser untuk menggerakkan panah di layar disebut ...",
-    "options": ["Mouse", "Keyboard", "Monitor", "Speaker"],
-    "answer": 0,
-    "explain": "Mouse dipakai untuk menggerakkan kursor (panah) di layar."
-  },
-  {
-    "id": 4,
-    "topic": "Perangkat Komputer",
-    "q": "Bagian komputer yang seperti 'otak' pengolah data disebut ...",
-    "options": ["CPU / prosesor", "Monitor", "Keyboard", "Mouse"],
-    "answer": 0,
-    "explain": "CPU (Central Processing Unit) adalah otak komputer yang mengolah data."
-  },
-  {
-    "id": 5,
-    "topic": "Perangkat Keras dan Lunak",
-    "q": "Monitor, keyboard, dan mouse termasuk perangkat ...",
-    "options": ["Keras (hardware)", "Lunak (software)", "Internet", "Listrik"],
-    "answer": 0,
-    "explain": "Perangkat keras adalah bagian komputer yang bisa disentuh dan dilihat."
-  },
-  {
-    "id": 6,
-    "topic": "Perangkat Keras dan Lunak",
-    "q": "Program atau aplikasi di dalam komputer disebut perangkat ...",
-    "options": ["Lunak (software)", "Keras (hardware)", "Kabel", "Baterai"],
-    "answer": 0,
-    "explain": "Software adalah program yang membuat komputer bisa dipakai, misalnya Paint atau game."
-  },
-  {
-    "id": 7,
-    "topic": "Perangkat Keras dan Lunak",
-    "q": "Manakah yang termasuk perangkat lunak?",
-    "options": ["Microsoft Paint", "Keyboard", "Monitor", "Mouse"],
-    "answer": 0,
-    "explain": "Paint adalah program (software) untuk menggambar di komputer."
-  },
-  {
-    "id": 8,
-    "topic": "Penggunaan Komputer yang Sehat",
-    "q": "Jarak mata ke monitor yang baik kira-kira ...",
-    "options": ["50–70 cm", "5 cm", "1 meter lebih", "Menempel di layar"],
-    "answer": 0,
-    "explain": "Jarak yang nyaman sekitar 50–70 cm agar mata tidak cepat lelah."
-  },
-  {
-    "id": 9,
-    "topic": "Penggunaan Komputer yang Sehat",
-    "q": "Posisi duduk yang benar saat memakai komputer adalah ...",
-    "options": ["Punggung tegak dan kaki menyentuh lantai", "Membungkuk dekat layar", "Tiduran", "Berdiri terus"],
-    "answer": 0,
-    "explain": "Duduk tegak dengan kaki di lantai membuat tubuh lebih nyaman dan sehat."
-  },
-  {
-    "id": 10,
-    "topic": "Penggunaan Komputer yang Sehat",
-    "q": "Agar mata tidak cepat lelah, sebaiknya kita ...",
-    "options": ["Istirahat sejenak setelah lama menatap layar", "Menatap layar tanpa berhenti", "Memperkecil cahaya ruangan total", "Duduk terlalu dekat"],
-    "answer": 0,
-    "explain": "Istirahat singkat dan melihat jauh membantu mata beristirahat."
-  },
-  {
-    "id": 11,
-    "topic": "Berpikir Komputasional",
-    "q": "Memecah masalah besar menjadi langkah-langkah kecil disebut ...",
-    "options": ["Dekomposisi", "Menggambar", "Mengetik", "Mencetak"],
-    "answer": 0,
-    "explain": "Dekomposisi artinya memecah masalah jadi bagian-bagian yang lebih mudah dikerjakan."
-  },
-  {
     "id": 12,
-    "topic": "Berpikir Komputasional",
-    "q": "Contoh memecah kegiatan 'pergi ke sekolah' menjadi langkah kecil adalah ...",
-    "options": ["Bangun tidur → mandi → sarapan → berangkat", "Langsung berangkat tanpa persiapan", "Hanya memakai seragam", "Tidur lagi"],
+    "topic": "Perangkat Komputer",
+    "q": "Apa fungsi utama monitor?",
+    "options": ["Menampilkan gambar, tulisan, dan video", "Mengetik huruf", "Mencetak ke kertas", "Menggeser panah"],
     "answer": 0,
-    "explain": "Kegiatan besar dipecah menjadi urutan langkah yang jelas."
+    "explain": "Monitor berfungsi menampilkan informasi visual dari komputer."
   },
   {
     "id": 13,
-    "topic": "Berpikir Komputasional",
-    "q": "Pola yang berulang, misalnya merah-biru-merah-biru, membantu kita ...",
-    "options": ["Mengenali aturan dan memprediksi langkah berikutnya", "Menghapus data", "Mematikan komputer", "Mencetak kertas"],
+    "topic": "Perangkat Komputer",
+    "q": "Alat berbentuk papan dengan tombol huruf dan angka untuk mengetik disebut ...",
+    "options": ["Keyboard", "Monitor", "Mouse", "PC"],
     "answer": 0,
-    "explain": "Mengenali pola adalah bagian penting dari berpikir komputasional."
+    "explain": "Keyboard (papan ketik) digunakan untuk mengetik huruf, angka, dan perintah."
   },
   {
     "id": 14,
-    "topic": "Aplikasi Menggambar",
-    "q": "Program di Windows yang biasa dipakai anak untuk menggambar adalah ...",
-    "options": ["Paint", "Notepad saja", "Calculator saja", "Browser saja"],
+    "topic": "Perangkat Komputer",
+    "q": "Apa fungsi keyboard?",
+    "options": ["Mengetik huruf, angka, dan memberi perintah", "Menampilkan gambar", "Mencetak kertas", "Mengeluarkan suara saja"],
     "answer": 0,
-    "explain": "Microsoft Paint (atau aplikasi serupa) digunakan untuk menggambar sederhana."
+    "explain": "Keyboard dipakai untuk memasukkan data berupa tulisan dan perintah."
   },
   {
     "id": 15,
-    "topic": "Aplikasi Menggambar",
-    "q": "Di program Paint, alat untuk mewarnai area besar biasanya disebut ...",
-    "options": ["Fill / ember cat", "Pensil saja", "Penghapus saja", "Teks saja"],
+    "topic": "Perangkat Komputer",
+    "q": "Alat kecil yang digeser di meja untuk menggerakkan panah di layar disebut ...",
+    "options": ["Mouse", "Keyboard", "Monitor", "Printer"],
     "answer": 0,
-    "explain": "Tool fill (ember cat) mengisi warna pada area tertutup."
+    "explain": "Mouse digunakan untuk menggerakkan kursor (panah) dan mengklik di layar."
   },
   {
     "id": 16,
-    "topic": "Aplikasi Menggambar",
-    "q": "Untuk menyimpan gambar di komputer, kita biasanya memilih menu ...",
-    "options": ["Save / Simpan", "Print saja", "Close saja", "Delete"],
+    "topic": "Perangkat Komputer",
+    "q": "Apa fungsi mouse?",
+    "options": ["Menggerakkan kursor dan memilih sesuatu di layar", "Menampilkan video", "Mengetik paragraf panjang", "Mencetak foto"],
     "answer": 0,
-    "explain": "Save atau Simpan menyimpan file agar tidak hilang."
+    "explain": "Mouse membantu kita menunjuk, mengklik, dan memilih di layar komputer."
   },
   {
     "id": 17,
     "topic": "Perangkat Komputer",
-    "q": "Alat yang mengeluarkan suara dari komputer disebut ...",
-    "options": ["Speaker", "Monitor", "Keyboard", "Mouse"],
+    "q": "Kotak atau unit utama komputer yang berisi otak pengolah data biasanya disebut ...",
+    "options": ["PC / CPU / unit sistem", "Monitor", "Keyboard", "Mouse"],
     "answer": 0,
-    "explain": "Speaker menghasilkan suara dari komputer."
+    "explain": "PC (Personal Computer) atau unit sistem/CPU adalah bagian utama yang mengolah data."
   },
   {
     "id": 18,
     "topic": "Perangkat Komputer",
-    "q": "Alat untuk mencetak tulisan atau gambar ke kertas disebut ...",
-    "options": ["Printer", "Monitor", "Mouse", "Keyboard"],
+    "q": "Apa fungsi PC atau unit sistem komputer?",
+    "options": ["Mengolah data dan menjalankan program", "Hanya menampilkan gambar", "Hanya mengetik", "Hanya mencetak"],
     "answer": 0,
-    "explain": "Printer mencetak hasil kerja ke kertas."
+    "explain": "PC/CPU mengolah data dan menjalankan semua program yang kita pakai."
   },
   {
     "id": 19,
-    "topic": "Internet dan Komunikasi",
-    "q": "Kegiatan menggunakan jaringan komputer untuk mencari informasi disebut ...",
-    "options": ["Online / internet", "Offline saja", "Mencetak", "Mematikan PC"],
+    "topic": "Perangkat Komputer",
+    "q": "Alat yang mencetak tulisan atau gambar dari komputer ke kertas disebut ...",
+    "options": ["Printer", "Monitor", "Mouse", "Keyboard"],
     "answer": 0,
-    "explain": "Online berarti terhubung ke internet."
+    "explain": "Printer mencetak hasil kerja komputer ke atas kertas."
   },
   {
     "id": 20,
-    "topic": "Internet dan Komunikasi",
-    "q": "Saat memakai internet, kita harus ...",
-    "options": ["Berhati-hati dan minta izin orang tua", "Memberi tahu password ke semua orang", "Membuka semua tautan asing", "Tidak perlu aturan"],
+    "topic": "Perangkat Komputer",
+    "q": "Apa fungsi printer?",
+    "options": ["Mencetak dokumen atau gambar ke kertas", "Menampilkan layar", "Mengetik huruf", "Menggerakkan panah"],
     "answer": 0,
-    "explain": "Keamanan dan izin orang tua penting saat berinternet."
+    "explain": "Printer mengubah hasil di layar menjadi cetakan di kertas."
   },
   {
     "id": 21,
-    "topic": "Penggunaan Komputer yang Sehat",
-    "q": "Ruangan komputer yang baik sebaiknya ...",
-    "options": ["Bersih, cukup cahaya, dan sirkulasi udara baik", "Gelap total", "Berdebu", "Sangat panas"],
+    "topic": "Perangkat Komputer",
+    "q": "Jika ingin mengetik nama kamu di komputer, alat yang paling tepat dipakai adalah ...",
+    "options": ["Keyboard", "Printer", "Monitor saja", "Speaker"],
     "answer": 0,
-    "explain": "Lingkungan bersih dan nyaman mendukung belajar yang sehat."
+    "explain": "Mengetik dilakukan dengan keyboard."
   },
   {
     "id": 22,
-    "topic": "Berpikir Komputasional",
-    "q": "Jika urutan langkah salah, hasilnya bisa salah. Ini mengajarkan kita untuk ...",
-    "options": ["Menyusun langkah dengan urutan yang benar", "Mengabaikan urutan", "Melakukan semua sekaligus", "Tidak perlu rencana"],
+    "topic": "Perangkat Komputer",
+    "q": "Jika ingin memilih ikon di layar, alat yang biasa dipakai adalah ...",
+    "options": ["Mouse", "Printer", "Speaker", "Kabel"],
     "answer": 0,
-    "explain": "Algoritma sederhana: urutan langkah yang benar menghasilkan hasil yang benar."
+    "explain": "Mouse dipakai untuk mengarahkan kursor dan mengklik ikon."
   },
   {
     "id": 23,
-    "topic": "Perangkat Keras dan Lunak",
-    "q": "Tanpa perangkat lunak, komputer yang hanya hardware akan ...",
-    "options": ["Sulit digunakan untuk tugas sehari-hari", "Otomatis menggambar sendiri", "Selalu online", "Mencetak sendiri"],
+    "topic": "Perangkat Komputer",
+    "q": "Hasil tugas yang sudah diketik bisa dilihat di ...",
+    "options": ["Monitor", "Keyboard", "Mouse", "Colokan listrik"],
     "answer": 0,
-    "explain": "Hardware butuh software agar bisa menjalankan program yang kita butuhkan."
+    "explain": "Monitor menampilkan tulisan yang kita ketik."
   },
   {
     "id": 24,
-    "topic": "Aplikasi Menggambar",
-    "q": "Alat di Paint yang berbentuk seperti pensil biasanya untuk ...",
-    "options": ["Menggambar garis bebas", "Menghapus file", "Mencetak", "Mematikan komputer"],
+    "topic": "Perangkat Komputer",
+    "q": "Agar tugas sekolah bisa dibawa dalam bentuk kertas, kita menggunakan ...",
+    "options": ["Printer", "Mouse", "Keyboard saja", "Monitor saja"],
     "answer": 0,
-    "explain": "Tool pensil dipakai untuk menggambar garis bebas."
+    "explain": "Printer mencetak tugas ke kertas."
   },
   {
     "id": 25,
-    "topic": "Perangkat Komputer",
-    "q": "Tombol di keyboard yang biasanya besar dan dipakai untuk spasi disebut ...",
-    "options": ["Spasi (spacebar)", "Enter saja", "Shift saja", "Ctrl saja"],
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Manakah yang termasuk alat elektronik di rumah?",
+    "options": ["Kulkas, televisi, dan setrika", "Meja, kursi, dan lemari kayu", "Buku dan pensil saja", "Bola dan sepatu"],
     "answer": 0,
-    "explain": "Spacebar adalah tombol panjang untuk membuat spasi antar kata."
+    "explain": "Kulkas, TV, dan setrika bekerja dengan listrik, jadi termasuk alat elektronik."
   },
   {
     "id": 26,
-    "topic": "Internet dan Komunikasi",
-    "q": "Contoh sikap baik saat memakai perangkat digital adalah ...",
-    "options": ["Mengatur waktu bermain dan belajar", "Bermain game tanpa batas waktu", "Menyembunyikan layar dari orang tua", "Membuka situs yang tidak dikenal sembarangan"],
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Alat elektronik membutuhkan ... agar bisa menyala.",
+    "options": ["Listrik", "Air hujan", "Angin saja", "Tanah"],
     "answer": 0,
-    "explain": "Mengatur waktu dan bersikap bijak menjaga kesehatan dan keamanan."
+    "explain": "Sebagian besar alat elektronik di rumah membutuhkan aliran listrik."
   },
   {
     "id": 27,
-    "topic": "Berpikir Komputasional",
-    "q": "Ketika menyusun puzzle atau menyusun langkah memasak, kita sedang melatih ...",
-    "options": ["Berpikir runtut seperti komputer", "Hanya menghafal", "Hanya mewarnai", "Hanya berlari"],
+    "topic": "Perangkat Komputer",
+    "q": "Pasangan yang benar antara perangkat dan fungsinya adalah ...",
+    "options": ["Keyboard = mengetik, Mouse = mengarahkan kursor", "Monitor = mengetik, Printer = menggeser panah", "Mouse = mencetak, Keyboard = menampilkan gambar", "PC = hanya untuk menghias meja"],
     "answer": 0,
-    "explain": "Menyusun langkah runtut adalah dasar berpikir komputasional."
+    "explain": "Keyboard untuk mengetik; mouse untuk menggerakkan kursor di layar."
   },
   {
     "id": 28,
-    "topic": "Penggunaan Komputer yang Sehat",
-    "q": "Setelah lama memakai komputer, sebaiknya kita ...",
-    "options": ["Berdiri, meregangkan badan, atau melihat ke jauh", "Tetap duduk tanpa bergerak", "Mendekatkan mata ke layar", "Mematikan lampu"],
+    "topic": "Perangkat Komputer",
+    "q": "Monitor, keyboard, mouse, PC, dan printer termasuk perangkat ...",
+    "options": ["Keras (bisa dilihat dan disentuh)", "Lunak (hanya program)", "Makanan", "Mainan saja"],
     "answer": 0,
-    "explain": "Istirahat sejenak dan bergerak menjaga tubuh tetap sehat."
+    "explain": "Semua itu perangkat keras: bentuk fisik yang bisa dilihat dan disentuh."
   },
   {
     "id": 29,
-    "topic": "Perangkat Keras dan Lunak",
-    "q": "Game yang terpasang di komputer termasuk ...",
-    "options": ["Perangkat lunak", "Perangkat keras", "Kabel listrik", "Meja komputer"],
+    "topic": "Alat Elektronik di Rumah",
+    "q": "Contoh sikap aman terhadap alat elektronik di rumah adalah ...",
+    "options": ["Tidak memegang colokan dengan tangan basah", "Memasukkan jari ke stopkontak", "Menarik kabel dengan kasar saat masih menyala", "Meninggalkan setrika menyala tanpa pengawasan"],
     "answer": 0,
-    "explain": "Game adalah program (software)."
+    "explain": "Tangan basah dan listrik berbahaya; colokan harus dipegang dengan tangan kering."
   },
   {
     "id": 30,
     "topic": "Perangkat Komputer",
-    "q": "Untuk menyalakan atau mematikan komputer, kita biasanya menekan tombol di ...",
-    "options": ["Casing / unit sistem (tombol power)", "Layar monitor saja", "Mouse saja", "Kabel saja"],
+    "q": "Di bawah ini yang merupakan perangkat komputer adalah ...",
+    "options": ["Monitor, keyboard, mouse, PC, printer", "Kulkas, setrika, blender", "Buku, pensil, penghapus", "Bola, sepatu, raket"],
     "answer": 0,
-    "explain": "Tombol power ada di unit sistem/casing komputer."
+    "explain": "Monitor, keyboard, mouse, PC, dan printer adalah perangkat pada komputer."
   }
 ]
