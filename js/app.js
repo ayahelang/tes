@@ -1,4 +1,4 @@
-/* Petualangan Pintar v2.1 - Multi-user + Admin Panel + QRIS + Mobile */
+/* Petualangan Pintar v2.2 - Mode Hati-hati + Selebrasi + Score fix */
 let bank = [], set = [], pos = 0, last = [], soundOn = true;
 let currentUser = null;
 let currentSubject = null;
@@ -6,6 +6,14 @@ let paidSubjects = [];
 let paymentInfo = CONFIG.PAYMENT_INFO_FALLBACK;
 let adminToken = null;
 let audio;
+
+/* Mode Hati-hati & Selebrasi (persist di localStorage) */
+let carefulMode = localStorage.getItem("pp_careful") === "1";
+let celebrateMode = localStorage.getItem("pp_celebrate") !== "0"; // default ON
+let pendingAnswer = null;      // index jawaban yang sedang di-countdown
+let countdownTimer = null;
+let countdownLeft = 0;
+let lastTappedIndex = null;    // untuk deteksi double-tap jawaban yang sama
 
 const $ = id => document.getElementById(id);
 
@@ -247,7 +255,20 @@ function start(list, label) {
   page("quiz"); draw();
 }
 
+function clearCountdown() {
+  if (countdownTimer) {
+    clearInterval(countdownTimer);
+    countdownTimer = null;
+  }
+  pendingAnswer = null;
+  countdownLeft = 0;
+  lastTappedIndex = null;
+  const cd = $("countdownOverlay");
+  if (cd) cd.classList.remove("show");
+}
+
 function draw() {
+  clearCountdown();
   const q = set[pos];
   $("counter").textContent = `${pos + 1} / ${set.length}`;
   $("number").textContent = `PERTANYAAN ${pos + 1}`;
@@ -260,24 +281,131 @@ function draw() {
   $("feedback").textContent = "";
   $("next").disabled = true;
   $("next").textContent = "Pilih jawaban dulu ya 😊";
-  document.querySelectorAll(".choice").forEach(b => b.onclick = () => answer(+b.dataset.i));
+  document.querySelectorAll(".choice").forEach(b => b.onclick = () => onChoiceTap(+b.dataset.i));
 }
 
-function answer(i) {
+/** Saat user menekan pilihan jawaban */
+function onChoiceTap(i) {
+  // Jika mode hati-hati OFF → langsung jawab
+  if (!carefulMode) {
+    revealAnswer(i);
+    return;
+  }
+
+  // Double-tap jawaban yang sama → skip countdown, langsung reveal
+  if (pendingAnswer === i && lastTappedIndex === i) {
+    clearCountdown();
+    revealAnswer(i);
+    return;
+  }
+
+  // Jika sedang countdown untuk jawaban lain, batalkan & ganti
+  if (pendingAnswer !== null && pendingAnswer !== i) {
+    clearCountdown();
+  }
+
+  // Mulai / restart countdown 5 detik
+  pendingAnswer = i;
+  lastTappedIndex = i;
+  countdownLeft = 5;
+
+  // Highlight pilihan yang dipilih (sementara, tanpa benar/salah)
+  document.querySelectorAll(".choice").forEach(b => {
+    b.classList.remove("selected", "correct", "wrong");
+    if (+b.dataset.i === i) b.classList.add("selected");
+  });
+
+  const cd = $("countdownOverlay");
+  const num = $("countdownNum");
+  if (cd && num) {
+    num.textContent = countdownLeft;
+    cd.classList.add("show");
+  }
+  $("feedback").className = "feedback";
+  $("feedback").textContent = "⏳ Tunggu sebentar… boleh ganti jawaban kalau berubah pikiran!";
+  $("next").disabled = true;
+  $("next").textContent = "Menunggu konfirmasi…";
+
+  clearInterval(countdownTimer);
+  countdownTimer = setInterval(() => {
+    countdownLeft--;
+    if (num) num.textContent = countdownLeft;
+    if (countdownLeft <= 0) {
+      clearCountdown();
+      revealAnswer(i);
+    }
+  }, 1000);
+}
+
+/** Tampilkan kunci + feedback + selebrasi/penyemangat */
+function revealAnswer(i) {
+  clearCountdown();
   const q = set[pos];
   const ok = i === q.answer;
   last.push({ q, choice: i, ok });
+
   document.querySelectorAll(".choice").forEach(b => {
     b.disabled = true;
+    b.classList.remove("selected");
     const idx = +b.dataset.i;
     if (idx === q.answer) b.classList.add("correct");
     else if (idx === i) b.classList.add("wrong");
   });
+
   $("feedback").className = "feedback " + (ok ? "ok" : "no");
   $("feedback").textContent = ok ? "✅ Benar! " + q.explain : "💪 Belum tepat. " + q.explain;
   $("next").disabled = false;
   $("next").textContent = pos + 1 < set.length ? "Lanjut →" : "Lihat Hasil 🏆";
+
+  // Suara dasar (selalu, kalau soundOn)
   tone(ok ? "yes" : "no");
+
+  // Selebrasi / penyemangat meriah (jika toggle ON)
+  if (celebrateMode) {
+    if (ok) playCelebration();
+    else playEncouragement();
+  }
+}
+
+function playCelebration() {
+  // Confetti mini + overlay emoji meriah
+  miniConfetti(true);
+  showReactOverlay("🎉", "Hebat sekali!", "correct");
+  // Nada ekstra meriah
+  setTimeout(() => tone("win"), 180);
+}
+
+function playEncouragement() {
+  miniConfetti(false);
+  showReactOverlay("💪", "Semangat! Coba lagi nanti ya", "encourage");
+}
+
+function showReactOverlay(emoji, text, kind) {
+  let el = $("reactOverlay");
+  if (!el) return;
+  el.innerHTML = `<div class="react-bubble ${kind}"><span class="react-emoji">${emoji}</span><span class="react-text">${text}</span></div>`;
+  el.classList.add("show");
+  setTimeout(() => el.classList.remove("show"), 1800);
+}
+
+function miniConfetti(isWin) {
+  const box = $("confetti");
+  if (!box) return;
+  box.innerHTML = "";
+  const icons = isWin
+    ? ["🎉", "⭐", "✨", "🌟", "💚", "🏆", "🎈"]
+    : ["💪", "🌱", "✨", "💚", "🌟", "🙌"];
+  const count = isWin ? 36 : 22;
+  for (let i = 0; i < count; i++) {
+    const s = document.createElement("span");
+    s.className = "piece";
+    s.textContent = icons[Math.random() * icons.length | 0];
+    s.style.left = Math.random() * 100 + "%";
+    s.style.animationDelay = (Math.random() * 0.6) + "s";
+    s.style.fontSize = 14 + Math.random() * 16 + "px";
+    box.appendChild(s);
+  }
+  setTimeout(() => { if (box) box.innerHTML = ""; }, 2800);
 }
 
 function next() {
@@ -543,12 +671,113 @@ async function doUnlock() {
   if (res.ok) loadAdminUsers();
 }
 
+function makeDraggable(el) {
+  if (!el) return;
+  let startX, startY, origX, origY, dragging = false, moved = false;
+  const THRESH = 8; // px — di bawah ini dianggap klik, bukan drag
+
+  const onStart = (e) => {
+    // Hanya mulai drag dari area tombol, biarkan klik tetap jalan
+    const t = e.touches ? e.touches[0] : e;
+    dragging = true;
+    moved = false;
+    startX = t.clientX;
+    startY = t.clientY;
+    const rect = el.getBoundingClientRect();
+    origX = rect.left;
+    origY = rect.top;
+    el.style.transition = "none";
+  };
+  const onMove = (e) => {
+    if (!dragging) return;
+    const t = e.touches ? e.touches[0] : e;
+    const dx = t.clientX - startX;
+    const dy = t.clientY - startY;
+    if (!moved && Math.abs(dx) < THRESH && Math.abs(dy) < THRESH) return;
+    moved = true;
+    el.dataset.wasDragged = "1";
+    e.preventDefault();
+    let nx = origX + dx;
+    let ny = origY + dy;
+    nx = Math.max(4, Math.min(window.innerWidth - el.offsetWidth - 4, nx));
+    ny = Math.max(4, Math.min(window.innerHeight - el.offsetHeight - 4, ny));
+    el.style.left = nx + "px";
+    el.style.top = ny + "px";
+    el.style.right = "auto";
+    el.style.bottom = "auto";
+  };
+  const onEnd = () => {
+    if (!dragging) return;
+    dragging = false;
+    el.style.transition = "";
+    if (moved) {
+      try {
+        localStorage.setItem("pp_float_" + el.id, JSON.stringify({
+          left: el.style.left, top: el.style.top
+        }));
+      } catch (err) {}
+      // Cegah click setelah drag
+      setTimeout(() => { delete el.dataset.wasDragged; }, 50);
+    }
+  };
+  el.addEventListener("mousedown", onStart);
+  el.addEventListener("touchstart", onStart, { passive: true });
+  window.addEventListener("mousemove", onMove);
+  window.addEventListener("touchmove", onMove, { passive: false });
+  window.addEventListener("mouseup", onEnd);
+  window.addEventListener("touchend", onEnd);
+
+  try {
+    const saved = JSON.parse(localStorage.getItem("pp_float_" + el.id) || "null");
+    if (saved && saved.left && saved.top) {
+      el.style.left = saved.left;
+      el.style.top = saved.top;
+      el.style.right = "auto";
+      el.style.bottom = "auto";
+    }
+  } catch (err) {}
+}
+
+function updateToggleUI() {
+  const cBtn = $("toggleCareful");
+  const sBtn = $("toggleCelebrate");
+  if (cBtn) {
+    cBtn.classList.toggle("on", carefulMode);
+    cBtn.setAttribute("aria-pressed", carefulMode ? "true" : "false");
+    cBtn.querySelector(".tg-label").textContent = carefulMode ? "Hati-hati ON" : "Hati-hati OFF";
+  }
+  if (sBtn) {
+    sBtn.classList.toggle("on", celebrateMode);
+    sBtn.setAttribute("aria-pressed", celebrateMode ? "true" : "false");
+    sBtn.querySelector(".tg-label").textContent = celebrateMode ? "Selebrasi ON" : "Selebrasi OFF";
+  }
+}
+
 function init() {
   try {
     const saved = localStorage.getItem("pp_user");
     if (saved) { currentUser = JSON.parse(saved); enterApp(); }
     else showAuth("login");
   } catch (e) { showAuth("login"); }
+
+  // Floating toggles
+  updateToggleUI();
+  makeDraggable($("floatCareful"));
+  makeDraggable($("floatCelebrate"));
+
+  $("toggleCareful") && ($("toggleCareful").onclick = (e) => {
+    if ($("floatCareful") && $("floatCareful").dataset.wasDragged) return;
+    carefulMode = !carefulMode;
+    localStorage.setItem("pp_careful", carefulMode ? "1" : "0");
+    updateToggleUI();
+    if (!carefulMode) clearCountdown();
+  });
+  $("toggleCelebrate") && ($("toggleCelebrate").onclick = () => {
+    if ($("floatCelebrate") && $("floatCelebrate").dataset.wasDragged) return;
+    celebrateMode = !celebrateMode;
+    localStorage.setItem("pp_celebrate", celebrateMode ? "1" : "0");
+    updateToggleUI();
+  });
 
   $("sound").onclick = () => {
     soundOn = !soundOn;

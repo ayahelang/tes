@@ -305,13 +305,32 @@ button:disabled { opacity: .55; cursor: not-allowed; transform: none; }
   border-radius: 50%;
   background: linear-gradient(135deg, var(--g), #2a9d7a);
   color: white;
-  display: grid;
-  place-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   font-size: 42px;
   font-weight: 900;
   box-shadow: 0 8px 25px #176b5540;
+  line-height: 1;
+  gap: 2px;
+  padding-top: 4px;
 }
-.score small { display: block; font-size: 12px; letter-spacing: 1px; }
+.score b {
+  display: block;
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+}
+.score small {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  opacity: 0.95;
+  line-height: 1.2;
+  margin-top: 2px;
+}
 .summary {
   display: flex;
   justify-content: center;
@@ -654,4 +673,150 @@ th { background: var(--m); font-weight: 800; white-space: nowrap; }
   font-weight: 600 !important;
   color: #6a857c !important;
   font-size: 14px;
+}
+
+/* ===== v2.2 Mode Hati-hati + Selebrasi floating ===== */
+.choice.selected {
+  border-color: #f0b429;
+  background: #fff8e1;
+  box-shadow: 0 0 0 3px #ffdc7240;
+}
+
+.float-toggle {
+  position: fixed;
+  z-index: 60;
+  right: 12px;
+  bottom: 88px;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.float-toggle:active { cursor: grabbing; }
+.float-celebrate {
+  bottom: 148px;
+}
+
+.tg-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffffee;
+  color: var(--ink);
+  border: 2px solid #d8ebe3;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 6px 18px #176b5530;
+  backdrop-filter: blur(6px);
+  min-width: 132px;
+}
+.tg-btn:hover { transform: none; }
+.tg-btn.on {
+  background: linear-gradient(135deg, #176b55, #2a9d7a);
+  color: white;
+  border-color: #176b55;
+}
+.tg-icon { font-size: 16px; line-height: 1; }
+.tg-label { white-space: nowrap; }
+
+/* Countdown overlay */
+.countdown-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(23, 107, 85, 0.55);
+  z-index: 55;
+  place-items: center;
+  padding: 20px;
+  pointer-events: none; /* biar tetap bisa klik ganti jawaban */
+}
+.countdown-overlay.show { display: grid; }
+.countdown-box {
+  background: white;
+  border-radius: 24px;
+  padding: 28px 32px;
+  text-align: center;
+  box-shadow: 0 16px 40px #0003;
+  max-width: 280px;
+  animation: pulseCd 1s ease infinite;
+}
+.countdown-num {
+  font-size: 64px;
+  font-weight: 900;
+  color: var(--g);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.countdown-box p {
+  margin: 0;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.countdown-box small {
+  font-weight: 600;
+  color: #6a857c;
+}
+@keyframes pulseCd {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+/* React overlay (selebrasi / penyemangat) */
+.react-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 58;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .25s;
+}
+.react-overlay.show { opacity: 1; }
+.react-bubble {
+  background: white;
+  border-radius: 24px;
+  padding: 20px 28px;
+  text-align: center;
+  box-shadow: 0 16px 40px #0003;
+  animation: popIn .45s cubic-bezier(.2,1.4,.4,1);
+  min-width: 180px;
+}
+.react-bubble.correct {
+  border: 3px solid #28a745;
+  background: linear-gradient(180deg, #e8f8ef, #fff);
+}
+.react-bubble.encourage {
+  border: 3px solid #f0b429;
+  background: linear-gradient(180deg, #fff8e1, #fff);
+}
+.react-emoji {
+  display: block;
+  font-size: 48px;
+  line-height: 1;
+  margin-bottom: 6px;
+  animation: bounceEmoji .6s ease;
+}
+.react-text {
+  font-weight: 900;
+  font-size: 18px;
+  color: var(--ink);
+}
+@keyframes popIn {
+  from { transform: scale(.6); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes bounceEmoji {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-12px); }
+  70% { transform: translateY(-4px); }
+}
+
+@media (max-width: 600px) {
+  .float-toggle { right: 8px; bottom: 72px; }
+  .float-celebrate { bottom: 128px; }
+  .tg-btn { min-width: 118px; padding: 7px 10px; font-size: 12px; }
+  .score { width: 100px; height: 100px; font-size: 36px; padding-top: 2px; }
 }
