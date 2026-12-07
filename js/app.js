@@ -1,22 +1,20 @@
-/* Petualangan Pintar v2 - Multi-user + Google Sheet backend */
-let bank = [], set = [], pos = 0, marked = [], last = [], soundOn = true;
-let currentUser = null;   // {id, name, unlocked_paid:[]}
+/* Petualangan Pintar v2.1 - Multi-user + Admin Panel + QRIS + Mobile */
+let bank = [], set = [], pos = 0, last = [], soundOn = true;
+let currentUser = null;
 let currentSubject = null;
 let paidSubjects = [];
 let paymentInfo = CONFIG.PAYMENT_INFO_FALLBACK;
+let adminToken = null;
 let audio;
 
 const $ = id => document.getElementById(id);
 
-/* ========== API HELPER ========== */
 async function api(action, body = {}) {
   if (!CONFIG.GAS_URL || CONFIG.GAS_URL.includes("YOUR_DEPLOYMENT")) {
-    // Mode offline / belum di-set GAS
     return { ok: false, offline: true, error: "GAS_URL belum dikonfigurasi" };
   }
   try {
-    const url = CONFIG.GAS_URL + "?action=" + encodeURIComponent(action);
-    const res = await fetch(url, {
+    const res = await fetch(CONFIG.GAS_URL, {
       method: "POST",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify({ action, ...body })
@@ -27,7 +25,6 @@ async function api(action, body = {}) {
   }
 }
 
-/* ========== UI NAV ========== */
 function page(id) {
   document.querySelectorAll(".screen").forEach(x => x.classList.remove("active"));
   $(id).classList.add("active");
@@ -43,7 +40,6 @@ function mix(a) {
   return a;
 }
 
-/* ========== AUTH ========== */
 function showAuth(mode = "login") {
   $("authTitle").textContent = mode === "login" ? "Masuk" : "Daftar Baru";
   $("authBtn").textContent = mode === "login" ? "Masuk" : "Daftar";
@@ -76,7 +72,6 @@ async function doAuth(mode) {
   $("authBtn").textContent = mode === "login" ? "Masuk" : "Daftar";
 
   if (res.offline) {
-    // Fallback offline: simpan lokal saja
     currentUser = {
       id: "local-" + name.toLowerCase().replace(/\s+/g, "-"),
       name,
@@ -114,7 +109,6 @@ function enterApp() {
   loadHall();
 }
 
-/* ========== CONFIG & SUBJECTS ========== */
 async function loadConfig() {
   const res = await api("getConfig");
   if (res.ok) {
@@ -123,10 +117,7 @@ async function loadConfig() {
   }
 }
 
-function isPaid(subjectId) {
-  return paidSubjects.includes(subjectId);
-}
-
+function isPaid(subjectId) { return paidSubjects.includes(subjectId); }
 function isUnlocked(subjectId) {
   if (!isPaid(subjectId)) return true;
   return (currentUser.unlocked_paid || []).includes(subjectId);
@@ -136,15 +127,13 @@ function renderSubjects() {
   const box = $("subjects");
   box.innerHTML = CONFIG.SUBJECTS.map(s => {
     const locked = isPaid(s.id) && !isUnlocked(s.id);
-    return `
-      <button class="subject-card ${locked ? "locked" : ""}" data-id="${s.id}">
-        <span class="emoji">${s.emoji}</span>
-        <strong>${s.name}</strong>
-        <small>${s.desc}</small>
-        ${locked ? '<span class="lock-badge">🔒 Berbayar</span>' : ''}
-      </button>`;
+    return `<button class="subject-card ${locked ? "locked" : ""}" data-id="${s.id}">
+      <span class="emoji">${s.emoji}</span>
+      <strong>${s.name}</strong>
+      <small>${s.desc}</small>
+      ${locked ? '<span class="lock-badge">🔒 Berbayar</span>' : ''}
+    </button>`;
   }).join("");
-
   box.querySelectorAll(".subject-card").forEach(btn => {
     btn.onclick = () => selectSubject(btn.dataset.id);
   });
@@ -153,12 +142,7 @@ function renderSubjects() {
 async function selectSubject(id) {
   const sub = CONFIG.SUBJECTS.find(s => s.id === id);
   if (!sub) return;
-
-  if (isPaid(id) && !isUnlocked(id)) {
-    showPaidModal(sub);
-    return;
-  }
-
+  if (isPaid(id) && !isUnlocked(id)) { showPaidModal(sub); return; }
   currentSubject = sub;
   try {
     const r = await fetch(sub.file);
@@ -166,7 +150,6 @@ async function selectSubject(id) {
     bank = await r.json();
     $("subjectTitle").textContent = sub.emoji + " " + sub.name;
     $("bankCount").textContent = bank.length + " soal";
-    // Topics
     const topics = [...new Set(bank.map(q => q.topic))];
     $("topics").innerHTML = topics.map(t => {
       const count = bank.filter(q => q.topic === t).length;
@@ -177,7 +160,7 @@ async function selectSubject(id) {
     });
     page("subjectHome");
   } catch (e) {
-    alert("Gagal memuat soal. Pastikan file data tersedia.");
+    alert("Gagal memuat soal.");
   }
 }
 
@@ -188,16 +171,11 @@ function showPaidModal(sub) {
   $("paidClose").onclick = () => $("paidModal").classList.remove("show");
 }
 
-/* ========== QUIZ ========== */
 function start(list, label) {
   if (!list.length) return;
-  set = mix(list);
-  pos = 0;
-  marked = [];
-  last = [];
+  set = mix(list); pos = 0; last = [];
   $("topic").textContent = label || currentSubject.name;
-  page("quiz");
-  draw();
+  page("quiz"); draw();
 }
 
 function draw() {
@@ -234,12 +212,8 @@ function answer(i) {
 }
 
 function next() {
-  if (pos + 1 < set.length) {
-    pos++;
-    draw();
-  } else {
-    finish();
-  }
+  if (pos + 1 < set.length) { pos++; draw(); }
+  else finish();
 }
 
 async function finish() {
@@ -252,13 +226,11 @@ async function finish() {
   $("right").textContent = good;
   $("wrong").textContent = bad;
   $("earned").textContent = "⭐".repeat(star);
-  $("resultTitle").textContent = score === 100
-    ? `MasyaAllah, ${currentUser.name}!`
+  $("resultTitle").textContent = score === 100 ? `MasyaAllah, ${currentUser.name}!`
     : score >= 80 ? `Hebat sekali, ${currentUser.name}!`
     : score >= 60 ? `Bagus, ${currentUser.name}!`
     : `Kamu hebat karena sudah mencoba, ${currentUser.name}!`;
-  $("message").textContent = score === 100
-    ? "Semua jawaban benar! Terus pertahankan semangat belajarmu!"
+  $("message").textContent = score === 100 ? "Semua jawaban benar! Terus pertahankan semangat belajarmu!"
     : score >= 80 ? "Hasil yang membanggakan! Sedikit lagi menuju nilai sempurna."
     : score >= 60 ? "Kamu sudah belajar banyak. Yuk, perbaiki beberapa soal."
     : "Tidak apa-apa. Kita belajar pelan-pelan bersama. Kamu pasti bisa!";
@@ -266,19 +238,12 @@ async function finish() {
   $("retry").textContent = bad ? `💪 Coba ${bad} soal yang salah` : "🌟 Semua benar! Main lagi";
   $("retry").disabled = !bad;
 
-  // Simpan lokal
   const keyBest = `pp_best_${currentUser.id}_${currentSubject.id}`;
-  const prev = +(localStorage.getItem(keyBest) || 0);
-  if (score > prev) localStorage.setItem(keyBest, score);
+  if (score > +(localStorage.getItem(keyBest) || 0)) localStorage.setItem(keyBest, score);
 
-  // Kirim ke Google Sheet
   await api("submitScore", {
-    userId: currentUser.id,
-    name: currentUser.name,
-    subject: currentSubject.id,
-    score,
-    correct: good,
-    total: last.length
+    userId: currentUser.id, name: currentUser.name, subject: currentSubject.id,
+    score, correct: good, total: last.length
   });
 
   page("result");
@@ -298,7 +263,6 @@ function review() {
   page("reviewPage");
 }
 
-/* ========== HALL OF FAME ========== */
 async function loadHall() {
   const res = await api("hallOfFame", {});
   const box = $("hallList");
@@ -306,7 +270,6 @@ async function loadHall() {
     box.innerHTML = "<p class='muted'>Belum ada rekor. Jadilah yang pertama!</p>";
     return;
   }
-  // Group by subject
   const bySub = {};
   res.hall.forEach(h => {
     if (!bySub[h.subject]) bySub[h.subject] = [];
@@ -317,7 +280,7 @@ async function loadHall() {
     const list = (bySub[s.id] || []).slice(0, 5);
     if (!list.length) return;
     html += `<div class="hall-group"><h4>${s.emoji} ${s.name}</h4><ol>`;
-    list.forEach((h, i) => {
+    list.forEach(h => {
       const t = h.achieved_at ? new Date(h.achieved_at).toLocaleDateString("id-ID") : "";
       html += `<li><b>${h.name}</b> — ${h.score} <small>${t}</small></li>`;
     });
@@ -326,18 +289,13 @@ async function loadHall() {
   box.innerHTML = html || "<p class='muted'>Belum ada rekor.</p>";
 }
 
-/* ========== SHARE WA ========== */
 function shareWA() {
   const text = encodeURIComponent(
-    `Halo! Aku baru saja latihan di *Petualangan Pintar*\n` +
-    `Nama: ${currentUser ? currentUser.name : ""}\n` +
-    `Yuk ikut belajar juga!\n` +
-    `👉 https://tes.silverhawk.web.id`
+    `Halo! Aku baru saja latihan di *Petualangan Pintar*\nNama: ${currentUser ? currentUser.name : ""}\nYuk ikut belajar juga!\n👉 https://tes.silverhawk.web.id`
   );
   window.open(`https://wa.me/?text=${text}`, "_blank");
 }
 
-/* ========== SOUND & CONFETTI ========== */
 function tone(kind) {
   if (!soundOn) return;
   try {
@@ -372,43 +330,185 @@ function confetti() {
   setTimeout(() => box.innerHTML = "", 3500);
 }
 
-/* ========== INIT ========== */
+/* ADMIN */
+function showAdmin() {
+  adminToken = sessionStorage.getItem("pp_admin_token") || null;
+  $("adminLoginBox").style.display = adminToken ? "none" : "block";
+  $("adminDash").style.display = adminToken ? "block" : "none";
+  page("admin");
+  if (adminToken) { loadAdminUsers(); loadAdminConfig(); }
+}
+
+async function doAdminLogin() {
+  const pw = $("adminPass").value;
+  $("adminError").textContent = "";
+  const res = await api("adminLogin", { password: pw });
+  if (!res.ok) { $("adminError").textContent = res.error || "Gagal login"; return; }
+  adminToken = res.token;
+  sessionStorage.setItem("pp_admin_token", adminToken);
+  $("adminLoginBox").style.display = "none";
+  $("adminDash").style.display = "block";
+  loadAdminUsers(); loadAdminConfig();
+}
+
+function adminLogout() {
+  adminToken = null;
+  sessionStorage.removeItem("pp_admin_token");
+  showAuth("login");
+}
+
+function esc(s) {
+  const d = document.createElement("div");
+  d.textContent = s || "";
+  return d.innerHTML;
+}
+
+async function loadAdminUsers() {
+  const res = await api("adminListUsers", { token: adminToken });
+  const tbody = $("usersTable").querySelector("tbody");
+  if (!res.ok) {
+    tbody.innerHTML = `<tr><td colspan="5">${res.error || "Gagal memuat"}</td></tr>`;
+    return;
+  }
+  const q = ($("userSearch").value || "").toLowerCase();
+  const users = (res.users || []).filter(u => !q || (u.name || "").toLowerCase().includes(q));
+  tbody.innerHTML = users.map(u => {
+    let unlocked = "";
+    try { unlocked = JSON.parse(u.unlocked_paid || "[]").join(", "); } catch(e) {}
+    const created = u.created_at ? new Date(u.created_at).toLocaleDateString("id-ID") : "-";
+    const last = u.last_login ? new Date(u.last_login).toLocaleDateString("id-ID") : "-";
+    return `<tr>
+      <td><b>${esc(u.name)}</b><br><small class="mono">${(u.id||"").slice(0,8)}…</small></td>
+      <td>${created}</td>
+      <td>${last}</td>
+      <td>${unlocked || "-"}</td>
+      <td><button class="mini" data-unlock="${u.id}">🔓</button></td>
+    </tr>`;
+  }).join("") || `<tr><td colspan="5">Belum ada user</td></tr>`;
+
+  tbody.querySelectorAll("[data-unlock]").forEach(b => {
+    b.onclick = () => {
+      $("unlockUserId").value = b.dataset.unlock;
+      document.querySelector('.tab[data-tab="config"]').click();
+    };
+  });
+}
+
+async function loadAdminScores() {
+  const res = await api("listScores", { token: adminToken });
+  const tbody = $("scoresTable").querySelector("tbody");
+  if (!res.ok) {
+    // fallback hall
+    const h = await api("hallOfFame", {});
+    if (!h.ok) {
+      tbody.innerHTML = `<tr><td colspan="5">${res.error || "Gagal"}</td></tr>`;
+      return;
+    }
+    const rows = (h.hall || []).slice(0, 50);
+    tbody.innerHTML = rows.map(r => {
+      const t = r.achieved_at ? new Date(r.achieved_at).toLocaleString("id-ID") : "-";
+      return `<tr><td>${esc(r.name)}</td><td>${r.subject}</td><td><b>${r.score}</b></td><td>-</td><td>${t}</td></tr>`;
+    }).join("") || `<tr><td colspan="5">Belum ada data</td></tr>`;
+    return;
+  }
+  const rows = (res.scores || []).slice(0, 100);
+  tbody.innerHTML = rows.map(r => {
+    const t = r.created_at ? new Date(r.created_at).toLocaleString("id-ID") : "-";
+    return `<tr>
+      <td>${esc(r.name)}</td>
+      <td>${r.subject}</td>
+      <td><b>${r.score}</b></td>
+      <td>${r.correct}/${r.total}</td>
+      <td>${t}</td>
+    </tr>`;
+  }).join("") || `<tr><td colspan="5">Belum ada data</td></tr>`;
+}
+
+async function loadAdminConfig() {
+  const res = await api("getConfig");
+  if (res.ok) {
+    const paid = res.paid_subjects || [];
+    $("paid-pai").checked = paid.includes("pai");
+    $("paid-fiqih").checked = paid.includes("fiqih");
+    $("paid-bindo").checked = paid.includes("bindo");
+  }
+}
+
+async function savePaid() {
+  const paid = [];
+  if ($("paid-pai").checked) paid.push("pai");
+  if ($("paid-fiqih").checked) paid.push("fiqih");
+  if ($("paid-bindo").checked) paid.push("bindo");
+  const res = await api("adminSetPaid", { token: adminToken, paid_subjects: paid });
+  $("configMsg").textContent = res.ok ? "✅ Tersimpan" : (res.error || "Gagal");
+  if (res.ok) paidSubjects = paid;
+}
+
+async function doUnlock() {
+  const userId = $("unlockUserId").value.trim();
+  const subject = $("unlockSubject").value;
+  if (!userId) { $("unlockMsg").textContent = "Isi User ID"; return; }
+  const res = await api("adminUnlock", { token: adminToken, userId, subject });
+  $("unlockMsg").textContent = res.ok ? "✅ Unlocked: " + (res.unlocked || []).join(", ") : (res.error || "Gagal");
+  if (res.ok) loadAdminUsers();
+}
+
 function init() {
-  // Restore session
   try {
     const saved = localStorage.getItem("pp_user");
-    if (saved) {
-      currentUser = JSON.parse(saved);
-      enterApp();
-    } else {
-      showAuth("login");
-    }
-  } catch (e) {
-    showAuth("login");
-  }
+    if (saved) { currentUser = JSON.parse(saved); enterApp(); }
+    else showAuth("login");
+  } catch (e) { showAuth("login"); }
 
-  // Event bindings
   $("sound").onclick = () => {
     soundOn = !soundOn;
-    $("sound").textContent = soundOn ? "🔊 Suara ON" : "🔇 Suara OFF";
+    $("sound").textContent = soundOn ? "🔊" : "🔇";
     if (soundOn) tone("yes");
   };
-  $("btnLogout").onclick = logout;
   $("btnShare").onclick = shareWA;
+  $("btnLogout").onclick = logout;
+  $("btnGuide").onclick = () => page("guide");
+  $("btnGuideBack").onclick = () => currentUser ? page("home") : showAuth("login");
+
+  $("btnHall").onclick = () => { loadHall(); page("hall"); };
+  $("btnHallBack").onclick = () => page("home");
+  $("btnDonate").onclick = () => page("donate");
+  $("btnDonateBack").onclick = () => page("home");
+
   $("btnAll").onclick = () => start(bank, "Semua Materi " + currentSubject.name);
   $("btnTen").onclick = () => start(mix(bank).slice(0, 10), "Tantangan 10 Soal");
-  $("next").onclick = next;
+  $("btnBackSubject").onclick = () => page("home");
   $("homeBtn").onclick = () => {
     if (confirm("Kembali ke beranda? Latihan ini akan diakhiri.")) page("subjectHome");
   };
-  $("btnBackSubject").onclick = () => page("home");
+
+  $("next").onclick = next;
   $("review").onclick = review;
   $("retry").onclick = () => start(last.filter(x => !x.ok).map(x => x.q), "Ulangi Soal yang Salah");
   $("again").onclick = () => start(bank, "Semua Materi");
   $("back").onclick = () => page("result");
   $("return").onclick = () => page("subjectHome");
-  $("btnHall").onclick = () => { loadHall(); page("hall"); };
-  $("btnHallBack").onclick = () => page("home");
+
+  $("btnAdminEntry").onclick = showAdmin;
+  $("btnAdminLogin").onclick = doAdminLogin;
+  $("btnAdminCancel").onclick = () => showAuth("login");
+  $("btnAdminLogout").onclick = adminLogout;
+  $("btnRefreshUsers").onclick = loadAdminUsers;
+  $("btnRefreshScores").onclick = loadAdminScores;
+  $("btnSavePaid").onclick = savePaid;
+  $("btnUnlock").onclick = doUnlock;
+  $("userSearch") && ($("userSearch").oninput = () => loadAdminUsers());
+
+  document.querySelectorAll(".admin-tabs .tab").forEach(tab => {
+    tab.onclick = () => {
+      document.querySelectorAll(".admin-tabs .tab").forEach(t => t.classList.remove("active"));
+      document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+      tab.classList.add("active");
+      $("tab-" + tab.dataset.tab).classList.add("active");
+      if (tab.dataset.tab === "scores") loadAdminScores();
+      if (tab.dataset.tab === "users") loadAdminUsers();
+    };
+  });
 }
 
 document.addEventListener("DOMContentLoaded", init);

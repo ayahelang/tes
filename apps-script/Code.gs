@@ -119,6 +119,7 @@ function handle_(e, method) {
       case 'adminSetPaid':   return adminSetPaid_(body);
       case 'adminListUsers': return adminListUsers_(body);
       case 'adminUnlock':    return adminUnlock_(body);
+      case 'listScores':      return listScores_(body);
       default:
         return jsonOut({ ok: false, error: 'Action tidak dikenal. Gunakan ?action=ping untuk cek.' });
     }
@@ -340,3 +341,16 @@ function adminUnlock_(body) {
   }
   return jsonOut({ ok: false, error: 'User tidak ditemukan' });
 }
+
+function listScores_(body) {
+  if (!checkAdmin_(body.token)) return jsonOut({ ok: false, error: 'Unauthorized' });
+  const ss = getSS();
+  const sh = ss.getSheetByName('Scores');
+  const data = sh.getDataRange().getValues();
+  const rows = data.slice(1).map(r => ({
+    id: r[0], userId: r[1], name: r[2], subject: r[3],
+    score: r[4], correct: r[5], total: r[6], created_at: r[7]
+  })).sort((a,b) => new Date(b.created_at) - new Date(a.created_at));
+  return jsonOut({ ok: true, scores: rows.slice(0, 200) });
+}
+

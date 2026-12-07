@@ -2,12 +2,34 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#176b55">
-  <meta name="description" content="Petualangan Pintar - Latihan soal PAI, Fiqih, dan Bahasa Indonesia untuk siswa">
+  <meta name="description" content="Petualangan Pintar - Latihan soal PAI, Fiqih, dan Bahasa Indonesia. Multi-user, skor tersimpan di cloud, Hall of Fame.">
+  <meta name="author" content="Teddy Mulyana - Silverhawk Network">
   <title>Petualangan Pintar</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+
+  <!-- Open Graph / WhatsApp Thumbnail -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tes.silverhawk.web.id/">
+  <meta property="og:title" content="Petualangan Pintar 🦅">
+  <meta property="og:description" content="Latihan soal PAI • Fiqih • Bahasa Indonesia. Daftar gratis, kumpulkan bintang, masuk Hall of Fame!">
+  <meta property="og:image" content="https://tes.silverhawk.web.id/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Petualangan Pintar">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Petualangan Pintar 🦅">
+  <meta name="twitter:description" content="Latihan soal PAI • Fiqih • Bahasa Indonesia. Multi-user & Hall of Fame.">
+  <meta name="twitter:image" content="https://tes.silverhawk.web.id/assets/og-image.png">
+
   <link rel="stylesheet" href="css/style.css">
-  <!-- Silverhawk Lock -->
   <link rel="stylesheet" href="https://silverhawk.web.id/lock/lock.css">
 </head>
 <body
@@ -19,8 +41,9 @@
 <header class="top">
   <div class="brand">🌙 Petualangan Pintar <b id="brandName">Siswa</b></div>
   <div class="top-actions">
-    <button id="sound" class="light">🔊 Suara ON</button>
-    <button id="btnShare" class="light" title="Bagikan ke WhatsApp">📲 Share</button>
+    <button id="sound" class="light" aria-label="Suara">🔊</button>
+    <button id="btnShare" class="light" title="Bagikan ke WhatsApp">📲</button>
+    <button id="btnGuide" class="light" title="Panduan">❓</button>
     <button id="btnLogout" class="light">Keluar</button>
   </div>
 </header>
@@ -33,25 +56,29 @@
       <div class="mascot">🦅</div>
       <h1 id="authTitle">Masuk</h1>
       <p>Siapa saja boleh ikut belajar. Isi nama dan password sederhana.</p>
-      <label>Nama</label>
+      <label for="authName">Nama</label>
       <input id="authName" type="text" placeholder="Contoh: Rizky" maxlength="30" autocomplete="username">
-      <label>Password (min. 4 karakter)</label>
+      <label for="authPass">Password (min. 4 karakter)</label>
       <input id="authPass" type="password" placeholder="••••" maxlength="30" autocomplete="current-password">
-      <p id="authError" class="error"></p>
+      <p id="authError" class="error" role="alert"></p>
       <button id="authBtn" class="primary">Masuk</button>
       <p id="authSwitch" class="switch"></p>
       <p class="fine">Data skor disimpan di Google Sheet. Password di-hash.</p>
+      <button id="btnAdminEntry" class="link-btn">🔐 Panel Admin</button>
     </div>
   </section>
 
-  <!-- HOME (pilih mapel) -->
+  <!-- HOME -->
   <section id="home" class="screen">
     <div class="hero">
       <div>
         <small>GAME BELAJAR MULTI MAPEL</small>
         <h1>Halo, <span id="userName">Siswa</span>!<br><em>Siap jadi bintang?</em></h1>
         <p>Pilih mata pelajaran di bawah. Salah tidak apa-apa, kita coba lagi sampai bisa! 💚</p>
-        <button class="light" id="btnHall">🏆 Hall of Fame</button>
+        <div class="hero-btns">
+          <button class="light" id="btnHall">🏆 Hall of Fame</button>
+          <button class="light" id="btnDonate">☕ Traktir Kopi</button>
+        </div>
       </div>
       <div class="mascot">🦅<small>Kamu hebat!</small></div>
     </div>
@@ -62,7 +89,7 @@
     </div>
 
     <div class="note">💬 <b>Pesan:</b> Kamu tidak harus langsung bisa. Terus mencoba adalah hal yang hebat!</div>
-    <p class="fine">Aplikasi latihan • Skor tersimpan di cloud • Share ke teman lewat WhatsApp</p>
+    <p class="fine">Aplikasi latihan • Skor di cloud • Share ke WhatsApp • Mobile friendly</p>
   </section>
 
   <!-- SUBJECT HOME -->
@@ -72,8 +99,10 @@
       <div>
         <h1 id="subjectTitle">Mapel</h1>
         <p id="bankCount">0 soal</p>
-        <button class="primary" id="btnAll">🚀 Mulai Semua Soal</button>
-        <button class="light" id="btnTen">⚡ Tantangan 10 Soal</button>
+        <div class="hero-btns">
+          <button class="primary" id="btnAll">🚀 Mulai Semua Soal</button>
+          <button class="light" id="btnTen">⚡ Tantangan 10 Soal</button>
+        </div>
       </div>
     </div>
     <div class="panel">
@@ -138,6 +167,119 @@
     <h2>🏆 Hall of Fame</h2>
     <p class="muted">Skor tertinggi yang pernah dicapai (tersimpan di Google Sheet)</p>
     <div id="hallList" class="hall-list"></div>
+  </section>
+
+  <!-- DONATE / QRIS -->
+  <section id="donate" class="screen">
+    <button class="light" id="btnDonateBack">← Beranda</button>
+    <div class="donate-card">
+      <h2>☕ Traktir Kopi / Donasi Sukarela</h2>
+      <p>Kalau merasa terbantu dengan aplikasi ini, kamu boleh support sukarela. Terima kasih banyak! 🙏</p>
+      <p class="merchant">Elang n Brili Homeshop<br><small>NMID: ID1021060745093</small></p>
+      <img src="assets/qris.jpg" alt="QRIS Elang n Brili Homeshop" class="qris-img" loading="lazy">
+      <p class="fine">Scan dengan aplikasi e-wallet / mobile banking berlogo QRIS</p>
+      <p class="fine">SATU QRIS UNTUK SEMUA • www.aspi-qris.id</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="screen">
+    <button class="light" id="btnGuideBack">← Kembali</button>
+    <div class="guide-card">
+      <h2>❓ Panduan Penggunaan</h2>
+      <ol class="guide-list">
+        <li><b>Daftar / Masuk</b> — Isi nama dan password (minimal 4 karakter). Password disimpan aman (di-hash).</li>
+        <li><b>Pilih Mapel</b> — Ada 3 mapel: PAI/ASAS, Fiqih, dan Bahasa Indonesia.</li>
+        <li><b>Mulai Latihan</b> — Bisa semua soal, tantangan 10 soal acak, atau per topik.</li>
+        <li><b>Jawab Soal</b> — Pilih A/B/C/D. Langsung dapat feedback + pembahasan.</li>
+        <li><b>Lihat Hasil</b> — Nilai 0–100, bintang, dan bisa ulangi soal yang salah.</li>
+        <li><b>Hall of Fame</b> — Skor tertinggi tersimpan di cloud, terlihat oleh semua.</li>
+        <li><b>Share WA</b> — Tekan tombol 📲 untuk bagikan link ke teman.</li>
+        <li><b>Materi Berbayar</b> — Jika ada mapel berbayar, transfer dulu lalu hubungi admin untuk dibuka.</li>
+        <li><b>Traktir Kopi</b> — Support sukarela lewat QRIS di menu Traktir Kopi.</li>
+      </ol>
+      <p class="fine">Aplikasi ini alat latihan, bukan jaminan nilai ujian. Cocokkan dengan catatan guru.</p>
+    </div>
+  </section>
+
+  <!-- ADMIN PANEL -->
+  <section id="admin" class="screen">
+    <div class="admin-header">
+      <h2>🔐 Panel Admin</h2>
+      <button class="light" id="btnAdminLogout">Keluar Admin</button>
+    </div>
+
+    <!-- Admin Login -->
+    <div id="adminLoginBox" class="auth-card">
+      <label for="adminPass">Password Admin</label>
+      <input id="adminPass" type="password" placeholder="Password admin">
+      <p id="adminError" class="error"></p>
+      <button id="btnAdminLogin" class="primary">Masuk Admin</button>
+      <button id="btnAdminCancel" class="light">Batal</button>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="adminDash" class="admin-dash" style="display:none">
+      <div class="admin-tabs">
+        <button class="tab active" data-tab="users">👥 Users</button>
+        <button class="tab" data-tab="scores">📊 Scores</button>
+        <button class="tab" data-tab="config">⚙️ Config</button>
+      </div>
+
+      <div id="tab-users" class="tab-panel active">
+        <div class="admin-toolbar">
+          <input id="userSearch" type="search" placeholder="Cari nama...">
+          <button id="btnRefreshUsers" class="light">🔄 Refresh</button>
+        </div>
+        <div class="table-wrap">
+          <table id="usersTable">
+            <thead>
+              <tr><th>Nama</th><th>Daftar</th><th>Last Login</th><th>Unlocked</th><th>Aksi</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="tab-scores" class="tab-panel">
+        <div class="admin-toolbar">
+          <button id="btnRefreshScores" class="light">🔄 Refresh</button>
+        </div>
+        <div class="table-wrap">
+          <table id="scoresTable">
+            <thead>
+              <tr><th>Nama</th><th>Mapel</th><th>Skor</th><th>Benar/Total</th><th>Waktu</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="tab-config" class="tab-panel">
+        <div class="panel">
+          <h3>Materi Berbayar</h3>
+          <p>Centang mapel yang ingin dijadikan berbayar:</p>
+          <label class="check"><input type="checkbox" id="paid-pai" value="pai"> PAI / ASAS</label>
+          <label class="check"><input type="checkbox" id="paid-fiqih" value="fiqih"> Fiqih</label>
+          <label class="check"><input type="checkbox" id="paid-bindo" value="bindo"> Bahasa Indonesia</label>
+          <button id="btnSavePaid" class="primary">💾 Simpan</button>
+          <p id="configMsg" class="fine"></p>
+        </div>
+        <div class="panel">
+          <h3>Unlock User Manual</h3>
+          <label>User ID</label>
+          <input id="unlockUserId" type="text" placeholder="UUID user">
+          <label>Mapel</label>
+          <select id="unlockSubject">
+            <option value="pai">PAI</option>
+            <option value="fiqih">Fiqih</option>
+            <option value="bindo">Bahasa Indonesia</option>
+          </select>
+          <button id="btnUnlock" class="primary">🔓 Unlock</button>
+          <p id="unlockMsg" class="fine"></p>
+        </div>
+      </div>
+    </div>
   </section>
 
 </main>
