@@ -592,6 +592,41 @@ function unlockedText(u) {
   return arr.length ? arr.join(", ") : "-";
 }
 
+function syncBulkBtn(tableId, btnId, checkAllId) {
+  const boxes = document.querySelectorAll(`#${tableId} tbody .row-check`);
+  const n = [...boxes].filter(c => c.checked).length;
+  const btn = $(btnId);
+  if (btn) {
+    btn.disabled = n === 0;
+    btn.textContent = n ? `🗑️ Hapus terpilih (${n})` : "🗑️ Hapus terpilih";
+  }
+  const all = $(checkAllId);
+  if (all && boxes.length) {
+    all.checked = n === boxes.length;
+    all.indeterminate = n > 0 && n < boxes.length;
+  } else if (all) {
+    all.checked = false;
+    all.indeterminate = false;
+  }
+}
+
+function wireRowChecks(tableId, btnId, checkAllId) {
+  const tbody = $(tableId).querySelector("tbody");
+  tbody.querySelectorAll(".row-check").forEach(c => {
+    c.onchange = () => syncBulkBtn(tableId, btnId, checkAllId);
+  });
+  const all = $(checkAllId);
+  if (all) {
+    all.checked = false;
+    all.indeterminate = false;
+    all.onchange = () => {
+      tbody.querySelectorAll(".row-check").forEach(c => { c.checked = all.checked; });
+      syncBulkBtn(tableId, btnId, checkAllId);
+    };
+  }
+  syncBulkBtn(tableId, btnId, checkAllId);
+}
+
 async function loadAdminUsers() {
   const tbody = $("usersTable").querySelector("tbody");
   const msg = $("usersMsg");
@@ -599,7 +634,8 @@ async function loadAdminUsers() {
   const res = await api("adminListUsers", { token: adminToken });
   if (!res.ok) {
     if (msg) msg.textContent = "";
-    tbody.innerHTML = `<tr><td colspan="5"><b style="color:#c0392b">${esc(res.error || "Gagal memuat")}</b><br><small>Deploy ulang apps-script/Code.gs v2.3, pastikan ADMIN_PASSWORD di Script properties, lalu login admin lagi.</small></td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="6"><b style="color:#c0392b">${esc(res.error || "Gagal memuat")}</b><br><small>Deploy ulang apps-script/Code.gs, pastikan ADMIN_PASSWORD, lalu login admin lagi.</small></td></tr>`;
+    syncBulkBtn("usersTable", "btnDeleteUsers", "checkAllUsers");
     return;
   }
   if (msg) msg.textContent = (res.users || []).length + " user";
@@ -609,6 +645,7 @@ async function loadAdminUsers() {
     const created = u.created_at ? new Date(u.created_at).toLocaleDateString("id-ID") : "-";
     const last = u.last_login ? new Date(u.last_login).toLocaleDateString("id-ID") : "-";
     return `<tr data-uid="${esc(u.id)}">
+      <td class="td-check"><input type="checkbox" class="row-check" value="${esc(u.id)}"></td>
       <td><b>${esc(u.name)}</b><br><small class="mono">${esc((u.id || "").slice(0, 8))}…</small></td>
       <td>${created}</td>
       <td>${last}</td>
@@ -620,7 +657,9 @@ async function loadAdminUsers() {
         <button class="mini danger" data-deluser="${esc(u.id)}" data-name="${esc(u.name)}" title="Hapus user">🗑️</button>
       </td>
     </tr>`;
-  }).join("") || `<tr><td colspan="5">Belum ada user</td></tr>`;
+  }).join("") || `<tr><td colspan="6">Belum ada user</td></tr>`;
+
+  wireRowChecks("usersTable", "btnDeleteUsers", "checkAllUsers");
 
   tbody.querySelectorAll("[data-unlock]").forEach(b => {
     b.onclick = () => {
@@ -655,6 +694,28 @@ async function loadAdminUsers() {
   });
 }
 
+async function bulkDeleteUsers() {
+  const ids = [...document.querySelectorAll("#usersTable tbody .row-check:checked")].map(c => c.value);
+  if (!ids.length) return;
+  if (!confirm(`Hapus ${ids.length} user terpilih? Tidak bisa dibatalkan.`)) return;
+  const btn = $("btnDeleteUsers");
+  if (btn) { btn.disabled = true; btn.textContent = "Menghapus…"; }
+  const res = await api("adminDeleteUsers", { token: adminToken, userIds: ids });
+  if (res.ok) {
+    alert(`✅ ${res.deleted || ids.length} user dihapus`);
+    loadAdminUsers();
+  } else {
+    // fallback: hapus satu per satu
+    let ok = 0;
+    for (const id of ids) {
+      const r = await api("adminDeleteUser", { token: adminToken, userId: id });
+      if (r.ok) ok++;
+    }
+    alert(ok ? `✅ ${ok}/${ids.length} user dihapus` : (res.error || "Gagal"));
+    loadAdminUsers();
+  }
+}
+
 async function loadAdminScores() {
   const tbody = $("scoresTable").querySelector("tbody");
   const msg = $("scoresMsg");
@@ -662,25 +723,27 @@ async function loadAdminScores() {
   const res = await api("listScores", { token: adminToken });
   if (!res.ok) {
     if (msg) msg.textContent = "";
-    // fallback Hall of Fame (tanpa CRUD)
     const h = await api("hallOfFame", {});
     if (!h.ok) {
-      tbody.innerHTML = `<tr><td colspan="6"><b style="color:#c0392b">${esc(res.error || "Gagal")}</b><br><small>Deploy ulang Code.gs v2.3 & login admin lagi.</small></td></tr>`;
+      tbody.innerHTML = `<tr><td colspan="7"><b style="color:#c0392b">${esc(res.error || "Gagal")}</b><br><small>Deploy ulang Code.gs & login admin lagi.</small></td></tr>`;
+      syncBulkBtn("scoresTable", "btnDeleteScores", "checkAllScores");
       return;
     }
     if (msg) msg.textContent = "Fallback Hall of Fame (listScores gagal: " + (res.error || "") + ")";
     const rows = (h.hall || []).slice(0, 50);
     tbody.innerHTML = rows.map(r => {
       const t = r.achieved_at ? new Date(r.achieved_at).toLocaleString("id-ID") : "-";
-      return `<tr><td>${esc(r.name)}</td><td>${esc(r.subject)}</td><td><b>${r.score}</b></td><td>-</td><td>${t}</td><td>-</td></tr>`;
-    }).join("") || `<tr><td colspan="6">Belum ada data</td></tr>`;
+      return `<tr><td></td><td>${esc(r.name)}</td><td>${esc(r.subject)}</td><td><b>${r.score}</b></td><td>-</td><td>${t}</td><td>-</td></tr>`;
+    }).join("") || `<tr><td colspan="7">Belum ada data</td></tr>`;
+    syncBulkBtn("scoresTable", "btnDeleteScores", "checkAllScores");
     return;
   }
-  const rows = (res.scores || []).slice(0, 200);
+  const rows = (res.scores || []).slice(0, 300);
   if (msg) msg.textContent = rows.length + " skor";
   tbody.innerHTML = rows.map(r => {
     const t = r.created_at ? new Date(r.created_at).toLocaleString("id-ID") : "-";
     return `<tr data-sid="${esc(r.id)}">
+      <td class="td-check"><input type="checkbox" class="row-check" value="${esc(r.id)}"></td>
       <td>${esc(r.name)}</td>
       <td>${esc(r.subject)}</td>
       <td><b>${r.score}</b></td>
@@ -691,7 +754,9 @@ async function loadAdminScores() {
         <button class="mini danger" data-delscore="${esc(r.id)}" data-name="${esc(r.name)}" title="Hapus skor">🗑️</button>
       </td>
     </tr>`;
-  }).join("") || `<tr><td colspan="6">Belum ada data</td></tr>`;
+  }).join("") || `<tr><td colspan="7">Belum ada data</td></tr>`;
+
+  wireRowChecks("scoresTable", "btnDeleteScores", "checkAllScores");
 
   tbody.querySelectorAll("[data-editscore]").forEach(b => {
     b.onclick = async () => {
@@ -714,6 +779,27 @@ async function loadAdminScores() {
       if (r.ok) loadAdminScores();
     };
   });
+}
+
+async function bulkDeleteScores() {
+  const ids = [...document.querySelectorAll("#scoresTable tbody .row-check:checked")].map(c => c.value);
+  if (!ids.length) return;
+  if (!confirm(`Hapus ${ids.length} skor terpilih? Tidak bisa dibatalkan.`)) return;
+  const btn = $("btnDeleteScores");
+  if (btn) { btn.disabled = true; btn.textContent = "Menghapus…"; }
+  const res = await api("adminDeleteScores", { token: adminToken, ids: ids });
+  if (res.ok) {
+    alert(`✅ ${res.deleted || ids.length} skor dihapus`);
+    loadAdminScores();
+  } else {
+    let ok = 0;
+    for (const id of ids) {
+      const r = await api("adminDeleteScore", { token: adminToken, id });
+      if (r.ok) ok++;
+    }
+    alert(ok ? `✅ ${ok}/${ids.length} skor dihapus` : (res.error || "Gagal"));
+    loadAdminScores();
+  }
 }
 
 async function loadAdminConfig() {
@@ -890,6 +976,8 @@ function init() {
   $("btnAdminLogout").onclick = adminLogout;
   $("btnRefreshUsers").onclick = loadAdminUsers;
   $("btnRefreshScores").onclick = loadAdminScores;
+  $("btnDeleteUsers") && ($("btnDeleteUsers").onclick = bulkDeleteUsers);
+  $("btnDeleteScores") && ($("btnDeleteScores").onclick = bulkDeleteScores);
   $("btnSavePaid").onclick = savePaid;
   $("btnUnlock").onclick = doUnlock;
   $("userSearch") && ($("userSearch").oninput = () => loadAdminUsers());

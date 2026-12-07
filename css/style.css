@@ -835,3 +835,23 @@ th { background: var(--m); font-weight: 800; white-space: nowrap; }
   white-space: nowrap;
 }
 .aksi-cell .mini { margin: 0; }
+
+/* Admin bulk select */
+.th-check, .td-check {
+  width: 36px;
+  text-align: center;
+  vertical-align: middle;
+}
+.th-check input, .td-check input, .row-check {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--g);
+}
+.danger-btn {
+  background: #fde8e8 !important;
+  color: #c0392b !important;
+}
+.danger-btn:disabled {
+  opacity: 0.45;
+}

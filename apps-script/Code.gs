@@ -105,11 +105,13 @@ function normalizeAction_(raw) {
     adminunlock: 'adminUnlock',
     adminlock: 'adminLock',
     admindeleteuser: 'adminDeleteUser',
+    admindeleteusers: 'adminDeleteUsers',
     adminupdateuser: 'adminUpdateUser',
     adminresetpassword: 'adminResetPassword',
     listscores: 'listScores',
     adminlistscores: 'listScores',
     admindeletescore: 'adminDeleteScore',
+    admindeletescores: 'adminDeleteScores',
     adminupdatescore: 'adminUpdateScore',
     admindeletehall: 'adminDeleteHall'
   };
@@ -153,10 +155,12 @@ function handle_(e, method) {
       case 'adminUnlock':        return adminUnlock_(body);
       case 'adminLock':          return adminLock_(body);
       case 'adminDeleteUser':    return adminDeleteUser_(body);
+      case 'adminDeleteUsers':   return adminDeleteUsers_(body);
       case 'adminUpdateUser':    return adminUpdateUser_(body);
       case 'adminResetPassword': return adminResetPassword_(body);
       case 'listScores':         return listScores_(body);
       case 'adminDeleteScore':   return adminDeleteScore_(body);
+      case 'adminDeleteScores':  return adminDeleteScores_(body);
       case 'adminUpdateScore':   return adminUpdateScore_(body);
       case 'adminDeleteHall':    return adminDeleteHall_(body);
       default:
@@ -438,6 +442,26 @@ function adminDeleteUser_(body) {
   return jsonOut({ ok: false, error: 'User tidak ditemukan' });
 }
 
+function adminDeleteUsers_(body) {
+  const deny = requireAdmin_(body);
+  if (deny) return deny;
+  const ids = Array.isArray(body.userIds) ? body.userIds.map(String) : [];
+  if (!ids.length) return jsonOut({ ok: false, error: 'userIds wajib (array)' });
+  const set = {};
+  ids.forEach(id => { set[id] = true; });
+  const ss = getSS();
+  const sh = ss.getSheetByName('Users');
+  const data = sh.getDataRange().getValues();
+  let deleted = 0;
+  for (let i = data.length - 1; i >= 1; i--) {
+    if (set[String(data[i][0])]) {
+      sh.deleteRow(i + 1);
+      deleted++;
+    }
+  }
+  return jsonOut({ ok: true, deleted: deleted });
+}
+
 function adminUpdateUser_(body) {
   const deny = requireAdmin_(body);
   if (deny) return deny;
@@ -518,6 +542,26 @@ function adminDeleteScore_(body) {
     }
   }
   return jsonOut({ ok: false, error: 'Skor tidak ditemukan' });
+}
+
+function adminDeleteScores_(body) {
+  const deny = requireAdmin_(body);
+  if (deny) return deny;
+  const ids = Array.isArray(body.ids) ? body.ids.map(String) : [];
+  if (!ids.length) return jsonOut({ ok: false, error: 'ids wajib (array)' });
+  const set = {};
+  ids.forEach(id => { set[id] = true; });
+  const ss = getSS();
+  const sh = ss.getSheetByName('Scores');
+  const data = sh.getDataRange().getValues();
+  let deleted = 0;
+  for (let i = data.length - 1; i >= 1; i--) {
+    if (set[String(data[i][0])]) {
+      sh.deleteRow(i + 1);
+      deleted++;
+    }
+  }
+  return jsonOut({ ok: true, deleted: deleted });
 }
 
 function adminUpdateScore_(body) {
