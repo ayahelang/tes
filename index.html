@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#176b55">
-  <meta name="description" content="Petualangan Pintar - Latihan soal PAI, Fiqih, dan Bahasa Indonesia. Multi-user, skor tersimpan di cloud, Hall of Fame.">
+  <meta name="description" content="Petualangan Pintar - Latihan soal PAI, Fiqih, dan Bahasa Indonesia. Multi-user, Hall of Fame, latihan gratis.">
   <meta name="author" content="Teddy Mulyana - Silverhawk Network">
   <title>Petualangan Pintar</title>
 
@@ -55,15 +55,18 @@
     <div class="auth-card">
       <div class="mascot">🦅</div>
       <h1 id="authTitle">Masuk</h1>
-      <p>Siapa saja boleh ikut belajar. Isi nama dan password sederhana.</p>
+      <p>Siapa saja boleh ikut belajar <b>gratis</b>. Isi nama dan password sederhana.</p>
       <label for="authName">Nama</label>
       <input id="authName" type="text" placeholder="Contoh: Rizky" maxlength="30" autocomplete="username">
       <label for="authPass">Password (min. 4 karakter)</label>
-      <input id="authPass" type="password" placeholder="••••" maxlength="30" autocomplete="current-password">
+      <div class="pass-wrap">
+        <input id="authPass" type="password" placeholder="••••" maxlength="30" autocomplete="current-password">
+        <button type="button" class="eye-btn" data-target="authPass" aria-label="Tampilkan password">👁️</button>
+      </div>
       <p id="authError" class="error" role="alert"></p>
       <button id="authBtn" class="primary">Masuk</button>
       <p id="authSwitch" class="switch"></p>
-      <p class="fine">Data skor disimpan di Google Sheet. Password di-hash.</p>
+      <p class="fine">Satu HP boleh dipakai bergantian — daftar nama berbeda untuk teman yang ingin ikut mencoba.</p>
       <button id="btnAdminEntry" class="link-btn">🔐 Panel Admin</button>
     </div>
   </section>
@@ -89,7 +92,7 @@
     </div>
 
     <div class="note">💬 <b>Pesan:</b> Kamu tidak harus langsung bisa. Terus mencoba adalah hal yang hebat!</div>
-    <p class="fine">Aplikasi latihan • Skor di cloud • Share ke WhatsApp • Mobile friendly</p>
+    <p class="fine">Aplikasi latihan gratis • Share ke WhatsApp • Bisa dipakai bergantian di satu HP</p>
   </section>
 
   <!-- SUBJECT HOME -->
@@ -165,7 +168,7 @@
   <section id="hall" class="screen">
     <button class="light" id="btnHallBack">← Beranda</button>
     <h2>🏆 Hall of Fame</h2>
-    <p class="muted">Skor tertinggi yang pernah dicapai (tersimpan di Google Sheet)</p>
+    <p class="muted">Skor tertinggi yang pernah dicapai oleh setiap peserta</p>
     <div id="hallList" class="hall-list"></div>
   </section>
 
@@ -188,12 +191,12 @@
     <div class="guide-card">
       <h2>❓ Panduan Penggunaan</h2>
       <ol class="guide-list">
-        <li><b>Daftar / Masuk</b> — Isi nama dan password (minimal 4 karakter). Password disimpan aman (di-hash).</li>
+        <li><b>Daftar / Masuk</b> — Isi nama dan password (minimal 4 karakter). Satu HP boleh dipakai bergantian oleh beberapa teman.</li>
         <li><b>Pilih Mapel</b> — Ada 3 mapel: PAI/ASAS, Fiqih, dan Bahasa Indonesia.</li>
         <li><b>Mulai Latihan</b> — Bisa semua soal, tantangan 10 soal acak, atau per topik.</li>
         <li><b>Jawab Soal</b> — Pilih A/B/C/D. Langsung dapat feedback + pembahasan.</li>
         <li><b>Lihat Hasil</b> — Nilai 0–100, bintang, dan bisa ulangi soal yang salah.</li>
-        <li><b>Hall of Fame</b> — Skor tertinggi tersimpan di cloud, terlihat oleh semua.</li>
+        <li><b>Hall of Fame</b> — Skor tertinggi setiap peserta ditampilkan agar semua bisa lihat.</li>
         <li><b>Share WA</b> — Tekan tombol 📲 untuk bagikan link ke teman.</li>
         <li><b>Materi Berbayar</b> — Jika ada mapel berbayar, transfer dulu lalu hubungi admin untuk dibuka.</li>
         <li><b>Traktir Kopi</b> — Support sukarela lewat QRIS di menu Traktir Kopi.</li>
@@ -212,7 +215,10 @@
     <!-- Admin Login -->
     <div id="adminLoginBox" class="auth-card">
       <label for="adminPass">Password Admin</label>
-      <input id="adminPass" type="password" placeholder="Password admin">
+      <div class="pass-wrap">
+        <input id="adminPass" type="password" placeholder="Password admin">
+        <button type="button" class="eye-btn" data-target="adminPass" aria-label="Tampilkan password">👁️</button>
+      </div>
       <p id="adminError" class="error"></p>
       <button id="btnAdminLogin" class="primary">Masuk Admin</button>
       <button id="btnAdminCancel" class="light">Batal</button>

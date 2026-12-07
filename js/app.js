@@ -11,7 +11,7 @@ const $ = id => document.getElementById(id);
 
 async function api(action, body = {}) {
   if (!CONFIG.GAS_URL || CONFIG.GAS_URL.includes("YOUR_DEPLOYMENT")) {
-    return { ok: false, offline: true, error: "GAS_URL belum dikonfigurasi" };
+    return { ok: false, offline: true, error: "Layanan sementara belum siap. Coba lagi nanti." };
   }
   try {
     const res = await fetch(CONFIG.GAS_URL, {
@@ -53,6 +53,31 @@ function showAuth(mode = "login") {
   $("toRegister") && ($("toRegister").onclick = e => { e.preventDefault(); showAuth("register"); });
   $("toLogin") && ($("toLogin").onclick = e => { e.preventDefault(); showAuth("login"); });
   $("authBtn").onclick = () => doAuth(mode);
+
+  // Chip akun terakhir di HP ini (teman bergantian)
+  let box = document.getElementById("recentAccounts");
+  if (!box) {
+    box = document.createElement("div");
+    box.id = "recentAccounts";
+    box.className = "recent-accounts";
+    const card = document.querySelector(".auth-card");
+    if (card) card.insertBefore(box, $("authSwitch"));
+  }
+  try {
+    const rec = JSON.parse(localStorage.getItem("pp_recent_accounts") || "[]");
+    if (rec.length && mode === "login") {
+      box.innerHTML = `<small>Akun di HP ini:</small><div class="chips">` +
+        rec.map(r => `<button type="button" class="chip" data-n="${r.name.replace(/"/g,"")}">${r.name}</button>`).join("") +
+        `</div>`;
+      box.querySelectorAll(".chip").forEach(c => {
+        c.onclick = () => { $("authName").value = c.dataset.n; $("authPass").focus(); };
+      });
+      box.style.display = "block";
+    } else {
+      box.innerHTML = "";
+      box.style.display = "none";
+    }
+  } catch (e) { box.innerHTML = ""; }
 }
 
 async function doAuth(mode) {
@@ -79,6 +104,12 @@ async function doAuth(mode) {
     };
     localStorage.setItem("pp_last_name", name);
     localStorage.setItem("pp_user", JSON.stringify(currentUser));
+    try {
+      let rec = JSON.parse(localStorage.getItem("pp_recent_accounts") || "[]");
+      rec = rec.filter(x => x.name.toLowerCase() !== name.toLowerCase());
+      rec.unshift({ name });
+      localStorage.setItem("pp_recent_accounts", JSON.stringify(rec.slice(0, 8)));
+    } catch (e) {}
     enterApp();
     return;
   }
@@ -91,6 +122,13 @@ async function doAuth(mode) {
   currentUser = res.user;
   localStorage.setItem("pp_last_name", name);
   localStorage.setItem("pp_user", JSON.stringify(currentUser));
+  // Simpan daftar akun terakhir di HP ini (untuk teman bergantian)
+  try {
+    let rec = JSON.parse(localStorage.getItem("pp_recent_accounts") || "[]");
+    rec = rec.filter(x => x.name.toLowerCase() !== name.toLowerCase());
+    rec.unshift({ name });
+    localStorage.setItem("pp_recent_accounts", JSON.stringify(rec.slice(0, 8)));
+  } catch (e) {}
   enterApp();
 }
 
@@ -171,9 +209,25 @@ function showPaidModal(sub) {
   $("paidClose").onclick = () => $("paidModal").classList.remove("show");
 }
 
+function shuffleOptions(q) {
+  // Acak posisi pilihan jawaban setiap kali soal dimuat
+  const pairs = q.options.map((text, i) => ({ text, correct: i === q.answer }));
+  for (let i = pairs.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pairs[i], pairs[j]] = [pairs[j], pairs[i]];
+  }
+  return {
+    ...q,
+    options: pairs.map(p => p.text),
+    answer: pairs.findIndex(p => p.correct)
+  };
+}
+
 function start(list, label) {
   if (!list.length) return;
-  set = mix(list); pos = 0; last = [];
+  // Acak urutan soal + acak posisi jawaban tiap soal
+  set = mix(list).map(shuffleOptions);
+  pos = 0; last = [];
   $("topic").textContent = label || currentSubject.name;
   page("quiz"); draw();
 }
@@ -301,15 +355,27 @@ function tone(kind) {
   try {
     audio = audio || new (window.AudioContext || window.webkitAudioContext)();
     if (audio.state === "suspended") audio.resume();
-    const seq = kind === "yes" ? [660, 880] : kind === "win" ? [523, 659, 784, 1046] : kind === "no" ? [420, 350] : [500, 650];
+    // Volume lebih besar + pola selebrasi lebih jelas
+    let seq, peak, gap, dur;
+    if (kind === "yes") {
+      seq = [523, 659, 784]; peak = 0.28; gap = 0.11; dur = 0.22;
+    } else if (kind === "win") {
+      seq = [523, 659, 784, 1046, 784, 1046]; peak = 0.32; gap = 0.13; dur = 0.25;
+    } else if (kind === "no") {
+      seq = [392, 330]; peak = 0.22; gap = 0.14; dur = 0.2;
+    } else {
+      seq = [440, 554]; peak = 0.2; gap = 0.12; dur = 0.18;
+    }
     seq.forEach((f, i) => {
-      const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime + i * 0.12;
-      o.frequency.value = f; o.type = "sine";
+      const o = audio.createOscillator(), g = audio.createGain();
+      const t = audio.currentTime + i * gap;
+      o.frequency.value = f;
+      o.type = kind === "no" ? "triangle" : "sine";
       g.gain.setValueAtTime(0.001, t);
-      g.gain.exponentialRampToValueAtTime(0.08, t + 0.02);
-      g.gain.exponentialRampToValueAtTime(0.001, t + 0.15);
+      g.gain.exponentialRampToValueAtTime(peak, t + 0.03);
+      g.gain.exponentialRampToValueAtTime(0.001, t + dur);
       o.connect(g); g.connect(audio.destination);
-      o.start(t); o.stop(t + 0.16);
+      o.start(t); o.stop(t + dur + 0.02);
     });
   } catch (e) {}
 }
@@ -498,6 +564,19 @@ function init() {
   $("btnSavePaid").onclick = savePaid;
   $("btnUnlock").onclick = doUnlock;
   $("userSearch") && ($("userSearch").oninput = () => loadAdminUsers());
+
+  
+  // Toggle mata password
+  document.querySelectorAll(".eye-btn").forEach(btn => {
+    btn.onclick = () => {
+      const inp = $(btn.dataset.target);
+      if (!inp) return;
+      const show = inp.type === "password";
+      inp.type = show ? "text" : "password";
+      btn.textContent = show ? "🙈" : "👁️";
+      btn.setAttribute("aria-label", show ? "Sembunyikan password" : "Tampilkan password");
+    };
+  });
 
   document.querySelectorAll(".admin-tabs .tab").forEach(tab => {
     tab.onclick = () => {

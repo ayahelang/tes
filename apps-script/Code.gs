@@ -200,26 +200,35 @@ function submitScore_(body) {
 function updateHallOfFame_(ss, subject, name, score, userId, ts) {
   const sh = ss.getSheetByName('HallOfFame');
   const data = sh.getDataRange().getValues();
-  // Cari apakah user sudah punya record di subject ini
-  let foundRow = -1;
-  let best = -1;
+  // Cari semua baris user+subject ini (jaga-jaga ada duplikat)
+  const rows = [];
   for (let i = 1; i < data.length; i++) {
-    if (data[i][0] === subject && data[i][3] === userId) {
-      foundRow = i + 1;
-      best = Number(data[i][2]);
-      break;
+    if (data[i][0] === subject && String(data[i][3]) === String(userId)) {
+      rows.push({ row: i + 1, score: Number(data[i][2]) || 0 });
     }
   }
-  if (foundRow > 0) {
+  if (rows.length) {
+    // Ambil skor terbaik yang sudah ada
+    rows.sort((a, b) => b.score - a.score);
+    const best = rows[0].score;
+    const keepRow = rows[0].row;
+    // Hapus duplikat lain
+    for (let i = 1; i < rows.length; i++) {
+      sh.deleteRow(rows[i].row);
+    }
+    // Update hanya jika skor baru lebih tinggi
     if (score > best) {
-      sh.getRange(foundRow, 2, foundRow, 5).setValues([[name, score, userId, ts]]);
+      // re-read karena delete bisa geser baris — cari lagi
+      const data2 = sh.getDataRange().getValues();
+      for (let i = 1; i < data2.length; i++) {
+        if (data2[i][0] === subject && String(data2[i][3]) === String(userId)) {
+          sh.getRange(i + 1, 2, i + 1, 5).setValues([[name, score, userId, ts]]);
+          break;
+        }
+      }
     }
   } else {
-    // Ambil top 20 per subject, jika masih muat atau skor masuk ranking
-    const subjectRows = data.slice(1).filter(r => r[0] === subject).sort((a, b) => b[2] - a[2]);
-    if (subjectRows.length < 30 || score >= (subjectRows[29] ? subjectRows[29][2] : 0)) {
-      sh.appendRow([subject, name, score, userId, ts, '']);
-    }
+    sh.appendRow([subject, name, score, userId, ts, '']);
   }
 }
 
@@ -276,7 +285,7 @@ function getConfig_() {
 function adminLogin_(body) {
   const pw = String(body.password || '');
   const adminPw = PROP.getProperty('ADMIN_PASSWORD');
-  if (!adminPw) return jsonOut({ ok: false, error: 'ADMIN_PASSWORD belum diset di Script Properties' });
+  if (!adminPw) return jsonOut({ ok: false, error: 'Admin belum dikonfigurasi' });
   if (pw === adminPw) {
     return jsonOut({ ok: true, token: Utilities.base64Encode(adminPw + '|' + Date.now()) });
   }
