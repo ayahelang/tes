@@ -31,6 +31,21 @@ function page(id) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+
+function showLoading(msg) {
+  const el = $("loadingOverlay");
+  if (!el) return;
+  $("loadingText").textContent = msg || "Mohon tunggu sebentar...";
+  el.hidden = false;
+  el.classList.add("show");
+}
+function hideLoading() {
+  const el = $("loadingOverlay");
+  if (!el) return;
+  el.classList.remove("show");
+  el.hidden = true;
+}
+
 function mix(a) {
   a = [...a];
   for (let i = a.length - 1; i > 0; i--) {
@@ -295,10 +310,17 @@ async function finish() {
   const keyBest = `pp_best_${currentUser.id}_${currentSubject.id}`;
   if (score > +(localStorage.getItem(keyBest) || 0)) localStorage.setItem(keyBest, score);
 
-  await api("submitScore", {
-    userId: currentUser.id, name: currentUser.name, subject: currentSubject.id,
-    score, correct: good, total: last.length
-  });
+  // Tampilkan loading supaya tidak terasa lag
+  showLoading("Sedang menghitung & menyimpan hasilmu...");
+  // Beri sedikit jeda visual agar anak melihat animasi
+  await new Promise(r => setTimeout(r, 400));
+  try {
+    await api("submitScore", {
+      userId: currentUser.id, name: currentUser.name, subject: currentSubject.id,
+      score, correct: good, total: last.length
+    });
+  } catch (e) {}
+  hideLoading();
 
   page("result");
   if (score >= 80) { confetti(); tone("win"); } else tone("finish");
@@ -497,6 +519,7 @@ async function loadAdminConfig() {
     $("paid-pai").checked = paid.includes("pai");
     $("paid-fiqih").checked = paid.includes("fiqih");
     $("paid-bindo").checked = paid.includes("bindo");
+    if ($("paid-informatika")) $("paid-informatika").checked = paid.includes("informatika");
   }
 }
 
@@ -505,6 +528,7 @@ async function savePaid() {
   if ($("paid-pai").checked) paid.push("pai");
   if ($("paid-fiqih").checked) paid.push("fiqih");
   if ($("paid-bindo").checked) paid.push("bindo");
+  if ($("paid-informatika") && $("paid-informatika").checked) paid.push("informatika");
   const res = await api("adminSetPaid", { token: adminToken, paid_subjects: paid });
   $("configMsg").textContent = res.ok ? "✅ Tersimpan" : (res.error || "Gagal");
   if (res.ok) paidSubjects = paid;

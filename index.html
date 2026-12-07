@@ -268,6 +268,7 @@
           <label class="check"><input type="checkbox" id="paid-pai" value="pai"> PAI / ASAS</label>
           <label class="check"><input type="checkbox" id="paid-fiqih" value="fiqih"> Fiqih</label>
           <label class="check"><input type="checkbox" id="paid-bindo" value="bindo"> Bahasa Indonesia</label>
+          <label class="check"><input type="checkbox" id="paid-informatika" value="informatika"> Informatika</label>
           <button id="btnSavePaid" class="primary">💾 Simpan</button>
           <p id="configMsg" class="fine"></p>
         </div>
@@ -280,6 +281,7 @@
             <option value="pai">PAI</option>
             <option value="fiqih">Fiqih</option>
             <option value="bindo">Bahasa Indonesia</option>
+            <option value="informatika">Informatika</option>
           </select>
           <button id="btnUnlock" class="primary">🔓 Unlock</button>
           <p id="unlockMsg" class="fine"></p>
@@ -297,6 +299,17 @@
     <p id="paidInfo"></p>
     <p>Setelah transfer, hubungi admin (Teddy Mulyana) agar akses dibuka.</p>
     <button id="paidClose" class="primary">Mengerti</button>
+  </div>
+</div>
+
+
+<!-- Loading overlay -->
+<div id="loadingOverlay" class="loading-overlay" hidden>
+  <div class="loading-box">
+    <div class="loading-mascot">🦅</div>
+    <div class="loading-spinner"></div>
+    <p id="loadingText">Sedang menyimpan hasilmu...</p>
+    <p class="loading-sub">Tunggu sebentar ya, jangan bosan 😊</p>
   </div>
 </div>
 

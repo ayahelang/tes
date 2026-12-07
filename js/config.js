@@ -3,7 +3,7 @@
 // Contoh: https://script.google.com/macros/s/AKfycb.../exec
 
 const CONFIG = {
-  GAS_URL: "https://script.google.com/macros/s/AKfycbxss7RVk8p-0_8aqbacnloIQ5tcdAIeyuS3_d_Di9-yR-eT64ebLsHei4qF6FACqY1A/exec",  // <-- GANTI INI
+  GAS_URL: "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec",  // <-- GANTI INI
 
   // Subject yang tersedia
   SUBJECTS: [
@@ -27,6 +27,13 @@ const CONFIG = {
       emoji: "🇮🇩",
       file: "data/questions-bindo.json",
       desc: "Perasaan, Kapital, Kata Kerja, Rambu"
+    },
+    {
+      id: "informatika",
+      name: "Informatika",
+      emoji: "💻",
+      file: "data/questions-informatika.json",
+      desc: "Komputer, Paint, Berpikir Komputasional"
     }
   ],
 
