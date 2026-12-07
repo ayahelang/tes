@@ -826,3 +826,12 @@ th { background: var(--m); font-weight: 800; white-space: nowrap; }
   .score { width: 100px; height: 100px; font-size: 36px; padding-top: 2px; }
   .cd-text { font-size: 12px; }
 }
+
+/* Admin aksi buttons */
+.aksi-cell {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  white-space: nowrap;
+}
+.aksi-cell .mini { margin: 0; }

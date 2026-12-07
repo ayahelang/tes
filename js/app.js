@@ -583,26 +583,42 @@ function esc(s) {
   return d.innerHTML;
 }
 
+function unlockedText(u) {
+  let arr = u.unlocked_paid;
+  if (typeof arr === "string") {
+    try { arr = JSON.parse(arr || "[]"); } catch (e) { arr = []; }
+  }
+  if (!Array.isArray(arr)) arr = [];
+  return arr.length ? arr.join(", ") : "-";
+}
+
 async function loadAdminUsers() {
-  const res = await api("adminListUsers", { token: adminToken });
   const tbody = $("usersTable").querySelector("tbody");
+  const msg = $("usersMsg");
+  if (msg) msg.textContent = "Memuat…";
+  const res = await api("adminListUsers", { token: adminToken });
   if (!res.ok) {
-    tbody.innerHTML = `<tr><td colspan="5">${res.error || "Gagal memuat"}</td></tr>`;
+    if (msg) msg.textContent = "";
+    tbody.innerHTML = `<tr><td colspan="5"><b style="color:#c0392b">${esc(res.error || "Gagal memuat")}</b><br><small>Deploy ulang apps-script/Code.gs v2.3, pastikan ADMIN_PASSWORD di Script properties, lalu login admin lagi.</small></td></tr>`;
     return;
   }
+  if (msg) msg.textContent = (res.users || []).length + " user";
   const q = ($("userSearch").value || "").toLowerCase();
   const users = (res.users || []).filter(u => !q || (u.name || "").toLowerCase().includes(q));
   tbody.innerHTML = users.map(u => {
-    let unlocked = "";
-    try { unlocked = JSON.parse(u.unlocked_paid || "[]").join(", "); } catch(e) {}
     const created = u.created_at ? new Date(u.created_at).toLocaleDateString("id-ID") : "-";
     const last = u.last_login ? new Date(u.last_login).toLocaleDateString("id-ID") : "-";
-    return `<tr>
-      <td><b>${esc(u.name)}</b><br><small class="mono">${(u.id||"").slice(0,8)}…</small></td>
+    return `<tr data-uid="${esc(u.id)}">
+      <td><b>${esc(u.name)}</b><br><small class="mono">${esc((u.id || "").slice(0, 8))}…</small></td>
       <td>${created}</td>
       <td>${last}</td>
-      <td>${unlocked || "-"}</td>
-      <td><button class="mini" data-unlock="${u.id}">🔓</button></td>
+      <td>${esc(unlockedText(u))}</td>
+      <td class="aksi-cell">
+        <button class="mini" data-unlock="${esc(u.id)}" title="Unlock mapel">🔓</button>
+        <button class="mini" data-rename="${esc(u.id)}" data-name="${esc(u.name)}" title="Ubah nama">✏️</button>
+        <button class="mini" data-resetpw="${esc(u.id)}" data-name="${esc(u.name)}" title="Reset password">🔑</button>
+        <button class="mini danger" data-deluser="${esc(u.id)}" data-name="${esc(u.name)}" title="Hapus user">🗑️</button>
+      </td>
     </tr>`;
   }).join("") || `<tr><td colspan="5">Belum ada user</td></tr>`;
 
@@ -612,36 +628,92 @@ async function loadAdminUsers() {
       document.querySelector('.tab[data-tab="config"]').click();
     };
   });
+  tbody.querySelectorAll("[data-rename]").forEach(b => {
+    b.onclick = async () => {
+      const name = prompt("Nama baru untuk " + b.dataset.name + ":", b.dataset.name);
+      if (!name || name.trim().length < 2) return;
+      const r = await api("adminUpdateUser", { token: adminToken, userId: b.dataset.rename, name: name.trim() });
+      alert(r.ok ? "✅ Nama diperbarui" : (r.error || "Gagal"));
+      if (r.ok) loadAdminUsers();
+    };
+  });
+  tbody.querySelectorAll("[data-resetpw]").forEach(b => {
+    b.onclick = async () => {
+      const pw = prompt("Password baru untuk " + b.dataset.name + " (min 4 karakter):");
+      if (!pw || pw.length < 4) return;
+      const r = await api("adminResetPassword", { token: adminToken, userId: b.dataset.resetpw, password: pw });
+      alert(r.ok ? "✅ Password direset" : (r.error || "Gagal"));
+    };
+  });
+  tbody.querySelectorAll("[data-deluser]").forEach(b => {
+    b.onclick = async () => {
+      if (!confirm("Hapus user \"" + b.dataset.name + "\"? Tidak bisa dibatalkan.")) return;
+      const r = await api("adminDeleteUser", { token: adminToken, userId: b.dataset.deluser });
+      alert(r.ok ? "✅ User dihapus" : (r.error || "Gagal"));
+      if (r.ok) loadAdminUsers();
+    };
+  });
 }
 
 async function loadAdminScores() {
-  const res = await api("listScores", { token: adminToken });
   const tbody = $("scoresTable").querySelector("tbody");
+  const msg = $("scoresMsg");
+  if (msg) msg.textContent = "Memuat…";
+  const res = await api("listScores", { token: adminToken });
   if (!res.ok) {
-    // fallback hall
+    if (msg) msg.textContent = "";
+    // fallback Hall of Fame (tanpa CRUD)
     const h = await api("hallOfFame", {});
     if (!h.ok) {
-      tbody.innerHTML = `<tr><td colspan="5">${res.error || "Gagal"}</td></tr>`;
+      tbody.innerHTML = `<tr><td colspan="6"><b style="color:#c0392b">${esc(res.error || "Gagal")}</b><br><small>Deploy ulang Code.gs v2.3 & login admin lagi.</small></td></tr>`;
       return;
     }
+    if (msg) msg.textContent = "Fallback Hall of Fame (listScores gagal: " + (res.error || "") + ")";
     const rows = (h.hall || []).slice(0, 50);
     tbody.innerHTML = rows.map(r => {
       const t = r.achieved_at ? new Date(r.achieved_at).toLocaleString("id-ID") : "-";
-      return `<tr><td>${esc(r.name)}</td><td>${r.subject}</td><td><b>${r.score}</b></td><td>-</td><td>${t}</td></tr>`;
-    }).join("") || `<tr><td colspan="5">Belum ada data</td></tr>`;
+      return `<tr><td>${esc(r.name)}</td><td>${esc(r.subject)}</td><td><b>${r.score}</b></td><td>-</td><td>${t}</td><td>-</td></tr>`;
+    }).join("") || `<tr><td colspan="6">Belum ada data</td></tr>`;
     return;
   }
-  const rows = (res.scores || []).slice(0, 100);
+  const rows = (res.scores || []).slice(0, 200);
+  if (msg) msg.textContent = rows.length + " skor";
   tbody.innerHTML = rows.map(r => {
     const t = r.created_at ? new Date(r.created_at).toLocaleString("id-ID") : "-";
-    return `<tr>
+    return `<tr data-sid="${esc(r.id)}">
       <td>${esc(r.name)}</td>
-      <td>${r.subject}</td>
+      <td>${esc(r.subject)}</td>
       <td><b>${r.score}</b></td>
       <td>${r.correct}/${r.total}</td>
       <td>${t}</td>
+      <td class="aksi-cell">
+        <button class="mini" data-editscore="${esc(r.id)}" data-score="${r.score}" data-correct="${r.correct}" data-total="${r.total}" title="Ubah skor">✏️</button>
+        <button class="mini danger" data-delscore="${esc(r.id)}" data-name="${esc(r.name)}" title="Hapus skor">🗑️</button>
+      </td>
     </tr>`;
-  }).join("") || `<tr><td colspan="5">Belum ada data</td></tr>`;
+  }).join("") || `<tr><td colspan="6">Belum ada data</td></tr>`;
+
+  tbody.querySelectorAll("[data-editscore]").forEach(b => {
+    b.onclick = async () => {
+      const score = prompt("Skor baru (0–100):", b.dataset.score);
+      if (score == null || score === "") return;
+      const n = Number(score);
+      if (isNaN(n) || n < 0 || n > 100) { alert("Skor tidak valid"); return; }
+      const r = await api("adminUpdateScore", {
+        token: adminToken, id: b.dataset.editscore, score: n
+      });
+      alert(r.ok ? "✅ Skor diperbarui" : (r.error || "Gagal"));
+      if (r.ok) loadAdminScores();
+    };
+  });
+  tbody.querySelectorAll("[data-delscore]").forEach(b => {
+    b.onclick = async () => {
+      if (!confirm("Hapus skor " + b.dataset.name + "?")) return;
+      const r = await api("adminDeleteScore", { token: adminToken, id: b.dataset.delscore });
+      alert(r.ok ? "✅ Skor dihapus" : (r.error || "Gagal"));
+      if (r.ok) loadAdminScores();
+    };
+  });
 }
 
 async function loadAdminConfig() {
