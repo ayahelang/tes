@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "topic": "Garis",
+    "q": "Garis yang lurus dari kiri ke kanan disebut garis ...",
+    "options": [
+      "Lengkung",
+      "Lurus mendatar (horizontal)",
+      "Zig-zag",
+      "Putus-putus"
+    ],
+    "answer": 1,
+    "explain": "Garis mendatar/horizontal adalah garis lurus ke samping."
+  },
+  {
+    "id": 2,
+    "topic": "Garis",
+    "q": "Garis yang naik turun seperti gunung disebut garis ...",
+    "options": [
+      "Lurus",
+      "Lengkung",
+      "Zig-zag",
+      "Tebal"
+    ],
+    "answer": 2,
+    "explain": "Garis zig-zag naik-turun runcing seperti gigi gergaji atau gunung."
+  },
+  {
+    "id": 3,
+    "topic": "Garis",
+    "q": "Garis yang memutar seperti lingkaran disebut garis ...",
+    "options": [
+      "Lurus",
+      "Putus-putus",
+      "Lengkung / melingkar",
+      "Tegak"
+    ],
+    "answer": 2,
+    "explain": "Garis lengkung bisa membentuk putaran atau lengkungan halus."
+  },
+  {
+    "id": 4,
+    "topic": "Garis",
+    "q": "Garis tegak dari atas ke bawah disebut garis ...",
+    "options": [
+      "Horizontal",
+      "Vertikal / tegak lurus",
+      "Diagonal",
+      "Zig-zag"
+    ],
+    "answer": 1,
+    "explain": "Garis vertikal berdiri tegak dari atas ke bawah."
+  },
+  {
+    "id": 5,
+    "topic": "Warna",
+    "q": "Warna primer (warna dasar) adalah ...",
+    "options": [
+      "Hijau, oranye, ungu",
+      "Merah, kuning, biru",
+      "Hitam, putih, abu",
+      "Coklat dan pink"
+    ],
+    "answer": 1,
+    "explain": "Warna primer: merah, kuning, dan biru — tidak bisa dibuat dari campur warna lain."
+  },
+  {
+    "id": 6,
+    "topic": "Warna",
+    "q": "Jika merah dicampur kuning, hasilnya warna ...",
+    "options": [
+      "Hijau",
+      "Ungu",
+      "Oranye / jingga",
+      "Abu-abu"
+    ],
+    "answer": 2,
+    "explain": "Merah + kuning = oranye (warna sekunder)."
+  },
+  {
+    "id": 7,
+    "topic": "Warna",
+    "q": "Jika biru dicampur kuning, hasilnya warna ...",
+    "options": [
+      "Ungu",
+      "Hijau",
+      "Oranye",
+      "Coklat"
+    ],
+    "answer": 1,
+    "explain": "Biru + kuning = hijau."
+  },
+  {
+    "id": 8,
+    "topic": "Warna",
+    "q": "Jika merah dicampur biru, hasilnya warna ...",
+    "options": [
+      "Hijau",
+      "Oranye",
+      "Ungu",
+      "Kuning"
+    ],
+    "answer": 2,
+    "explain": "Merah + biru = ungu."
+  },
+  {
+    "id": 9,
+    "topic": "Warna",
+    "q": "Warna sekunder didapat dari ...",
+    "options": [
+      "Mencampur dua warna primer",
+      "Mencampur hitam dan putih saja",
+      "Mengambil dari tanah",
+      "Menggunakan air saja"
+    ],
+    "answer": 0,
+    "explain": "Warna sekunder = hasil campur dua warna primer."
+  },
+  {
+    "id": 10,
+    "topic": "Bangun datar",
+    "q": "Bangun datar yang memiliki 3 sisi disebut ...",
+    "options": [
+      "Persegi",
+      "Lingkaran",
+      "Segitiga",
+      "Persegi panjang"
+    ],
+    "answer": 2,
+    "explain": "Segitiga punya 3 sisi dan 3 sudut."
+  },
+  {
+    "id": 11,
+    "topic": "Bangun datar",
+    "q": "Bangun datar yang semua sisinya sama panjang dan sudutnya siku-siku adalah ...",
+    "options": [
+      "Segitiga",
+      "Persegi",
+      "Lingkaran",
+      "Trapesium"
+    ],
+    "answer": 1,
+    "explain": "Persegi: 4 sisi sama, 4 sudut siku-siku."
+  },
+  {
+    "id": 12,
+    "topic": "Bangun datar",
+    "q": "Bola di gambar tampak seperti bangun ...",
+    "options": [
+      "Persegi",
+      "Segitiga",
+      "Lingkaran",
+      "Persegi panjang"
+    ],
+    "answer": 2,
+    "explain": "Bola digambar sebagai lingkaran (bentuk bulat)."
+  },
+  {
+    "id": 13,
+    "topic": "Bentuk",
+    "q": "Contoh benda berbentuk beraturan adalah ...",
+    "options": [
+      "Batu di sungai yang tidak rata",
+      "Awan",
+      "Buku tulis berbentuk persegi panjang",
+      "Genangan air"
+    ],
+    "answer": 2,
+    "explain": "Benda beraturan punya bentuk yang teratur dan mudah dikenali."
+  },
+  {
+    "id": 14,
+    "topic": "Bentuk",
+    "q": "Contoh benda tidak beraturan adalah ...",
+    "options": [
+      "Papan catur",
+      "Batu kali yang bentuknya tidak sama",
+      "Uang koin",
+      "Kertas origami persegi"
+    ],
+    "answer": 1,
+    "explain": "Benda tidak beraturan bentuknya tidak tetap/tidak simetris sederhana."
+  },
+  {
+    "id": 15,
+    "topic": "Unsur 2D",
+    "q": "Unsur karya dua dimensi yang dapat dilihat dan diraba pada kertas gambar adalah ...",
+    "options": [
+      "Suara",
+      "Garis, warna, dan bentuk",
+      "Bau",
+      "Gerak film saja"
+    ],
+    "answer": 1,
+    "explain": "Karya 2D memakai garis, warna, bentuk, tekstur pada permukaan datar."
+  },
+  {
+    "id": 16,
+    "topic": "Unsur 2D",
+    "q": "Lukisan di kertas adalah karya ...",
+    "options": [
+      "Tiga dimensi karena bisa digenggam seperti patung",
+      "Dua dimensi karena memiliki panjang dan lebar pada permukaan datar",
+      "Empat dimensi",
+      "Bukan karya seni"
+    ],
+    "answer": 1,
+    "explain": "Karya 2D: panjang × lebar pada bidang datar (gambar, lukisan)."
+  },
+  {
+    "id": 17,
+    "topic": "Warna",
+    "q": "Warna putih sering disebut warna ...",
+    "options": [
+      "Primer",
+      "Sekunder",
+      "Netral / dasar netral",
+      "Pelangi"
+    ],
+    "answer": 2,
+    "explain": "Hitam, putih, abu sering disebut warna netral."
+  },
+  {
+    "id": 18,
+    "topic": "Garis",
+    "q": "Garis putus-putus biasanya dipakai untuk ...",
+    "options": [
+      "Menggambar jalan rahasia saja",
+      "Menunjukkan batas atau jalur yang tidak utuh",
+      "Mengganti warna primer",
+      "Menghapus gambar"
+    ],
+    "answer": 1,
+    "explain": "Garis putus-putus menandai batas, lipatan, atau jalur tidak kontinu."
+  },
+  {
+    "id": 19,
+    "topic": "Bangun datar",
+    "q": "Persegi panjang berbeda dengan persegi karena ...",
+    "options": [
+      "Tidak punya sudut",
+      "Sisi panjang dan lebarnya tidak semua sama",
+      "Berbentuk bulat",
+      "Hanya punya 3 sisi"
+    ],
+    "answer": 1,
+    "explain": "Persegi panjang: sisi hadap sama, tetapi panjang ≠ lebar (kecuali jadi persegi)."
+  },
+  {
+    "id": 20,
+    "topic": "Pencampuran",
+    "q": "Agar mendapat warna hijau muda, biasanya kita ...",
+    "options": [
+      "Mencampur hijau dengan putih atau menambah sedikit kuning",
+      "Mencampur hitam dengan merah saja",
+      "Hanya memakai biru tua",
+      "Menghapus semua warna"
+    ],
+    "answer": 0,
+    "explain": "Menambah putih/kuning pada hijau membuat nuansa lebih muda/terang."
+  }
+]

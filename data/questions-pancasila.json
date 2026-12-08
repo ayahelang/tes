@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "topic": "Aturan",
+    "q": "Contoh aturan di sekolah adalah ...",
+    "options": [
+      "Datang tepat waktu dan memakai seragam",
+      "Ribut saat guru menjelaskan",
+      "Membuang sampah di laci teman",
+      "Tidak perlu salam"
+    ],
+    "answer": 0,
+    "explain": "Aturan sekolah membantu ketertiban, misalnya tepat waktu dan seragam."
+  },
+  {
+    "id": 2,
+    "topic": "Aturan",
+    "q": "Contoh aturan di rumah adalah ...",
+    "options": [
+      "Tidur larut setiap malam tanpa batas",
+      "Membantu orang tua dan merapikan mainan",
+      "Berteriak kepada nenek",
+      "Membuang sampah di kamar terus-menerus"
+    ],
+    "answer": 1,
+    "explain": "Di rumah kita patuhi aturan keluarga, seperti membantu dan merapikan."
+  },
+  {
+    "id": 3,
+    "topic": "Tujuan aturan",
+    "q": "Aturan di sekolah dibuat agar ...",
+    "options": [
+      "Murid takut saja",
+      "Kegiatan belajar tertib, aman, dan nyaman",
+      "Guru tidak perlu mengajar",
+      "Tidak ada yang bermain"
+    ],
+    "answer": 1,
+    "explain": "Tujuan aturan: tertib, aman, nyaman bersama."
+  },
+  {
+    "id": 4,
+    "topic": "Pancasila",
+    "q": "Bunyi sila kedua Pancasila adalah ...",
+    "options": [
+      "Ketuhanan Yang Maha Esa",
+      "Kemanusiaan yang adil dan beradab",
+      "Persatuan Indonesia",
+      "Kerakyatan..."
+    ],
+    "answer": 1,
+    "explain": "Sila ke-2: Kemanusiaan yang adil dan beradab."
+  },
+  {
+    "id": 5,
+    "topic": "Pancasila",
+    "q": "Contoh penerapan sila Ketuhanan di keluarga adalah ...",
+    "options": [
+      "Berdoa sebelum makan bersama",
+      "Bertengkar dengan saudara",
+      "Membolos salat tanpa alasan",
+      "Mengolok agama orang"
+    ],
+    "answer": 0,
+    "explain": "Berdoa dan beribadah adalah contoh sila ke-1 dalam keluarga."
+  },
+  {
+    "id": 6,
+    "topic": "Pancasila",
+    "q": "Gotong royong membersihkan rumah bersama termasuk nilai ...",
+    "options": [
+      "Sombong",
+      "Kerja sama / sila persatuan dan kekeluargaan",
+      "Meniru teman yang malas",
+      "Tidak peduli"
+    ],
+    "answer": 1,
+    "explain": "Gotong royong mencerminkan kebersamaan dan persatuan."
+  },
+  {
+    "id": 7,
+    "topic": "Pahlawan",
+    "q": "Sikap positif yang bisa diteladani dari pahlawan adalah ...",
+    "options": [
+      "Menyerah sebelum mencoba",
+      "Berani, jujur, dan mencintai tanah air",
+      "Berbohong demi menang",
+      "Tidak mau belajar"
+    ],
+    "answer": 1,
+    "explain": "Pahlawan diteladani karena keberanian, kejujuran, dan cinta tanah air."
+  },
+  {
+    "id": 8,
+    "topic": "Hormat",
+    "q": "Contoh menghormati orang tua di rumah adalah ...",
+    "options": [
+      "Membantah dengan kasar",
+      "Mendengarkan nasihat dan membantu pekerjaan rumah",
+      "Mengabaikan saat dipanggil",
+      "Memakai barang orang tua tanpa izin selalu"
+    ],
+    "answer": 1,
+    "explain": "Hormat: patuh, sopan, dan suka membantu."
+  },
+  {
+    "id": 9,
+    "topic": "Hormat",
+    "q": "Saat orang tua berbicara, sikap yang baik adalah ...",
+    "options": [
+      "Memotong pembicaraan",
+      "Mendengarkan dengan seksama",
+      "Sibuk dengan HP saja",
+      "Pergi tanpa izin"
+    ],
+    "answer": 1,
+    "explain": "Mendengarkan adalah bentuk hormat."
+  },
+  {
+    "id": 10,
+    "topic": "Aturan",
+    "q": "Jika melanggar aturan sekolah, akibatnya bisa ...",
+    "options": [
+      "Dipuji karena berani",
+      "Dinasihati atau mendapat sanksi yang mendidik",
+      "Dapat hadiah",
+      "Tidak ada apa-apa selalu"
+    ],
+    "answer": 1,
+    "explain": "Pelanggaran aturan biasanya diikuti nasihat/sanksi agar tidak diulang."
+  },
+  {
+    "id": 11,
+    "topic": "Pancasila",
+    "q": "Menolong teman yang jatuh di halaman sekolah menunjukkan nilai ...",
+    "options": [
+      "Egois",
+      "Kemanusiaan dan kepedulian",
+      "Keserakahan",
+      "Kemalasan"
+    ],
+    "answer": 1,
+    "explain": "Menolong sesama = kemanusiaan yang beradab."
+  },
+  {
+    "id": 12,
+    "topic": "Pahlawan",
+    "q": "Kita menghormati pahlawan dengan cara ...",
+    "options": [
+      "Melupakan jasa mereka",
+      "Belajar tekun dan mencintai Indonesia",
+      "Merusak fasilitas umum",
+      "Tidak mengikuti upacara"
+    ],
+    "answer": 1,
+    "explain": "Teladan pahlawan: belajar, disiplin, cinta tanah air."
+  },
+  {
+    "id": 13,
+    "topic": "Keluarga",
+    "q": "Sikap adil kepada kakak dan adik di rumah contohnya ...",
+    "options": [
+      "Hanya memihak satu orang saja",
+      "Berbagi mainan dan tidak bertengkar",
+      "Mengambil semua makanan sendiri",
+      "Melarang adik belajar"
+    ],
+    "answer": 1,
+    "explain": "Adil dan berbagi menjaga kerukunan keluarga."
+  },
+  {
+    "id": 14,
+    "topic": "Aturan rumah",
+    "q": "Mencuci tangan sebelum makan termasuk ...",
+    "options": [
+      "Aturan yang tidak berguna",
+      "Kebiasaan baik menjaga kesehatan sesuai aturan keluarga",
+      "Hanya untuk restoran",
+      "Tidak perlu diajarkan"
+    ],
+    "answer": 1,
+    "explain": "Kebersihan diri bagian dari aturan/hidup sehat di rumah."
+  },
+  {
+    "id": 15,
+    "topic": "Upacara",
+    "q": "Sikap saat upacara bendera yang benar adalah ...",
+    "options": [
+      "Berdiri khidmat dan menghormati bendera",
+      "Bercanda terus",
+      "Duduk seenaknya di barisan belakang saja tanpa alasan",
+      "Mengobrol keras"
+    ],
+    "answer": 0,
+    "explain": "Upacara diikuti dengan khidmat sebagai rasa hormat."
+  },
+  {
+    "id": 16,
+    "topic": "Pancasila",
+    "q": "Musyawarah memilih permainan bersama teman mencerminkan sila ...",
+    "options": [
+      "Ke-1 saja",
+      "Kerakyatan / musyawarah (sila ke-4)",
+      "Tidak terkait Pancasila",
+      "Sila ke-3 hanya tentang perang"
+    ],
+    "answer": 1,
+    "explain": "Musyawarah mufakat terkait sila ke-4."
+  },
+  {
+    "id": 17,
+    "topic": "Hormat",
+    "q": "Mengucapkan salam saat pulang sekolah kepada guru adalah ...",
+    "options": [
+      "Tidak sopan",
+      "Sikap hormat yang baik",
+      "Membuang waktu",
+      "Hanya untuk kepala sekolah"
+    ],
+    "answer": 1,
+    "explain": "Salam kepada guru = sopan santun."
+  },
+  {
+    "id": 18,
+    "topic": "Nilai",
+    "q": "Mengakui kesalahan saat berbuat salah di rumah menunjukkan sikap ...",
+    "options": [
+      "Bohong",
+      "Jujur dan bertanggung jawab",
+      "Penakut tanpa arti",
+      "Malas"
+    ],
+    "answer": 1,
+    "explain": "Jujur mengakui salah adalah sikap terpuji."
+  },
+  {
+    "id": 19,
+    "topic": "Aturan",
+    "q": "Mengapa aturan tidak boleh dilanggar sembarangan?",
+    "options": [
+      "Karena tidak ada manfaatnya sama sekali",
+      "Agar hak orang lain terjaga dan lingkungan tetap tertib",
+      "Supaya tidak ada yang bermain",
+      "Hanya untuk menghukum"
+    ],
+    "answer": 1,
+    "explain": "Aturan melindungi kepentingan bersama."
+  },
+  {
+    "id": 20,
+    "topic": "Pahlawan",
+    "q": "Belajar sejarah pahlawan bermanfaat agar kita ...",
+    "options": [
+      "Meniru permusuhan",
+      "Mengenal jasa mereka dan meneladani sikap baik",
+      "Tidak perlu sekolah",
+      "Lupa identitas bangsa"
+    ],
+    "answer": 1,
+    "explain": "Sejarah pahlawan menumbuhkan rasa hormat dan keteladanan."
+  }
+]

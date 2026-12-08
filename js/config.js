@@ -8,6 +8,35 @@ const CONFIG = {
   // Subject yang tersedia
   SUBJECTS: [
     {
+      id: "senirupa",
+      name: "Seni Rupa",
+      emoji: "🎨",
+      file: "data/questions-senirupa.json",
+      desc: "Garis, warna, bangun datar, bentuk, unsur 2D"
+    },
+    {
+      id: "sunda",
+      name: "Bahasa Sunda",
+      emoji: "🏞️",
+      file: "data/questions-sunda.json",
+      desc: "Tata krama, kabersihan, tata tertib, sato, pernyataan bener/salah"
+    },
+    {
+      id: "matematika",
+      name: "Matematika",
+      emoji: "🔢",
+      file: "data/questions-matematika.json",
+      desc: "Bilangan, hitung, bangun, posisi, pola"
+    },
+    {
+      id: "pancasila",
+      name: "Pendidikan Pancasila",
+      emoji: "🇮🇩",
+      file: "data/questions-pancasila.json",
+      desc: "Aturan, nilai Pancasila, pahlawan, hormat orang tua"
+    },
+
+    {
       id: "pai",
       name: "PAI / ASAS",
       emoji: "📖",

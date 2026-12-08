@@ -1,0 +1,288 @@
+[
+  {
+    "id": 1,
+    "topic": "Bilangan",
+    "q": "Lambang bilangan untuk angka lima adalah ...",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explain": "Angka 5 dilambangkan \"5\"."
+  },
+  {
+    "id": 2,
+    "topic": "Bilangan",
+    "q": "Angka 7 dibaca ...",
+    "options": [
+      "Lima",
+      "Enam",
+      "Tujuh",
+      "Delapan"
+    ],
+    "answer": 2,
+    "explain": "7 = tujuh."
+  },
+  {
+    "id": 3,
+    "topic": "Bilangan",
+    "q": "Manakah urutan bilangan yang benar dari kecil ke besar?",
+    "options": [
+      "5, 3, 1, 4",
+      "1, 2, 3, 4",
+      "4, 3, 2, 1",
+      "2, 5, 1, 3"
+    ],
+    "answer": 1,
+    "explain": "Urutan naik: 1, 2, 3, 4, ..."
+  },
+  {
+    "id": 4,
+    "topic": "Penjumlahan",
+    "q": "2 + 3 = ...",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "answer": 1,
+    "explain": "2 ditambah 3 hasilnya 5."
+  },
+  {
+    "id": 5,
+    "topic": "Penjumlahan",
+    "q": "4 + 4 = ...",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 2,
+    "explain": "4 + 4 = 8."
+  },
+  {
+    "id": 6,
+    "topic": "Pengurangan",
+    "q": "5 − 2 = ...",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "7"
+    ],
+    "answer": 1,
+    "explain": "5 dikurangi 2 = 3."
+  },
+  {
+    "id": 7,
+    "topic": "Pengurangan",
+    "q": "9 − 4 = ...",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "13"
+    ],
+    "answer": 1,
+    "explain": "9 − 4 = 5."
+  },
+  {
+    "id": 8,
+    "topic": "Penjumlahan",
+    "q": "Ibu punya 3 apel, lalu membeli 2 apel lagi. Total apel ibu ...",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "1"
+    ],
+    "answer": 1,
+    "explain": "3 + 2 = 5 apel."
+  },
+  {
+    "id": 9,
+    "topic": "Pengurangan",
+    "q": "Ada 6 pensil, 2 dipinjam teman. Sisa pensil ...",
+    "options": [
+      "3",
+      "4",
+      "8",
+      "2"
+    ],
+    "answer": 1,
+    "explain": "6 − 2 = 4."
+  },
+  {
+    "id": 10,
+    "topic": "Bangun datar",
+    "q": "Bangun datar yang bulat seperti roda adalah ...",
+    "options": [
+      "Segitiga",
+      "Persegi",
+      "Lingkaran",
+      "Persegi panjang"
+    ],
+    "answer": 2,
+    "explain": "Lingkaran berbentuk bulat."
+  },
+  {
+    "id": 11,
+    "topic": "Bangun datar",
+    "q": "Bangun yang mirip tanda bahaya segitiga di jalan adalah ...",
+    "options": [
+      "Lingkaran",
+      "Segitiga",
+      "Persegi",
+      "Oval"
+    ],
+    "answer": 1,
+    "explain": "Rambu bahaya sering berbentuk segitiga."
+  },
+  {
+    "id": 12,
+    "topic": "Bangun ruang",
+    "q": "Bentuk kotak susu mirip bangun ruang ...",
+    "options": [
+      "Bola",
+      "Balok / kubus",
+      "Kerucut",
+      "Tabung saja selalu"
+    ],
+    "answer": 1,
+    "explain": "Kotak umumnya berbentuk balok atau kubus."
+  },
+  {
+    "id": 13,
+    "topic": "Bangun ruang",
+    "q": "Bola sepak mirip bangun ruang ...",
+    "options": [
+      "Kubus",
+      "Bola",
+      "Limas",
+      "Persegi"
+    ],
+    "answer": 1,
+    "explain": "Bola sepak berbentuk bola."
+  },
+  {
+    "id": 14,
+    "topic": "Posisi",
+    "q": "Buku ada di atas meja. Posisi buku terhadap meja adalah ...",
+    "options": [
+      "Di bawah",
+      "Di atas",
+      "Di dalam laci saja",
+      "Jauh di luar sekolah"
+    ],
+    "answer": 1,
+    "explain": "Di atas = posisi lebih tinggi dari meja."
+  },
+  {
+    "id": 15,
+    "topic": "Posisi",
+    "q": "Sepatu biasanya diletakkan ... pintu.",
+    "options": [
+      "Di atas atap",
+      "Di depan / dekat",
+      "Di dalam kuah",
+      "Di langit"
+    ],
+    "answer": 1,
+    "explain": "Sepatu sering di depan pintu atau rak dekat pintu."
+  },
+  {
+    "id": 16,
+    "topic": "Pola",
+    "q": "Pola warna: merah, biru, merah, biru, ... Warna berikutnya ...",
+    "options": [
+      "Hijau",
+      "Merah",
+      "Kuning",
+      "Hitam"
+    ],
+    "answer": 1,
+    "explain": "Pola bergantian: setelah biru kembali merah."
+  },
+  {
+    "id": 17,
+    "topic": "Pola",
+    "q": "Pola gambar: ★ ● ★ ● ★ ... Gambar berikutnya ...",
+    "options": [
+      "★",
+      "●",
+      "■",
+      "▲"
+    ],
+    "answer": 1,
+    "explain": "Pola bergantian bintang-bulat; setelah ★ adalah ●."
+  },
+  {
+    "id": 18,
+    "topic": "Pola",
+    "q": "Pola bilangan: 2, 4, 6, 8, ... Bilangan berikutnya ...",
+    "options": [
+      "9",
+      "10",
+      "12",
+      "7"
+    ],
+    "answer": 1,
+    "explain": "Pola +2: 8 + 2 = 10."
+  },
+  {
+    "id": 19,
+    "topic": "Pola gerak",
+    "q": "Pola tepuk: tepuk-tepuk-diam, tepuk-tepuk-diam. Setelah diam, gerakan berikutnya ...",
+    "options": [
+      "Diam lagi",
+      "Tepuk",
+      "Tidur",
+      "Lari"
+    ],
+    "answer": 1,
+    "explain": "Setelah diam, pola mengulang dari tepuk."
+  },
+  {
+    "id": 20,
+    "topic": "Bilangan",
+    "q": "Angka nol dilambangkan ...",
+    "options": [
+      "1",
+      "0",
+      "10",
+      "O huruf saja selalu"
+    ],
+    "answer": 1,
+    "explain": "Nol ditulis 0."
+  },
+  {
+    "id": 21,
+    "topic": "Bangun datar",
+    "q": "Bangun persegi punya sisi sebanyak ...",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "1"
+    ],
+    "answer": 1,
+    "explain": "Persegi memiliki 4 sisi."
+  },
+  {
+    "id": 22,
+    "topic": "Penjumlahan",
+    "q": "1 + 6 = ...",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "explain": "1 + 6 = 7."
+  }
+]

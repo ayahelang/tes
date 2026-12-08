@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "topic": "Tata krama",
+    "q": "Lamun patepung jeung bapak/ibu guru di jalan, urang kedah ...",
+    "options": [
+      "Noléh wé atawa ari teu puguh",
+      "Sapa / diguhkeun jeung hormat",
+      "Lumpat ngajauhan",
+      "Cicarios sora nyaring teuing"
+    ],
+    "answer": 1,
+    "explain": "Urang kedah nyapa jeung ngahormat ka guru."
+  },
+  {
+    "id": 2,
+    "topic": "Kabersihan",
+    "q": "Urang kedah ngagosok huntu minimal ... sapoé.",
+    "options": [
+      "Henteu perlu",
+      "Dua kali",
+      "Sapuluh kali",
+      "Sabulan sakali"
+    ],
+    "answer": 1,
+    "explain": "Ngagosok huntu minimal 2× sapoé (sabada dahar isuk jeung peuting)."
+  },
+  {
+    "id": 3,
+    "topic": "Lingkungan",
+    "q": "Miceun runtah sembarangan bisa ngabalukarkeun ...",
+    "options": [
+      "Hadiah",
+      "Lingkungan kotor jeung musibah (banjir/panyakit)",
+      "Nilai bagus otomatis",
+      "Halaman jadi leuwih éndah"
+    ],
+    "answer": 1,
+    "explain": "Runtah diselapkeun di tempatna, ulah dibuang sembarangan."
+  },
+  {
+    "id": 4,
+    "topic": "Sakola",
+    "q": "Conto tata tertib di sakola nyaéta ...",
+    "options": [
+      "Datang telat unggal poé",
+      "Maké seragam, datang tepat waktu, hormat ka guru",
+      "Ngagorowok di kelas",
+      "Miceun runtah di lanté"
+    ],
+    "answer": 1,
+    "explain": "Tata tertib ngatur kalakuan di sakola sangkan tertib jeung aman."
+  },
+  {
+    "id": 5,
+    "topic": "Kabersihan",
+    "q": "Cara ngajaga kabersihan sakola anu bener nyaéta ...",
+    "options": [
+      "Miceun runtah kana bak sampah jeung gotong royong beberesih",
+      "Ninggalkeun karet di meja",
+      "Nyoret méja",
+      "Teu perlu ngabersihan"
+    ],
+    "answer": 0,
+    "explain": "Jaga kabersihan ku miceun runtah bener jeung gotong royong."
+  },
+  {
+    "id": 6,
+    "topic": "Lingkungan",
+    "q": "Lingkungan séhat nyaéta lingkungan anu ...",
+    "options": [
+      "Kotor jeung bau",
+      "Bersih, hawa seger, teu aya runtah ngaruyuk",
+      "Pinuh runtah plastik",
+      "Teu aya tatangkalan"
+    ],
+    "answer": 1,
+    "explain": "Lingkungan séhat: bersih, nyaman, teu ngabahayakeun."
+  },
+  {
+    "id": 7,
+    "topic": "Sato",
+    "q": "Sato anu sok diingu di imah sarta bisa ngajaga imah nyaéta ...",
+    "options": [
+      "Macan",
+      "Anjing atawa ucing (sato piaraan)",
+      "Hiu",
+      "Gajah liar"
+    ],
+    "answer": 1,
+    "explain": "Sato piaraan (diingu) contona anjing, ucing, hayam."
+  },
+  {
+    "id": 8,
+    "topic": "Sato",
+    "q": "Sato anu buntutna cucukan (sapatu/cucuk) nyaéta ...",
+    "options": [
+      "Monyét",
+      "Ikan",
+      "Kalajengking",
+      "Embe"
+    ],
+    "answer": 2,
+    "explain": "Kalajengking boga cucuk di tungtung buntut."
+  },
+  {
+    "id": 9,
+    "topic": "Sato",
+    "q": "Sato anu resep bungbuahan contona ...",
+    "options": [
+      "Hiu",
+      "Monyét",
+      "Cacing tanah",
+      "Laba-laba"
+    ],
+    "answer": 1,
+    "explain": "Monyét resep dahar bungbuahan."
+  },
+  {
+    "id": 10,
+    "topic": "Bener/Salah",
+    "q": "\"Datang ka sakola kedah tepat waktu.\" — ieu pernyataan ...",
+    "options": [
+      "Salah ❎",
+      "Bener ✅",
+      "Teu puguh",
+      "Ngan keur guru"
+    ],
+    "answer": 1,
+    "explain": "Datang tepat waktu téh tata tertib anu bener."
+  },
+  {
+    "id": 11,
+    "topic": "Kulawarga",
+    "q": "Bapak ti bapa atawa indung disebut ...",
+    "options": [
+      "Aki",
+      "Adik",
+      "Babaturan",
+      "Guru"
+    ],
+    "answer": 0,
+    "explain": "Bapa ti kolot (bapa/indung) disebut aki."
+  },
+  {
+    "id": 12,
+    "topic": "Alat tulis",
+    "q": "Potlot (patlot) digunakeun pikeun ...",
+    "options": [
+      "Nyeuseuh baju",
+      "Nulis atawa ngagambar",
+      "Masak",
+      "Nyapu"
+    ],
+    "answer": 1,
+    "explain": "Potlot paranti nulis/ngagambar."
+  },
+  {
+    "id": 13,
+    "topic": "Sikap",
+    "q": "\"Hidep kudu silih tulungan dina gawe babarengan.\" Hartina ...",
+    "options": [
+      "Ulah nulungan batur",
+      "Kudu gotong royong jeung silih bantu",
+      "Gawe nyalira wé",
+      "Ribut di kelas"
+    ],
+    "answer": 1,
+    "explain": "Gawe babarengan = gotong royong, silih tulungan."
+  },
+  {
+    "id": 14,
+    "topic": "Tata krama",
+    "q": "Nalika nembongan ka nu sepuh, urang kedah ...",
+    "options": [
+      "Nyarios kasar",
+      "Nyarios sopan jeung lemah lembut",
+      "Ngajawabin teu diguhkeun",
+      "Ninggalkeun tanpa omongan"
+    ],
+    "answer": 1,
+    "explain": "Nyarios sopan ka nu sepuh."
+  },
+  {
+    "id": 15,
+    "topic": "Sakola",
+    "q": "Di sakola urang kedah ...",
+    "options": [
+      "Ngahormat ka guru jeung batur",
+      "Ngagorowok ka guru",
+      "Ngaganggu batur diajar",
+      "Teu make seragam"
+    ],
+    "answer": 0,
+    "explain": "Hormat ka guru jeung batur teh akhlak anu hade."
+  },
+  {
+    "id": 16,
+    "topic": "Kabersihan",
+    "q": "Sabada make WC sakola, urang kedah ...",
+    "options": [
+      "Ninggalkeun kotor",
+      "Ngumbah leungeun jeung ngabersihan",
+      "Nyoret témbok",
+      "Miceun runtah di jero WC"
+    ],
+    "answer": 1,
+    "explain": "Jaga kabersihan WC jeung leungeun."
+  },
+  {
+    "id": 17,
+    "topic": "Sato",
+    "q": "Hayam digolongkeun sato ...",
+    "options": [
+      "Liar di leuweung jero",
+      "Piaraan anu bisa diingu",
+      "Laut",
+      "Teu hirup"
+    ],
+    "answer": 1,
+    "explain": "Hayam bisa diingu di imah."
+  },
+  {
+    "id": 18,
+    "topic": "Bener/Salah",
+    "q": "\"Miceun runtah ka walungan teh hade.\" — pernyataan ieu ...",
+    "options": [
+      "Bener ✅",
+      "Salah ❎",
+      "Salawasna bener",
+      "Ngan keur libur"
+    ],
+    "answer": 1,
+    "explain": "Miceun runtah ka walungan salah; ngabalukarkeun polusi."
+  },
+  {
+    "id": 19,
+    "topic": "Bener/Salah",
+    "q": "\"Ngahormat ka kolot di imah teh kudu dilakukeun.\" — ieu ...",
+    "options": [
+      "Salah ❎",
+      "Bener ✅",
+      "Teu perlu",
+      "Ngan upama dibéré duit"
+    ],
+    "answer": 1,
+    "explain": "Ngahormat ka kolot teh wajib jeung hade."
+  },
+  {
+    "id": 20,
+    "topic": "Tata tertib",
+    "q": "Lamun aya aturan sakola, tujuanna sangkan ...",
+    "options": [
+      "Murid sieun wé",
+      "Kahirupan sakola tertib, aman, jeung nyaman",
+      "Guru bébéja",
+      "Ulah diajar"
+    ],
+    "answer": 1,
+    "explain": "Aturan pikeun katertiban jeung kaamanan babarengan."
+  }
+]
