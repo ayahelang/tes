@@ -45,4 +45,12 @@ const CONFIG = {
 
   // WhatsApp admin (format internasional tanpa +)
   ADMIN_WA: "6285158822803"
+,
+
+  // Metode penyimpanan/penyajian soal (bisa diubah admin lewat panel → tersimpan di Sheet Config)
+  // client_json  = file JSON di GitHub Pages (paling cepat, kunci di client)
+  // sheet_full   = Google Sheet, kunci ikut ke browser, nilai di client
+  // sheet_secure = Google Sheet, tanpa kunci di browser, nilai di server
+  // hybrid       = Latihan cepat (json/sheet+kunci); tombol Ujian pakai sheet_secure
+  QUESTION_MODE_DEFAULT: "client_json",
 };
