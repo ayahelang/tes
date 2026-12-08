@@ -2,29 +2,36 @@
 
 Aplikasi latihan soal multi mata pelajaran untuk siswa.
 
-**Domain:** https://tes.silverhawk.web.id
+**Domain:** https://tes.silverhawk.web.id  
+**Powered by:** [Silverhawk Network](https://silverhawk.web.id)
 
 ## Mata Pelajaran
 
-1. **PAI / ASAS** (soal pertama yang sudah ada) — 50 soal  
-2. **Fiqih** (soal kedua) — 30 soal (Azan, Ikamah, Salat Fardu, dll.)  
-3. **Bahasa Indonesia** (soal ketiga) — 30 soal (Perasaan, Huruf Kapital, Kata Kerja, Rambu, Kegiatan di Rumah)
+1. **PAI / ASAS** — 50 soal
+2. **Fiqih** — Azan, Ikamah, Salat Fardu, dll.
+3. **Bahasa Indonesia** — perasaan, huruf kapital, kata kerja, rambu, kegiatan di rumah
 
 ## Fitur Utama
 
-- Multi-user: siapa saja bisa daftar dengan nama + password
-- Skor & riwayat disimpan di **Google Sheet** via **Apps Script**
-- **Hall of Fame** (skor tertinggi per mapel + nama + tanggal)
+- Multi-user: daftar dengan nama + password
+- Skor & riwayat di **Google Sheet** via **Apps Script**
+- **Hall of Fame** — nama, skor, benar/total soal, tanggal & jam
+- **Admin panel** — kelola user, skor, config
+- **Tambah user massal (bulk)** — CSV / JSON / text / Google Sheet + template unduhan
+- Collapsible UI (fitur dibuka saat diklik, hemat ruang)
 - Share link ke WhatsApp
-- Materi berbayar (opsional) → transfer ke Teddy Mulyana, admin unlock
-- Proteksi source code (Silverhawk Lock ultimate)
-- Secrets (password admin, dsb.) hanya di **Script Properties**, tidak di GitHub
+- Materi berbayar (opsional) + unlock admin
+- Proteksi source (Silverhawk Lock ultimate)
+- Secrets hanya di Script Properties (tidak di GitHub)
 
 ## Struktur Folder
 
 ```
 ├── index.html
 ├── CNAME                    → tes.silverhawk.web.id
+├── robots.txt
+├── sitemap.xml
+├── CATATAN-UNTUK-ORANG-TUA.txt
 ├── css/style.css
 ├── js/
 │   ├── config.js            ← GANTI GAS_URL di sini
@@ -33,82 +40,50 @@ Aplikasi latihan soal multi mata pelajaran untuk siswa.
 │   ├── questions-pai.json
 │   ├── questions-fiqih.json
 │   └── questions-bindo.json
+├── assets/
 └── apps-script/
     └── Code.gs              ← Deploy ke Google Apps Script
 ```
 
-## Cara Deploy Frontend (GitHub Pages)
+## Deploy Frontend (GitHub Pages)
 
-1. Upload semua file (kecuali `apps-script/` boleh ikut) ke root repo `ayahelang/tes`
-2. Pastikan `CNAME` berisi `tes.silverhawk.web.id`
-3. Settings → Pages → Deploy from branch `main` / root
-4. Custom domain sudah diarahkan
+1. Upload file ke root repo `ayahelang/tes`
+2. Pastikan `CNAME` = `tes.silverhawk.web.id`
+3. Settings → Pages → branch `main` / root
 
-## Cara Deploy Backend (Google Apps Script)
+## Deploy Backend (Google Apps Script)
 
-1. Buka [script.google.com](https://script.google.com) → **New project**
-2. Hapus kode default, paste seluruh isi `apps-script/Code.gs`
-3. **Project Settings** (ikon roda gigi) → **Script properties** → Add:
-   - `ADMIN_PASSWORD` = password admin kamu (rahasia)
-   - `PAYMENT_INFO` = teks rekening / e-wallet / instruksi transfer ke Teddy Mulyana
-4. **Deploy** → **New deployment** → Type: **Web app**
-   - Description: Petualangan Pintar API
-   - Execute as: **Me**
-   - Who has access: **Anyone**
-5. Copy **Web app URL**
-6. Paste URL tersebut ke `js/config.js` pada baris `GAS_URL`
-7. Commit & push. Selesai.
+1. [script.google.com](https://script.google.com) → New project
+2. Paste isi `apps-script/Code.gs`
+3. Script properties:
+   - `ADMIN_PASSWORD` = password admin
+   - `PAYMENT_INFO` = instruksi transfer / rekening
+4. Deploy → Web app → Execute as **Me** → Anyone
+5. Copy URL → tempel di `js/config.js` (`GAS_URL`)
+6. Commit & push
 
-Script **otomatis membuat** Spreadsheet baru + sheet:
-- `Users`
-- `Scores`
-- `HallOfFame`
-- `Config`
+Sheet otomatis: `Users`, `Scores`, `HallOfFame`, `Config`, `Questions`.
 
-saat pertama kali dipanggil.
+## Admin (ringkas)
 
-## Admin
+Setelah login admin di web:
+- Users: cari, rename, reset password, hapus, **bulk add**
+- Scores
+- Config: mapel berbayar, metode soal, upload JSON→Sheet, unlock user
 
-Setelah login admin (via API `adminLogin`), bisa:
-- Menandai mapel sebagai berbayar (`adminSetPaid`)
-- Melihat daftar user (`adminListUsers`)
-- Unlock akses berbayar untuk user tertentu (`adminUnlock`)
+## SEO
 
-Contoh (bisa pakai Postman / fetch):
-
-```js
-// Login admin
-fetch(GAS_URL, {
-  method: "POST",
-  body: JSON.stringify({ action: "adminLogin", password: "PASSWORD_ADMIN" })
-})
-
-// Set Fiqih & Bindo berbayar
-fetch(GAS_URL, {
-  method: "POST",
-  body: JSON.stringify({
-    action: "adminSetPaid",
-    token: "TOKEN_DARI_LOGIN",
-    paid_subjects: ["fiqih", "bindo"]
-  })
-})
-```
+- `robots.txt` + `sitemap.xml` ikut di root
+- Meta description, Open Graph, Twitter Card di `index.html`
+- Last update konten SEO: **2026-12-08**
 
 ## Catatan Keamanan
 
-- Password user di-hash SHA-256 + salt (bukan plain text)
-- Tidak ada secret di repository GitHub
-- Silverhawk Lock (mode ultimate) memblokir klik kanan, DevTools, dll.
-- Soal saat ini masih di JSON (cepat). Kunci jawaban ada di client untuk UX.  
-  Jika ingin lebih ketat, soal bisa dipindah penuh ke Sheet dan dinilai server-side.
-
-## Pengembangan Lanjutan
-
-- Pindahkan kunci jawaban ke Apps Script (scoring server-side)
-- Panel admin web sederhana
-- Notifikasi WA otomatis setelah transfer
-- Statistik guru (rata-rata kelas, dsb.)
+- Password di-hash SHA-256 + salt
+- Tidak ada secret di repository
+- Silverhawk Lock (ultimate) memblokir klik kanan / DevTools
+- Mode soal bisa diganti admin (JSON cepat ↔ Sheet aman)
 
 ---
 
-Dibuat untuk Silverhawk Network • Teddy Mulyana
+Powered by [Silverhawk Network](https://silverhawk.web.id)

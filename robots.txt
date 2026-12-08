@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tes.silverhawk.web.id/sitemap.xml
