@@ -5,6 +5,10 @@ let currentSubject = null;
 let paidSubjects = [];
 let paymentInfo = CONFIG.PAYMENT_INFO_FALLBACK;
 let adminToken = null;
+let adminUsersCache = [];
+const cselectInstances = {};
+const ADMIN_WA = (typeof CONFIG !== "undefined" && CONFIG.ADMIN_WA) ? CONFIG.ADMIN_WA : "6285158822803";
+
 let audio;
 
 /* Mode Hati-hati & Selebrasi (persist di localStorage) */
@@ -62,6 +66,133 @@ function mix(a) {
   }
   return a;
 }
+
+
+/* ========== Custom searchable select ========== */
+function initCSelect(elOrId, { options = [], value = '', placeholder = 'Pilih...', onChange = null } = {}) {
+  const root = typeof elOrId === 'string' ? $(elOrId) : elOrId;
+  if (!root) return null;
+  const id = root.id || ('cs_' + Math.random().toString(36).slice(2, 8));
+  root.id = id;
+  root.classList.add('cselect');
+  const ph = placeholder || root.dataset.placeholder || 'Pilih...';
+  root.innerHTML = `
+    <button type="button" class="cselect-trigger" aria-haspopup="listbox">
+      <span class="cs-label placeholder">${ph}</span>
+      <span class="cs-arrow">▾</span>
+    </button>
+    <div class="cselect-panel">
+      <input type="search" class="cselect-search" placeholder="Cari..." autocomplete="off">
+      <div class="cselect-options"></div>
+    </div>`;
+  const trigger = root.querySelector('.cselect-trigger');
+  const labelEl = root.querySelector('.cs-label');
+  const search = root.querySelector('.cselect-search');
+  const optsBox = root.querySelector('.cselect-options');
+  const state = { options: options.slice(), value: value || '', onChange };
+
+  function renderOptions(filter = '') {
+    const q = filter.trim().toLowerCase();
+    const list = state.options.filter(o => !q || String(o.label).toLowerCase().includes(q) || String(o.value).toLowerCase().includes(q));
+    if (!list.length) { optsBox.innerHTML = `<div class="cselect-empty">Tidak ada hasil</div>`; return; }
+    optsBox.innerHTML = list.map(o => {
+      const sel = String(o.value) === String(state.value) ? 'selected' : '';
+      return `<button type="button" class="cselect-option ${sel}" data-v="${String(o.value).replace(/"/g,'&quot;')}">${o.label}</button>`;
+    }).join('');
+    optsBox.querySelectorAll('.cselect-option').forEach(btn => {
+      btn.onclick = () => { setValue(btn.dataset.v); close(); };
+    });
+  }
+  function setValue(v, silent = false) {
+    state.value = v == null ? '' : String(v);
+    const found = state.options.find(o => String(o.value) === String(state.value));
+    if (found) { labelEl.textContent = found.label; labelEl.classList.remove('placeholder'); }
+    else { labelEl.textContent = ph; labelEl.classList.add('placeholder'); }
+    if (!silent && state.onChange) state.onChange(state.value, found || null);
+  }
+  function setOptions(opts, keepValue = true) {
+    state.options = opts.slice();
+    if (!keepValue || !state.options.some(o => String(o.value) === String(state.value))) state.value = '';
+    setValue(state.value, true);
+    renderOptions(search.value);
+  }
+  function open() {
+    document.querySelectorAll('.cselect.open').forEach(el => { if (el !== root) el.classList.remove('open'); });
+    root.classList.add('open');
+    search.value = '';
+    renderOptions();
+    setTimeout(() => search.focus(), 30);
+  }
+  function close() { root.classList.remove('open'); }
+  trigger.onclick = (e) => { e.preventDefault(); e.stopPropagation(); root.classList.contains('open') ? close() : open(); };
+  search.oninput = () => renderOptions(search.value);
+  search.onclick = (e) => e.stopPropagation();
+  if (!window.__cselectDocBound) {
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.cselect')) document.querySelectorAll('.cselect.open').forEach(el => el.classList.remove('open'));
+    });
+    window.__cselectDocBound = true;
+  }
+  setValue(state.value, true);
+  renderOptions();
+  const api = { getValue: () => state.value, setValue, setOptions, getOptions: () => state.options.slice(), el: root };
+  cselectInstances[id] = api;
+  return api;
+}
+function getCSelect(id) { return cselectInstances[id] || null; }
+
+function refreshUnlockSelects() {
+  const userOpts = (adminUsersCache || []).map(u => ({ value: u.id, label: u.name }));
+  const subOpts = (CONFIG.SUBJECTS || []).map(s => ({ value: s.id, label: s.name }));
+  let us = getCSelect('unlockUserSelect');
+  if (us) us.setOptions(userOpts); else us = initCSelect('unlockUserSelect', { options: userOpts, placeholder: 'Pilih user...' });
+  let ss = getCSelect('unlockSubjectSelect');
+  if (ss) ss.setOptions(subOpts); else initCSelect('unlockSubjectSelect', { options: subOpts, placeholder: 'Pilih mapel...' });
+}
+
+function setupRequestSelects() {
+  const classOpts = [
+    { value: 'Kelas 1', label: 'Kelas 1' },
+    { value: 'Kelas 2', label: 'Kelas 2' },
+    { value: 'Kelas 3', label: 'Kelas 3' },
+    { value: 'Kelas 4', label: 'Kelas 4' },
+    { value: 'Kelas 5', label: 'Kelas 5' },
+    { value: 'Kelas 6', label: 'Kelas 6' },
+    { value: 'Lainnya', label: 'Lainnya / campur' }
+  ];
+  const subOpts = (CONFIG.SUBJECTS || []).map(s => ({ value: s.name, label: s.emoji + ' ' + s.name }));
+  let rc = getCSelect('reqClassSelect');
+  if (rc) rc.setOptions(classOpts); else initCSelect('reqClassSelect', { options: classOpts, placeholder: 'Pilih kelas...' });
+  let rs = getCSelect('reqSubjectSelect');
+  if (rs) rs.setOptions(subOpts); else initCSelect('reqSubjectSelect', { options: subOpts, placeholder: 'Pilih mapel...' });
+}
+
+function openRequestSoal() {
+  setupRequestSelects();
+  page('requestSoal');
+}
+
+function sendRequestWA() {
+  const cls = getCSelect('reqClassSelect');
+  const sub = getCSelect('reqSubjectSelect');
+  const kelas = cls ? cls.getValue() : '';
+  const mapel = sub ? sub.getValue() : '';
+  const note = ($('reqNote') && $('reqNote').value || '').trim();
+  if (!kelas) { alert('Pilih kelas dulu ya.'); return; }
+  if (!mapel) { alert('Pilih mata pelajaran dulu ya.'); return; }
+  const nama = (currentUser && currentUser.name) || 'Pengguna';
+  let text = `Assalamu'alaikum Admin Petualangan Pintar (Teddy Mulyana),%0A%0A` +
+    `Saya ingin mengajukan *pembuatan soal baru*.%0A%0A` +
+    `*Nama:* ${encodeURIComponent(nama)}%0A` +
+    `*Kelas:* ${encodeURIComponent(kelas)}%0A` +
+    `*Mapel:* ${encodeURIComponent(mapel)}%0A`;
+  if (note) text += `*Catatan / kisi-kisi:* ${encodeURIComponent(note)}%0A`;
+  text += `%0ASaya akan lampirkan *kisi-kisi soal* dan *screenshot donasi pengembangan (min. Rp 5.000)*.%0A` +
+    `Mohon dibuatkan ya. Terima kasih.`;
+  const url = `https://wa.me/${ADMIN_WA}?text=${text}`;
+  window.open(url, '_blank');
+}
+
 
 function showAuth(mode = "login") {
   $("authTitle").textContent = mode === "login" ? "Masuk" : "Daftar Baru";
@@ -556,7 +687,7 @@ function showAdmin() {
   $("adminLoginBox").style.display = adminToken ? "none" : "block";
   $("adminDash").style.display = adminToken ? "block" : "none";
   page("admin");
-  if (adminToken) { loadAdminUsers(); loadAdminConfig(); }
+  if (adminToken) { loadAdminUsers().then(refreshUnlockSelects); loadAdminConfig(); }
 }
 
 async function doAdminLogin() {
@@ -568,7 +699,7 @@ async function doAdminLogin() {
   sessionStorage.setItem("pp_admin_token", adminToken);
   $("adminLoginBox").style.display = "none";
   $("adminDash").style.display = "block";
-  loadAdminUsers(); loadAdminConfig();
+  loadAdminUsers().then(refreshUnlockSelects); loadAdminConfig();
 }
 
 function adminLogout() {
@@ -640,6 +771,8 @@ async function loadAdminUsers() {
   }
   if (msg) msg.textContent = (res.users || []).length + " user";
   const q = ($("userSearch").value || "").toLowerCase();
+  adminUsersCache = res.users || [];
+  refreshUnlockSelects();
   const users = (res.users || []).filter(u => !q || (u.name || "").toLowerCase().includes(q));
   tbody.innerHTML = users.map(u => {
     const created = u.created_at ? new Date(u.created_at).toLocaleDateString("id-ID") : "-";
@@ -663,8 +796,8 @@ async function loadAdminUsers() {
 
   tbody.querySelectorAll("[data-unlock]").forEach(b => {
     b.onclick = () => {
-      $("unlockUserId").value = b.dataset.unlock;
       document.querySelector('.tab[data-tab="config"]').click();
+      setTimeout(() => { const us = getCSelect('unlockUserSelect'); if (us) us.setValue(b.dataset.unlock); }, 80);
     };
   });
   tbody.querySelectorAll("[data-rename]").forEach(b => {
@@ -825,9 +958,12 @@ async function savePaid() {
 }
 
 async function doUnlock() {
-  const userId = $("unlockUserId").value.trim();
-  const subject = $("unlockSubject").value;
-  if (!userId) { $("unlockMsg").textContent = "Isi User ID"; return; }
+  const us = getCSelect('unlockUserSelect');
+  const ss = getCSelect('unlockSubjectSelect');
+  const userId = us ? us.getValue() : '';
+  const subject = ss ? ss.getValue() : '';
+  if (!userId) { $("unlockMsg").textContent = "Pilih user terlebih dahulu"; return; }
+  if (!subject) { $("unlockMsg").textContent = "Pilih mapel terlebih dahulu"; return; }
   const res = await api("adminUnlock", { token: adminToken, userId, subject });
   $("unlockMsg").textContent = res.ok ? "✅ Unlocked: " + (res.unlocked || []).join(", ") : (res.error || "Gagal");
   if (res.ok) loadAdminUsers();
@@ -980,6 +1116,9 @@ function init() {
   $("btnDeleteScores") && ($("btnDeleteScores").onclick = bulkDeleteScores);
   $("btnSavePaid").onclick = savePaid;
   $("btnUnlock").onclick = doUnlock;
+  $("btnRequestSoal") && ($("btnRequestSoal").onclick = openRequestSoal);
+  $("btnRequestBack") && ($("btnRequestBack").onclick = () => page("home"));
+  $("btnSendRequestWA") && ($("btnSendRequestWA").onclick = sendRequestWA);
   $("userSearch") && ($("userSearch").oninput = () => loadAdminUsers());
 
   
@@ -1003,6 +1142,7 @@ function init() {
       $("tab-" + tab.dataset.tab).classList.add("active");
       if (tab.dataset.tab === "scores") loadAdminScores();
       if (tab.dataset.tab === "users") loadAdminUsers();
+      if (tab.dataset.tab === "config") { loadAdminUsers().then(refreshUnlockSelects); loadAdminConfig(); }
     };
   });
 }

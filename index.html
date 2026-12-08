@@ -81,6 +81,7 @@
         <div class="hero-btns">
           <button class="light" id="btnHall">🏆 Hall of Fame</button>
           <button class="light" id="btnDonate">☕ Traktir Kopi</button>
+          <button class="light" id="btnRequestSoal">📝 Minta Soal Baru</button>
         </div>
       </div>
       <div class="mascot">🦅<small>Kamu hebat!</small></div>
@@ -212,6 +213,43 @@
     </div>
   </section>
 
+
+  <!-- REQUEST SOAL -->
+  <section id="requestSoal" class="screen">
+    <button class="light" id="btnRequestBack">← Beranda</button>
+    <div class="request-card">
+      <h2>📝 Minta Pembuatan Soal</h2>
+      <p class="muted">Ajukan penambahan soal untuk kelas & mapel tertentu. Admin akan dibantu lewat WhatsApp.</p>
+
+      <div class="instruksi-card">
+        <h3>Alur Permintaan Pembuatan Soal</h3>
+        <ol class="guide-list">
+          <li><b>Siapkan kisi-kisi</b> — materi / topik / jumlah soal yang diinginkan (bisa foto atau teks).</li>
+          <li><b>Donasi pengembangan</b> — minimal <b>Rp 5.000</b> via QRIS di bawah (screenshot bukti transfer).</li>
+          <li><b>Kirim ke WhatsApp admin</b> — tekan tombol hijau. Lampirkan kisi-kisi + screenshot donasi.</li>
+          <li><b>Konfirmasi</b> — setelah soal berhasil ditambahkan, info akan dikirim via WhatsApp.</li>
+        </ol>
+        <div class="qris-box">
+          <p class="merchant">Elang n Brili Homeshop<br><small>NMID: ID1021060745093</small></p>
+          <img src="assets/qris.jpg" alt="QRIS" class="qris-img" loading="lazy">
+          <p class="fine">Donasi pengembangan aplikasi minimal Rp 5.000</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:16px">
+        <h3>Detail permintaan</h3>
+        <label>Kelas / tingkat</label>
+        <div id="reqClassSelect" class="cselect" data-placeholder="Pilih atau ketik kelas..."></div>
+        <label style="margin-top:12px;display:block">Mata pelajaran</label>
+        <div id="reqSubjectSelect" class="cselect" data-placeholder="Pilih mapel..."></div>
+        <label style="margin-top:12px;display:block">Catatan / ringkas kisi-kisi (opsional)</label>
+        <textarea id="reqNote" rows="3" placeholder="Contoh: 20 soal PG tentang Surat Al-Falaq untuk kelas 2" maxlength="500"></textarea>
+        <button id="btnSendRequestWA" class="primary" style="width:100%;margin-top:14px">💬 Lanjut ke WhatsApp Admin</button>
+        <p class="fine">Nomor admin: Teddy Mulyana · 085158822803</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ADMIN PANEL -->
   <section id="admin" class="screen">
     <div class="admin-header">
@@ -291,16 +329,11 @@
         </div>
         <div class="panel">
           <h3>Unlock User Manual</h3>
-          <label>User ID</label>
-          <input id="unlockUserId" type="text" placeholder="UUID user">
-          <label>Mapel</label>
-          <select id="unlockSubject">
-            <option value="pai">PAI</option>
-            <option value="fiqih">Fiqih</option>
-            <option value="bindo">Bahasa Indonesia</option>
-            <option value="informatika">Informatika</option>
-          </select>
-          <button id="btnUnlock" class="primary">🔓 Unlock</button>
+          <label>Cari nama user</label>
+          <div id="unlockUserSelect" class="cselect" data-placeholder="Pilih user..."></div>
+          <label style="margin-top:12px;display:block">Mapel</label>
+          <div id="unlockSubjectSelect" class="cselect" data-placeholder="Pilih mapel..."></div>
+          <button id="btnUnlock" class="primary" style="margin-top:12px">🔓 Unlock</button>
           <p id="unlockMsg" class="fine"></p>
         </div>
       </div>

@@ -1,0 +1,48 @@
+// ========== KONFIGURASI ==========
+// Ganti GAS_URL dengan URL Web App hasil deploy Apps Script kamu
+// Contoh: https://script.google.com/macros/s/AKfycb.../exec
+
+const CONFIG = {
+  GAS_URL: "https://script.google.com/macros/s/AKfycbxss7RVk8p-0_8aqbacnloIQ5tcdAIeyuS3_d_Di9-yR-eT64ebLsHei4qF6FACqY1A/exec",  // <-- GANTI INI
+
+  // Subject yang tersedia
+  SUBJECTS: [
+    {
+      id: "pai",
+      name: "PAI / ASAS",
+      emoji: "📖",
+      file: "data/questions-pai.json",
+      desc: "Al-Qur'an Hadis & PAI Kelas 2"
+    },
+    {
+      id: "fiqih",
+      name: "Fiqih",
+      emoji: "🕌",
+      file: "data/questions-fiqih.json",
+      desc: "Azan, Ikamah, Salat Fardu"
+    },
+    {
+      id: "bindo",
+      name: "Bahasa Indonesia",
+      emoji: "🇮🇩",
+      file: "data/questions-bindo.json",
+      desc: "Perasaan, Kapital, Kata Kerja, Rambu"
+    },
+    {
+      id: "informatika",
+      name: "Informatika",
+      emoji: "💻",
+      file: "data/questions-informatika.json",
+      desc: "Alat elektronik rumah & perangkat komputer"
+    }
+  ],
+
+  // Info pembayaran (fallback jika GAS belum siap)
+  PAYMENT_INFO_FALLBACK: "Transfer ke Teddy Mulyana (Silverhawk Network). Hubungi admin setelah transfer untuk dibuka aksesnya.",
+
+  // Versi
+  VERSION: "2.2.0",
+
+  // WhatsApp admin (format internasional tanpa +)
+  ADMIN_WA: "6285158822803"
+};

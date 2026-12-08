@@ -855,3 +855,124 @@ th { background: var(--m); font-weight: 800; white-space: nowrap; }
 .danger-btn:disabled {
   opacity: 0.45;
 }
+
+
+/* ===== Password eye fix ===== */
+.pass-wrap { position: relative; display: block; width: 100%; }
+.pass-wrap input { width: 100%; padding-right: 48px !important; }
+.eye-btn {
+  position: absolute !important;
+  right: 6px; top: 50%;
+  transform: translateY(-50%) !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 8px !important;
+  margin: 0 !important;
+  font-size: 16px; line-height: 1;
+  color: #5a7a70; cursor: pointer; z-index: 2;
+  box-shadow: none !important; min-width: auto; height: auto;
+}
+.eye-btn:hover {
+  transform: translateY(-50%) !important;
+  background: #edf8f1 !important;
+  border-radius: 8px;
+}
+
+/* ===== Custom checkbox ===== */
+.check {
+  display: flex; align-items: center; gap: 12px;
+  margin: 8px 0; font-weight: 700; cursor: pointer; user-select: none;
+}
+.check input[type="checkbox"] {
+  appearance: none; -webkit-appearance: none;
+  width: 22px; height: 22px; min-width: 22px;
+  border: 2px solid #c5ddd3; border-radius: 6px;
+  background: #fff; cursor: pointer; position: relative; transition: .15s; margin: 0;
+}
+.check input[type="checkbox"]:hover { border-color: var(--g); }
+.check input[type="checkbox"]:checked {
+  background: var(--g); border-color: var(--g);
+}
+.check input[type="checkbox"]:checked::after {
+  content: ""; position: absolute; left: 6px; top: 2px;
+  width: 6px; height: 11px; border: solid #fff; border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* ===== Custom radio ===== */
+.radio {
+  display: flex; align-items: center; gap: 12px;
+  margin: 8px 0; font-weight: 700; cursor: pointer; user-select: none;
+}
+.radio input[type="radio"] {
+  appearance: none; -webkit-appearance: none;
+  width: 22px; height: 22px; min-width: 22px;
+  border: 2px solid #c5ddd3; border-radius: 50%;
+  background: #fff; cursor: pointer; position: relative; transition: .15s; margin: 0;
+}
+.radio input[type="radio"]:hover { border-color: var(--g); }
+.radio input[type="radio"]:checked { border-color: var(--g); }
+.radio input[type="radio"]:checked::after {
+  content: ""; position: absolute; left: 5px; top: 5px;
+  width: 8px; height: 8px; border-radius: 50%; background: var(--g);
+}
+
+/* ===== Custom searchable select ===== */
+.cselect { position: relative; width: 100%; text-align: left; margin: 6px 0 10px; }
+.cselect-trigger {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px 14px; background: #fff; border: 2px solid #d8ebe3; border-radius: 12px;
+  color: var(--ink); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; text-align: left;
+}
+.cselect-trigger:hover, .cselect.open .cselect-trigger { border-color: var(--g); }
+.cselect-trigger .cs-label { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cselect-trigger .cs-label.placeholder { color: #8aa399; font-weight: 600; }
+.cselect-trigger .cs-arrow { color: #8aa399; font-size: 12px; transition: transform .15s; }
+.cselect.open .cselect-trigger .cs-arrow { transform: rotate(180deg); }
+.cselect-panel {
+  display: none; position: absolute; left: 0; right: 0; top: calc(100% + 6px);
+  background: #fff; border: 1px solid #d8ebe3; border-radius: 14px;
+  box-shadow: 0 14px 36px rgba(23,107,85,.18); z-index: 50; overflow: hidden;
+}
+.cselect.open .cselect-panel { display: block; }
+.cselect-search {
+  width: 100%; padding: 12px 14px; border: 0; border-bottom: 1px solid #e6f0e9;
+  background: #f7fbf9; color: var(--ink); font: inherit; font-size: 14px; outline: none;
+}
+.cselect-options { max-height: 220px; overflow-y: auto; }
+.cselect-option {
+  padding: 11px 14px; cursor: pointer; font-size: .95rem; color: var(--ink);
+  border: 0; background: transparent; width: 100%; text-align: left; font-weight: 600; border-radius: 0;
+}
+.cselect-option:hover, .cselect-option.active { background: #edf8f1; color: var(--g); }
+.cselect-option.selected { background: #d8ebe3; color: var(--g); }
+.cselect-empty { padding: 14px; color: #8aa399; font-size: .9rem; text-align: center; }
+
+/* Request soal */
+.request-card { max-width: 560px; margin: 0 auto; }
+.instruksi-card {
+  background: #fff; border-radius: 18px; padding: 20px 22px;
+  box-shadow: 0 8px 28px rgba(23,107,85,.12); border: 2px solid #e9f8ef;
+}
+.instruksi-card h3 { margin: 0 0 12px; color: var(--g); }
+.qris-box { text-align: center; margin-top: 14px; padding-top: 12px; border-top: 1px dashed #d8ebe3; }
+#reqNote {
+  width: 100%; padding: 12px 14px; border: 2px solid #d8ebe3; border-radius: 12px;
+  font: inherit; font-size: 15px; resize: vertical; min-height: 80px; margin-top: 6px;
+}
+#reqNote:focus { outline: none; border-color: var(--g); }
+
+/* table checks */
+.th-check, .td-check { width: 40px; text-align: center; }
+.row-check, #checkAllUsers, #checkAllScores {
+  appearance: none; -webkit-appearance: none;
+  width: 18px; height: 18px; border: 2px solid #c5ddd3; border-radius: 5px;
+  background: #fff; cursor: pointer; position: relative; vertical-align: middle;
+}
+.row-check:checked, #checkAllUsers:checked, #checkAllScores:checked {
+  background: var(--g); border-color: var(--g);
+}
+.row-check:checked::after, #checkAllUsers:checked::after, #checkAllScores:checked::after {
+  content: ""; position: absolute; left: 4px; top: 1px; width: 5px; height: 9px;
+  border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
