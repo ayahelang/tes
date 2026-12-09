@@ -1495,7 +1495,7 @@ footer {
   position: absolute;
   top: 10px;
   right: 10px;
-  z-index: 1;
+  z-index: 2;
   margin-top: 0;
   max-width: min(72%, 11.5rem);
   padding: 3px 9px;
@@ -1513,6 +1513,57 @@ footer {
 }
 /* Jika card juga berbayar (lock-badge), tumpuk rest di bawah lock */
 .subject-card.locked.has-rest .rest-badge {
+  top: 36px;
+}
+
+/* Badge skor/riwayat pengerjaan — pojok kanan atas, ringkas */
+.subject-card.has-score {
+  padding-right: 14px;
+}
+.score-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  max-width: min(78%, 12rem);
+  padding: 3px 8px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+  color: #065f46;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.25;
+  text-align: right;
+  box-shadow: 0 1px 4px rgba(6, 95, 70, 0.12);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.score-badge .score-best {
+  display: inline-block;
+  margin-top: 1px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 9px;
+  font-weight: 800;
+}
+/* Susun badge agar tidak saling menimpa */
+.subject-card.has-rest .score-badge {
+  top: 36px;
+}
+.subject-card.locked:not(.has-rest) .score-badge {
+  top: 36px;
+}
+.subject-card.locked.has-rest .score-badge {
+  top: 62px;
+}
+.subject-card.locked.has-rest.has-score .rest-badge {
   top: 36px;
 }
 .filter-rest-check {

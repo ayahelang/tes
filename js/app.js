@@ -373,6 +373,8 @@ function enterApp() {
   renderSubjects();
   page("home");
   loadHall();
+  // Isi badge skor dari riwayat server (jika ada) tanpa mengganggu UI
+  setTimeout(() => { try { syncAttemptsFromServer(); } catch (e) {} }, 600);
   setTimeout(offerResumeIfAny, 400);
 }
 
@@ -570,6 +572,154 @@ function getRestInfo(subjectId) {
   };
 }
 
+/** Riwayat percobaan selesai per mapel (lokal, per user) */
+function attemptKey(subjectId) {
+  const uid = (currentUser && currentUser.id) ? currentUser.id : "guest";
+  return "pp_attempts_" + uid + "_" + subjectId;
+}
+
+function loadAttempts(subjectId) {
+  if (!subjectId) return [];
+  try {
+    const raw = localStorage.getItem(attemptKey(subjectId));
+    const list = raw ? JSON.parse(raw) : [];
+    return Array.isArray(list) ? list : [];
+  } catch (e) {
+    return [];
+  }
+}
+
+function saveAttempt(subjectId, entry) {
+  if (!subjectId || !entry) return;
+  const list = loadAttempts(subjectId);
+  list.push({
+    score: Number(entry.score) || 0,
+    correct: Number(entry.correct) || 0,
+    total: Number(entry.total) || 0,
+    at: entry.at || new Date().toISOString()
+  });
+  while (list.length > 30) list.shift();
+  try {
+    localStorage.setItem(attemptKey(subjectId), JSON.stringify(list));
+  } catch (e) {}
+  if (currentUser && currentUser.id) {
+    const keyBest = "pp_best_" + currentUser.id + "_" + subjectId;
+    const prev = +(localStorage.getItem(keyBest) || 0);
+    if ((Number(entry.score) || 0) > prev) {
+      try { localStorage.setItem(keyBest, String(entry.score)); } catch (e) {}
+    }
+  }
+}
+
+function formatAttemptTime(iso) {
+  if (!iso) return "";
+  const d = new Date(iso);
+  if (isNaN(d.getTime())) return "";
+  return d.toLocaleString("id-ID", {
+    day: "numeric",
+    month: "short",
+    hour: "2-digit",
+    minute: "2-digit"
+  });
+}
+
+/**
+ * Info badge skor mapel.
+ * - latest: percobaan terakhir
+ * - best: skor tertinggi (jika beda & lebih tinggi dari latest)
+ */
+function getAttemptInfo(subjectId) {
+  if (!subjectId || !currentUser) return null;
+  const list = loadAttempts(subjectId);
+  if (!list.length) {
+    const bestPct = +(localStorage.getItem("pp_best_" + currentUser.id + "_" + subjectId) || 0);
+    if (bestPct > 0) {
+      return { latest: null, best: { score: bestPct }, hasBestOnly: true, count: 0 };
+    }
+    return null;
+  }
+  const latest = list[list.length - 1];
+  let best = list[0];
+  for (let i = 1; i < list.length; i++) {
+    if ((list[i].score || 0) > (best.score || 0)) best = list[i];
+  }
+  const showBest = list.length > 1 && (best.score || 0) > (latest.score || 0);
+  return { latest, best, showBest, count: list.length, hasBestOnly: false };
+}
+
+function buildScoreBadgeHtml(att) {
+  if (!att) return "";
+  if (att.hasBestOnly) {
+    return `<span class="score-badge" title="Skor terbaik tersimpan">🏆 ${att.best.score}%</span>`;
+  }
+  const L = att.latest;
+  const t = formatAttemptTime(L.at);
+  const main = `✅ ${L.correct}/${L.total}${t ? " · " + t : ""}`;
+  let extra = "";
+  if (att.showBest) {
+    const B = att.best;
+    const frac = (B.total > 0) ? `${B.correct}/${B.total}` : (B.score + "%");
+    extra = `<span class="score-best">🏆 terbaik ${frac}</span>`;
+  }
+  const title = att.count > 1
+    ? `Percobaan terakhir · ${att.count}x dikerjakan`
+    : "Sudah dikerjakan";
+  return `<span class="score-badge" title="${title}">${main}${extra}</span>`;
+}
+
+/** Gabungkan skor dari server (myScores) ke riwayat lokal — tanpa menghapus data lokal */
+async function syncAttemptsFromServer() {
+  if (!currentUser || !currentUser.id || String(currentUser.id).startsWith("local-")) return;
+  try {
+    const res = await api("myScores", { userId: currentUser.id });
+    if (!res || !res.ok || !Array.isArray(res.scores)) return;
+    const bySub = {};
+    res.scores.forEach(r => {
+      if (!r || !r.subject) return;
+      if (!bySub[r.subject]) bySub[r.subject] = [];
+      bySub[r.subject].push({
+        score: Number(r.score) || 0,
+        correct: Number(r.correct) || 0,
+        total: Number(r.total) || 0,
+        at: r.created_at || ""
+      });
+    });
+    Object.keys(bySub).forEach(sid => {
+      const serverList = bySub[sid].slice().sort((a, b) => {
+        const ta = new Date(a.at).getTime() || 0;
+        const tb = new Date(b.at).getTime() || 0;
+        return ta - tb;
+      });
+      const local = loadAttempts(sid);
+      const sig = (x) => [x.score, x.correct, x.total, String(x.at || "").slice(0, 16)].join("|");
+      const have = new Set(local.map(sig));
+      let changed = false;
+      serverList.forEach(s => {
+        if (!have.has(sig(s))) {
+          local.push(s);
+          have.add(sig(s));
+          changed = true;
+        }
+      });
+      if (changed) {
+        local.sort((a, b) => (new Date(a.at).getTime() || 0) - (new Date(b.at).getTime() || 0));
+        while (local.length > 30) local.shift();
+        try {
+          localStorage.setItem(attemptKey(sid), JSON.stringify(local));
+        } catch (e) {}
+        let best = 0;
+        local.forEach(a => { if (a.score > best) best = a.score; });
+        if (best > 0) {
+          try {
+            localStorage.setItem("pp_best_" + currentUser.id + "_" + sid, String(best));
+          } catch (e) {}
+        }
+      }
+    });
+    try { renderSubjects(); } catch (e) {}
+  } catch (e) {}
+}
+
 function getSubjectFilters() {
   return {
     q: (($("subjectSearch") && $("subjectSearch").value) || "").trim().toLowerCase(),
@@ -611,15 +761,24 @@ function renderSubjects() {
     const locked = isPaid(s.id) && !isUnlocked(s.id);
     const m = subjectMeta(s);
     const rest = getRestInfo(s.id);
+    const att = getAttemptInfo(s.id);
     const restBadge = rest
       ? `<span class="rest-badge" title="Progres tersimpan">⏸️ Istirahat · soal ${rest.next}/${rest.total}</span>`
       : "";
-    return `<button class="subject-card ${locked ? "locked" : ""} ${rest ? "has-rest" : ""}" data-id="${s.id}">
+    const scoreBadge = buildScoreBadgeHtml(att);
+    const classes = [
+      "subject-card",
+      locked ? "locked" : "",
+      rest ? "has-rest" : "",
+      att ? "has-score" : ""
+    ].filter(Boolean).join(" ");
+    return `<button class="${classes}" data-id="${s.id}">
       <span class="emoji">${s.emoji || "📘"}</span>
       <strong>${s.name}</strong>
       <small>${s.desc || ""}</small>
       <span class="level-badge">${m.label}</span>
       ${restBadge}
+      ${scoreBadge}
       ${locked ? '<span class="lock-badge">🔒 Berbayar</span>' : ''}
     </button>`;
   }).join("");
@@ -1116,8 +1275,15 @@ async function finish() {
   $("retry").textContent = bad ? `💪 Coba ${bad} soal yang salah` : "🌟 Semua benar! Main lagi";
   $("retry").disabled = !bad;
 
-  const keyBest = `pp_best_${currentUser.id}_${currentSubject.id}`;
-  if (score > +(localStorage.getItem(keyBest) || 0)) localStorage.setItem(keyBest, score);
+  // Simpan riwayat percobaan lokal (untuk badge di card mapel)
+  if (currentSubject && currentSubject.id) {
+    saveAttempt(currentSubject.id, {
+      score,
+      correct: good,
+      total: last.length,
+      at: new Date().toISOString()
+    });
+  }
 
   // Tampilkan loading supaya tidak terasa lag
   showLoading("Sedang menghitung & menyimpan hasilmu...");
@@ -1840,7 +2006,7 @@ function init() {
 
   $("btnAll").onclick = () => start(bank, "Semua Materi " + currentSubject.name);
   $("btnTen").onclick = () => start(mix(bank).slice(0, 10), "Tantangan 10 Soal");
-  $("btnBackSubject").onclick = () => page("home");
+  $("btnBackSubject").onclick = () => { try { renderSubjects(); } catch (e) {} page("home"); };
   $("homeBtn").onclick = () => {
     if (confirm("Simpan progres & kembali? Kamu bisa lanjut nanti.")) {
       saveProgress();
@@ -1853,7 +2019,7 @@ function init() {
   $("retry").onclick = () => start(last.filter(x => !x.ok).map(x => x.q), "Ulangi Soal yang Salah");
   $("again").onclick = () => start(bank, "Semua Materi");
   $("back").onclick = () => page("result");
-  $("return").onclick = () => page("subjectHome");
+  $("return").onclick = () => { try { renderSubjects(); } catch (e) {} page("home"); };
 
   $("btnAdminEntry").onclick = showAdmin;
   $("btnAdminLogin").onclick = doAdminLogin;
