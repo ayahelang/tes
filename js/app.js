@@ -1009,24 +1009,48 @@ function showReactOverlay(emoji, text, kind) {
   setTimeout(() => el.classList.remove("show"), 1800);
 }
 
-function miniConfetti(isWin) {
-  const box = $("confetti");
+/** Konfeti: ukuran random, jatuh lebih lambat jika lebih besar (+ sedikit noise) */
+function spawnConfettiPieces(box, icons, count, maxClearMs) {
   if (!box) return;
   box.innerHTML = "";
-  const icons = isWin
-    ? ["🎉", "⭐", "✨", "🌟", "💚", "🏆", "🎈"]
-    : ["💪", "🌱", "✨", "💚", "🌟", "🙌"];
-  const count = isWin ? 36 : 22;
+  let longest = 0;
   for (let i = 0; i < count; i++) {
     const s = document.createElement("span");
     s.className = "piece";
     s.textContent = icons[Math.random() * icons.length | 0];
     s.style.left = Math.random() * 100 + "%";
-    s.style.animationDelay = (Math.random() * 0.6) + "s";
-    s.style.fontSize = 14 + Math.random() * 16 + "px";
+
+    // Ukuran 12–36px
+    const size = 12 + Math.random() * 24;
+    s.style.fontSize = size + "px";
+
+    // Besar → cenderung lebih lambat; kecil → lebih cepat. Tetap ada random.
+    // size 12 → ~1.2s, size 36 → ~4.2s, plus noise ±40%
+    const base = 1.0 + (size - 12) / 24 * 2.8;
+    const duration = Math.max(0.85, base * (0.6 + Math.random() * 0.8));
+    const delay = Math.random() * 0.9;
+    s.style.animationDuration = duration + "s";
+    s.style.animationDelay = delay + "s";
+
+    // Drift horizontal & putaran acak
+    const drift = (Math.random() * 120 - 60) | 0;
+    const spin = (Math.random() > 0.5 ? 1 : -1) * (280 + Math.random() * 400) | 0;
+    s.style.setProperty("--drift", drift + "px");
+    s.style.setProperty("--spin", spin + "deg");
+
+    longest = Math.max(longest, (duration + delay) * 1000);
     box.appendChild(s);
   }
-  setTimeout(() => { if (box) box.innerHTML = ""; }, 2800);
+  const clearAt = Math.min(maxClearMs || 5000, longest + 200);
+  setTimeout(() => { if (box) box.innerHTML = ""; }, clearAt);
+}
+
+function miniConfetti(isWin) {
+  const box = $("confetti");
+  const icons = isWin
+    ? ["🎉", "⭐", "✨", "🌟", "💚", "🏆", "🎈"]
+    : ["💪", "🌱", "✨", "💚", "🌟", "🙌"];
+  spawnConfettiPieces(box, icons, isWin ? 36 : 22, 4500);
 }
 
 function next() {
@@ -1191,18 +1215,8 @@ function tone(kind) {
 
 function confetti() {
   const box = $("confetti");
-  box.innerHTML = "";
-  const icons = ["🎉", "⭐", "✨", "🌟", "💚", "🏆"];
-  for (let i = 0; i < 55; i++) {
-    const s = document.createElement("span");
-    s.className = "piece";
-    s.textContent = icons[Math.random() * icons.length | 0];
-    s.style.left = Math.random() * 100 + "%";
-    s.style.animationDelay = Math.random() + "s";
-    s.style.fontSize = 15 + Math.random() * 17 + "px";
-    box.appendChild(s);
-  }
-  setTimeout(() => box.innerHTML = "", 3500);
+  const icons = ["🎉", "⭐", "✨", "🌟", "💚", "🏆", "🎈", "🎊"];
+  spawnConfettiPieces(box, icons, 55, 5500);
 }
 
 /* ADMIN */
