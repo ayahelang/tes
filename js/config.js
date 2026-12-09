@@ -63,6 +63,20 @@ const CONFIG = {
       emoji: "💻",
       file: "data/questions-informatika.json",
       desc: "Alat elektronik rumah & perangkat komputer"
+    },
+    {
+      id: "quranhadis",
+      name: "Al-Qur'an Hadis",
+      emoji: "📖",
+      file: "data/questions-quranhadis.json",
+      desc: "Al-Asr, At-Takasur, amal saleh, sikap terpuji"
+    },
+    {
+      id: "english",
+      name: "Bahasa Inggris",
+      emoji: "🇬🇧",
+      file: "data/questions-english.json",
+      desc: "There is/are, classroom objects, numbers 1–20"
     }
   ],
 
