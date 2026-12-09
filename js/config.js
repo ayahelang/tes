@@ -117,6 +117,17 @@ const CONFIG = {
       kelas: 2,
       semester: 1,
       semesterLabel: "Ganjil"
+    },
+    {
+      id: "pjok",
+      name: "PJOK",
+      emoji: "⚽",
+      file: "data/questions-pjok.json",
+      desc: "Non lokomotor, manipulatif, gerak dominan",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     }
   ],
 

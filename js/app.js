@@ -135,7 +135,7 @@ function initCSelect(elOrId, { options = [], value = '', placeholder = 'Pilih...
   }
   setValue(state.value, true);
   renderOptions();
-  const api = { getValue: () => state.value, setValue, setOptions, getOptions: () => state.options.slice(), el: root };
+  const api = { getValue: () => state.value, setValue, setOptions, getOptions: () => state.options.slice(), setAllowCustom: (v) => { state.allowCustom = !!v; }, el: root };
   cselectInstances[id] = api;
   return api;
 }
@@ -152,19 +152,32 @@ function refreshUnlockSelects() {
 
 function setupRequestSelects() {
   const classOpts = [
-    { value: 'Kelas 1', label: 'Kelas 1' },
-    { value: 'Kelas 2', label: 'Kelas 2' },
-    { value: 'Kelas 3', label: 'Kelas 3' },
-    { value: 'Kelas 4', label: 'Kelas 4' },
-    { value: 'Kelas 5', label: 'Kelas 5' },
-    { value: 'Kelas 6', label: 'Kelas 6' },
+    { value: 'SD Kelas 1', label: 'SD · Kelas 1' },
+    { value: 'SD Kelas 2', label: 'SD · Kelas 2' },
+    { value: 'SD Kelas 3', label: 'SD · Kelas 3' },
+    { value: 'SD Kelas 4', label: 'SD · Kelas 4' },
+    { value: 'SD Kelas 5', label: 'SD · Kelas 5' },
+    { value: 'SD Kelas 6', label: 'SD · Kelas 6' },
+    { value: 'SMP Kelas 1', label: 'SMP · Kelas 1 (VII)' },
+    { value: 'SMP Kelas 2', label: 'SMP · Kelas 2 (VIII)' },
+    { value: 'SMP Kelas 3', label: 'SMP · Kelas 3 (IX)' },
     { value: 'Lainnya', label: 'Lainnya / campur' }
   ];
-  const subOpts = (CONFIG.SUBJECTS || []).map(s => ({ value: s.name, label: s.emoji + ' ' + s.name }));
+  const semOpts = [
+    { value: 'Semester 1 (Ganjil)', label: 'Semester 1 (Ganjil)' },
+    { value: 'Semester 2 (Genap)', label: 'Semester 2 (Genap)' }
+  ];
+  const subOpts = (CONFIG.SUBJECTS || []).map(s => ({ value: s.name, label: (s.emoji ? s.emoji + ' ' : '') + s.name }));
   let rc = getCSelect('reqClassSelect');
-  if (rc) rc.setOptions(classOpts); else initCSelect('reqClassSelect', { options: classOpts, placeholder: 'Pilih kelas...' });
+  if (rc) rc.setOptions(classOpts); else initCSelect('reqClassSelect', { options: classOpts, placeholder: 'Pilih atau ketik kelas...', allowCustom: true });
+  let rsem = getCSelect('reqSemesterSelect');
+  if (rsem) rsem.setOptions(semOpts); else initCSelect('reqSemesterSelect', { options: semOpts, placeholder: 'Pilih semester...' });
   let rs = getCSelect('reqSubjectSelect');
-  if (rs) rs.setOptions(subOpts); else initCSelect('reqSubjectSelect', { options: subOpts, placeholder: 'Pilih mapel...' });
+  if (rs) rs.setOptions(subOpts); else initCSelect('reqSubjectSelect', { options: subOpts, placeholder: 'Pilih atau ketik mapel baru...', allowCustom: true });
+  // re-apply allowCustom if already inited
+  [rc || getCSelect('reqClassSelect'), rs || getCSelect('reqSubjectSelect')].forEach(cs => {
+    if (cs && cs.setAllowCustom) cs.setAllowCustom(true);
+  });
 }
 
 function openRequestSoal() {
@@ -175,16 +188,20 @@ function openRequestSoal() {
 function sendRequestWA() {
   const cls = getCSelect('reqClassSelect');
   const sub = getCSelect('reqSubjectSelect');
+  const sem = getCSelect('reqSemesterSelect');
   const kelas = cls ? cls.getValue() : '';
   const mapel = sub ? sub.getValue() : '';
+  const semester = sem ? sem.getValue() : '';
   const note = ($('reqNote') && $('reqNote').value || '').trim();
-  if (!kelas) { alert('Pilih kelas dulu ya.'); return; }
-  if (!mapel) { alert('Pilih mata pelajaran dulu ya.'); return; }
+  if (!kelas) { alert('Pilih atau ketik kelas dulu ya.'); return; }
+  if (!semester) { alert('Pilih semester dulu ya.'); return; }
+  if (!mapel) { alert('Pilih atau ketik mata pelajaran dulu ya.'); return; }
   const nama = (currentUser && currentUser.name) || 'Pengguna';
   let text = `Assalamu'alaikum Admin Petualangan Pintar (Teddy Mulyana),%0A%0A` +
     `Saya ingin mengajukan *pembuatan soal baru*.%0A%0A` +
     `*Nama:* ${encodeURIComponent(nama)}%0A` +
     `*Kelas:* ${encodeURIComponent(kelas)}%0A` +
+    `*Semester:* ${encodeURIComponent(semester)}%0A` +
     `*Mapel:* ${encodeURIComponent(mapel)}%0A`;
   if (note) text += `*Catatan / kisi-kisi:* ${encodeURIComponent(note)}%0A`;
   text += `%0ASaya akan lampirkan *kisi-kisi soal* dan *screenshot donasi pengembangan (min. Rp 5.000)*.%0A` +
@@ -871,9 +888,42 @@ async function loadHall() {
 
 function shareWA() {
   const text = encodeURIComponent(
-    `Halo! Aku baru saja latihan di *Petualangan Pintar*\nNama: ${currentUser ? currentUser.name : ""}\nYuk ikut belajar juga!\n👉 https://tes.silverhawk.web.id`
+    "Halo! Aku baru saja latihan di *Petualangan Pintar*
+" +
+    "Nama: " + (currentUser ? currentUser.name : "") + "
+" +
+    "Yuk ikut belajar juga!
+" +
+    "👉 https://tes.silverhawk.web.id"
   );
-  window.open(`https://wa.me/?text=${text}`, "_blank");
+  window.open("https://wa.me/?text=" + text, "_blank");
+}
+
+function shareResultWA() {
+  const nama = (currentUser && currentUser.name) || "Siswa";
+  const mapel = (currentSubject && currentSubject.name) || "latihan";
+  const score = ($("score") && $("score").textContent) || "-";
+  const right = ($("right") && $("right").textContent) || "-";
+  const wrong = ($("wrong") && $("wrong").textContent) || "-";
+  const text = encodeURIComponent(
+    "🏆 *Hasil Petualangan Pintar*
+
+" +
+    "Nama: *" + nama + "*
+" +
+    "Mapel: " + mapel + "
+" +
+    "Nilai: *" + score + "*
+" +
+    "Benar: " + right + " · Perlu latihan: " + wrong + "
+
+" +
+    "Aku sudah coba, seru! Yuk ikut latihan juga 😊
+" +
+    "Daftar gratis di:
+👉 https://tes.silverhawk.web.id"
+  );
+  window.open("https://wa.me/?text=" + text, "_blank");
 }
 
 function tone(kind) {
@@ -1324,6 +1374,7 @@ function init() {
     if (soundOn) tone("yes");
   };
   $("btnShare").onclick = shareWA;
+  $("btnShareResult") && ($("btnShareResult").onclick = shareResultWA);
   $("btnLogout").onclick = logout;
   $("btnGuide").onclick = () => page("guide");
   $("btnGuideBack").onclick = () => currentUser ? page("home") : showAuth("login");

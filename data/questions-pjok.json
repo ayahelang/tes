@@ -1,0 +1,328 @@
+[
+  {
+    "id": 1,
+    "topic": "Variasi Non Lokomotor",
+    "q": "Gerakan non lokomotor adalah gerakan yang ...",
+    "options": [
+      "Dilakukan di tempat tanpa berpindah tempat",
+      "Selalu berlari jauh",
+      "Hanya dilakukan di air",
+      "Hanya memakai bola"
+    ],
+    "answer": 0,
+    "explain": "Non lokomotor: tubuh bergerak tetapi tidak berpindah tempat (misalnya membungkuk, memutar badan)."
+  },
+  {
+    "id": 2,
+    "topic": "Variasi Non Lokomotor",
+    "q": "Contoh gerakan non lokomotor adalah ...",
+    "options": [
+      "Membungkuk dan memutar tubuh di tempat",
+      "Berlari mengelilingi lapangan",
+      "Berjalan ke depan terus",
+      "Melompat pindah ke kotak lain"
+    ],
+    "answer": 0,
+    "explain": "Membungkuk dan memutar di tempat tidak memindahkan posisi kaki jauh dari tempat semula."
+  },
+  {
+    "id": 3,
+    "topic": "Variasi Non Lokomotor",
+    "q": "Mengayunkan lengan ke samping sambil tetap berdiri di tempat termasuk gerakan ...",
+    "options": [
+      "Non lokomotor",
+      "Lokomotor berpindah jauh",
+      "Hanya manipulatif",
+      "Bukan gerakan tubuh"
+    ],
+    "answer": 0,
+    "explain": "Berdiri di tempat sambil mengayun lengan = non lokomotor."
+  },
+  {
+    "id": 4,
+    "topic": "Variasi Non Lokomotor",
+    "q": "Manakah yang BUKAN gerakan non lokomotor?",
+    "options": [
+      "Berlari dari garis start ke garis finish",
+      "Membungkuk di tempat",
+      "Memutar pinggang di tempat",
+      "Mengangkat lutut di tempat"
+    ],
+    "answer": 0,
+    "explain": "Berlari memindahkan tubuh ke tempat lain, jadi lokomotor, bukan non lokomotor."
+  },
+  {
+    "id": 5,
+    "topic": "Variasi Non Lokomotor",
+    "q": "Variasi non lokomotor bisa dilakukan dengan mengubah ...",
+    "options": [
+      "Arah, tingkat (tinggi-rendah), dan kecepatan gerakan",
+      "Hanya warna baju",
+      "Hanya ukuran lapangan",
+      "Tidak bisa divariasikan"
+    ],
+    "answer": 0,
+    "explain": "Variasi: arah, level (tinggi/sedang/rendah), dan tempo gerakan."
+  },
+  {
+    "id": 6,
+    "topic": "Variasi Non Lokomotor",
+    "q": "Contoh variasi non lokomotor tingkat rendah adalah ...",
+    "options": [
+      "Duduk atau berlutut lalu memutar badan",
+      "Melompat setinggi mungkin sambil lari",
+      "Memanjat tiang",
+      "Berenang di kolam"
+    ],
+    "answer": 0,
+    "explain": "Tingkat rendah: posisi tubuh lebih dekat ke lantai."
+  },
+  {
+    "id": 7,
+    "topic": "Variasi Manipulatif",
+    "q": "Gerakan manipulatif adalah gerakan yang ...",
+    "options": [
+      "Menggunakan atau mengendalikan benda (misalnya bola)",
+      "Hanya diam tanpa bergerak",
+      "Hanya tidur",
+      "Tidak boleh menyentuh apa pun"
+    ],
+    "answer": 0,
+    "explain": "Manipulatif: mengontrol benda, seperti melempar, menangkap, menendang bola."
+  },
+  {
+    "id": 8,
+    "topic": "Variasi Manipulatif",
+    "q": "Contoh gerakan manipulatif adalah ...",
+    "options": [
+      "Melempar dan menangkap bola",
+      "Berdiri diam tanpa benda",
+      "Hanya menarik napas",
+      "Menutup mata saja"
+    ],
+    "answer": 0,
+    "explain": "Melempar dan menangkap bola melibatkan pengendalian benda."
+  },
+  {
+    "id": 9,
+    "topic": "Variasi Manipulatif",
+    "q": "Menendang bola ke sasaran termasuk gerakan ...",
+    "options": [
+      "Manipulatif",
+      "Hanya non lokomotor murni",
+      "Bukan gerak olahraga",
+      "Gerakan tidur"
+    ],
+    "answer": 0,
+    "explain": "Menendang bola = mengendalikan benda = manipulatif."
+  },
+  {
+    "id": 10,
+    "topic": "Variasi Manipulatif",
+    "q": "Variasi manipulatif melempar bola bisa dibedakan berdasarkan ...",
+    "options": [
+      "Jarak, arah, dan cara melempar (bawah/atas)",
+      "Hanya warna bola",
+      "Hanya merek sepatu",
+      "Tidak ada variasi"
+    ],
+    "answer": 0,
+    "explain": "Lemparan bisa divariasikan: jauh/dekat, kiri/kanan, dari bawah atau atas kepala."
+  },
+  {
+    "id": 11,
+    "topic": "Variasi Manipulatif",
+    "q": "Menangkap bola dengan dua tangan di dada adalah contoh ...",
+    "options": [
+      "Manipulatif yang aman untuk pemula",
+      "Gerakan yang dilarang",
+      "Non lokomotor tanpa benda",
+      "Bukan olahraga"
+    ],
+    "answer": 0,
+    "explain": "Menangkap dengan dua tangan membantu mengontrol bola dengan aman."
+  },
+  {
+    "id": 12,
+    "topic": "Variasi Manipulatif",
+    "q": "Memantulkan bola di tempat (dribble di tempat) termasuk ...",
+    "options": [
+      "Variasi manipulatif",
+      "Hanya teori tanpa praktik",
+      "Gerakan tidur",
+      "Bukan gerak dominan"
+    ],
+    "answer": 0,
+    "explain": "Memantulkan bola berarti mengendalikan bola = manipulatif."
+  },
+  {
+    "id": 13,
+    "topic": "Gerak Dominan",
+    "q": "Gerak dominan adalah ...",
+    "options": [
+      "Gerakan dasar yang sering dipakai dalam aktivitas jasmani",
+      "Gerakan yang tidak pernah dipakai",
+      "Hanya gerakan di air",
+      "Gerakan tanpa makna"
+    ],
+    "answer": 0,
+    "explain": "Gerak dominan: gerakan dasar penting seperti lari, lompat, lempar, tangkap."
+  },
+  {
+    "id": 14,
+    "topic": "Gerak Dominan",
+    "q": "Contoh gerak dominan lokomotor adalah ...",
+
+    "options": [
+      "Berlari dan melompat",
+      "Hanya duduk diam",
+      "Hanya membaca buku",
+      "Hanya menonton"
+    ],
+    "answer": 0,
+    "explain": "Lari dan lompat memindahkan tubuh = gerak dominan lokomotor."
+  },
+  {
+    "id": 15,
+    "topic": "Gerak Dominan",
+    "q": "Lempar dan tangkap termasuk gerak dominan jenis ...",
+    "options": [
+      "Manipulatif",
+      "Hanya istirahat",
+      "Tanpa benda",
+      "Bukan gerak"
+    ],
+    "answer": 0,
+    "explain": "Lempar-tangkap adalah gerak dominan manipulatif."
+  },
+  {
+    "id": 16,
+    "topic": "Gerak Dominan",
+    "q": "Mengapa anak perlu belajar gerak dominan?",
+    "options": [
+      "Sebagai dasar keterampilan bermain dan olahraga",
+      "Agar tidak boleh bermain",
+      "Agar tidak bergerak sama sekali",
+      "Hanya untuk orang dewasa"
+    ],
+    "answer": 0,
+    "explain": "Gerak dominan menjadi pondasi keterampilan olahraga selanjutnya."
+  },
+  {
+    "id": 17,
+    "topic": "Gerak Dominan",
+    "q": "Berjalan, berlari, dan bergeser ke samping termasuk ...",
+    "options": [
+      "Gerak dominan lokomotor",
+      "Gerak tanpa perpindahan sama sekali",
+      "Hanya manipulatif bola",
+      "Bukan aktivitas jasmani"
+    ],
+    "answer": 0,
+    "explain": "Ketiganya memindahkan tubuh dari satu tempat ke tempat lain."
+  },
+  {
+    "id": 18,
+    "topic": "Variasi Non Lokomotor",
+    "q": "Memutar tubuh ke kiri dan ke kanan di tempat adalah contoh ...",
+    "options": [
+      "Variasi arah pada gerakan non lokomotor",
+      "Berlari marathon",
+      "Renang gaya bebas",
+      "Naik sepeda jauh"
+    ],
+    "answer": 0,
+    "explain": "Memutar kiri-kanan = variasi arah tanpa berpindah tempat."
+  },
+  {
+    "id": 19,
+    "topic": "Variasi Manipulatif",
+    "q": "Menggelindingkan bola ke teman adalah contoh ...",
+    "options": [
+      "Manipulatif dengan kontrol pelan",
+      "Non lokomotor tanpa benda",
+      "Gerakan yang salah",
+      "Bukan PJOK"
+    ],
+    "answer": 0,
+    "explain": "Menggelindingkan bola tetap mengendalikan benda = manipulatif."
+  },
+  {
+    "id": 20,
+    "topic": "Gerak Dominan",
+    "q": "Saat senam di tempat (tanpa pindah jauh) lalu melempar bola, kita memadukan ...",
+    "options": [
+      "Non lokomotor dan manipulatif",
+      "Hanya tidur",
+      "Hanya teori",
+      "Tanpa gerakan sama sekali"
+    ],
+    "answer": 0,
+    "explain": "Gerakan di tempat + mengontrol bola = non lokomotor + manipulatif."
+  },
+  {
+    "id": 21,
+    "topic": "Variasi Non Lokomotor",
+    "q": "Mengangkat kedua lengan ke atas lalu ke samping di tempat melatih ...",
+    "options": [
+      "Kontrol tubuh dan variasi non lokomotor",
+      "Hanya kecepatan lari",
+      "Hanya renang",
+      "Tidak ada manfaat"
+    ],
+    "answer": 0,
+    "explain": "Gerakan lengan di tempat melatih koordinasi dan kontrol tubuh."
+  },
+  {
+    "id": 22,
+    "topic": "Variasi Manipulatif",
+    "q": "Melempar bola ke atas lalu menangkapnya lagi disebut latihan ...",
+    "options": [
+      "Manipulatif lempar-tangkap",
+      "Non lokomotor murni tanpa benda",
+      "Istirahat total",
+      "Bukan gerak dominan"
+    ],
+    "answer": 0,
+    "explain": "Lempar ke atas dan tangkap melatih koordinasi mata-tangan."
+  },
+  {
+    "id": 23,
+    "topic": "Gerak Dominan",
+    "q": "Melompat di tempat dengan dua kaki termasuk gerak dominan yang bisa divariasikan dengan ...",
+    "options": [
+      "Lompatan rendah atau lebih tinggi",
+      "Hanya duduk",
+      "Hanya berbaring",
+      "Tidak bisa divariasikan"
+    ],
+    "answer": 0,
+    "explain": "Tinggi lompatan bisa diubah sebagai variasi."
+  },
+  {
+    "id": 24,
+    "topic": "Variasi Non Lokomotor",
+    "q": "Sikap tubuh tegak lalu membungkuk perlahan di tempat membantu ...",
+    "options": [
+      "Kelenturan dan kontrol gerakan non lokomotor",
+      "Hanya kecepatan sprint",
+      "Hanya melempar jauh",
+      "Tidak berhubungan dengan PJOK"
+    ],
+    "answer": 0,
+    "explain": "Membungkuk di tempat melatih kelenturan dan kontrol."
+  },
+  {
+    "id": 25,
+    "topic": "Gerak Dominan",
+    "q": "Dalam permainan sederhana di kelas 2, gerak dominan yang sering muncul adalah ...",
+    "options": [
+      "Lari, lompat, lempar, dan tangkap",
+      "Hanya menulis di buku",
+      "Hanya duduk diam seharian",
+      "Hanya menyanyi tanpa gerak"
+    ],
+    "answer": 0,
+    "explain": "Lari, lompat, lempar, tangkap adalah gerak dasar yang sering dipakai."
+  }
+]

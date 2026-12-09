@@ -184,8 +184,9 @@
         <div><b id="earned">0</b>⭐ Bintang</div>
       </div>
       <div class="actions">
+        <button class="primary" id="btnShareResult">📲 Bagikan hasil ke WhatsApp</button>
         <button class="light" id="review">🔎 Lihat pembahasan</button>
-        <button class="primary" id="retry">💪 Coba soal yang salah</button>
+        <button class="light" id="retry">💪 Coba soal yang salah</button>
         <button class="outline" id="again">🔁 Main lagi</button>
       </div>
     </article>
@@ -267,12 +268,15 @@
 
       <div class="panel" style="margin-top:16px">
         <h3>Detail permintaan</h3>
-        <label>Kelas / tingkat</label>
+        <label>Jenjang & kelas</label>
         <div id="reqClassSelect" class="cselect" data-placeholder="Pilih atau ketik kelas..."></div>
+        <label style="margin-top:12px;display:block">Semester</label>
+        <div id="reqSemesterSelect" class="cselect" data-placeholder="Pilih semester..."></div>
         <label style="margin-top:12px;display:block">Mata pelajaran</label>
-        <div id="reqSubjectSelect" class="cselect" data-placeholder="Pilih mapel..."></div>
+        <div id="reqSubjectSelect" class="cselect" data-placeholder="Pilih atau ketik mapel baru..."></div>
+        <p class="fine" style="text-align:left;margin:6px 0 0">Boleh ketik nama mapel baru jika belum ada di daftar.</p>
         <label style="margin-top:12px;display:block">Catatan / ringkas kisi-kisi (opsional)</label>
-        <textarea id="reqNote" rows="3" placeholder="Contoh: 20 soal PG tentang Surat Al-Falaq untuk kelas 2" maxlength="500"></textarea>
+        <textarea id="reqNote" rows="3" placeholder="Contoh: 20 soal PG tentang Surat Al-Falaq untuk kelas 2 SD semester ganjil" maxlength="500"></textarea>
         <button id="btnSendRequestWA" class="primary" style="width:100%;margin-top:14px">💬 Lanjut ke WhatsApp Admin</button>
         <p class="fine">Nomor admin: Teddy Mulyana · 085158822803</p>
       </div>
