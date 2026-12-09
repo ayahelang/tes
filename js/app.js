@@ -267,7 +267,15 @@ function showAuth(mode = "login") {
     : `Sudah punya akun? <a href="#" id="toLogin">Masuk di sini</a>`;
   $("authError").textContent = "";
   $("authName").value = localStorage.getItem("pp_last_name") || "";
-  $("authPass").value = "";
+  // Pastikan password kosong (hindari kesan "sudah terisi" dari placeholder/autofill)
+  const passEl = $("authPass");
+  if (passEl) {
+    passEl.value = "";
+    passEl.setAttribute("autocomplete", "new-password");
+    // Trik anti-autofill browser: readonly sebentar lalu lepas
+    passEl.setAttribute("readonly", "readonly");
+    setTimeout(() => { passEl.removeAttribute("readonly"); passEl.value = ""; }, 50);
+  }
   page("auth");
   $("toRegister") && ($("toRegister").onclick = e => { e.preventDefault(); showAuth("register"); });
   $("toLogin") && ($("toLogin").onclick = e => { e.preventDefault(); showAuth("login"); });
@@ -644,6 +652,8 @@ async function selectSubject(id) {
     });
     updateExamButtonVisibility();
     page("subjectHome");
+    // Tawarkan lanjut jika mapel ini punya progres istirahat
+    setTimeout(() => offerResumeIfAny(id), 350);
   } catch (e) {
     hideLoading();
     alert(e.message || "Gagal memuat soal.");
@@ -672,14 +682,32 @@ function shuffleOptions(q) {
 }
 
 
-function progressKey() {
-  const uid = (currentUser && currentUser.id) || "guest";
-  return "pp_progress_" + uid;
+function progressUid() {
+  return (currentUser && currentUser.id) || "guest";
+}
+
+/** Satu kunci progres per user + per mapel (tidak saling menimpa) */
+function progressKey(subjectId) {
+  const sid = subjectId || (currentSubject && currentSubject.id) || "unknown";
+  return "pp_progress_" + progressUid() + "_" + sid;
+}
+
+/** Migrasi format lama (satu progres global) → per mapel */
+function migrateOldProgress() {
+  try {
+    const oldKey = "pp_progress_" + progressUid();
+    const raw = localStorage.getItem(oldKey);
+    if (!raw) return;
+    const prog = JSON.parse(raw);
+    if (prog && prog.subjectId) {
+      localStorage.setItem(progressKey(prog.subjectId), raw);
+    }
+    localStorage.removeItem(oldKey);
+  } catch (e) {}
 }
 
 function saveProgress() {
   if (!currentUser || !currentSubject || !set.length) return;
-  // nextPos = soal berikutnya yang belum dijawab (= jumlah jawaban tersimpan)
   const nextPos = last.length;
   const payload = {
     subjectId: currentSubject.id,
@@ -696,62 +724,88 @@ function saveProgress() {
     set: set,
     savedAt: new Date().toISOString()
   };
+  const key = progressKey(currentSubject.id);
   try {
-    localStorage.setItem(progressKey(), JSON.stringify(payload));
+    localStorage.setItem(key, JSON.stringify(payload));
   } catch (e) {
     console.warn("Gagal simpan progres", e);
     try {
-      // fallback: simpan tanpa set penuh (hanya meta) — tetap bisa deteksi
-      const light = { ...payload, set: set.map(q => ({ id: q.id, q: q.q, options: q.options, answer: q.answer, explain: q.explain, topic: q.topic })) };
-      localStorage.setItem(progressKey(), JSON.stringify(light));
+      const light = {
+        ...payload,
+        set: set.map(q => ({
+          id: q.id, q: q.q, options: q.options, answer: q.answer,
+          explain: q.explain, topic: q.topic
+        }))
+      };
+      localStorage.setItem(key, JSON.stringify(light));
     } catch (e2) {
       alert("Progres tidak bisa disimpan di HP ini (penyimpanan penuh/terbatas).");
     }
   }
 }
 
-function loadProgress() {
+function loadProgress(subjectId) {
+  migrateOldProgress();
+  const sid = subjectId || (currentSubject && currentSubject.id);
+  if (!sid) return null;
   try {
-    const raw = localStorage.getItem(progressKey());
+    const raw = localStorage.getItem(progressKey(sid));
     if (!raw) return null;
     return JSON.parse(raw);
   } catch (e) { return null; }
 }
 
-function clearProgress() {
-  try { localStorage.removeItem(progressKey()); } catch (e) {}
+/** Semua progres tersimpan user ini (mapel berbeda) */
+function loadAllProgress() {
+  migrateOldProgress();
+  const prefix = "pp_progress_" + progressUid() + "_";
+  const list = [];
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!k || !k.startsWith(prefix)) continue;
+      try {
+        const p = JSON.parse(localStorage.getItem(k));
+        if (p && p.set && p.set.length) list.push(p);
+      } catch (e) {}
+    }
+  } catch (e) {}
+  list.sort((a, b) => new Date(b.savedAt || 0) - new Date(a.savedAt || 0));
+  return list;
+}
+
+function clearProgress(subjectId) {
+  const sid = subjectId || (currentSubject && currentSubject.id);
+  if (!sid) return;
+  try { localStorage.removeItem(progressKey(sid)); } catch (e) {}
 }
 
 function pauseQuiz() {
   if (!set.length) return;
   clearCountdown();
   saveProgress();
-  alert("Progres disimpan. Saat kembali, pilih Lanjutkan — atau buka mapel yang sama lagi.");
+  alert("Progres " + (currentSubject ? currentSubject.name : "") + " disimpan. Mapel lain tidak terpengaruh. Buka mapel yang sama untuk melanjutkan.");
   page("home");
 }
 
 async function resumeProgress(prog) {
   if (!prog || !prog.subjectId) return false;
   const sub = (CONFIG.SUBJECTS || []).find(s => s.id === prog.subjectId);
-  if (!sub) { clearProgress(); return false; }
+  if (!sub) { clearProgress(prog.subjectId); return false; }
   currentSubject = sub;
-  // Jangan acak ulang — pakai set tersimpan
   set = prog.set || [];
   last = (prog.last || []).map(a => ({ q: a.q, choice: a.choice, ok: a.ok }));
-  // Lanjut dari soal berikutnya yang belum dijawab
   let next = typeof prog.answeredCount === "number" ? prog.answeredCount : (prog.last || []).length;
   if (typeof prog.pos === "number" && prog.pos > next) next = prog.pos;
   pos = Math.min(Math.max(0, next), set.length);
-  if (!set.length) { clearProgress(); return false; }
+  if (!set.length) { clearProgress(prog.subjectId); return false; }
   if (pos >= set.length) {
-    // Semua sudah dijawab → ke hasil
     page("quiz");
     finish();
     return true;
   }
   $("topic").textContent = prog.label || sub.name;
   $("subjectTitle").textContent = (sub.emoji ? sub.emoji + " " : "") + sub.name;
-  // Pastikan bank terisi agar tombol lain di subject home tetap berguna
   if (!bank.length) {
     try {
       const r = await fetch(sub.file);
@@ -763,40 +817,56 @@ async function resumeProgress(prog) {
   return true;
 }
 
-function offerResumeIfAny() {
-  const prog = loadProgress();
-  if (!prog || !prog.set || !prog.set.length) return;
+/** Tampilkan modal resume. subjectId opsional = hanya mapel itu; tanpa = progres terbaru */
+function offerResumeIfAny(subjectId) {
+  let prog = null;
+  if (subjectId) {
+    prog = loadProgress(subjectId);
+  } else {
+    const all = loadAllProgress();
+    prog = all[0] || null;
+  }
+  if (!prog || !prog.set || !prog.set.length) return false;
+  if (!(prog.answeredCount > 0 || (prog.last && prog.last.length))) return false;
+
+  window.__resumeTarget = prog;
   const el = $("resumeModal");
-  if (!el) return;
+  if (!el) return false;
   const when = prog.savedAt ? new Date(prog.savedAt).toLocaleString("id-ID") : "";
   const done = (prog.answeredCount != null) ? prog.answeredCount : ((prog.last || []).length);
   const info = $("resumeInfo");
+  const all = loadAllProgress();
+  let extra = "";
+  if (!subjectId && all.length > 1) {
+    extra = " (ada " + all.length + " mapel tersimpan; ini yang terbaru)";
+  }
   if (info) {
     info.textContent = "Mapel: " + (prog.subjectName || prog.subjectId) +
       " · Sudah jawab " + done + " dari " + prog.set.length +
       " · Lanjut ke soal ke-" + (done + 1) +
-      (when ? " · Disimpan: " + when : "");
+      (when ? " · Disimpan: " + when : "") + extra;
   }
   el.classList.add("show");
+  return true;
 }
 
-/** Mulai set baru, atau tawarkan lanjut jika ada progres mapel yang sama */
+/** Mulai set baru, atau tawarkan lanjut jika ada progres mapel ini */
 function start(list, label, opts) {
   if (!list.length) return;
   const forceNew = opts && opts.forceNew;
-  const prog = loadProgress();
-  const sameSubject = prog && currentSubject && prog.subjectId === currentSubject.id && prog.set && prog.set.length;
-  if (!forceNew && sameSubject && (prog.answeredCount > 0 || (prog.last && prog.last.length))) {
-    // Tawarkan lanjut dulu, jangan langsung hapus
-    offerResumeIfAny();
-    // Simpan intent: jika user pilih "Mulai baru", start pakai list/label ini
-    window.__pendingStart = { list, label };
+  const sid = currentSubject && currentSubject.id;
+  const prog = sid ? loadProgress(sid) : null;
+  const hasProgress = prog && prog.set && prog.set.length &&
+    (prog.answeredCount > 0 || (prog.last && prog.last.length));
+  if (!forceNew && hasProgress) {
+    offerResumeIfAny(sid);
+    window.__pendingStart = { list, label, subjectId: sid };
     return;
   }
-  clearProgress();
+  if (sid) clearProgress(sid);
   set = mix(list).map(shuffleOptions);
   pos = 0; last = [];
-  $("topic").textContent = label || currentSubject.name;
+  $("topic").textContent = label || (currentSubject && currentSubject.name) || "";
   page("quiz"); draw();
   saveProgress();
 }
@@ -968,7 +1038,7 @@ function next() {
 }
 
 async function finish() {
-  clearProgress();
+  clearProgress(currentSubject && currentSubject.id);
   const good = last.filter(x => x.ok).length;
   const bad = last.length - good;
   const score = Math.round(good / last.length * 100);
@@ -1549,15 +1619,18 @@ function init() {
   $("btnResumeYes") && ($("btnResumeYes").onclick = async () => {
     $("resumeModal").classList.remove("show");
     window.__pendingStart = null;
-    const prog = loadProgress();
+    const prog = window.__resumeTarget || loadProgress(currentSubject && currentSubject.id);
+    window.__resumeTarget = null;
     if (!(await resumeProgress(prog))) alert("Gagal melanjutkan. Mulai baru saja ya.");
   });
   $("btnResumeNo") && ($("btnResumeNo").onclick = () => {
-    clearProgress();
-    $("resumeModal").classList.remove("show");
-    // Jika user baru saja klik Mulai lalu pilih "Mulai baru"
+    const target = window.__resumeTarget;
     const pending = window.__pendingStart;
+    const sid = (pending && pending.subjectId) || (target && target.subjectId) || (currentSubject && currentSubject.id);
+    if (sid) clearProgress(sid);
+    window.__resumeTarget = null;
     window.__pendingStart = null;
+    $("resumeModal").classList.remove("show");
     if (pending && pending.list && pending.list.length) {
       start(pending.list, pending.label, { forceNew: true });
     }
@@ -1565,6 +1638,7 @@ function init() {
   $("btnResumeLater") && ($("btnResumeLater").onclick = () => {
     $("resumeModal").classList.remove("show");
     window.__pendingStart = null;
+    window.__resumeTarget = null;
   });
   $("btnLogout").onclick = logout;
   $("btnGuide").onclick = () => page("guide");
