@@ -69,7 +69,7 @@ function mix(a) {
 
 
 /* ========== Custom searchable select ========== */
-function initCSelect(elOrId, { options = [], value = '', placeholder = 'Pilih...', onChange = null } = {}) {
+function initCSelect(elOrId, { options = [], value = '', placeholder = 'Pilih...', onChange = null, allowCustom = false } = {}) {
   const root = typeof elOrId === 'string' ? $(elOrId) : elOrId;
   if (!root) return null;
   const id = root.id || ('cs_' + Math.random().toString(36).slice(2, 8));
@@ -82,23 +82,36 @@ function initCSelect(elOrId, { options = [], value = '', placeholder = 'Pilih...
       <span class="cs-arrow">▾</span>
     </button>
     <div class="cselect-panel">
-      <input type="search" class="cselect-search" placeholder="Cari..." autocomplete="off">
+      <input type="search" class="cselect-search" placeholder="${allowCustom ? 'Cari atau ketik baru...' : 'Cari...'}" autocomplete="off">
       <div class="cselect-options"></div>
     </div>`;
   const trigger = root.querySelector('.cselect-trigger');
   const labelEl = root.querySelector('.cs-label');
   const search = root.querySelector('.cselect-search');
   const optsBox = root.querySelector('.cselect-options');
-  const state = { options: options.slice(), value: value || '', onChange };
+  const state = { options: options.slice(), value: value || '', onChange, allowCustom: !!allowCustom };
 
   function renderOptions(filter = '') {
     const q = filter.trim().toLowerCase();
     const list = state.options.filter(o => !q || String(o.label).toLowerCase().includes(q) || String(o.value).toLowerCase().includes(q));
-    if (!list.length) { optsBox.innerHTML = `<div class="cselect-empty">Tidak ada hasil</div>`; return; }
-    optsBox.innerHTML = list.map(o => {
+    let html = '';
+    if (state.allowCustom && filter.trim()) {
+      const exact = state.options.some(o => String(o.value).toLowerCase() === filter.trim().toLowerCase() || String(o.label).toLowerCase() === filter.trim().toLowerCase());
+      if (!exact) {
+        html += `<button type="button" class="cselect-option cselect-custom" data-custom="1" data-v="${filter.trim().replace(/"/g,'&quot;')}">➕ Pakai “${filter.trim().replace(/</g,'&lt;')}”</button>`;
+      }
+    }
+    if (!list.length && !html) {
+      optsBox.innerHTML = state.allowCustom
+        ? `<div class="cselect-empty">Ketik nama baru lalu pilih “Pakai …”</div>`
+        : `<div class="cselect-empty">Tidak ada hasil</div>`;
+      return;
+    }
+    html += list.map(o => {
       const sel = String(o.value) === String(state.value) ? 'selected' : '';
       return `<button type="button" class="cselect-option ${sel}" data-v="${String(o.value).replace(/"/g,'&quot;')}">${o.label}</button>`;
     }).join('');
+    optsBox.innerHTML = html;
     optsBox.querySelectorAll('.cselect-option').forEach(btn => {
       btn.onclick = () => { setValue(btn.dataset.v); close(); };
     });
@@ -106,36 +119,71 @@ function initCSelect(elOrId, { options = [], value = '', placeholder = 'Pilih...
   function setValue(v, silent = false) {
     state.value = v == null ? '' : String(v);
     const found = state.options.find(o => String(o.value) === String(state.value));
-    if (found) { labelEl.textContent = found.label; labelEl.classList.remove('placeholder'); }
-    else { labelEl.textContent = ph; labelEl.classList.add('placeholder'); }
+    if (found) {
+      labelEl.textContent = found.label;
+      labelEl.classList.remove('placeholder');
+    } else if (state.value && state.allowCustom) {
+      labelEl.textContent = state.value;
+      labelEl.classList.remove('placeholder');
+    } else {
+      labelEl.textContent = ph;
+      labelEl.classList.add('placeholder');
+    }
     if (!silent && state.onChange) state.onChange(state.value, found || null);
   }
   function setOptions(opts, keepValue = true) {
     state.options = opts.slice();
-    if (!keepValue || !state.options.some(o => String(o.value) === String(state.value))) state.value = '';
+    if (!keepValue || (!state.allowCustom && !state.options.some(o => String(o.value) === String(state.value)))) state.value = '';
     setValue(state.value, true);
     renderOptions(search.value);
   }
   function open() {
     document.querySelectorAll('.cselect.open').forEach(el => { if (el !== root) el.classList.remove('open'); });
     root.classList.add('open');
+    // Naikkan z-index parent collapse agar dropdown tidak terpotong
+    const sec = root.closest('.collapsible-section');
+    if (sec) sec.classList.add('cselect-host-open');
     search.value = '';
     renderOptions();
     setTimeout(() => search.focus(), 30);
   }
-  function close() { root.classList.remove('open'); }
+  function close() {
+    root.classList.remove('open');
+    const sec = root.closest('.collapsible-section');
+    if (sec && !sec.querySelector('.cselect.open')) sec.classList.remove('cselect-host-open');
+  }
   trigger.onclick = (e) => { e.preventDefault(); e.stopPropagation(); root.classList.contains('open') ? close() : open(); };
   search.oninput = () => renderOptions(search.value);
   search.onclick = (e) => e.stopPropagation();
+  search.onkeydown = (e) => {
+    if (e.key === 'Enter' && state.allowCustom && search.value.trim()) {
+      e.preventDefault();
+      setValue(search.value.trim());
+      close();
+    }
+  };
   if (!window.__cselectDocBound) {
     document.addEventListener('click', (e) => {
-      if (!e.target.closest('.cselect')) document.querySelectorAll('.cselect.open').forEach(el => el.classList.remove('open'));
+      if (!e.target.closest('.cselect')) {
+        document.querySelectorAll('.cselect.open').forEach(el => el.classList.remove('open'));
+        document.querySelectorAll('.cselect-host-open').forEach(el => el.classList.remove('cselect-host-open'));
+      }
     });
     window.__cselectDocBound = true;
   }
   setValue(state.value, true);
   renderOptions();
-  const api = { getValue: () => state.value, setValue, setOptions, getOptions: () => state.options.slice(), setAllowCustom: (v) => { state.allowCustom = !!v; }, el: root };
+  const api = {
+    getValue: () => state.value,
+    setValue,
+    setOptions,
+    getOptions: () => state.options.slice(),
+    setAllowCustom: (v) => {
+      state.allowCustom = !!v;
+      if (search) search.placeholder = state.allowCustom ? 'Cari atau ketik baru...' : 'Cari...';
+    },
+    el: root
+  };
   cselectInstances[id] = api;
   return api;
 }
@@ -631,14 +679,16 @@ function progressKey() {
 
 function saveProgress() {
   if (!currentUser || !currentSubject || !set.length) return;
-  // Simpan jawaban yang sudah diungkap saja (last), posisi, dan set soal (sudah diacak)
+  // nextPos = soal berikutnya yang belum dijawab (= jumlah jawaban tersimpan)
+  const nextPos = last.length;
   const payload = {
     subjectId: currentSubject.id,
     subjectName: currentSubject.name,
     label: ($("topic") && $("topic").textContent) || currentSubject.name,
-    pos: pos,
+    pos: nextPos,
+    answeredCount: last.length,
     last: last.map(a => ({
-      qid: a.q.id,
+      qid: a.q && a.q.id,
       choice: a.choice,
       ok: a.ok,
       q: a.q
@@ -648,7 +698,16 @@ function saveProgress() {
   };
   try {
     localStorage.setItem(progressKey(), JSON.stringify(payload));
-  } catch (e) {}
+  } catch (e) {
+    console.warn("Gagal simpan progres", e);
+    try {
+      // fallback: simpan tanpa set penuh (hanya meta) — tetap bisa deteksi
+      const light = { ...payload, set: set.map(q => ({ id: q.id, q: q.q, options: q.options, answer: q.answer, explain: q.explain, topic: q.topic })) };
+      localStorage.setItem(progressKey(), JSON.stringify(light));
+    } catch (e2) {
+      alert("Progres tidak bisa disimpan di HP ini (penyimpanan penuh/terbatas).");
+    }
+  }
 }
 
 function loadProgress() {
@@ -667,7 +726,7 @@ function pauseQuiz() {
   if (!set.length) return;
   clearCountdown();
   saveProgress();
-  alert("Progres disimpan. Kamu bisa lanjut lagi nanti, bahkan setelah logout atau menutup browser.");
+  alert("Progres disimpan. Saat kembali, pilih Lanjutkan — atau buka mapel yang sama lagi.");
   page("home");
 }
 
@@ -679,10 +738,26 @@ async function resumeProgress(prog) {
   // Jangan acak ulang — pakai set tersimpan
   set = prog.set || [];
   last = (prog.last || []).map(a => ({ q: a.q, choice: a.choice, ok: a.ok }));
-  pos = Math.min(Math.max(0, prog.pos || 0), Math.max(0, set.length - 1));
+  // Lanjut dari soal berikutnya yang belum dijawab
+  let next = typeof prog.answeredCount === "number" ? prog.answeredCount : (prog.last || []).length;
+  if (typeof prog.pos === "number" && prog.pos > next) next = prog.pos;
+  pos = Math.min(Math.max(0, next), set.length);
   if (!set.length) { clearProgress(); return false; }
+  if (pos >= set.length) {
+    // Semua sudah dijawab → ke hasil
+    page("quiz");
+    finish();
+    return true;
+  }
   $("topic").textContent = prog.label || sub.name;
   $("subjectTitle").textContent = (sub.emoji ? sub.emoji + " " : "") + sub.name;
+  // Pastikan bank terisi agar tombol lain di subject home tetap berguna
+  if (!bank.length) {
+    try {
+      const r = await fetch(sub.file);
+      if (r.ok) bank = await r.json();
+    } catch (e) {}
+  }
   page("quiz");
   draw();
   return true;
@@ -694,19 +769,30 @@ function offerResumeIfAny() {
   const el = $("resumeModal");
   if (!el) return;
   const when = prog.savedAt ? new Date(prog.savedAt).toLocaleString("id-ID") : "";
+  const done = (prog.answeredCount != null) ? prog.answeredCount : ((prog.last || []).length);
   const info = $("resumeInfo");
   if (info) {
     info.textContent = "Mapel: " + (prog.subjectName || prog.subjectId) +
-      " · Soal ke-" + ((prog.pos || 0) + 1) + "/" + prog.set.length +
+      " · Sudah jawab " + done + " dari " + prog.set.length +
+      " · Lanjut ke soal ke-" + (done + 1) +
       (when ? " · Disimpan: " + when : "");
   }
   el.classList.add("show");
 }
 
-
-function start(list, label) {
+/** Mulai set baru, atau tawarkan lanjut jika ada progres mapel yang sama */
+function start(list, label, opts) {
   if (!list.length) return;
-  // Acak urutan soal + acak posisi jawaban tiap soal (setiap mulai/ulang)
+  const forceNew = opts && opts.forceNew;
+  const prog = loadProgress();
+  const sameSubject = prog && currentSubject && prog.subjectId === currentSubject.id && prog.set && prog.set.length;
+  if (!forceNew && sameSubject && (prog.answeredCount > 0 || (prog.last && prog.last.length))) {
+    // Tawarkan lanjut dulu, jangan langsung hapus
+    offerResumeIfAny();
+    // Simpan intent: jika user pilih "Mulai baru", start pakai list/label ini
+    window.__pendingStart = { list, label };
+    return;
+  }
   clearProgress();
   set = mix(list).map(shuffleOptions);
   pos = 0; last = [];
@@ -874,8 +960,11 @@ function miniConfetti(isWin) {
 }
 
 function next() {
-  if (pos + 1 < set.length) { pos++; draw(); }
-  else finish();
+  if (pos + 1 < set.length) {
+    pos++;
+    draw();
+    saveProgress();
+  } else finish();
 }
 
 async function finish() {
@@ -1300,25 +1389,32 @@ async function bulkDeleteScores() {
   }
 }
 
+function renderPaidSubjectsList(checkedIds) {
+  const box = $("paidSubjectsList");
+  if (!box) return;
+  const paid = Array.isArray(checkedIds) ? checkedIds : [];
+  const subjects = CONFIG.SUBJECTS || [];
+  if (!subjects.length) {
+    box.innerHTML = "<p class='fine'>Tidak ada mapel di config.</p>";
+    return;
+  }
+  box.innerHTML = subjects.map(s => {
+    const on = paid.includes(s.id) ? "checked" : "";
+    return `<label class="check"><input type="checkbox" class="paid-sub" value="${s.id}" ${on}> ${s.emoji ? s.emoji + " " : ""}${s.name}</label>`;
+  }).join("");
+}
+
 async function loadAdminConfig() {
   const res = await api("getConfig");
-  if (res.ok) {
-    const paid = res.paid_subjects || [];
-    $("paid-pai").checked = paid.includes("pai");
-    $("paid-fiqih").checked = paid.includes("fiqih");
-    $("paid-bindo").checked = paid.includes("bindo");
-    if ($("paid-informatika")) $("paid-informatika").checked = paid.includes("informatika");
-  }
+  const paid = (res.ok && res.paid_subjects) ? res.paid_subjects : (paidSubjects || []);
+  renderPaidSubjectsList(paid);
+  // Muat juga mode soal dll. sudah ditangani caller terpisah
 }
 
 async function savePaid() {
-  const paid = [];
-  if ($("paid-pai").checked) paid.push("pai");
-  if ($("paid-fiqih").checked) paid.push("fiqih");
-  if ($("paid-bindo").checked) paid.push("bindo");
-  if ($("paid-informatika") && $("paid-informatika").checked) paid.push("informatika");
+  const paid = [...document.querySelectorAll("#paidSubjectsList .paid-sub:checked")].map(c => c.value);
   const res = await api("adminSetPaid", { token: adminToken, paid_subjects: paid });
-  $("configMsg").textContent = res.ok ? "✅ Tersimpan" : (res.error || "Gagal");
+  $("configMsg").textContent = res.ok ? "✅ Tersimpan (" + paid.length + " mapel berbayar)" : (res.error || "Gagal");
   if (res.ok) paidSubjects = paid;
 }
 
@@ -1452,15 +1548,23 @@ function init() {
   $("btnPause") && ($("btnPause").onclick = pauseQuiz);
   $("btnResumeYes") && ($("btnResumeYes").onclick = async () => {
     $("resumeModal").classList.remove("show");
+    window.__pendingStart = null;
     const prog = loadProgress();
     if (!(await resumeProgress(prog))) alert("Gagal melanjutkan. Mulai baru saja ya.");
   });
   $("btnResumeNo") && ($("btnResumeNo").onclick = () => {
     clearProgress();
     $("resumeModal").classList.remove("show");
+    // Jika user baru saja klik Mulai lalu pilih "Mulai baru"
+    const pending = window.__pendingStart;
+    window.__pendingStart = null;
+    if (pending && pending.list && pending.list.length) {
+      start(pending.list, pending.label, { forceNew: true });
+    }
   });
   $("btnResumeLater") && ($("btnResumeLater").onclick = () => {
     $("resumeModal").classList.remove("show");
+    window.__pendingStart = null;
   });
   $("btnLogout").onclick = logout;
   $("btnGuide").onclick = () => page("guide");
@@ -1475,7 +1579,10 @@ function init() {
   $("btnTen").onclick = () => start(mix(bank).slice(0, 10), "Tantangan 10 Soal");
   $("btnBackSubject").onclick = () => page("home");
   $("homeBtn").onclick = () => {
-    if (confirm("Kembali ke beranda? Latihan ini akan diakhiri.")) page("subjectHome");
+    if (confirm("Simpan progres & kembali? Kamu bisa lanjut nanti.")) {
+      saveProgress();
+      page("subjectHome");
+    }
   };
 
   $("next").onclick = next;

@@ -35,7 +35,7 @@
   <link rel="stylesheet" href="https://silverhawk.web.id/lock/lock.css">
 </head>
 <body
-  data-shlock-mode="ultimate"
+  data-shlock-mode="normal"
   data-shlock-domain="tes.silverhawk.web.id,localhost,127.0.0.1"
   data-shlock-brand="Petualangan Pintar"
   data-shlock-social="https://instagram.com/teddyskom63">
@@ -413,12 +413,8 @@
             </button>
             <div id="cfg-paid" class="collapse-body" hidden>
               <div class="collapse-inner">
-                <p class="fine">Centang mapel yang ingin dijadikan berbayar:</p>
-                <div class="check-list">
-                  <label class="check"><input type="checkbox" id="paid-pai" value="pai"> PAI / ASAS</label>
-                  <label class="check"><input type="checkbox" id="paid-fiqih" value="fiqih"> Fiqih</label>
-                  <label class="check"><input type="checkbox" id="paid-bindo" value="bindo"> Bahasa Indonesia</label>
-                </div>
+                <p class="fine">Centang mapel yang ingin dijadikan berbayar (semua mapel dari config):</p>
+                <div class="check-list" id="paidSubjectsList"></div>
                 <div class="admin-actions-row">
                   <button id="btnSavePaid" class="primary">Simpan</button>
                 </div>

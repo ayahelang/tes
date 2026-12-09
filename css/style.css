@@ -1405,3 +1405,60 @@ footer {
 .quizbar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
 .quizbar #btnPause { flex-shrink: 0; }
 #resumeModal .modal-card { max-width: 420px; }
+
+/* ===== v2.3.2 fixes: paid list, cselect overflow, mobile auth ===== */
+#paidSubjectsList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 280px;
+  overflow-y: auto;
+  padding: 4px 2px;
+}
+.cselect-option.cselect-custom {
+  background: #fff8e1;
+  color: #5a4a10;
+  font-weight: 800;
+  border-bottom: 1px solid #f0e0a8;
+}
+/* Dropdown tidak terpotong panel collapse */
+.collapsible-section.cselect-host-open {
+  overflow: visible !important;
+  position: relative;
+  z-index: 40;
+}
+.collapsible-section.cselect-host-open .collapse-body,
+.collapsible-section.cselect-host-open .collapse-inner {
+  overflow: visible !important;
+}
+.cselect.open {
+  z-index: 80;
+  position: relative;
+}
+.cselect-panel {
+  max-height: min(320px, 55vh);
+}
+.cselect-options {
+  max-height: min(240px, 40vh);
+}
+
+/* Mobile auth card & safe area */
+@media (max-width: 600px) {
+  .auth-card {
+    margin: 16px auto;
+    padding: 22px 18px;
+    max-width: 100%;
+  }
+  .wrap {
+    width: min(100% - 16px, 1000px);
+    margin: 12px auto 80px;
+  }
+  body {
+    min-height: 100dvh;
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+  #auth.screen.active {
+    display: block;
+    min-height: 60vh;
+  }
+}
