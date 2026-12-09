@@ -1009,10 +1009,14 @@ function showReactOverlay(emoji, text, kind) {
   setTimeout(() => el.classList.remove("show"), 1800);
 }
 
-/** Konfeti: ukuran random, jatuh lebih lambat jika lebih besar (+ sedikit noise) */
-function spawnConfettiPieces(box, icons, count, maxClearMs) {
+/** Konfeti: ukuran random, jatuh beda kecepatan; dibersihkan setelah semua selesai fade */
+function spawnConfettiPieces(box, icons, count) {
   if (!box) return;
   box.innerHTML = "";
+  if (box._clearTimer) {
+    clearTimeout(box._clearTimer);
+    box._clearTimer = null;
+  }
   let longest = 0;
   for (let i = 0; i < count; i++) {
     const s = document.createElement("span");
@@ -1024,25 +1028,27 @@ function spawnConfettiPieces(box, icons, count, maxClearMs) {
     const size = 12 + Math.random() * 24;
     s.style.fontSize = size + "px";
 
-    // Besar → cenderung lebih lambat; kecil → lebih cepat. Tetap ada random.
-    // size 12 → ~1.2s, size 36 → ~4.2s, plus noise ±40%
-    const base = 1.0 + (size - 12) / 24 * 2.8;
-    const duration = Math.max(0.85, base * (0.6 + Math.random() * 0.8));
-    const delay = Math.random() * 0.9;
+    // Besar → cenderung lebih lambat; kecil → lebih cepat + noise
+    const base = 1.4 + (size - 12) / 24 * 3.2; // ~1.4s … ~4.6s
+    const duration = Math.max(1.1, base * (0.65 + Math.random() * 0.75));
+    const delay = Math.random() * 1.15; // start tidak bareng
     s.style.animationDuration = duration + "s";
     s.style.animationDelay = delay + "s";
 
-    // Drift horizontal & putaran acak
-    const drift = (Math.random() * 120 - 60) | 0;
-    const spin = (Math.random() > 0.5 ? 1 : -1) * (280 + Math.random() * 400) | 0;
+    // Drift & putaran acak
+    const drift = (Math.random() * 140 - 70) | 0;
+    const spin = (Math.random() > 0.5 ? 1 : -1) * (240 + Math.random() * 480) | 0;
     s.style.setProperty("--drift", drift + "px");
     s.style.setProperty("--spin", spin + "deg");
 
     longest = Math.max(longest, (duration + delay) * 1000);
     box.appendChild(s);
   }
-  const clearAt = Math.min(maxClearMs || 5000, longest + 200);
-  setTimeout(() => { if (box) box.innerHTML = ""; }, clearAt);
+  // Hapus DOM hanya setelah butir paling lambat selesai fade
+  box._clearTimer = setTimeout(() => {
+    box.innerHTML = "";
+    box._clearTimer = null;
+  }, longest + 120);
 }
 
 function miniConfetti(isWin) {
@@ -1050,7 +1056,7 @@ function miniConfetti(isWin) {
   const icons = isWin
     ? ["🎉", "⭐", "✨", "🌟", "💚", "🏆", "🎈"]
     : ["💪", "🌱", "✨", "💚", "🌟", "🙌"];
-  spawnConfettiPieces(box, icons, isWin ? 36 : 22, 4500);
+  spawnConfettiPieces(box, icons, isWin ? 36 : 22);
 }
 
 function next() {
@@ -1216,7 +1222,7 @@ function tone(kind) {
 function confetti() {
   const box = $("confetti");
   const icons = ["🎉", "⭐", "✨", "🌟", "💚", "🏆", "🎈", "🎊"];
-  spawnConfettiPieces(box, icons, 55, 5500);
+  spawnConfettiPieces(box, icons, 55);
 }
 
 /* ADMIN */

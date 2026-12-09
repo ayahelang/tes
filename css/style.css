@@ -416,7 +416,7 @@ button:disabled { opacity: .55; cursor: not-allowed; transform: none; }
 }
 .modal-card h3 { margin-top: 0; }
 
-/* CONFETTI — kecepatan per-item lewat animation-duration (inline JS) */
+/* CONFETTI — duration/delay per-item di JS; fade-out bertahap, tidak hilang bareng */
 #confetti {
   position: fixed;
   inset: 0;
@@ -428,21 +428,29 @@ button:disabled { opacity: .55; cursor: not-allowed; transform: none; }
   position: absolute;
   top: -40px;
   will-change: transform, opacity;
-  /* duration & delay di-set per elemen di JS */
   animation-name: fall;
-  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  animation-timing-function: linear;
   animation-fill-mode: forwards;
 }
 @keyframes fall {
   0% {
     transform: translate3d(0, 0, 0) rotate(0deg);
+    opacity: 0;
+  }
+  8% {
     opacity: 1;
   }
-  85% {
+  55% {
     opacity: 1;
+  }
+  78% {
+    opacity: 0.85;
+  }
+  90% {
+    opacity: 0.35;
   }
   100% {
-    transform: translate3d(var(--drift, 0px), 110vh, 0) rotate(var(--spin, 360deg));
+    transform: translate3d(var(--drift, 0px), 112vh, 0) rotate(var(--spin, 360deg));
     opacity: 0;
   }
 }
