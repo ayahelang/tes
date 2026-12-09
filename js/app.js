@@ -317,6 +317,7 @@ function enterApp() {
   renderSubjects();
   page("home");
   loadHall();
+  setTimeout(offerResumeIfAny, 400);
 }
 
 
@@ -622,13 +623,96 @@ function shuffleOptions(q) {
   };
 }
 
+
+function progressKey() {
+  const uid = (currentUser && currentUser.id) || "guest";
+  return "pp_progress_" + uid;
+}
+
+function saveProgress() {
+  if (!currentUser || !currentSubject || !set.length) return;
+  // Simpan jawaban yang sudah diungkap saja (last), posisi, dan set soal (sudah diacak)
+  const payload = {
+    subjectId: currentSubject.id,
+    subjectName: currentSubject.name,
+    label: ($("topic") && $("topic").textContent) || currentSubject.name,
+    pos: pos,
+    last: last.map(a => ({
+      qid: a.q.id,
+      choice: a.choice,
+      ok: a.ok,
+      q: a.q
+    })),
+    set: set,
+    savedAt: new Date().toISOString()
+  };
+  try {
+    localStorage.setItem(progressKey(), JSON.stringify(payload));
+  } catch (e) {}
+}
+
+function loadProgress() {
+  try {
+    const raw = localStorage.getItem(progressKey());
+    if (!raw) return null;
+    return JSON.parse(raw);
+  } catch (e) { return null; }
+}
+
+function clearProgress() {
+  try { localStorage.removeItem(progressKey()); } catch (e) {}
+}
+
+function pauseQuiz() {
+  if (!set.length) return;
+  clearCountdown();
+  saveProgress();
+  alert("Progres disimpan. Kamu bisa lanjut lagi nanti, bahkan setelah logout atau menutup browser.");
+  page("home");
+}
+
+async function resumeProgress(prog) {
+  if (!prog || !prog.subjectId) return false;
+  const sub = (CONFIG.SUBJECTS || []).find(s => s.id === prog.subjectId);
+  if (!sub) { clearProgress(); return false; }
+  currentSubject = sub;
+  // Jangan acak ulang — pakai set tersimpan
+  set = prog.set || [];
+  last = (prog.last || []).map(a => ({ q: a.q, choice: a.choice, ok: a.ok }));
+  pos = Math.min(Math.max(0, prog.pos || 0), Math.max(0, set.length - 1));
+  if (!set.length) { clearProgress(); return false; }
+  $("topic").textContent = prog.label || sub.name;
+  $("subjectTitle").textContent = (sub.emoji ? sub.emoji + " " : "") + sub.name;
+  page("quiz");
+  draw();
+  return true;
+}
+
+function offerResumeIfAny() {
+  const prog = loadProgress();
+  if (!prog || !prog.set || !prog.set.length) return;
+  const el = $("resumeModal");
+  if (!el) return;
+  const when = prog.savedAt ? new Date(prog.savedAt).toLocaleString("id-ID") : "";
+  const info = $("resumeInfo");
+  if (info) {
+    info.textContent = "Mapel: " + (prog.subjectName || prog.subjectId) +
+      " · Soal ke-" + ((prog.pos || 0) + 1) + "/" + prog.set.length +
+      (when ? " · Disimpan: " + when : "");
+  }
+  el.classList.add("show");
+}
+
+
 function start(list, label) {
   if (!list.length) return;
-  // Acak urutan soal + acak posisi jawaban tiap soal
+  // Acak urutan soal + acak posisi jawaban tiap soal (setiap mulai/ulang)
+  clearProgress();
   set = mix(list).map(shuffleOptions);
   pos = 0; last = [];
   $("topic").textContent = label || currentSubject.name;
   page("quiz"); draw();
+  saveProgress();
 }
 
 function clearCountdown() {
@@ -723,6 +807,7 @@ function revealAnswer(i) {
   const q = set[pos];
   const ok = (typeof q.answer === "number") ? (i === q.answer) : false;
   last.push({ q, choice: i, ok });
+  saveProgress();
 
   document.querySelectorAll(".choice").forEach(b => {
     b.disabled = true;
@@ -794,6 +879,7 @@ function next() {
 }
 
 async function finish() {
+  clearProgress();
   const good = last.filter(x => x.ok).length;
   const bad = last.length - good;
   const score = Math.round(good / last.length * 100);
@@ -888,13 +974,10 @@ async function loadHall() {
 
 function shareWA() {
   const text = encodeURIComponent(
-    "Halo! Aku baru saja latihan di *Petualangan Pintar*
-" +
-    "Nama: " + (currentUser ? currentUser.name : "") + "
-" +
-    "Yuk ikut belajar juga!
-" +
-    "👉 https://tes.silverhawk.web.id"
+    "Halo! Aku baru saja latihan di *Petualangan Pintar*\n" +
+    "Nama: " + (currentUser ? currentUser.name : "") + "\n" +
+    "Yuk ikut belajar juga!\n" +
+    "https://tes.silverhawk.web.id"
   );
   window.open("https://wa.me/?text=" + text, "_blank");
 }
@@ -906,22 +989,13 @@ function shareResultWA() {
   const right = ($("right") && $("right").textContent) || "-";
   const wrong = ($("wrong") && $("wrong").textContent) || "-";
   const text = encodeURIComponent(
-    "🏆 *Hasil Petualangan Pintar*
-
-" +
-    "Nama: *" + nama + "*
-" +
-    "Mapel: " + mapel + "
-" +
-    "Nilai: *" + score + "*
-" +
-    "Benar: " + right + " · Perlu latihan: " + wrong + "
-
-" +
-    "Aku sudah coba, seru! Yuk ikut latihan juga 😊
-" +
-    "Daftar gratis di:
-👉 https://tes.silverhawk.web.id"
+    "Hasil Petualangan Pintar\n\n" +
+    "Nama: " + nama + "\n" +
+    "Mapel: " + mapel + "\n" +
+    "Nilai: " + score + "\n" +
+    "Benar: " + right + " / Perlu latihan: " + wrong + "\n\n" +
+    "Aku sudah coba, seru! Yuk ikut latihan juga\n" +
+    "Daftar gratis di:\nhttps://tes.silverhawk.web.id"
   );
   window.open("https://wa.me/?text=" + text, "_blank");
 }
@@ -1375,6 +1449,19 @@ function init() {
   };
   $("btnShare").onclick = shareWA;
   $("btnShareResult") && ($("btnShareResult").onclick = shareResultWA);
+  $("btnPause") && ($("btnPause").onclick = pauseQuiz);
+  $("btnResumeYes") && ($("btnResumeYes").onclick = async () => {
+    $("resumeModal").classList.remove("show");
+    const prog = loadProgress();
+    if (!(await resumeProgress(prog))) alert("Gagal melanjutkan. Mulai baru saja ya.");
+  });
+  $("btnResumeNo") && ($("btnResumeNo").onclick = () => {
+    clearProgress();
+    $("resumeModal").classList.remove("show");
+  });
+  $("btnResumeLater") && ($("btnResumeLater").onclick = () => {
+    $("resumeModal").classList.remove("show");
+  });
   $("btnLogout").onclick = logout;
   $("btnGuide").onclick = () => page("guide");
   $("btnGuideBack").onclick = () => currentUser ? page("home") : showAuth("login");

@@ -148,6 +148,7 @@
   <section id="quiz" class="screen">
     <div class="quizbar">
       <button class="light" id="homeBtn">← Beranda</button>
+      <button class="light" id="btnPause" title="Simpan & istirahat">⏸️ Istirahat</button>
       <b id="counter">1 / 10</b>
     </div>
     <div class="track"><div id="fill"></div></div>
@@ -504,6 +505,19 @@
   </section>
 
 </main>
+
+<!-- Resume Modal -->
+<div id="resumeModal" class="modal">
+  <div class="modal-card">
+    <h3>⏸️ Latihan tersimpan</h3>
+    <p id="resumeInfo">Kamu punya latihan yang belum selesai.</p>
+    <div class="actions" style="flex-direction:column;gap:8px;margin-top:12px">
+      <button class="primary" id="btnResumeYes">▶️ Lanjutkan</button>
+      <button class="light" id="btnResumeNo">Mulai baru (hapus progres)</button>
+      <button class="outline" id="btnResumeLater">Nanti saja</button>
+    </div>
+  </div>
+</div>
 
 <!-- Paid Modal -->
 <div id="paidModal" class="modal">

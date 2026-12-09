@@ -1401,3 +1401,7 @@ footer {
 #admin .cselect-option {
   color: #0f172a;
 }
+
+.quizbar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.quizbar #btnPause { flex-shrink: 0; }
+#resumeModal .modal-card { max-width: 420px; }
