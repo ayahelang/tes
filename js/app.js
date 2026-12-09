@@ -296,6 +296,7 @@ function enterApp() {
   $("userName").textContent = currentUser.name;
   $("brandName").textContent = currentUser.name;
   loadConfig();
+  wireSubjectFilters();
   renderSubjects();
   page("home");
   loadHall();
@@ -464,6 +465,7 @@ async function loadConfig() {
     paymentInfo = res.payment_info || CONFIG.PAYMENT_INFO_FALLBACK;
     if (res.question_mode) questionMode = res.question_mode;
     updateExamButtonVisibility();
+    renderSubjects();
   }
 }
 
@@ -473,20 +475,81 @@ function isUnlocked(subjectId) {
   return (currentUser.unlocked_paid || []).includes(subjectId);
 }
 
+function subjectMeta(s) {
+  const jenjang = s.jenjang || "SD";
+  const kelas = s.kelas != null ? s.kelas : 2;
+  const sem = s.semesterLabel || (s.semester === 2 ? "Genap" : "Ganjil");
+  return { jenjang, kelas, sem, label: jenjang + " · Kelas " + kelas + " · Semester " + sem };
+}
+
+function getSubjectFilters() {
+  return {
+    q: (($("subjectSearch") && $("subjectSearch").value) || "").trim().toLowerCase(),
+    jenjang: ($("filterJenjang") && $("filterJenjang").value) || "",
+    kelas: ($("filterKelas") && $("filterKelas").value) || "",
+    semester: ($("filterSemester") && $("filterSemester").value) || ""
+  };
+}
+
 function renderSubjects() {
   const box = $("subjects");
-  box.innerHTML = CONFIG.SUBJECTS.map(s => {
+  if (!box) return;
+  const f = getSubjectFilters();
+  const list = CONFIG.SUBJECTS.filter(s => {
+    const m = subjectMeta(s);
+    if (f.jenjang && m.jenjang !== f.jenjang) return false;
+    if (f.kelas && String(m.kelas) !== String(f.kelas)) return false;
+    if (f.semester) {
+      const want = f.semester === "1" ? "Ganjil" : f.semester === "2" ? "Genap" : f.semester;
+      if (m.sem !== want && String(s.semester) !== String(f.semester)) return false;
+    }
+    if (f.q) {
+      const hay = (s.name + " " + (s.desc || "") + " " + m.label).toLowerCase();
+      if (!hay.includes(f.q)) return false;
+    }
+    return true;
+  });
+
+  if (!list.length) {
+    box.innerHTML = "<p class='muted' style='padding:12px'>Tidak ada mapel yang cocok dengan filter.</p>";
+    return;
+  }
+
+  box.innerHTML = list.map(s => {
     const locked = isPaid(s.id) && !isUnlocked(s.id);
+    const m = subjectMeta(s);
     return `<button class="subject-card ${locked ? "locked" : ""}" data-id="${s.id}">
-      <span class="emoji">${s.emoji}</span>
+      <span class="emoji">${s.emoji || "📘"}</span>
       <strong>${s.name}</strong>
-      <small>${s.desc}</small>
+      <small>${s.desc || ""}</small>
+      <span class="level-badge">${m.label}</span>
       ${locked ? '<span class="lock-badge">🔒 Berbayar</span>' : ''}
     </button>`;
   }).join("");
+
   box.querySelectorAll(".subject-card").forEach(btn => {
     btn.onclick = () => selectSubject(btn.dataset.id);
   });
+}
+
+function wireSubjectFilters() {
+  ["subjectSearch", "filterJenjang", "filterKelas", "filterSemester"].forEach(id => {
+    const el = $(id);
+    if (!el || el._wiredFilter) return;
+    el._wiredFilter = true;
+    el.addEventListener(id === "subjectSearch" ? "input" : "change", renderSubjects);
+  });
+  const clear = $("btnClearFilter");
+  if (clear && !clear._wiredFilter) {
+    clear._wiredFilter = true;
+    clear.onclick = () => {
+      if ($("subjectSearch")) $("subjectSearch").value = "";
+      if ($("filterJenjang")) $("filterJenjang").value = "";
+      if ($("filterKelas")) $("filterKelas").value = "";
+      if ($("filterSemester")) $("filterSemester").value = "";
+      renderSubjects();
+    };
+  }
 }
 
 async function selectSubject(id) {
@@ -504,7 +567,7 @@ async function selectSubject(id) {
     bank._secure = pack.secure;
     bank._source = pack.source;
     $("subjectTitle").textContent = (sub.emoji ? sub.emoji + " " : "") + sub.name;
-    $("bankCount").textContent = bank.length + " soal · sumber: " + (pack.source || "?");
+    $("bankCount").textContent = bank.length + " soal";
     const topics = [...new Set(bank.map(q => q.topic).filter(Boolean))];
     $("topics").innerHTML = topics.map(t => {
       const count = bank.filter(q => q.topic === t).length;
@@ -1305,7 +1368,7 @@ function init() {
       bank = pack.list;
       bank._secure = pack.secure;
       bank._source = pack.source;
-      $("bankCount").textContent = bank.length + " soal · Mode UJIAN · " + (pack.source || "");
+      $("bankCount").textContent = bank.length + " soal · Mode Ujian";
       start(bank, "Ujian " + currentSubject.name);
     } catch (e) {
       hideLoading();

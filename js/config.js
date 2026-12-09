@@ -12,28 +12,44 @@ const CONFIG = {
       name: "Seni Rupa",
       emoji: "🎨",
       file: "data/questions-senirupa.json",
-      desc: "Garis, warna, bangun datar, bentuk, unsur 2D"
+      desc: "Garis, warna, bangun datar, bentuk, unsur 2D",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     },
     {
       id: "sunda",
       name: "Bahasa Sunda",
       emoji: "🏞️",
       file: "data/questions-sunda.json",
-      desc: "Tata krama, kabersihan, tata tertib, sato, pernyataan bener/salah"
+      desc: "Tata krama, kabersihan, tata tertib, sato, pernyataan bener/salah",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     },
     {
       id: "matematika",
       name: "Matematika",
       emoji: "🔢",
       file: "data/questions-matematika.json",
-      desc: "Bilangan, hitung, bangun, posisi, pola"
+      desc: "Bilangan, hitung, bangun, posisi, pola",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     },
     {
       id: "pancasila",
       name: "Pendidikan Pancasila",
       emoji: "🇮🇩",
       file: "data/questions-pancasila.json",
-      desc: "Aturan, nilai Pancasila, pahlawan, hormat orang tua"
+      desc: "Aturan, nilai Pancasila, pahlawan, hormat orang tua",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     },
 
     {
@@ -41,42 +57,66 @@ const CONFIG = {
       name: "PAI / ASAS",
       emoji: "📖",
       file: "data/questions-pai.json",
-      desc: "Al-Qur'an Hadis & PAI Kelas 2"
+      desc: "Al-Qur'an Hadis & PAI Kelas 2",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     },
     {
       id: "fiqih",
       name: "Fiqih",
       emoji: "🕌",
       file: "data/questions-fiqih.json",
-      desc: "Azan, Ikamah, Salat Fardu"
+      desc: "Azan, Ikamah, Salat Fardu",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     },
     {
       id: "bindo",
       name: "Bahasa Indonesia",
       emoji: "🇮🇩",
       file: "data/questions-bindo.json",
-      desc: "Perasaan, Kapital, Kata Kerja, Rambu"
+      desc: "Perasaan, Kapital, Kata Kerja, Rambu",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     },
     {
       id: "informatika",
       name: "Informatika",
       emoji: "💻",
       file: "data/questions-informatika.json",
-      desc: "Alat elektronik rumah & perangkat komputer"
+      desc: "Alat elektronik rumah & perangkat komputer",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     },
     {
       id: "quranhadis",
       name: "Al-Qur'an Hadis",
       emoji: "📖",
       file: "data/questions-quranhadis.json",
-      desc: "Al-Asr, At-Takasur, amal saleh, sikap terpuji"
+      desc: "Al-Asr, At-Takasur, amal saleh, sikap terpuji",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     },
     {
       id: "english",
       name: "Bahasa Inggris",
       emoji: "🇬🇧",
       file: "data/questions-english.json",
-      desc: "There is/are, classroom objects, numbers 1–20"
+      desc: "There is/are, classroom objects, numbers 1–20",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     }
   ],
 
