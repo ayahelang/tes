@@ -556,12 +556,27 @@ function subjectMeta(s) {
   return { jenjang, kelas, sem, label: jenjang + " · Kelas " + kelas + " · Semester " + sem };
 }
 
+/** Meta progres istirahat untuk satu mapel (null jika tidak ada) */
+function getRestInfo(subjectId) {
+  const prog = loadProgress(subjectId);
+  if (!prog || !prog.set || !prog.set.length) return null;
+  const done = (prog.answeredCount != null) ? prog.answeredCount : ((prog.last || []).length);
+  if (done <= 0) return null;
+  return {
+    done,
+    total: prog.set.length,
+    next: Math.min(done + 1, prog.set.length),
+    label: prog.label || prog.subjectName || ""
+  };
+}
+
 function getSubjectFilters() {
   return {
     q: (($("subjectSearch") && $("subjectSearch").value) || "").trim().toLowerCase(),
     jenjang: ($("filterJenjang") && $("filterJenjang").value) || "",
     kelas: ($("filterKelas") && $("filterKelas").value) || "",
-    semester: ($("filterSemester") && $("filterSemester").value) || ""
+    semester: ($("filterSemester") && $("filterSemester").value) || "",
+    restOnly: !!( $("filterRestOnly") && $("filterRestOnly").checked )
   };
 }
 
@@ -571,14 +586,17 @@ function renderSubjects() {
   const f = getSubjectFilters();
   const list = CONFIG.SUBJECTS.filter(s => {
     const m = subjectMeta(s);
+    const rest = getRestInfo(s.id);
     if (f.jenjang && m.jenjang !== f.jenjang) return false;
     if (f.kelas && String(m.kelas) !== String(f.kelas)) return false;
     if (f.semester) {
       const want = f.semester === "1" ? "Ganjil" : f.semester === "2" ? "Genap" : f.semester;
       if (m.sem !== want && String(s.semester) !== String(f.semester)) return false;
     }
+    if (f.restOnly && !rest) return false;
     if (f.q) {
-      const hay = (s.name + " " + (s.desc || "") + " " + m.label).toLowerCase();
+      const restWords = rest ? ("istirahat pause lanjut tersimpan " + rest.done + "/" + rest.total) : "";
+      const hay = (s.name + " " + (s.desc || "") + " " + m.label + " " + restWords).toLowerCase();
       if (!hay.includes(f.q)) return false;
     }
     return true;
@@ -592,11 +610,16 @@ function renderSubjects() {
   box.innerHTML = list.map(s => {
     const locked = isPaid(s.id) && !isUnlocked(s.id);
     const m = subjectMeta(s);
-    return `<button class="subject-card ${locked ? "locked" : ""}" data-id="${s.id}">
+    const rest = getRestInfo(s.id);
+    const restBadge = rest
+      ? `<span class="rest-badge" title="Progres tersimpan">⏸️ Istirahat · soal ${rest.next}/${rest.total}</span>`
+      : "";
+    return `<button class="subject-card ${locked ? "locked" : ""} ${rest ? "has-rest" : ""}" data-id="${s.id}">
       <span class="emoji">${s.emoji || "📘"}</span>
       <strong>${s.name}</strong>
       <small>${s.desc || ""}</small>
       <span class="level-badge">${m.label}</span>
+      ${restBadge}
       ${locked ? '<span class="lock-badge">🔒 Berbayar</span>' : ''}
     </button>`;
   }).join("");
@@ -607,11 +630,12 @@ function renderSubjects() {
 }
 
 function wireSubjectFilters() {
-  ["subjectSearch", "filterJenjang", "filterKelas", "filterSemester"].forEach(id => {
+  ["subjectSearch", "filterJenjang", "filterKelas", "filterSemester", "filterRestOnly"].forEach(id => {
     const el = $(id);
     if (!el || el._wiredFilter) return;
     el._wiredFilter = true;
-    el.addEventListener(id === "subjectSearch" ? "input" : "change", renderSubjects);
+    const ev = (id === "subjectSearch") ? "input" : "change";
+    el.addEventListener(ev, renderSubjects);
   });
   const clear = $("btnClearFilter");
   if (clear && !clear._wiredFilter) {
@@ -621,6 +645,7 @@ function wireSubjectFilters() {
       if ($("filterJenjang")) $("filterJenjang").value = "";
       if ($("filterKelas")) $("filterKelas").value = "";
       if ($("filterSemester")) $("filterSemester").value = "";
+      if ($("filterRestOnly")) $("filterRestOnly").checked = false;
       renderSubjects();
     };
   }
@@ -786,6 +811,7 @@ function pauseQuiz() {
   saveProgress();
   alert("Progres " + (currentSubject ? currentSubject.name : "") + " disimpan. Mapel lain tidak terpengaruh. Buka mapel yang sama untuk melanjutkan.");
   page("home");
+  try { renderSubjects(); } catch (e) {}
 }
 
 async function resumeProgress(prog) {
@@ -997,7 +1023,7 @@ function playCelebration() {
 }
 
 function playEncouragement() {
-  miniConfetti(false);
+  // Tanpa konfeti saat salah — hanya penyemangat
   showReactOverlay("💪", "Semangat! Coba lagi nanti ya", "encourage");
 }
 
@@ -1171,22 +1197,165 @@ function shareWA() {
   window.open("https://wa.me/?text=" + text, "_blank");
 }
 
-function shareResultWA() {
+/** Buat gambar kartu skor (Canvas) untuk dibagikan */
+function buildResultCardBlob() {
+  return new Promise((resolve) => {
+    const nama = (currentUser && currentUser.name) || "Siswa";
+    const mapel = (currentSubject && currentSubject.name) || "Latihan";
+    const emoji = (currentSubject && currentSubject.emoji) || "📘";
+    const score = ($("score") && $("score").textContent) || "0";
+    const right = ($("right") && $("right").textContent) || "0";
+    const wrong = ($("wrong") && $("wrong").textContent) || "0";
+    const stars = ($("earned") && $("earned").textContent) || "";
+    const title = ($("resultTitle") && $("resultTitle").textContent) || "Hasil latihan";
+
+    const W = 720, H = 960;
+    const c = document.createElement("canvas");
+    c.width = W; c.height = H;
+    const ctx = c.getContext("2d");
+
+    // Background
+    const g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, "#0f766e");
+    g.addColorStop(0.45, "#134e4a");
+    g.addColorStop(1, "#0b1220");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, H);
+
+    // Card panel
+    roundRect(ctx, 48, 60, W - 96, H - 140, 28);
+    ctx.fillStyle = "rgba(255,255,255,0.96)";
+    ctx.fill();
+
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#0f766e";
+    ctx.font = "bold 28px system-ui,Segoe UI,sans-serif";
+    ctx.fillText("Petualangan Pintar", W / 2, 120);
+
+    ctx.font = "48px system-ui,Segoe UI,sans-serif";
+    ctx.fillText(emoji, W / 2, 185);
+
+    ctx.fillStyle = "#0b1220";
+    ctx.font = "bold 36px system-ui,Segoe UI,sans-serif";
+    wrapText(ctx, title, W / 2, 240, W - 160, 42);
+
+    ctx.fillStyle = "#5a7a70";
+    ctx.font = "600 22px system-ui,Segoe UI,sans-serif";
+    ctx.fillText(nama + " · " + mapel, W / 2, 320);
+
+    // Score circle
+    ctx.beginPath();
+    ctx.arc(W / 2, 480, 110, 0, Math.PI * 2);
+    ctx.fillStyle = "#16a34a";
+    ctx.fill();
+    ctx.fillStyle = "#fff";
+    ctx.font = "bold 84px system-ui,Segoe UI,sans-serif";
+    ctx.fillText(String(score), W / 2, 510);
+    ctx.font = "600 22px system-ui,Segoe UI,sans-serif";
+    ctx.fillText("NILAI", W / 2, 545);
+
+    ctx.fillStyle = "#0b1220";
+    ctx.font = "600 26px system-ui,Segoe UI,sans-serif";
+    ctx.fillText("✅ Benar: " + right + "    💪 Latihan: " + wrong, W / 2, 640);
+    if (stars) {
+      ctx.font = "40px system-ui,Segoe UI,sans-serif";
+      ctx.fillText(stars, W / 2, 710);
+    }
+
+    ctx.fillStyle = "#5a7a70";
+    ctx.font = "600 18px system-ui,Segoe UI,sans-serif";
+    ctx.fillText("tes.silverhawk.web.id", W / 2, 800);
+    ctx.fillText("Silverhawk Network", W / 2, 830);
+
+    c.toBlob((blob) => resolve(blob), "image/png");
+  });
+}
+
+function roundRect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+
+function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
+  const words = String(text || "").split(/\s+/);
+  let line = "";
+  let yy = y;
+  for (let i = 0; i < words.length; i++) {
+    const test = line ? line + " " + words[i] : words[i];
+    if (ctx.measureText(test).width > maxWidth && line) {
+      ctx.fillText(line, x, yy);
+      line = words[i];
+      yy += lineHeight;
+    } else line = test;
+  }
+  if (line) ctx.fillText(line, x, yy);
+}
+
+async function shareResultWA() {
   const nama = (currentUser && currentUser.name) || "Siswa";
   const mapel = (currentSubject && currentSubject.name) || "latihan";
   const score = ($("score") && $("score").textContent) || "-";
   const right = ($("right") && $("right").textContent) || "-";
   const wrong = ($("wrong") && $("wrong").textContent) || "-";
-  const text = encodeURIComponent(
+  const text =
     "Hasil Petualangan Pintar\n\n" +
     "Nama: " + nama + "\n" +
     "Mapel: " + mapel + "\n" +
     "Nilai: " + score + "\n" +
     "Benar: " + right + " / Perlu latihan: " + wrong + "\n\n" +
     "Aku sudah coba, seru! Yuk ikut latihan juga\n" +
-    "Daftar gratis di:\nhttps://tes.silverhawk.web.id"
-  );
-  window.open("https://wa.me/?text=" + text, "_blank");
+    "Daftar gratis di:\nhttps://tes.silverhawk.web.id";
+
+  const btn = $("btnShareResult");
+  const oldLabel = btn ? btn.textContent : "";
+  if (btn) { btn.disabled = true; btn.textContent = "Menyiapkan gambar…"; }
+
+  try {
+    const blob = await buildResultCardBlob();
+    if (!blob) throw new Error("blob gagal");
+    const file = new File([blob], "hasil-petualangan-pintar.png", { type: "image/png" });
+
+    // 1) Web Share API (HP modern) — gambar + teks sekaligus
+    if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
+      await navigator.share({
+        files: [file],
+        title: "Hasil Petualangan Pintar",
+        text: text
+      });
+      return;
+    }
+    if (navigator.share) {
+      try {
+        await navigator.share({ files: [file], title: "Hasil Petualangan Pintar", text: text });
+        return;
+      } catch (e) {
+        if (e && e.name === "AbortError") return;
+      }
+    }
+
+    // 2) Fallback: unduh gambar + buka WA dengan teks
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "hasil-petualangan-pintar.png";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 4000);
+
+    alert("Gambar hasil skor sudah diunduh.\nLampirkan gambar itu di WhatsApp, teksnya sudah disiapkan.");
+    window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
+  } catch (e) {
+    console.warn(e);
+    window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
+  } finally {
+    if (btn) { btn.disabled = false; btn.textContent = oldLabel || "📲 Bagikan hasil ke WhatsApp"; }
+  }
 }
 
 function tone(kind) {

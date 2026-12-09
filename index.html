@@ -92,7 +92,7 @@
     <div class="panel">
       <h2>📚 Pilih Mata Pelajaran</h2>
       <div class="subject-filters">
-        <input type="search" id="subjectSearch" placeholder="Cari mapel..." autocomplete="off">
+        <input type="search" id="subjectSearch" placeholder="Cari mapel / istirahat..." autocomplete="off">
         <select id="filterJenjang" aria-label="Jenjang">
           <option value="">Semua jenjang</option>
           <option value="SD">SD</option>
@@ -115,6 +115,9 @@
           <option value="1">Semester 1 (Ganjil)</option>
           <option value="2">Semester 2 (Genap)</option>
         </select>
+        <label class="filter-rest-check" title="Tampilkan hanya mapel yang sedang istirahat">
+          <input type="checkbox" id="filterRestOnly"> ⏸️ Sedang istirahat
+        </label>
         <button type="button" id="btnClearFilter" class="light">Reset</button>
       </div>
       <div id="subjects" class="subjects"></div>
