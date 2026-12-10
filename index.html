@@ -81,9 +81,18 @@
         <h1>Halo, <span id="userName">Siswa</span>!<br><em>Siap jadi bintang?</em></h1>
         <p>Pilih mata pelajaran di bawah. Salah tidak apa-apa, kita coba lagi sampai bisa! 💚</p>
         <div class="hero-btns">
-          <button class="light" id="btnHall">🏆 Hall of Fame</button>
-          <button class="light" id="btnDonate">☕ Traktir Kopi</button>
-          <button class="light" id="btnRequestSoal">📝 Minta Soal Baru</button>
+          <button type="button" class="light hero-action" id="btnHall" title="Hall of Fame" aria-label="Hall of Fame">
+            <span class="hero-ico" aria-hidden="true">🏆</span>
+            <span class="hero-label">Hall of Fame</span>
+          </button>
+          <button type="button" class="light hero-action" id="btnDonate" title="Traktir Kopi" aria-label="Traktir Kopi">
+            <span class="hero-ico" aria-hidden="true">☕</span>
+            <span class="hero-label">Traktir Kopi</span>
+          </button>
+          <button type="button" class="light hero-action" id="btnRequestSoal" title="Minta Soal Baru" aria-label="Minta Soal Baru">
+            <span class="hero-ico" aria-hidden="true">📝</span>
+            <span class="hero-label">Minta Soal Baru</span>
+          </button>
         </div>
       </div>
       <div class="mascot">🦅<small>Kamu hebat!</small></div>
@@ -92,33 +101,42 @@
     <div class="panel">
       <h2>📚 Pilih Mata Pelajaran</h2>
       <div class="subject-filters">
-        <input type="search" id="subjectSearch" placeholder="Cari mapel / istirahat..." autocomplete="off">
-        <select id="filterJenjang" aria-label="Jenjang">
-          <option value="">Semua jenjang</option>
-          <option value="SD">SD</option>
-          <option value="SMP">SMP</option>
-        </select>
-        <select id="filterKelas" aria-label="Kelas">
-          <option value="">Semua kelas</option>
-          <option value="1">Kelas 1</option>
-          <option value="2">Kelas 2</option>
-          <option value="3">Kelas 3</option>
-          <option value="4">Kelas 4</option>
-          <option value="5">Kelas 5</option>
-          <option value="6">Kelas 6</option>
-          <option value="7">Kelas 7</option>
-          <option value="8">Kelas 8</option>
-          <option value="9">Kelas 9</option>
-        </select>
-        <select id="filterSemester" aria-label="Semester">
-          <option value="">Semua semester</option>
-          <option value="1">Semester 1 (Ganjil)</option>
-          <option value="2">Semester 2 (Genap)</option>
-        </select>
-        <label class="filter-rest-check" title="Tampilkan hanya mapel yang sedang istirahat">
-          <input type="checkbox" id="filterRestOnly"> ⏸️ Sedang istirahat
-        </label>
-        <button type="button" id="btnClearFilter" class="light">Reset</button>
+        <div class="filter-bar">
+          <input type="search" id="subjectSearch" placeholder="Cari mapel / istirahat..." autocomplete="off">
+          <button type="button" id="btnFilterToggle" class="light filter-toggle" aria-expanded="false" aria-controls="filterPanel" title="Filter mapel">
+            <span class="filter-toggle-ico" aria-hidden="true">⚙️</span>
+            <span class="filter-toggle-label">Filter</span>
+            <span class="filter-dot" hidden aria-hidden="true"></span>
+          </button>
+          <button type="button" id="btnClearFilter" class="light filter-reset" title="Reset filter">↺</button>
+        </div>
+        <div class="filter-panel" id="filterPanel">
+          <select id="filterJenjang" aria-label="Jenjang">
+            <option value="">Semua jenjang</option>
+            <option value="SD">SD</option>
+            <option value="SMP">SMP</option>
+          </select>
+          <select id="filterKelas" aria-label="Kelas">
+            <option value="">Semua kelas</option>
+            <option value="1">Kelas 1</option>
+            <option value="2">Kelas 2</option>
+            <option value="3">Kelas 3</option>
+            <option value="4">Kelas 4</option>
+            <option value="5">Kelas 5</option>
+            <option value="6">Kelas 6</option>
+            <option value="7">Kelas 7</option>
+            <option value="8">Kelas 8</option>
+            <option value="9">Kelas 9</option>
+          </select>
+          <select id="filterSemester" aria-label="Semester">
+            <option value="">Semua semester</option>
+            <option value="1">Semester 1 (Ganjil)</option>
+            <option value="2">Semester 2 (Genap)</option>
+          </select>
+          <label class="filter-rest-check" title="Tampilkan hanya mapel yang sedang istirahat">
+            <input type="checkbox" id="filterRestOnly"> ⏸️ Istirahat
+          </label>
+        </div>
       </div>
       <div id="subjects" class="subjects"></div>
     </div>

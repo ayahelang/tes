@@ -788,13 +788,25 @@ function renderSubjects() {
   });
 }
 
+function updateFilterActiveDot() {
+  const dot = document.querySelector("#btnFilterToggle .filter-dot");
+  if (!dot) return;
+  const f = getSubjectFilters();
+  const active = !!(f.jenjang || f.kelas || f.semester || f.restOnly);
+  if (active) dot.removeAttribute("hidden");
+  else dot.setAttribute("hidden", "");
+}
+
 function wireSubjectFilters() {
   ["subjectSearch", "filterJenjang", "filterKelas", "filterSemester", "filterRestOnly"].forEach(id => {
     const el = $(id);
     if (!el || el._wiredFilter) return;
     el._wiredFilter = true;
     const ev = (id === "subjectSearch") ? "input" : "change";
-    el.addEventListener(ev, renderSubjects);
+    el.addEventListener(ev, () => {
+      renderSubjects();
+      updateFilterActiveDot();
+    });
   });
   const clear = $("btnClearFilter");
   if (clear && !clear._wiredFilter) {
@@ -806,8 +818,21 @@ function wireSubjectFilters() {
       if ($("filterSemester")) $("filterSemester").value = "";
       if ($("filterRestOnly")) $("filterRestOnly").checked = false;
       renderSubjects();
+      updateFilterActiveDot();
     };
   }
+  const toggle = $("btnFilterToggle");
+  if (toggle && !toggle._wiredFilter) {
+    toggle._wiredFilter = true;
+    toggle.onclick = () => {
+      const panel = $("filterPanel");
+      if (!panel) return;
+      const open = !panel.classList.contains("open");
+      panel.classList.toggle("open", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+  }
+  updateFilterActiveDot();
 }
 
 async function selectSubject(id) {

@@ -462,10 +462,59 @@ button:disabled { opacity: .55; cursor: not-allowed; transform: none; }
   .mascot { font-size: 70px; }
   .top-actions button { padding: 8px 10px; font-size: 13px; }
   .summary { gap: 12px; }
+
+  /* Hero actions: satu baris icon saja (hemat vertikal) */
+  .hero-btns {
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .hero-action {
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    border-radius: 14px;
+  }
+  .hero-action .hero-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .hero-action .hero-ico {
+    font-size: 1.35rem;
+  }
 }
 
 /* ===== v2.1 additions ===== */
-.hero-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.hero-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  align-items: center;
+}
+.hero-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  position: relative;
+}
+.hero-action .hero-ico {
+  font-size: 1.05em;
+  line-height: 1;
+}
+.hero-action .hero-label {
+  font-weight: 800;
+}
 .link-btn {
   background: none;
   color: var(--g);
@@ -1301,13 +1350,59 @@ footer {
 /* Subject search & filters */
 .subject-filters {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 8px;
   margin-bottom: 14px;
+}
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.filter-bar input[type="search"] {
+  flex: 1 1 auto;
+  min-width: 0;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 10px 12px;
+  border: 2px solid #d8ebe3;
+  border-radius: 12px;
+  background: #f7fbf8;
+  color: var(--ink);
+}
+.filter-toggle,
+.filter-reset {
+  flex: 0 0 auto;
+  padding: 10px 12px;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  position: relative;
+}
+.filter-toggle .filter-dot {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #f59e0b;
+  box-shadow: 0 0 0 2px #fff;
+}
+.filter-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   align-items: center;
 }
-.subject-filters input[type="search"],
-.subject-filters select {
+/* Desktop: panel selalu terlihat; tombol filter tidak perlu */
+@media (min-width: 601px) {
+  .filter-toggle { display: none !important; }
+}
+.filter-panel select {
   font: inherit;
   font-size: 14px;
   font-weight: 700;
@@ -1317,16 +1412,7 @@ footer {
   background: #f7fbf8;
   color: var(--ink);
   min-width: 0;
-}
-.subject-filters input[type="search"] {
-  flex: 1 1 160px;
-}
-.subject-filters select {
   flex: 0 1 auto;
-}
-.subject-filters #btnClearFilter {
-  padding: 10px 12px;
-  font-size: 13px;
 }
 .level-badge {
   display: inline-block;
@@ -1342,15 +1428,70 @@ footer {
 .subject-card {
   align-items: flex-start;
 }
+
+/* Mobile: baris tunggal search + tombol; panel filter collapsible */
 @media (max-width: 600px) {
-  .subject-filters {
-    flex-direction: column;
-    align-items: stretch;
+  .filter-bar {
+    gap: 6px;
   }
-  .subject-filters input[type="search"],
-  .subject-filters select,
-  .subject-filters #btnClearFilter {
+  .filter-bar input[type="search"] {
+    padding: 9px 11px;
+    font-size: 13px;
+  }
+  .filter-toggle {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border-radius: 12px;
+  }
+  .filter-toggle-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .filter-toggle-ico {
+    font-size: 1.15rem;
+  }
+  .filter-reset {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border-radius: 12px;
+    font-size: 1.1rem;
+  }
+  .filter-panel {
+    display: none;
+    padding: 10px;
+    background: #f7fbf8;
+    border: 1px solid #d8ebe3;
+    border-radius: 14px;
+  }
+  .filter-panel.open {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .filter-panel.open select {
     width: 100%;
+    flex: none;
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+  .filter-panel.open .filter-rest-check {
+    grid-column: 1 / -1;
+    justify-content: center;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  .filter-toggle[aria-expanded="true"] {
+    background: #edf8f1;
+    box-shadow: inset 0 0 0 2px var(--g);
   }
 }
 
