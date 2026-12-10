@@ -187,6 +187,17 @@ const CONFIG = {
       kelas: 2,
       semester: 1,
       semesterLabel: "Ganjil"
+    },
+    {
+      id: "aqidah",
+      name: "Aqidah Akhlak",
+      emoji: "🌸",
+      file: "data/questions-aqidah.json",
+      desc: "Taawuz, Asmaul Husna, adab bersin/menguap, jujur & rendah hati",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     }
   ],
 
