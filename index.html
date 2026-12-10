@@ -111,28 +111,9 @@
           <button type="button" id="btnClearFilter" class="light filter-reset" title="Reset filter">↺</button>
         </div>
         <div class="filter-panel" id="filterPanel">
-          <select id="filterJenjang" aria-label="Jenjang">
-            <option value="">Semua jenjang</option>
-            <option value="SD">SD</option>
-            <option value="SMP">SMP</option>
-          </select>
-          <select id="filterKelas" aria-label="Kelas">
-            <option value="">Semua kelas</option>
-            <option value="1">Kelas 1</option>
-            <option value="2">Kelas 2</option>
-            <option value="3">Kelas 3</option>
-            <option value="4">Kelas 4</option>
-            <option value="5">Kelas 5</option>
-            <option value="6">Kelas 6</option>
-            <option value="7">Kelas 7</option>
-            <option value="8">Kelas 8</option>
-            <option value="9">Kelas 9</option>
-          </select>
-          <select id="filterSemester" aria-label="Semester">
-            <option value="">Semua semester</option>
-            <option value="1">Semester 1 (Ganjil)</option>
-            <option value="2">Semester 2 (Genap)</option>
-          </select>
+          <div id="filterJenjangSelect" class="filter-cselect" data-placeholder="Semua jenjang" aria-label="Jenjang"></div>
+          <div id="filterKelasSelect" class="filter-cselect" data-placeholder="Semua kelas" aria-label="Kelas"></div>
+          <div id="filterSemesterSelect" class="filter-cselect" data-placeholder="Semua semester" aria-label="Semester"></div>
           <label class="filter-rest-check" title="Tampilkan hanya mapel yang sedang istirahat">
             <input type="checkbox" id="filterRestOnly"> ⏸️ Istirahat
           </label>

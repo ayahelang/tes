@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Makanan tidak sehat">
+  <rect width="160" height="120" rx="12" fill="#fff7ed"/>
+  <rect x="40" y="50" width="50" height="35" rx="6" fill="#f59e0b"/>
+  <rect x="45" y="45" width="40" height="10" rx="3" fill="#fde68a"/>
+  <circle cx="110" cy="70" r="16" fill="#ef4444"/>
+  <circle cx="110" cy="70" r="10" fill="#fca5a5"/>
+  <text x="80" y="22" text-anchor="middle" font-size="11" font-family="Nunito,sans-serif" fill="#c2410c" font-weight="700">Junk food</text>
+</svg>

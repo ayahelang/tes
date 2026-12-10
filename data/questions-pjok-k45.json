@@ -1,0 +1,254 @@
+[
+  {
+    "id": 401,
+    "kelas": 4,
+    "semester": 1,
+    "topic": "Gerak Lokomotor · K4 Ganjil",
+    "q": "Perhatikan gambar. Gerakan ini termasuk gerak dasar ...",
+    "q_img": "assets/pjok/run.svg",
+    "options": [
+      {
+        "text": "Lokomotor (berpindah tempat)",
+        "img": "assets/pjok/run.svg"
+      },
+      {
+        "text": "Nonlokomotor (di tempat)",
+        "img": "assets/pjok/bend.svg"
+      },
+      {
+        "text": "Hanya manipulasi benda",
+        "img": "assets/pjok/kick.svg"
+      },
+      {
+        "text": "Bukan gerakan tubuh",
+        "img": "assets/pjok/healthy.svg"
+      }
+    ],
+    "answer": 0,
+    "explain": "Berlari memindahkan tubuh dari satu tempat ke tempat lain, jadi termasuk gerak lokomotor."
+  },
+  {
+    "id": 402,
+    "kelas": 4,
+    "semester": 1,
+    "topic": "Gerak Nonlokomotor · K4 Ganjil",
+    "q": "Gambar di bawah menunjukkan gerakan yang dilakukan tanpa berpindah tempat. Gerakan ini disebut ...",
+    "q_img": "assets/pjok/bend.svg",
+    "options": [
+      {
+        "text": "Nonlokomotor",
+        "img": "assets/pjok/bend.svg"
+      },
+      {
+        "text": "Lokomotor",
+        "img": "assets/pjok/run.svg"
+      },
+      {
+        "text": "Lompat jauh",
+        "img": "assets/pjok/jump.svg"
+      },
+      {
+        "text": "Menggiring bola",
+        "img": "assets/pjok/kick.svg"
+      }
+    ],
+    "answer": 0,
+    "explain": "Membungkuk di tempat tidak memindahkan posisi tubuh jauh → nonlokomotor."
+  },
+  {
+    "id": 403,
+    "kelas": 4,
+    "semester": 1,
+    "topic": "Manipulatif · K4 Ganjil",
+    "q": "Kegiatan pada gambar termasuk gerak manipulatif karena ...",
+    "q_img": "assets/pjok/kick.svg",
+    "options": [
+      {
+        "text": "Menggerakkan / mengontrol benda (bola)",
+        "img": "assets/pjok/kick.svg"
+      },
+      {
+        "text": "Hanya berdiri diam",
+        "img": "assets/pjok/bend.svg"
+      },
+      {
+        "text": "Hanya berlari tanpa alat",
+        "img": "assets/pjok/run.svg"
+      },
+      {
+        "text": "Hanya makan",
+        "img": "assets/pjok/healthy.svg"
+      }
+    ],
+    "answer": 0,
+    "explain": "Manipulatif = menggerakkan atau mengontrol benda, misalnya menendang bola."
+  },
+  {
+    "id": 404,
+    "kelas": 4,
+    "semester": 2,
+    "topic": "Kebugaran · K4 Genap",
+    "q": "Gerakan pada gambar bermanfaat untuk melatih ...",
+    "q_img": "assets/pjok/stretch.svg",
+    "options": [
+      {
+        "text": "Kelenturan (fleksibilitas)",
+        "img": "assets/pjok/stretch.svg"
+      },
+      {
+        "text": "Hanya kecepatan sprint",
+        "img": "assets/pjok/run.svg"
+      },
+      {
+        "text": "Menendang bola",
+        "img": "assets/pjok/kick.svg"
+      },
+      {
+        "text": "Kekuatan sit-up saja",
+        "img": "assets/pjok/situp.svg"
+      }
+    ],
+    "answer": 0,
+    "explain": "Stretching / peregangan meningkatkan kelenturan otot dan sendi."
+  },
+  {
+    "id": 405,
+    "kelas": 4,
+    "semester": 2,
+    "topic": "Kebugaran · K4 Genap",
+    "q": "Latihan manakah yang terutama membangun kekuatan otot perut?",
+    "q_img": "assets/pjok/situp.svg",
+    "options": [
+      {
+        "text": "Sit-up",
+        "img": "assets/pjok/situp.svg"
+      },
+      {
+        "text": "Berlari pelan",
+        "img": "assets/pjok/run.svg"
+      },
+      {
+        "text": "Melempar bola",
+        "img": "assets/pjok/throw.svg"
+      },
+      {
+        "text": "Makan keripik",
+        "img": "assets/pjok/junk.svg"
+      }
+    ],
+    "answer": 0,
+    "explain": "Sit-up melatih otot perut (kekuatan / endurance otot lokal)."
+  },
+  {
+    "id": 501,
+    "kelas": 5,
+    "semester": 1,
+    "topic": "Lompat jauh · K5 Ganjil",
+    "q": "Gambar menunjukkan fase melompat. Pada lompat jauh, awalan sebaiknya dilakukan pada lintasan yang ...",
+    "q_img": "assets/pjok/jump.svg",
+    "options": [
+      {
+        "text": "Lurus",
+        "img": "assets/pjok/jump.svg"
+      },
+      {
+        "text": "Zig-zag terus",
+        "img": "assets/pjok/run.svg"
+      },
+      {
+        "text": "Berputar di tempat",
+        "img": "assets/pjok/bend.svg"
+      },
+      {
+        "text": "Sambil duduk",
+        "img": "assets/pjok/situp.svg"
+      }
+    ],
+    "answer": 0,
+    "explain": "Awalan lompat jauh dilakukan dengan berlari pada lintasan lurus menuju papan tolakan."
+  },
+  {
+    "id": 502,
+    "kelas": 5,
+    "semester": 1,
+    "topic": "Bola kecil · K5 Ganjil",
+    "q": "Kegiatan melempar seperti pada gambar termasuk keterampilan ...",
+    "q_img": "assets/pjok/throw.svg",
+    "options": [
+      {
+        "text": "Manipulatif (mengontrol benda)",
+        "img": "assets/pjok/throw.svg"
+      },
+      {
+        "text": "Hanya nonlokomotor murni",
+        "img": "assets/pjok/bend.svg"
+      },
+      {
+        "text": "Hanya duduk diam",
+        "img": "assets/pjok/situp.svg"
+      },
+      {
+        "text": "Tidak ada hubungannya dengan olahraga",
+        "img": "assets/pjok/junk.svg"
+      }
+    ],
+    "answer": 0,
+    "explain": "Melempar bola adalah gerak manipulatif: tangan mengontrol benda."
+  },
+  {
+    "id": 503,
+    "kelas": 5,
+    "semester": 2,
+    "topic": "Pola hidup sehat · K5 Genap",
+    "q": "Manakah pilihan yang mendukung pola hidup sehat setelah berolahraga?",
+    "q_img": "assets/pjok/healthy.svg",
+    "options": [
+      {
+        "text": "Makan makanan bergizi & minum air",
+        "img": "assets/pjok/healthy.svg"
+      },
+      {
+        "text": "Hanya mengonsumsi junk food",
+        "img": "assets/pjok/junk.svg"
+      },
+      {
+        "text": "Tidak perlu istirahat sama sekali",
+        "img": "assets/pjok/run.svg"
+      },
+      {
+        "text": "Menghindari sayur dan buah",
+        "img": "assets/pjok/junk.svg"
+      }
+    ],
+    "answer": 0,
+    "explain": "Setelah olahraga, tubuh butuh gizi seimbang dan cairan untuk pemulihan."
+  },
+  {
+    "id": 504,
+    "kelas": 5,
+    "semester": 2,
+    "topic": "Pola hidup sehat · K5 Genap",
+    "q": "Gambar manakah yang sebaiknya DIBATASI agar tubuh tetap bugar?",
+    "q_img": "assets/pjok/junk.svg",
+    "options": [
+      {
+        "text": "Junk food / makanan tinggi gula & lemak",
+        "img": "assets/pjok/junk.svg"
+      },
+      {
+        "text": "Buah dan sayur",
+        "img": "assets/pjok/healthy.svg"
+      },
+      {
+        "text": "Peregangan",
+        "img": "assets/pjok/stretch.svg"
+      },
+      {
+        "text": "Latihan kelenturan",
+        "img": "assets/pjok/stretch.svg"
+      }
+    ],
+    "answer": 0,
+    "explain": "Junk food berlebih kurang mendukung kebugaran; utamakan makanan bergizi."
+  }
+]

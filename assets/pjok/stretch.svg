@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Peregangan">
+  <rect width="160" height="120" rx="12" fill="#ecfdf5"/>
+  <ellipse cx="80" cy="110" rx="36" ry="5" fill="#a7f3d0"/>
+  <circle cx="80" cy="32" r="11" fill="#f5c6a5"/>
+  <path d="M80 44 L80 70 L70 95 M80 70 L90 95 M80 50 L50 35 M80 50 L110 35" stroke="#047857" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <text x="80" y="16" text-anchor="middle" font-size="11" font-family="Nunito,sans-serif" fill="#047857" font-weight="700">Stretching</text>
+</svg>

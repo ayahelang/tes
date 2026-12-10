@@ -721,11 +721,14 @@ async function syncAttemptsFromServer() {
 }
 
 function getSubjectFilters() {
+  const csJ = typeof getCSelect === "function" ? getCSelect("filterJenjangSelect") : null;
+  const csK = typeof getCSelect === "function" ? getCSelect("filterKelasSelect") : null;
+  const csS = typeof getCSelect === "function" ? getCSelect("filterSemesterSelect") : null;
   return {
     q: (($("subjectSearch") && $("subjectSearch").value) || "").trim().toLowerCase(),
-    jenjang: ($("filterJenjang") && $("filterJenjang").value) || "",
-    kelas: ($("filterKelas") && $("filterKelas").value) || "",
-    semester: ($("filterSemester") && $("filterSemester").value) || "",
+    jenjang: (csJ && csJ.getValue()) || "",
+    kelas: (csK && csK.getValue()) || "",
+    semester: (csS && csS.getValue()) || "",
     restOnly: !!( $("filterRestOnly") && $("filterRestOnly").checked )
   };
 }
@@ -797,25 +800,78 @@ function updateFilterActiveDot() {
   else dot.setAttribute("hidden", "");
 }
 
+function initSubjectFilterSelects() {
+  if (typeof initCSelect !== "function") return;
+  const onFilterChange = () => {
+    renderSubjects();
+    updateFilterActiveDot();
+  };
+  if (!getCSelect("filterJenjangSelect") && $("filterJenjangSelect")) {
+    initCSelect("filterJenjangSelect", {
+      placeholder: "Semua jenjang",
+      value: "",
+      options: [
+        { value: "", label: "Semua jenjang" },
+        { value: "SD", label: "SD" },
+        { value: "SMP", label: "SMP" }
+      ],
+      onChange: onFilterChange
+    });
+  }
+  if (!getCSelect("filterKelasSelect") && $("filterKelasSelect")) {
+    initCSelect("filterKelasSelect", {
+      placeholder: "Semua kelas",
+      value: "",
+      options: [
+        { value: "", label: "Semua kelas" },
+        ...[1,2,3,4,5,6,7,8,9].map(n => ({ value: String(n), label: "Kelas " + n }))
+      ],
+      onChange: onFilterChange
+    });
+  }
+  if (!getCSelect("filterSemesterSelect") && $("filterSemesterSelect")) {
+    initCSelect("filterSemesterSelect", {
+      placeholder: "Semua semester",
+      value: "",
+      options: [
+        { value: "", label: "Semua semester" },
+        { value: "1", label: "Semester 1 (Ganjil)" },
+        { value: "2", label: "Semester 2 (Genap)" }
+      ],
+      onChange: onFilterChange
+    });
+  }
+}
+
 function wireSubjectFilters() {
-  ["subjectSearch", "filterJenjang", "filterKelas", "filterSemester", "filterRestOnly"].forEach(id => {
-    const el = $(id);
-    if (!el || el._wiredFilter) return;
-    el._wiredFilter = true;
-    const ev = (id === "subjectSearch") ? "input" : "change";
-    el.addEventListener(ev, () => {
+  initSubjectFilterSelects();
+  const search = $("subjectSearch");
+  if (search && !search._wiredFilter) {
+    search._wiredFilter = true;
+    search.addEventListener("input", () => {
       renderSubjects();
       updateFilterActiveDot();
     });
-  });
+  }
+  const rest = $("filterRestOnly");
+  if (rest && !rest._wiredFilter) {
+    rest._wiredFilter = true;
+    rest.addEventListener("change", () => {
+      renderSubjects();
+      updateFilterActiveDot();
+    });
+  }
   const clear = $("btnClearFilter");
   if (clear && !clear._wiredFilter) {
     clear._wiredFilter = true;
     clear.onclick = () => {
       if ($("subjectSearch")) $("subjectSearch").value = "";
-      if ($("filterJenjang")) $("filterJenjang").value = "";
-      if ($("filterKelas")) $("filterKelas").value = "";
-      if ($("filterSemester")) $("filterSemester").value = "";
+      const csJ = getCSelect("filterJenjangSelect");
+      const csK = getCSelect("filterKelasSelect");
+      const csS = getCSelect("filterSemesterSelect");
+      if (csJ) csJ.setValue("");
+      if (csK) csK.setValue("");
+      if (csS) csS.setValue("");
       if ($("filterRestOnly")) $("filterRestOnly").checked = false;
       renderSubjects();
       updateFilterActiveDot();
@@ -846,7 +902,21 @@ async function selectSubject(id) {
     await refreshQuestionModeFromServer();
     const pack = await loadQuestionBank(id, false);
     hideLoading();
-    bank = pack.list;
+    let list = pack.list || [];
+    // Filter opsional per mapel (mis. PJOK K4/K5 berbagi file JSON)
+    if (sub.topicFilter) {
+      list = list.filter(q => String(q.topic || "").includes(sub.topicFilter));
+    } else if (sub.kelas != null || sub.semester != null) {
+      // Jika soal punya meta kelas/semester, cocokkan bila ada
+      list = list.filter(q => {
+        if (q.kelas != null && sub.kelas != null && Number(q.kelas) !== Number(sub.kelas)) return false;
+        if (q.semester != null && sub.semester != null && Number(q.semester) !== Number(sub.semester)) return false;
+        return true;
+      });
+      // Jika filter mengosongkan semua (soal lama tanpa meta), pakai list asli
+      if (!list.length && (pack.list || []).length) list = pack.list;
+    }
+    bank = list;
     bank._secure = pack.secure;
     bank._source = pack.source;
     $("subjectTitle").textContent = (sub.emoji ? sub.emoji + " " : "") + sub.name;
@@ -878,7 +948,7 @@ function showPaidModal(sub) {
 
 function shuffleOptions(q) {
   // Acak posisi pilihan jawaban setiap kali soal dimuat
-  const pairs = q.options.map((text, i) => ({ text, correct: i === q.answer }));
+  const pairs = q.options.map((opt, i) => ({ text: optionText(opt), correct: i === q.answer }));
   for (let i = pairs.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [pairs[i], pairs[j]] = [pairs[j], pairs[i]];
@@ -1096,16 +1166,38 @@ function clearCountdown() {
   }
 }
 
+
+function optionText(opt) {
+  if (opt == null) return "";
+  if (typeof opt === "object") return String(opt.text || opt.label || "");
+  return String(opt);
+}
+function optionImg(opt) {
+  if (opt && typeof opt === "object") return String(opt.img || opt.image || "");
+  return "";
+}
+
 function draw() {
   clearCountdown();
   const q = set[pos];
   $("counter").textContent = `${pos + 1} / ${set.length}`;
   $("number").textContent = `PERTANYAAN ${pos + 1}`;
-  $("question").textContent = q.q;
+  const qEl = $("question");
+  const qImg = q.q_img || q.image || "";
+  if (qImg) {
+    qEl.innerHTML = `<img class="q-img" src="${esc(qImg)}" alt="" loading="lazy"><span class="q-text">${esc(q.q)}</span>`;
+  } else {
+    qEl.textContent = q.q;
+  }
   $("fill").style.width = (pos / set.length * 100) + "%";
-  $("choices").innerHTML = q.options.map((v, i) =>
-    `<button class="choice" data-i="${i}"><span class="letter">${"ABCD"[i]}</span>${v}</button>`
-  ).join("");
+  $("choices").innerHTML = (q.options || []).map((v, i) => {
+    const text = optionText(v);
+    const img = optionImg(v);
+    const body = img
+      ? `<span class="choice-body"><img class="opt-img" src="${esc(img)}" alt="" loading="lazy"><span class="choice-text">${esc(text)}</span></span>`
+      : `<span class="choice-text">${esc(text)}</span>`;
+    return `<button class="choice ${img ? "has-img" : ""}" data-i="${i}"><span class="letter">${"ABCD"[i]}</span>${body}</button>`;
+  }).join("");
   $("feedback").className = "feedback";
   $("feedback").textContent = "";
   $("next").disabled = true;
@@ -1332,8 +1424,8 @@ function review() {
     <article class="review ${a.ok ? "ok" : ""}">
       <span class="tag">${a.ok ? "✅ JAWABAN BENAR" : "💪 PERLU DIULANG"} • ${a.q.topic}</span>
       <h3>${i + 1}. ${a.q.q}</h3>
-      <p><b>Jawaban ${currentUser.name}:</b> ${a.q.options[a.choice]}</p>
-      ${a.ok ? "" : `<p><b>Jawaban benar:</b> <b style="color:#176b55">${a.q.options[a.q.answer]}</b></p>`}
+      <p><b>Jawaban ${currentUser.name}:</b> ${optionText(a.q.options[a.choice])}</p>
+      ${a.ok ? "" : `<p><b>Jawaban benar:</b> <b style="color:#176b55">${optionText(a.q.options[a.q.answer])}</b></p>`}
       <p>${a.q.explain}</p>
     </article>`).join("");
   page("reviewPage");

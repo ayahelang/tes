@@ -128,6 +128,54 @@ const CONFIG = {
       kelas: 2,
       semester: 1,
       semesterLabel: "Ganjil"
+    },
+    {
+      id: "pjok-k4-g",
+      name: "PJOK Kelas 4 (Ganjil)",
+      emoji: "🏃",
+      file: "data/questions-pjok-k45.json",
+      desc: "Lokomotor, nonlokomotor, manipulatif + gambar",
+      jenjang: "SD",
+      kelas: 4,
+      semester: 1,
+      semesterLabel: "Ganjil",
+      topicFilter: "K4 Ganjil"
+    },
+    {
+      id: "pjok-k4-e",
+      name: "PJOK Kelas 4 (Genap)",
+      emoji: "🤸",
+      file: "data/questions-pjok-k45.json",
+      desc: "Kebugaran & kelenturan + gambar",
+      jenjang: "SD",
+      kelas: 4,
+      semester: 2,
+      semesterLabel: "Genap",
+      topicFilter: "K4 Genap"
+    },
+    {
+      id: "pjok-k5-g",
+      name: "PJOK Kelas 5 (Ganjil)",
+      emoji: "🏅",
+      file: "data/questions-pjok-k45.json",
+      desc: "Lompat jauh & bola kecil + gambar",
+      jenjang: "SD",
+      kelas: 5,
+      semester: 1,
+      semesterLabel: "Ganjil",
+      topicFilter: "K5 Ganjil"
+    },
+    {
+      id: "pjok-k5-e",
+      name: "PJOK Kelas 5 (Genap)",
+      emoji: "🥗",
+      file: "data/questions-pjok-k45.json",
+      desc: "Pola hidup sehat + gambar",
+      jenjang: "SD",
+      kelas: 5,
+      semester: 2,
+      semesterLabel: "Genap",
+      topicFilter: "K5 Genap"
     }
   ],
 

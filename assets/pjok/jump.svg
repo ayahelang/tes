@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Melompat">
+  <rect width="160" height="120" rx="12" fill="#f5f3ff"/>
+  <ellipse cx="80" cy="110" rx="38" ry="5" fill="#ddd6fe"/>
+  <circle cx="80" cy="24" r="11" fill="#f5c6a5"/>
+  <path d="M80 36 L80 58 L70 78 M80 58 L92 78 M80 44 L62 40 M80 44 L98 40" stroke="#6d28d9" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M55 95 Q80 85 105 95" stroke="#a78bfa" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+  <text x="80" y="14" text-anchor="middle" font-size="11" font-family="Nunito,sans-serif" fill="#6d28d9" font-weight="700">Melompat</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Membungkuk di tempat">
+  <rect width="160" height="120" rx="12" fill="#fff7ed"/>
+  <ellipse cx="80" cy="108" rx="36" ry="5" fill="#fed7aa"/>
+  <circle cx="70" cy="42" r="11" fill="#f5c6a5"/>
+  <path d="M72 52 Q90 70 95 88 M72 52 L55 70 M95 88 L88 88 M95 88 L102 88" stroke="#c2410c" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <text x="80" y="18" text-anchor="middle" font-size="11" font-family="Nunito,sans-serif" fill="#c2410c" font-weight="700">Membungkuk</text>
+</svg>
