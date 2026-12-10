@@ -1,0 +1,457 @@
+[
+  {
+    "id": 1,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Dalam bahasa Arab, 'apel' disebut ...",
+    "options": [
+      "تُفَّاحٌ (tuffāḥ)",
+      "مَوْزٌ (mawz)",
+      "عِنَبٌ (ʿinab)",
+      "بُرْتُقَالٌ (burtuqāl)"
+    ],
+    "answer": 0,
+    "explain": "Apel = تُفَّاحٌ (tuffāḥ)."
+  },
+  {
+    "id": 2,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Kata مَوْزٌ (mawz) artinya ...",
+    "options": [
+      "Pisang",
+      "Apel",
+      "Jeruk",
+      "Anggur"
+    ],
+    "answer": 0,
+    "explain": "مَوْزٌ = pisang."
+  },
+  {
+    "id": 3,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": " 'Jeruk' dalam bahasa Arab adalah ...",
+    "options": [
+      "بُرْتُقَالٌ (burtuqāl)",
+      "تُفَّاحٌ (tuffāḥ)",
+      "بَطِّيخٌ (baṭṭīkh)",
+      "عِنَبٌ (ʿinab)"
+    ],
+    "answer": 0,
+    "explain": "Jeruk = بُرْتُقَالٌ."
+  },
+  {
+    "id": 4,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "عِنَبٌ (ʿinab) berarti ...",
+    "options": [
+      "Anggur",
+      "Pisang",
+      "Semangka",
+      "Nanas"
+    ],
+    "answer": 0,
+    "explain": "عِنَبٌ = anggur."
+  },
+  {
+    "id": 5,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": " 'Semangka' dalam bahasa Arab disebut ...",
+    "options": [
+      "بَطِّيخٌ (baṭṭīkh)",
+      "مَوْزٌ (mawz)",
+      "تُفَّاحٌ (tuffāḥ)",
+      "فَرَاوْلَة (farāwlah)"
+    ],
+    "answer": 0,
+    "explain": "Semangka = بَطِّيخٌ."
+  },
+  {
+    "id": 6,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "فَرَاوْلَة (farāwlah) artinya ...",
+    "options": [
+      "Stroberi",
+      "Apel",
+      "Pisang",
+      "Jeruk"
+    ],
+    "answer": 0,
+    "explain": "فَرَاوْلَة = stroberi."
+  },
+  {
+    "id": 7,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Manakah kosakata Arab untuk 'nanas'?",
+    "options": [
+      "أَنَانَاسٌ (anānās)",
+      "مَوْزٌ (mawz)",
+      "عِنَبٌ (ʿinab)",
+      "بُرْتُقَالٌ (burtuqāl)"
+    ],
+    "answer": 0,
+    "explain": "Nanas = أَنَانَاسٌ."
+  },
+  {
+    "id": 8,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": " 'Mangga' dalam bahasa Arab biasa disebut ...",
+    "options": [
+      "مَانْجَا (mānjā)",
+      "تُفَّاحٌ (tuffāḥ)",
+      "بَطِّيخٌ (baṭṭīkh)",
+      "عِنَبٌ (ʿinab)"
+    ],
+    "answer": 0,
+    "explain": "Mangga = مَانْجَا (serapan yang umum diajarkan)."
+  },
+  {
+    "id": 9,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Pasangan yang BENAR adalah ...",
+    "options": [
+      "تُفَّاحٌ = apel",
+      "مَوْزٌ = jeruk",
+      "عِنَبٌ = pisang",
+      "بُرْتُقَالٌ = anggur"
+    ],
+    "answer": 0,
+    "explain": "تُفَّاحٌ artinya apel."
+  },
+  {
+    "id": 10,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Pasangan yang SALAH adalah ...",
+    "options": [
+      "مَوْزٌ = apel",
+      "تُفَّاحٌ = apel",
+      "عِنَبٌ = anggur",
+      "بَطِّيخٌ = semangka"
+    ],
+    "answer": 0,
+    "explain": "مَوْزٌ = pisang, bukan apel."
+  },
+  {
+    "id": 11,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Jika guru berkata 'مَوْزٌ', yang dimaksud buah ...",
+    "options": [
+      "Pisang 🍌",
+      "Apel 🍎",
+      "Anggur 🍇",
+      "Semangka 🍉"
+    ],
+    "answer": 0,
+    "explain": "مَوْزٌ = pisang."
+  },
+  {
+    "id": 12,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Buah berwarna ungu yang disebut عِنَبٌ adalah ...",
+    "options": [
+      "Anggur",
+      "Jeruk",
+      "Pisang",
+      "Nanas"
+    ],
+    "answer": 0,
+    "explain": "عِنَبٌ = anggur."
+  },
+  {
+    "id": 13,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Apa arti بُرْتُقَالٌ?",
+    "options": [
+      "Jeruk",
+      "Apel",
+      "Pisang",
+      "Stroberi"
+    ],
+    "answer": 0,
+    "explain": "بُرْتُقَالٌ = jeruk."
+  },
+  {
+    "id": 14,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Kosakata Arab untuk 'pisang' adalah ...",
+    "options": [
+      "مَوْزٌ",
+      "تُفَّاحٌ",
+      "عِنَبٌ",
+      "بَطِّيخٌ"
+    ],
+    "answer": 0,
+    "explain": "Pisang = مَوْزٌ."
+  },
+  {
+    "id": 15,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "تُفَّاحٌ — مَوْزٌ — بُرْتُقَالٌ semuanya termasuk ...",
+    "options": [
+      "Nama buah-buahan",
+      "Nama warna",
+      "Nama angka",
+      "Nama hari"
+    ],
+    "answer": 0,
+    "explain": "Ketiganya kosakata buah."
+  },
+  {
+    "id": 16,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Dalam bahasa Arab, 'merah' disebut ...",
+    "options": [
+      "أَحْمَرُ (aḥmar)",
+      "أَزْرَقُ (azraq)",
+      "أَخْضَرُ (akhḍar)",
+      "أَصْفَرُ (aṣfar)"
+    ],
+    "answer": 0,
+    "explain": "Merah = أَحْمَرُ."
+  },
+  {
+    "id": 17,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "أَزْرَقُ (azraq) artinya ...",
+    "options": [
+      "Biru",
+      "Merah",
+      "Hijau",
+      "Kuning"
+    ],
+    "answer": 0,
+    "explain": "أَزْرَقُ = biru."
+  },
+  {
+    "id": 18,
+    "topic": "Kosakata warna · B. Arab",
+    "q": " 'Hijau' dalam bahasa Arab adalah ...",
+    "options": [
+      "أَخْضَرُ (akhḍar)",
+      "أَحْمَرُ (aḥmar)",
+      "أَبْيَضُ (abyaḍ)",
+      "أَسْوَدُ (aswad)"
+    ],
+    "answer": 0,
+    "explain": "Hijau = أَخْضَرُ."
+  },
+  {
+    "id": 19,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "أَصْفَرُ (aṣfar) berarti ...",
+    "options": [
+      "Kuning",
+      "Biru",
+      "Hitam",
+      "Putih"
+    ],
+    "answer": 0,
+    "explain": "أَصْفَرُ = kuning."
+  },
+  {
+    "id": 20,
+    "topic": "Kosakata warna · B. Arab",
+    "q": " 'Putih' dalam bahasa Arab disebut ...",
+    "options": [
+      "أَبْيَضُ (abyaḍ)",
+      "أَسْوَدُ (aswad)",
+      "أَحْمَرُ (aḥmar)",
+      "أَزْرَقُ (azraq)"
+    ],
+    "answer": 0,
+    "explain": "Putih = أَبْيَضُ."
+  },
+  {
+    "id": 21,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "أَسْوَدُ (aswad) artinya ...",
+    "options": [
+      "Hitam",
+      "Putih",
+      "Kuning",
+      "Hijau"
+    ],
+    "answer": 0,
+    "explain": "أَسْوَدُ = hitam."
+  },
+  {
+    "id": 22,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Warna oranye/oranye dalam bahasa Arab sering disebut ...",
+    "options": [
+      "بُرْتُقَالِيّ (burtuqālī)",
+      "أَحْمَرُ (aḥmar)",
+      "أَخْضَرُ (akhḍar)",
+      "أَبْيَضُ (abyaḍ)"
+    ],
+    "answer": 0,
+    "explain": "Oranye = بُرْتُقَالِيّ (berasal dari kata jeruk)."
+  },
+  {
+    "id": 23,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Pasangan yang BENAR adalah ...",
+    "options": [
+      "أَحْمَرُ = merah",
+      "أَزْرَقُ = kuning",
+      "أَخْضَرُ = hitam",
+      "أَصْفَرُ = biru"
+    ],
+    "answer": 0,
+    "explain": "أَحْمَرُ artinya merah."
+  },
+  {
+    "id": 24,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Pasangan yang SALAH adalah ...",
+    "options": [
+      "أَخْضَرُ = biru",
+      "أَزْرَقُ = biru",
+      "أَحْمَرُ = merah",
+      "أَبْيَضُ = putih"
+    ],
+    "answer": 0,
+    "explain": "أَخْضَرُ = hijau, bukan biru."
+  },
+  {
+    "id": 25,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Langit pada siang hari yang cerah biasanya berwarna ... dalam bahasa Arab",
+    "options": [
+      "أَزْرَقُ (biru)",
+      "أَسْوَدُ (hitam)",
+      "أَحْمَرُ (merah)",
+      "أَخْضَرُ (hijau)"
+    ],
+    "answer": 0,
+    "explain": "Langit cerah ≈ biru = أَزْرَقُ."
+  },
+  {
+    "id": 26,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Daun pohon umumnya berwarna ...",
+    "options": [
+      "أَخْضَرُ (hijau)",
+      "أَسْوَدُ (hitam)",
+      "أَبْيَضُ (putih)",
+      "أَزْرَقُ (biru)"
+    ],
+    "answer": 0,
+    "explain": "Daun ≈ hijau = أَخْضَرُ."
+  },
+  {
+    "id": 27,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Matahari sering digambarkan berwarna ...",
+    "options": [
+      "أَصْفَرُ (kuning)",
+      "أَسْوَدُ (hitam)",
+      "أَزْرَقُ (biru)",
+      "أَبْيَضُ (putih) saja"
+    ],
+    "answer": 0,
+    "explain": "Matahari ≈ kuning = أَصْفَرُ."
+  },
+  {
+    "id": 28,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Apa arti أَبْيَضُ?",
+    "options": [
+      "Putih",
+      "Hitam",
+      "Merah",
+      "Hijau"
+    ],
+    "answer": 0,
+    "explain": "أَبْيَضُ = putih."
+  },
+  {
+    "id": 29,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Kosakata Arab untuk 'hitam' adalah ...",
+    "options": [
+      "أَسْوَدُ",
+      "أَبْيَضُ",
+      "أَحْمَرُ",
+      "أَصْفَرُ"
+    ],
+    "answer": 0,
+    "explain": "Hitam = أَسْوَدُ."
+  },
+  {
+    "id": 30,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "أَحْمَرُ — أَزْرَقُ — أَخْضَرُ semuanya termasuk ...",
+    "options": [
+      "Nama warna",
+      "Nama buah",
+      "Nama angka",
+      "Nama hari"
+    ],
+    "answer": 0,
+    "explain": "Ketiganya kosakata warna."
+  },
+  {
+    "id": 31,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Buah تُفَّاحٌ biasanya berwarna ...",
+    "options": [
+      "أَحْمَرُ atau أَخْضَرُ (merah/hijau)",
+      "أَزْرَقُ saja (biru)",
+      "أَسْوَدُ saja (hitam)",
+      "Tidak punya warna"
+    ],
+    "answer": 0,
+    "explain": "Apel umum merah atau hijau."
+  },
+  {
+    "id": 32,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "بَطِّيخٌ (semangka) bagian dalamnya banyak yang berwarna ...",
+    "options": [
+      "أَحْمَرُ (merah)",
+      "أَزْرَقُ (biru)",
+      "أَسْوَدُ (hitam)",
+      "أَبْيَضُ saja"
+    ],
+    "answer": 0,
+    "explain": "Daging semangka sering merah."
+  },
+  {
+    "id": 33,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Bendera Indonesia punya warna ...",
+    "options": [
+      "أَحْمَرُ dan أَبْيَضُ (merah-putih)",
+      "أَزْرَقُ dan أَخْضَرُ",
+      "أَسْوَدُ dan أَصْفَرُ",
+      "Hanya أَخْضَرُ"
+    ],
+    "answer": 0,
+    "explain": "Merah-putih = أَحْمَرُ وَأَبْيَضُ."
+  },
+  {
+    "id": 34,
+    "topic": "Kosakata buah-buahan · B. Arab",
+    "q": "Urutan arti yang benar: مَوْزٌ — عِنَبٌ — تُفَّاحٌ",
+    "options": [
+      "Pisang — anggur — apel",
+      "Apel — pisang — anggur",
+      "Jeruk — apel — pisang",
+      "Anggur — semangka — nanas"
+    ],
+    "answer": 0,
+    "explain": "مَوْزٌ=pisang, عِنَبٌ=anggur, تُفَّاحٌ=apel."
+  },
+  {
+    "id": 35,
+    "topic": "Kosakata warna · B. Arab",
+    "q": "Urutan arti yang benar: أَحْمَرُ — أَخْضَرُ — أَزْرَقُ",
+    "options": [
+      "Merah — hijau — biru",
+      "Biru — merah — hijau",
+      "Kuning — hitam — putih",
+      "Hijau — biru — merah"
+    ],
+    "answer": 0,
+    "explain": "أَحْمَرُ=merah, أَخْضَرُ=hijau, أَزْرَقُ=biru."
+  }
+]

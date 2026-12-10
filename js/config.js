@@ -176,6 +176,17 @@ const CONFIG = {
       semester: 2,
       semesterLabel: "Genap",
       topicFilter: "K5 Genap"
+    },
+    {
+      id: "barab",
+      name: "Bahasa Arab",
+      emoji: "🌙",
+      file: "data/questions-barab.json",
+      desc: "Kosakata buah-buahan & warna (semester ganjil)",
+      jenjang: "SD",
+      kelas: 2,
+      semester: 1,
+      semesterLabel: "Ganjil"
     }
   ],
 
