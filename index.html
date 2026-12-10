@@ -41,7 +41,7 @@
   data-shlock-social="https://instagram.com/teddyskom63">
 
 <header class="top">
-  <div class="brand">🌙 Petualangan Pintar <b id="brandName">Siswa</b></div>
+  <div class="brand">🌙 Petualangan Pintar <button type="button" class="brand-name-btn" id="brandNameBtn" title="Ubah nama &amp; password"><b id="brandName">Siswa</b></button></div>
   <div class="top-actions">
     <button id="sound" class="light" aria-label="Suara">🔊</button>
     <button id="btnShare" class="light" title="Bagikan ke WhatsApp">📲</button>
@@ -513,6 +513,32 @@
       <button class="primary" id="btnResumeYes">▶️ Lanjutkan</button>
       <button class="light" id="btnResumeNo">Mulai baru (hapus progres)</button>
       <button class="outline" id="btnResumeLater">Nanti saja</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- Profile Modal: ubah nama & password -->
+<div id="profileModal" class="modal">
+  <div class="modal-card" style="text-align:left">
+    <h3 style="text-align:center;margin-top:0">👤 Profil Akun</h3>
+    <p class="fine" style="text-align:center;margin-top:0">Ubah nama atau password kamu</p>
+    <label for="profileName">Nama baru</label>
+    <input id="profileName" type="text" maxlength="30" placeholder="Nama tampilan" autocomplete="username">
+    <label for="profileCurrentPass" style="margin-top:12px;display:block">Password saat ini</label>
+    <div class="pass-wrap">
+      <input id="profileCurrentPass" type="password" maxlength="30" placeholder="Wajib diisi" autocomplete="current-password">
+      <button type="button" class="eye-btn" data-target="profileCurrentPass" aria-label="Tampilkan password">👁️</button>
+    </div>
+    <label for="profileNewPass" style="margin-top:12px;display:block">Password baru <span class="muted">(opsional)</span></label>
+    <div class="pass-wrap">
+      <input id="profileNewPass" type="password" maxlength="30" placeholder="Kosongkan jika tidak diganti" autocomplete="new-password">
+      <button type="button" class="eye-btn" data-target="profileNewPass" aria-label="Tampilkan password">👁️</button>
+    </div>
+    <p id="profileMsg" class="error" role="alert" style="min-height:20px"></p>
+    <div class="actions" style="justify-content:center;margin-top:8px">
+      <button type="button" class="primary" id="btnProfileSave">Simpan</button>
+      <button type="button" class="light" id="btnProfileCancel">Batal</button>
     </div>
   </div>
 </div>

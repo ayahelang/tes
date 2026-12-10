@@ -7,18 +7,20 @@ Aplikasi latihan soal multi mata pelajaran untuk siswa.
 
 ## Mata Pelajaran
 
-1. **PAI / ASAS** — 50 soal
-2. **Fiqih** — Azan, Ikamah, Salat Fardu, dll.
-3. **Bahasa Indonesia** — perasaan, huruf kapital, kata kerja, rambu, kegiatan di rumah
+Multi mapel (PAI, Fiqih, Bahasa Indonesia, Matematika, PJOK, dll.) sesuai `js/config.js` + file di `data/`.
+
+**PJOK Kelas 4–5** (paket terpisah ganjil/genap): masing-masing **20+ soal**, sebagian bergambar (soal & opsi), mengacu kisi-kisi Kurikulum Merdeka.
 
 ## Fitur Utama
 
 - Multi-user: daftar dengan nama + password
+- **Ubah profil** — klik nama di header untuk ganti nama / password (perlu password saat ini)
 - Skor & riwayat di **Google Sheet** via **Apps Script**
 - **Hall of Fame** — nama, skor, benar/total soal, tanggal & jam
+- Badge skor & label istirahat di card mapel
 - **Admin panel** — kelola user, skor, config
 - **Tambah user massal (bulk)** — CSV / JSON / text / Google Sheet + template unduhan
-- Collapsible UI (fitur dibuka saat diklik, hemat ruang)
+- Filter mapel (jenjang/kelas/semester) + UI mobile ringkas
 - Share link ke WhatsApp
 - Materi berbayar (opsional) + unlock admin
 - Proteksi source (Silverhawk Lock ultimate)
@@ -37,10 +39,10 @@ Aplikasi latihan soal multi mata pelajaran untuk siswa.
 │   ├── config.js            ← GANTI GAS_URL di sini
 │   └── app.js
 ├── data/
-│   ├── questions-pai.json
-│   ├── questions-fiqih.json
-│   └── questions-bindo.json
+│   ├── questions-*.json     ← bank soal per mapel
+│   └── questions-pjok-k45.json  ← PJOK kelas 4–5 (bergambar)
 ├── assets/
+│   └── pjok/                ← ilustrasi SVG soal PJOK
 └── apps-script/
     └── Code.gs              ← Deploy ke Google Apps Script
 ```
@@ -64,6 +66,12 @@ Aplikasi latihan soal multi mata pelajaran untuk siswa.
 
 Sheet otomatis: `Users`, `Scores`, `HallOfFame`, `Config`, `Questions`.
 
+## Profil siswa
+
+Setelah login, klik **nama di header** → ubah nama dan/atau password (wajib isi password saat ini).
+
+API: `updateProfile` di `apps-script/Code.gs` (perlu redeploy GAS jika backend belum punya action ini).
+
 ## Admin (ringkas)
 
 Setelah login admin di web:
@@ -75,7 +83,7 @@ Setelah login admin di web:
 
 - `robots.txt` + `sitemap.xml` ikut di root
 - Meta description, Open Graph, Twitter Card di `index.html`
-- Last update konten SEO: **2026-12-08**
+- Last update konten SEO: **2026-12-10**
 
 ## Catatan Keamanan
 

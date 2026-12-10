@@ -359,6 +359,94 @@ async function doAuth(mode) {
   enterApp();
 }
 
+
+function openProfileModal() {
+  if (!currentUser) return;
+  const modal = $("profileModal");
+  if (!modal) return;
+  if ($("profileName")) $("profileName").value = currentUser.name || "";
+  if ($("profileCurrentPass")) $("profileCurrentPass").value = "";
+  if ($("profileNewPass")) $("profileNewPass").value = "";
+  if ($("profileMsg")) {
+    $("profileMsg").textContent = "";
+    $("profileMsg").style.color = "";
+  }
+  modal.classList.add("show");
+}
+
+function closeProfileModal() {
+  const modal = $("profileModal");
+  if (modal) modal.classList.remove("show");
+}
+
+async function saveProfile() {
+  if (!currentUser) return;
+  const name = (($("profileName") && $("profileName").value) || "").trim();
+  const currentPassword = (($("profileCurrentPass") && $("profileCurrentPass").value) || "").trim();
+  const newPassword = (($("profileNewPass") && $("profileNewPass").value) || "").trim();
+  const msg = $("profileMsg");
+  if (msg) { msg.textContent = ""; msg.style.color = ""; }
+
+  if (!currentPassword) {
+    if (msg) msg.textContent = "Password saat ini wajib diisi";
+    return;
+  }
+  if (name.length < 2) {
+    if (msg) msg.textContent = "Nama minimal 2 karakter";
+    return;
+  }
+  if (newPassword && newPassword.length < 4) {
+    if (msg) msg.textContent = "Password baru minimal 4 karakter";
+    return;
+  }
+  const nameChanged = name !== (currentUser.name || "");
+  if (!nameChanged && !newPassword) {
+    if (msg) msg.textContent = "Tidak ada perubahan";
+    return;
+  }
+
+  // Offline / local user: update local saja
+  if (String(currentUser.id || "").startsWith("local-")) {
+    currentUser.name = name;
+    try {
+      localStorage.setItem("pp_user", JSON.stringify(currentUser));
+      localStorage.setItem("pp_last_name", name);
+      if (newPassword) localStorage.setItem("pp_local_pass_" + currentUser.id, newPassword);
+    } catch (e) {}
+    if ($("userName")) $("userName").textContent = name;
+    if ($("brandName")) $("brandName").textContent = name;
+    if (msg) { msg.style.color = "#176b55"; msg.textContent = "✅ Profil disimpan (mode lokal)"; }
+    setTimeout(closeProfileModal, 700);
+    return;
+  }
+
+  if (msg) msg.textContent = "Menyimpan...";
+  const res = await api("updateProfile", {
+    userId: currentUser.id,
+    name: nameChanged ? name : "",
+    currentPassword,
+    newPassword: newPassword || ""
+  });
+  if (!res || !res.ok) {
+    if (msg) msg.textContent = (res && res.error) || "Gagal menyimpan profil";
+    return;
+  }
+  if (res.user) {
+    currentUser.name = res.user.name || name;
+    if (Array.isArray(res.user.unlocked_paid)) currentUser.unlocked_paid = res.user.unlocked_paid;
+  } else {
+    currentUser.name = name;
+  }
+  try {
+    localStorage.setItem("pp_user", JSON.stringify(currentUser));
+    localStorage.setItem("pp_last_name", currentUser.name);
+  } catch (e) {}
+  if ($("userName")) $("userName").textContent = currentUser.name;
+  if ($("brandName")) $("brandName").textContent = currentUser.name;
+  if (msg) { msg.style.color = "#176b55"; msg.textContent = "✅ " + (res.msg || "Profil diperbarui"); }
+  setTimeout(closeProfileModal, 700);
+}
+
 function logout() {
   currentUser = null;
   localStorage.removeItem("pp_user");
@@ -2113,6 +2201,12 @@ function init() {
     window.__resumeTarget = null;
   });
   $("btnLogout").onclick = logout;
+  $("brandNameBtn") && ($("brandNameBtn").onclick = openProfileModal);
+  $("btnProfileCancel") && ($("btnProfileCancel").onclick = closeProfileModal);
+  $("btnProfileSave") && ($("btnProfileSave").onclick = saveProfile);
+  $("profileModal") && $("profileModal").addEventListener("click", (e) => {
+    if (e.target === $("profileModal")) closeProfileModal();
+  });
   $("btnGuide").onclick = () => page("guide");
   $("btnGuideBack").onclick = () => currentUser ? page("home") : showAuth("login");
 

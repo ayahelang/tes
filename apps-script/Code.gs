@@ -115,6 +115,7 @@ function normalizeAction_(raw) {
     ping: 'ping',
     register: 'register',
     login: 'login',
+    updateprofile: 'updateProfile',
     submitscore: 'submitScore',
     halloffame: 'hallOfFame',
     myscores: 'myScores',
@@ -171,6 +172,7 @@ function handle_(e, method) {
       case 'ping':               return jsonOut({ ok: true, msg: 'Petualangan Pintar API siap', time: nowISO(), version: '2.3' });
       case 'register':           return register_(body);
       case 'login':              return login_(body);
+      case 'updateProfile':      return updateProfile_(body);
       case 'submitScore':        return submitScore_(body);
       case 'hallOfFame':         return hallOfFame_(body);
       case 'myScores':           return myScores_(body);
@@ -249,6 +251,55 @@ function login_(body) {
     }
   }
   return jsonOut({ ok: false, error: 'Nama atau password salah' });
+}
+
+
+/** User mengubah nama dan/atau password sendiri (wajib password saat ini) */
+function updateProfile_(body) {
+  const userId = String(body.userId || '').trim();
+  const currentPassword = String(body.currentPassword || body.password || '').trim();
+  const newName = String(body.name || body.newName || '').trim();
+  const newPassword = String(body.newPassword || '').trim();
+
+  if (!userId) return jsonOut({ ok: false, error: 'userId wajib' });
+  if (!currentPassword) return jsonOut({ ok: false, error: 'Password saat ini wajib diisi' });
+  if (!newName && !newPassword) return jsonOut({ ok: false, error: 'Isi nama baru atau password baru' });
+  if (newName && newName.length < 2) return jsonOut({ ok: false, error: 'Nama minimal 2 karakter' });
+  if (newPassword && newPassword.length < 4) return jsonOut({ ok: false, error: 'Password baru minimal 4 karakter' });
+
+  const ss = getSS();
+  const sh = ss.getSheetByName('Users');
+  const data = sh.getDataRange().getValues();
+  let row = -1;
+  for (let i = 1; i < data.length; i++) {
+    if (String(data[i][0]) === userId) { row = i; break; }
+  }
+  if (row < 0) return jsonOut({ ok: false, error: 'Akun tidak ditemukan' });
+
+  const h = hashPass(currentPassword);
+  if (String(data[row][2]) !== h) {
+    return jsonOut({ ok: false, error: 'Password saat ini salah' });
+  }
+
+  if (newName) {
+    for (let i = 1; i < data.length; i++) {
+      if (i !== row && String(data[i][1]).toLowerCase() === newName.toLowerCase()) {
+        return jsonOut({ ok: false, error: 'Nama sudah dipakai user lain' });
+      }
+    }
+    sh.getRange(row + 1, 2).setValue(newName);
+  }
+  if (newPassword) {
+    sh.getRange(row + 1, 3).setValue(hashPass(newPassword));
+  }
+
+  const finalName = newName || String(data[row][1]);
+  const unlocked = safeParseJson(data[row][5], []);
+  return jsonOut({
+    ok: true,
+    msg: 'Profil diperbarui',
+    user: { id: userId, name: finalName, unlocked_paid: unlocked }
+  });
 }
 
 /* ========== SCORE ========== */
