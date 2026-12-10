@@ -1470,9 +1470,45 @@ footer {
   gap: 8px;
   align-items: center;
 }
-/* Desktop: panel selalu terlihat; tombol filter tidak perlu */
+/* Desktop: SEMUA filter 1 baris — search | jenjang | kelas | semester | istirahat | reset */
 @media (min-width: 601px) {
+  .subject-filters {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 8px;
+  }
   .filter-toggle { display: none !important; }
+  /* Pecah wrapper: anak langsung ikut flex 1 baris */
+  .filter-bar,
+  .filter-panel {
+    display: contents;
+  }
+  #subjectSearch {
+    order: 1;
+    flex: 1 1 180px;
+    min-width: 140px;
+    max-width: 280px;
+  }
+  #filterJenjangSelect { order: 2; flex: 0 1 140px; min-width: 110px; }
+  #filterKelasSelect { order: 3; flex: 0 1 130px; min-width: 100px; }
+  #filterSemesterSelect { order: 4; flex: 0 1 150px; min-width: 120px; }
+  .filter-rest-check {
+    order: 5;
+    flex: 0 0 auto;
+    padding: 8px 10px;
+    white-space: nowrap;
+  }
+  #btnClearFilter,
+  .filter-reset {
+    order: 6;
+    flex: 0 0 auto;
+  }
+  .filter-panel .filter-cselect,
+  .filter-panel .cselect {
+    max-width: none;
+  }
 }
 .filter-panel select {
   font: inherit;
