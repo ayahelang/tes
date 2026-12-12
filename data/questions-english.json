@@ -10,7 +10,8 @@
       "There are clock"
     ],
     "answer": 0,
-    "explain": "There is dipakai untuk benda tunggal (satu). There is a clock."
+    "explain": "There is dipakai untuk benda tunggal (satu). There is a clock.",
+    "time_sec": 19
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "There are a table"
     ],
     "answer": 0,
-    "explain": "There are dipakai untuk benda jamak (lebih dari satu)."
+    "explain": "There are dipakai untuk benda jamak (lebih dari satu).",
+    "time_sec": 20
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "Tidak tentu"
     ],
     "answer": 0,
-    "explain": "There is = ada (untuk satu benda)."
+    "explain": "There is = ada (untuk satu benda).",
+    "time_sec": 17
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "Tidak ada aturan"
     ],
     "answer": 0,
-    "explain": "There are = ada (untuk lebih dari satu benda)."
+    "explain": "There are = ada (untuk lebih dari satu benda).",
+    "time_sec": 25
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "There are blackboard"
     ],
     "answer": 0,
-    "explain": "Satu blackboard → There is a blackboard."
+    "explain": "Satu blackboard → There is a blackboard.",
+    "time_sec": 20
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "There are a ball"
     ],
     "answer": 0,
-    "explain": "Tiga bola (jamak) → There are three balls."
+    "explain": "Tiga bola (jamak) → There are three balls.",
+    "time_sec": 19
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "Clock"
     ],
     "answer": 0,
-    "explain": "Bag = tas."
+    "explain": "Bag = tas.",
+    "time_sec": 10
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "Chair"
     ],
     "answer": 0,
-    "explain": "Ball = bola."
+    "explain": "Ball = bola.",
+    "time_sec": 10
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "Bola dunia"
     ],
     "answer": 0,
-    "explain": "Blackboard = papan tulis."
+    "explain": "Blackboard = papan tulis.",
+    "time_sec": 12
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "Buku pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Clock = jam (dinding)."
+    "explain": "Clock = jam (dinding).",
+    "time_sec": 21
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "Tanaman"
     ],
     "answer": 0,
-    "explain": "Bookshelf = rak buku."
+    "explain": "Bookshelf = rak buku.",
+    "time_sec": 11
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "Bola"
     ],
     "answer": 0,
-    "explain": "Desk / table = meja."
+    "explain": "Desk / table = meja.",
+    "time_sec": 10
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "Buku"
     ],
     "answer": 0,
-    "explain": "Chair = kursi."
+    "explain": "Chair = kursi.",
+    "time_sec": 8
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "Tas pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Globe = bola dunia."
+    "explain": "Globe = bola dunia.",
+    "time_sec": 14
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "Jam"
     ],
     "answer": 0,
-    "explain": "Trophy = piala."
+    "explain": "Trophy = piala.",
+    "time_sec": 10
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "Kursi"
     ],
     "answer": 0,
-    "explain": "Plant = tanaman."
+    "explain": "Plant = tanaman.",
+    "time_sec": 9
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "Piala"
     ],
     "answer": 0,
-    "explain": "Book = buku."
+    "explain": "Book = buku.",
+    "time_sec": 8
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "Ada empat bola dunia"
     ],
     "answer": 0,
-    "explain": "There is a globe = ada satu globe."
+    "explain": "There is a globe = ada satu globe.",
+    "time_sec": 20
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Tidak ada tas"
     ],
     "answer": 0,
-    "explain": "There are four bags = ada empat tas."
+    "explain": "There are four bags = ada empat tas.",
+    "time_sec": 16
   },
   {
     "id": 20,
@@ -257,7 +276,8 @@
       "Twenty"
     ],
     "answer": 0,
-    "explain": "11 = eleven."
+    "explain": "11 = eleven.",
+    "time_sec": 12
   },
   {
     "id": 21,
@@ -270,7 +290,8 @@
       "Twenty"
     ],
     "answer": 0,
-    "explain": "12 = twelve."
+    "explain": "12 = twelve.",
+    "time_sec": 12
   },
   {
     "id": 22,
@@ -283,7 +304,8 @@
       "Fifty"
     ],
     "answer": 0,
-    "explain": "15 = fifteen."
+    "explain": "15 = fifteen.",
+    "time_sec": 12
   },
   {
     "id": 23,
@@ -296,7 +318,8 @@
       "Thirteen"
     ],
     "answer": 0,
-    "explain": "20 = twenty."
+    "explain": "20 = twenty.",
+    "time_sec": 11
   },
   {
     "id": 24,
@@ -309,7 +332,8 @@
       "30"
     ],
     "answer": 0,
-    "explain": "Thirteen = 13."
+    "explain": "Thirteen = 13.",
+    "time_sec": 8
   },
   {
     "id": 25,
@@ -322,7 +346,8 @@
       "Three"
     ],
     "answer": 0,
-    "explain": "After five = setelah lima → six."
+    "explain": "After five = setelah lima → six.",
+    "time_sec": 10
   },
   {
     "id": 26,
@@ -335,7 +360,8 @@
       "Twelve"
     ],
     "answer": 0,
-    "explain": "Before ten = sebelum sepuluh → nine."
+    "explain": "Before ten = sebelum sepuluh → nine.",
+    "time_sec": 11
   },
   {
     "id": 27,
@@ -348,7 +374,8 @@
       "Six"
     ],
     "answer": 0,
-    "explain": "Between 8 and 10 = nine."
+    "explain": "Between 8 and 10 = nine.",
+    "time_sec": 11
   },
   {
     "id": 28,
@@ -361,7 +388,8 @@
       "Sixteen"
     ],
     "answer": 0,
-    "explain": "After eighteen → nineteen."
+    "explain": "After eighteen → nineteen.",
+    "time_sec": 11
   },
   {
     "id": 29,
@@ -374,7 +402,8 @@
       "Fifteen"
     ],
     "answer": 0,
-    "explain": "Between 11 and 13 = twelve."
+    "explain": "Between 11 and 13 = twelve.",
+    "time_sec": 12
   },
   {
     "id": 30,
@@ -387,7 +416,8 @@
       "Five"
     ],
     "answer": 0,
-    "explain": "4 + 3 = 7 → seven."
+    "explain": "4 + 3 = 7 → seven.",
+    "time_sec": 8
   },
   {
     "id": 31,
@@ -400,7 +430,8 @@
       "Ten"
     ],
     "answer": 0,
-    "explain": "7 + 5 = 12 → twelve."
+    "explain": "7 + 5 = 12 → twelve.",
+    "time_sec": 9
   },
   {
     "id": 32,
@@ -413,7 +444,8 @@
       "Twelve"
     ],
     "answer": 0,
-    "explain": "11 + 3 = 14 → fourteen."
+    "explain": "11 + 3 = 14 → fourteen.",
+    "time_sec": 9
   },
   {
     "id": 33,
@@ -426,7 +458,8 @@
       "Fifteen"
     ],
     "answer": 0,
-    "explain": "8 + 8 = 16 → sixteen."
+    "explain": "8 + 8 = 16 → sixteen.",
+    "time_sec": 8
   },
   {
     "id": 34,
@@ -439,7 +472,8 @@
       "Thirteen"
     ],
     "answer": 0,
-    "explain": "2 + 9 = 11 → eleven."
+    "explain": "2 + 9 = 11 → eleven.",
+    "time_sec": 12
   },
   {
     "id": 35,
@@ -452,7 +486,8 @@
       "Nineteen"
     ],
     "answer": 0,
-    "explain": "10 + 10 = 20 → twenty."
+    "explain": "10 + 10 = 20 → twenty.",
+    "time_sec": 8
   },
   {
     "id": 36,
@@ -465,7 +500,8 @@
       "A, b, c, d, e pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "1–5: one, two, three, four, five."
+    "explain": "1–5: one, two, three, four, five.",
+    "time_sec": 24
   },
   {
     "id": 37,
@@ -478,7 +514,8 @@
       "Tas"
     ],
     "answer": 0,
-    "explain": "Plant = tanaman."
+    "explain": "Plant = tanaman.",
+    "time_sec": 12
   },
   {
     "id": 38,
@@ -491,7 +528,8 @@
       "There are a bookshelf"
     ],
     "answer": 0,
-    "explain": "Satu rak buku → There is one bookshelf."
+    "explain": "Satu rak buku → There is one bookshelf.",
+    "time_sec": 21
   },
   {
     "id": 39,
@@ -504,7 +542,8 @@
       "Twelve"
     ],
     "answer": 0,
-    "explain": "Before twenty → nineteen."
+    "explain": "Before twenty → nineteen.",
+    "time_sec": 12
   },
   {
     "id": 40,
@@ -517,6 +556,7 @@
       "Fifteen"
     ],
     "answer": 0,
-    "explain": "6 + 7 = 13 → thirteen."
+    "explain": "6 + 7 = 13 → thirteen.",
+    "time_sec": 11
   }
 ]

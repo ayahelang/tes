@@ -10,7 +10,8 @@
       "Cicarios sora nyaring teuing"
     ],
     "answer": 1,
-    "explain": "Urang kedah nyapa jeung ngahormat ka guru."
+    "explain": "Urang kedah nyapa jeung ngahormat ka guru.",
+    "time_sec": 28
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "Sabulan sakali"
     ],
     "answer": 1,
-    "explain": "Ngagosok huntu minimal 2× sapoé (sabada dahar isuk jeung peuting)."
+    "explain": "Ngagosok huntu minimal 2× sapoé (sabada dahar isuk jeung peuting).",
+    "time_sec": 17
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "Halaman jadi leuwih éndah"
     ],
     "answer": 1,
-    "explain": "Runtah diselapkeun di tempatna, ulah dibuang sembarangan."
+    "explain": "Runtah diselapkeun di tempatna, ulah dibuang sembarangan.",
+    "time_sec": 30
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "Miceun runtah di lanté"
     ],
     "answer": 1,
-    "explain": "Tata tertib ngatur kalakuan di sakola sangkan tertib jeung aman."
+    "explain": "Tata tertib ngatur kalakuan di sakola sangkan tertib jeung aman.",
+    "time_sec": 27
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "Teu perlu ngabersihan tanpa ngajaga kabersihan diri"
     ],
     "answer": 0,
-    "explain": "Jaga kabersihan ku miceun runtah bener jeung gotong royong."
+    "explain": "Jaga kabersihan ku miceun runtah bener jeung gotong royong.",
+    "time_sec": 43
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "Teu aya tatangkalan"
     ],
     "answer": 1,
-    "explain": "Lingkungan séhat: bersih, nyaman, teu ngabahayakeun."
+    "explain": "Lingkungan séhat: bersih, nyaman, teu ngabahayakeun.",
+    "time_sec": 25
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "Gajah liar pada situasi yang berbeda"
     ],
     "answer": 1,
-    "explain": "Sato piaraan (diingu) contona anjing, ucing, hayam."
+    "explain": "Sato piaraan (diingu) contona anjing, ucing, hayam.",
+    "time_sec": 30
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "Embe pada situasi yang berbeda"
     ],
     "answer": 2,
-    "explain": "Kalajengking boga cucuk di tungtung buntut."
+    "explain": "Kalajengking boga cucuk di tungtung buntut.",
+    "time_sec": 24
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "Laba-laba"
     ],
     "answer": 1,
-    "explain": "Monyét resep dahar bungbuahan."
+    "explain": "Monyét resep dahar bungbuahan.",
+    "time_sec": 13
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "Ngan keur guru"
     ],
     "answer": 1,
-    "explain": "Datang tepat waktu téh tata tertib anu bener."
+    "explain": "Datang tepat waktu téh tata tertib anu bener.",
+    "time_sec": 15
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "Guru"
     ],
     "answer": 0,
-    "explain": "Bapa ti kolot (bapa/indung) disebut aki."
+    "explain": "Bapa ti kolot (bapa/indung) disebut aki.",
+    "time_sec": 13
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "Nyapu pada situasi yang berbeda"
     ],
     "answer": 1,
-    "explain": "Potlot paranti nulis/ngagambar."
+    "explain": "Potlot paranti nulis/ngagambar.",
+    "time_sec": 25
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "Ribut di kelas pada situasi yang berbeda"
     ],
     "answer": 1,
-    "explain": "Gawe babarengan = gotong royong, silih tulungan."
+    "explain": "Gawe babarengan = gotong royong, silih tulungan.",
+    "time_sec": 27
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "Ninggalkeun tanpa omongan"
     ],
     "answer": 1,
-    "explain": "Nyarios sopan ka nu sepuh."
+    "explain": "Nyarios sopan ka nu sepuh.",
+    "time_sec": 25
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "Teu make seragam"
     ],
     "answer": 0,
-    "explain": "Hormat ka guru jeung batur teh akhlak anu hade."
+    "explain": "Hormat ka guru jeung batur teh akhlak anu hade.",
+    "time_sec": 23
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "Miceun runtah di jero WC anu teu luyu jeung tatakrama"
     ],
     "answer": 1,
-    "explain": "Jaga kabersihan WC jeung leungeun."
+    "explain": "Jaga kabersihan WC jeung leungeun.",
+    "time_sec": 30
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "Teu hirup pada situasi yang berbeda"
     ],
     "answer": 1,
-    "explain": "Hayam bisa diingu di imah."
+    "explain": "Hayam bisa diingu di imah.",
+    "time_sec": 22
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "Ngan keur libur"
     ],
     "answer": 1,
-    "explain": "Miceun runtah ka walungan salah; ngabalukarkeun polusi."
+    "explain": "Miceun runtah ka walungan salah; ngabalukarkeun polusi.",
+    "time_sec": 16
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Ngan upama dibéré duit"
     ],
     "answer": 1,
-    "explain": "Ngahormat ka kolot teh wajib jeung hade."
+    "explain": "Ngahormat ka kolot teh wajib jeung hade.",
+    "time_sec": 16
   },
   {
     "id": 20,
@@ -257,6 +276,7 @@
       "Ulah diajar dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Aturan pikeun katertiban jeung kaamanan babarengan."
+    "explain": "Aturan pikeun katertiban jeung kaamanan babarengan.",
+    "time_sec": 33
   }
 ]

@@ -10,7 +10,8 @@
       "Putus-putus dengan teknik yang tidak diajarkan"
     ],
     "answer": 1,
-    "explain": "Garis mendatar/horizontal adalah garis lurus ke samping."
+    "explain": "Garis mendatar/horizontal adalah garis lurus ke samping.",
+    "time_sec": 30
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "Tebal"
     ],
     "answer": 2,
-    "explain": "Garis zig-zag naik-turun runcing seperti gigi gergaji atau gunung."
+    "explain": "Garis zig-zag naik-turun runcing seperti gigi gergaji atau gunung.",
+    "time_sec": 14
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "Tegak dengan teknik yang tidak diajarkan"
     ],
     "answer": 2,
-    "explain": "Garis lengkung bisa membentuk putaran atau lengkungan halus."
+    "explain": "Garis lengkung bisa membentuk putaran atau lengkungan halus.",
+    "time_sec": 28
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "Zig-zag dengan teknik yang tidak diajarkan"
     ],
     "answer": 1,
-    "explain": "Garis vertikal berdiri tegak dari atas ke bawah."
+    "explain": "Garis vertikal berdiri tegak dari atas ke bawah.",
+    "time_sec": 29
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "Coklat dan pink"
     ],
     "answer": 1,
-    "explain": "Warna primer: merah, kuning, dan biru — tidak bisa dibuat dari campur warna lain."
+    "explain": "Warna primer: merah, kuning, dan biru — tidak bisa dibuat dari campur warna lain.",
+    "time_sec": 18
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "Abu-abu dengan teknik yang tidak diajarkan"
     ],
     "answer": 2,
-    "explain": "Merah + kuning = oranye (warna sekunder)."
+    "explain": "Merah + kuning = oranye (warna sekunder).",
+    "time_sec": 27
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "Coklat"
     ],
     "answer": 1,
-    "explain": "Biru + kuning = hijau."
+    "explain": "Biru + kuning = hijau.",
+    "time_sec": 13
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "Kuning"
     ],
     "answer": 2,
-    "explain": "Merah + biru = ungu."
+    "explain": "Merah + biru = ungu.",
+    "time_sec": 13
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "Menggunakan air saja"
     ],
     "answer": 0,
-    "explain": "Warna sekunder = hasil campur dua warna primer."
+    "explain": "Warna sekunder = hasil campur dua warna primer.",
+    "time_sec": 21
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "Persegi panjang"
     ],
     "answer": 2,
-    "explain": "Segitiga punya 3 sisi dan 3 sudut."
+    "explain": "Segitiga punya 3 sisi dan 3 sudut.",
+    "time_sec": 16
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "Trapesium"
     ],
     "answer": 1,
-    "explain": "Persegi: 4 sisi sama, 4 sudut siku-siku."
+    "explain": "Persegi: 4 sisi sama, 4 sudut siku-siku.",
+    "time_sec": 19
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "Persegi panjang"
     ],
     "answer": 2,
-    "explain": "Bola digambar sebagai lingkaran (bentuk bulat)."
+    "explain": "Bola digambar sebagai lingkaran (bentuk bulat).",
+    "time_sec": 15
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "Genangan air pada situasi yang berbeda"
     ],
     "answer": 2,
-    "explain": "Benda beraturan punya bentuk yang teratur dan mudah dikenali."
+    "explain": "Benda beraturan punya bentuk yang teratur dan mudah dikenali.",
+    "time_sec": 27
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "Kertas origami persegi dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Benda tidak beraturan bentuknya tidak tetap/tidak simetris sederhana."
+    "explain": "Benda tidak beraturan bentuknya tidak tetap/tidak simetris sederhana.",
+    "time_sec": 33
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "Gerak film saja dengan teknik yang tidak diajarkan"
     ],
     "answer": 1,
-    "explain": "Karya 2D memakai garis, warna, bentuk, tekstur pada permukaan datar."
+    "explain": "Karya 2D memakai garis, warna, bentuk, tekstur pada permukaan datar.",
+    "time_sec": 33
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "Bukan karya seni"
     ],
     "answer": 1,
-    "explain": "Karya 2D: panjang × lebar pada bidang datar (gambar, lukisan)."
+    "explain": "Karya 2D: panjang × lebar pada bidang datar (gambar, lukisan).",
+    "time_sec": 37
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "Pelangi dengan teknik yang tidak diajarkan"
     ],
     "answer": 2,
-    "explain": "Hitam, putih, abu sering disebut warna netral."
+    "explain": "Hitam, putih, abu sering disebut warna netral.",
+    "time_sec": 26
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "Menghapus gambar dengan teknik yang tidak diajarkan"
     ],
     "answer": 1,
-    "explain": "Garis putus-putus menandai batas, lipatan, atau jalur tidak kontinu."
+    "explain": "Garis putus-putus menandai batas, lipatan, atau jalur tidak kontinu.",
+    "time_sec": 36
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Hanya punya 3 sisi"
     ],
     "answer": 1,
-    "explain": "Persegi panjang: sisi hadap sama, tetapi panjang ≠ lebar (kecuali jadi persegi)."
+    "explain": "Persegi panjang: sisi hadap sama, tetapi panjang ≠ lebar (kecuali jadi persegi).",
+    "time_sec": 27
   },
   {
     "id": 20,
@@ -257,6 +276,7 @@
       "Menghapus semua warna yang tidak termasuk unsur seni rupa"
     ],
     "answer": 0,
-    "explain": "Menambah putih/kuning pada hijau membuat nuansa lebih muda/terang."
+    "explain": "Menambah putih/kuning pada hijau membuat nuansa lebih muda/terang.",
+    "time_sec": 41
   }
 ]

@@ -10,7 +10,8 @@
       "6"
     ],
     "answer": 2,
-    "explain": "Angka 5 dilambangkan \"5\"."
+    "explain": "Angka 5 dilambangkan \"5\".",
+    "time_sec": 10
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "Delapan"
     ],
     "answer": 2,
-    "explain": "7 = tujuh."
+    "explain": "7 = tujuh.",
+    "time_sec": 10
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "2, 5, 1, 3"
     ],
     "answer": 1,
-    "explain": "Urutan naik: 1, 2, 3, 4, ..."
+    "explain": "Urutan naik: 1, 2, 3, 4, ...",
+    "time_sec": 12
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "3"
     ],
     "answer": 1,
-    "explain": "2 ditambah 3 hasilnya 5."
+    "explain": "2 ditambah 3 hasilnya 5.",
+    "time_sec": 8
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "9"
     ],
     "answer": 2,
-    "explain": "4 + 4 = 8."
+    "explain": "4 + 4 = 8.",
+    "time_sec": 8
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "7"
     ],
     "answer": 1,
-    "explain": "5 dikurangi 2 = 3."
+    "explain": "5 dikurangi 2 = 3.",
+    "time_sec": 8
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "13"
     ],
     "answer": 1,
-    "explain": "9 − 4 = 5."
+    "explain": "9 − 4 = 5.",
+    "time_sec": 8
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "1"
     ],
     "answer": 1,
-    "explain": "3 + 2 = 5 apel."
+    "explain": "3 + 2 = 5 apel.",
+    "time_sec": 12
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "2"
     ],
     "answer": 1,
-    "explain": "6 − 2 = 4."
+    "explain": "6 − 2 = 4.",
+    "time_sec": 9
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "Persegi panjang"
     ],
     "answer": 2,
-    "explain": "Lingkaran berbentuk bulat."
+    "explain": "Lingkaran berbentuk bulat.",
+    "time_sec": 16
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "Oval"
     ],
     "answer": 1,
-    "explain": "Rambu bahaya sering berbentuk segitiga."
+    "explain": "Rambu bahaya sering berbentuk segitiga.",
+    "time_sec": 17
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "Tabung saja selalu"
     ],
     "answer": 1,
-    "explain": "Kotak umumnya berbentuk balok atau kubus."
+    "explain": "Kotak umumnya berbentuk balok atau kubus.",
+    "time_sec": 22
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "Persegi"
     ],
     "answer": 1,
-    "explain": "Bola sepak berbentuk bola."
+    "explain": "Bola sepak berbentuk bola.",
+    "time_sec": 11
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "Jauh di luar sekolah"
     ],
     "answer": 1,
-    "explain": "Di atas = posisi lebih tinggi dari meja."
+    "explain": "Di atas = posisi lebih tinggi dari meja.",
+    "time_sec": 20
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "Di langit pada situasi yang berbeda"
     ],
     "answer": 1,
-    "explain": "Sepatu sering di depan pintu atau rak dekat pintu."
+    "explain": "Sepatu sering di depan pintu atau rak dekat pintu.",
+    "time_sec": 19
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "Hitam"
     ],
     "answer": 1,
-    "explain": "Pola bergantian: setelah biru kembali merah."
+    "explain": "Pola bergantian: setelah biru kembali merah.",
+    "time_sec": 14
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "▲"
     ],
     "answer": 1,
-    "explain": "Pola bergantian bintang-bulat; setelah ★ adalah ●."
+    "explain": "Pola bergantian bintang-bulat; setelah ★ adalah ●.",
+    "time_sec": 8
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "7"
     ],
     "answer": 1,
-    "explain": "Pola +2: 8 + 2 = 10."
+    "explain": "Pola +2: 8 + 2 = 10.",
+    "time_sec": 9
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Lari"
     ],
     "answer": 1,
-    "explain": "Setelah diam, pola mengulang dari tepuk."
+    "explain": "Setelah diam, pola mengulang dari tepuk.",
+    "time_sec": 18
   },
   {
     "id": 20,
@@ -257,7 +276,8 @@
       "O huruf saja selalu"
     ],
     "answer": 1,
-    "explain": "Nol ditulis 0."
+    "explain": "Nol ditulis 0.",
+    "time_sec": 10
   },
   {
     "id": 21,
@@ -270,7 +290,8 @@
       "1"
     ],
     "answer": 1,
-    "explain": "Persegi memiliki 4 sisi."
+    "explain": "Persegi memiliki 4 sisi.",
+    "time_sec": 9
   },
   {
     "id": 22,
@@ -283,6 +304,7 @@
       "8"
     ],
     "answer": 2,
-    "explain": "1 + 6 = 7."
+    "explain": "1 + 6 = 7.",
+    "time_sec": 8
   }
 ]

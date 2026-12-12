@@ -10,7 +10,8 @@
       "8 ayat"
     ],
     "answer": 1,
-    "explain": "Surat Al-Asr terdiri dari 3 ayat."
+    "explain": "Surat Al-Asr terdiri dari 3 ayat.",
+    "time_sec": 13
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "Pertolongan"
     ],
     "answer": 0,
-    "explain": "Al-Asr artinya masa atau waktu."
+    "explain": "Al-Asr artinya masa atau waktu.",
+    "time_sec": 18
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "113"
     ],
     "answer": 1,
-    "explain": "Al-Asr adalah surat ke-103."
+    "explain": "Al-Asr adalah surat ke-103.",
+    "time_sec": 9
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "Mengumpulkan mainan tanpa mengingat pentingnya sabar"
     ],
     "answer": 0,
-    "explain": "Kita diajak beriman, beramal saleh, saling menasihati dalam kebenaran dan kesabaran."
+    "explain": "Kita diajak beriman, beramal saleh, saling menasihati dalam kebenaran dan kesabaran.",
+    "time_sec": 34
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "Bermalas-malasan"
     ],
     "answer": 0,
-    "explain": "Amal saleh adalah perbuatan baik."
+    "explain": "Amal saleh adalah perbuatan baik.",
+    "time_sec": 14
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "Berkelahi tanpa mengingat pentingnya sabar"
     ],
     "answer": 1,
-    "explain": "Menolong teman adalah perbuatan baik."
+    "explain": "Menolong teman adalah perbuatan baik.",
+    "time_sec": 28
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "Berlomba tanpa mengingat pentingnya sabar"
     ],
     "answer": 0,
-    "explain": "Mengajak teman berkata jujur berarti mengajak melakukan kebenaran."
+    "explain": "Mengajak teman berkata jujur berarti mengajak melakukan kebenaran.",
+    "time_sec": 31
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "10"
     ],
     "answer": 2,
-    "explain": "Surat At-Takasur terdiri dari 8 ayat."
+    "explain": "Surat At-Takasur terdiri dari 8 ayat.",
+    "time_sec": 10
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "Maha Pengasih"
     ],
     "answer": 0,
-    "explain": "At-Takasur berarti bermegah-megahan."
+    "explain": "At-Takasur berarti bermegah-megahan.",
+    "time_sec": 18
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "113"
     ],
     "answer": 1,
-    "explain": "At-Takasur adalah surat ke-102."
+    "explain": "At-Takasur adalah surat ke-102.",
+    "time_sec": 9
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "Lupa beribadah tanpa peringatan tentang akhirat"
     ],
     "answer": 0,
-    "explain": "Jangan terlena oleh kebanggaan dan kesibukan mengumpulkan harta."
+    "explain": "Jangan terlena oleh kebanggaan dan kesibukan mengumpulkan harta.",
+    "time_sec": 33
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "Mengejek teman tanpa peringatan tentang akhirat"
     ],
     "answer": 1,
-    "explain": "Nikmat dari Allah harus disyukuri."
+    "explain": "Nikmat dari Allah harus disyukuri.",
+    "time_sec": 29
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "10"
     ],
     "answer": 1,
-    "explain": "Surat Al-Falaq terdiri dari 5 ayat."
+    "explain": "Surat Al-Falaq terdiri dari 5 ayat.",
+    "time_sec": 10
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "Harta pada situasi yang berbeda"
     ],
     "answer": 1,
-    "explain": "Al-Falaq berarti waktu subuh atau fajar."
+    "explain": "Al-Falaq berarti waktu subuh atau fajar.",
+    "time_sec": 22
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "113"
     ],
     "answer": 3,
-    "explain": "Al-Falaq adalah surat ke-113."
+    "explain": "Al-Falaq adalah surat ke-113.",
+    "time_sec": 8
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "Mengumpulkan harta"
     ],
     "answer": 0,
-    "explain": "Surat Al-Falaq mengajarkan kita memohon perlindungan kepada Allah."
+    "explain": "Surat Al-Falaq mengajarkan kita memohon perlindungan kepada Allah.",
+    "time_sec": 29
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "Berkelahi"
     ],
     "answer": 0,
-    "explain": "Jujur adalah sikap terpuji."
+    "explain": "Jujur adalah sikap terpuji.",
+    "time_sec": 13
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "Mengejek tanpa mengingat pentingnya sabar"
     ],
     "answer": 1,
-    "explain": "Kita harus menghormati orang tua."
+    "explain": "Kita harus menghormati orang tua.",
+    "time_sec": 29
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Marah pada situasi yang berbeda"
     ],
     "answer": 1,
-    "explain": "Meminta maaf adalah sikap terpuji."
+    "explain": "Meminta maaf adalah sikap terpuji.",
+    "time_sec": 20
   },
   {
     "id": 20,
@@ -257,7 +276,8 @@
       "Diam pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Ucapkan terima kasih saat menerima kebaikan."
+    "explain": "Ucapkan terima kasih saat menerima kebaikan.",
+    "time_sec": 24
   },
   {
     "id": 21,
@@ -270,7 +290,8 @@
       "7"
     ],
     "answer": 2,
-    "explain": "Ada 6 huruf: Alif, Dal, Dzal, Ra, Zai, dan Wau."
+    "explain": "Ada 6 huruf: Alif, Dal, Dzal, Ra, Zai, dan Wau.",
+    "time_sec": 12
   },
   {
     "id": 22,
@@ -283,7 +304,8 @@
       "ع غ ف ق ك ل"
     ],
     "answer": 0,
-    "explain": "Enam hurufnya adalah ا د ذ ر ز و."
+    "explain": "Enam hurufnya adalah ا د ذ ر ز و.",
+    "time_sec": 9
   },
   {
     "id": 23,
@@ -296,7 +318,8 @@
       "Zai"
     ],
     "answer": 0,
-    "explain": "Huruf د dibaca Dal."
+    "explain": "Huruf د dibaca Dal.",
+    "time_sec": 8
   },
   {
     "id": 24,
@@ -309,7 +332,8 @@
       "Wau"
     ],
     "answer": 1,
-    "explain": "Huruf ذ dibaca Dzal."
+    "explain": "Huruf ذ dibaca Dzal.",
+    "time_sec": 8
   },
   {
     "id": 25,
@@ -322,7 +346,8 @@
       "و"
     ],
     "answer": 2,
-    "explain": "Ba (ب) dapat menyambung ke huruf sesudahnya."
+    "explain": "Ba (ب) dapat menyambung ke huruf sesudahnya.",
+    "time_sec": 11
   },
   {
     "id": 26,
@@ -335,7 +360,8 @@
       "Minggu"
     ],
     "answer": 2,
-    "explain": "Jawaban yang sering diajarkan di sekolah adalah Jumat. Kuku tetap perlu dijaga bersih kapan saja."
+    "explain": "Jawaban yang sering diajarkan di sekolah adalah Jumat. Kuku tetap perlu dijaga bersih kapan saja.",
+    "time_sec": 16
   },
   {
     "id": 27,
@@ -348,7 +374,8 @@
       "Agar kotor pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Kuku yang bersih dan pendek membantu menjaga kebersihan."
+    "explain": "Kuku yang bersih dan pendek membantu menjaga kebersihan.",
+    "time_sec": 30
   },
   {
     "id": 28,
@@ -361,7 +388,8 @@
       "Nama kitab pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Asmaul Husna adalah nama-nama Allah yang indah dan baik."
+    "explain": "Asmaul Husna adalah nama-nama Allah yang indah dan baik.",
+    "time_sec": 26
   },
   {
     "id": 29,
@@ -374,7 +402,8 @@
       "Maha Mengetahui"
     ],
     "answer": 0,
-    "explain": "Ar-Rahman artinya Maha Pengasih."
+    "explain": "Ar-Rahman artinya Maha Pengasih.",
+    "time_sec": 15
   },
   {
     "id": 30,
@@ -387,7 +416,8 @@
       "Maha Pemberi Rezeki"
     ],
     "answer": 1,
-    "explain": "Ar-Rahim artinya Maha Penyayang."
+    "explain": "Ar-Rahim artinya Maha Penyayang.",
+    "time_sec": 15
   },
   {
     "id": 31,
@@ -400,7 +430,8 @@
       "Maha Suci"
     ],
     "answer": 1,
-    "explain": "Al-Khaliq artinya Maha Pencipta."
+    "explain": "Al-Khaliq artinya Maha Pencipta.",
+    "time_sec": 14
   },
   {
     "id": 32,
@@ -413,7 +444,8 @@
       "Maha Merajai pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Ar-Razzaq artinya Maha Pemberi Rezeki."
+    "explain": "Ar-Razzaq artinya Maha Pemberi Rezeki.",
+    "time_sec": 23
   },
   {
     "id": 33,
@@ -426,7 +458,8 @@
       "Maha Pencipta"
     ],
     "answer": 1,
-    "explain": "Al-Alim artinya Maha Mengetahui."
+    "explain": "Al-Alim artinya Maha Mengetahui.",
+    "time_sec": 18
   },
   {
     "id": 34,
@@ -439,7 +472,8 @@
       "Maha Merajai"
     ],
     "answer": 0,
-    "explain": "As-Sami' artinya Maha Mendengar."
+    "explain": "As-Sami' artinya Maha Mendengar.",
+    "time_sec": 14
   },
   {
     "id": 35,
@@ -452,7 +486,8 @@
       "Maha Pengasih"
     ],
     "answer": 0,
-    "explain": "Al-Quddus artinya Maha Suci."
+    "explain": "Al-Quddus artinya Maha Suci.",
+    "time_sec": 15
   },
   {
     "id": 36,
@@ -465,7 +500,8 @@
       "Di bawah meja"
     ],
     "answer": 2,
-    "explain": "Sampah harus dibuang ke tempat sampah."
+    "explain": "Sampah harus dibuang ke tempat sampah.",
+    "time_sec": 21
   },
   {
     "id": 37,
@@ -478,7 +514,8 @@
       "Hanya saat mandi"
     ],
     "answer": 0,
-    "explain": "Cuci tangan sebelum makan dan setelah menggunakan toilet."
+    "explain": "Cuci tangan sebelum makan dan setelah menggunakan toilet.",
+    "time_sec": 27
   },
   {
     "id": 38,
@@ -491,7 +528,8 @@
       "Ketua kelas saja"
     ],
     "answer": 2,
-    "explain": "Semua warga kelas ikut menjaga kebersihan."
+    "explain": "Semua warga kelas ikut menjaga kebersihan.",
+    "time_sec": 21
   },
   {
     "id": 39,
@@ -504,7 +542,8 @@
       "Menutupinya pada situasi yang berbeda"
     ],
     "answer": 1,
-    "explain": "Ambil sampah dan buang ke tempat sampah."
+    "explain": "Ambil sampah dan buang ke tempat sampah.",
+    "time_sec": 28
   },
   {
     "id": 40,
@@ -517,7 +556,8 @@
       "6 waktu"
     ],
     "answer": 2,
-    "explain": "Salat fardu ada lima waktu."
+    "explain": "Salat fardu ada lima waktu.",
+    "time_sec": 14
   },
   {
     "id": 41,
@@ -530,7 +570,8 @@
       "Malam tanpa mengingat pentingnya sabar"
     ],
     "answer": 0,
-    "explain": "Subuh dikerjakan pada waktu fajar."
+    "explain": "Subuh dikerjakan pada waktu fajar.",
+    "time_sec": 25
   },
   {
     "id": 42,
@@ -543,7 +584,8 @@
       "Sebelum subuh"
     ],
     "answer": 1,
-    "explain": "Zuhur dikerjakan pada waktu siang."
+    "explain": "Zuhur dikerjakan pada waktu siang.",
+    "time_sec": 21
   },
   {
     "id": 43,
@@ -556,7 +598,8 @@
       "Fajar"
     ],
     "answer": 2,
-    "explain": "Asar dikerjakan pada waktu sore."
+    "explain": "Asar dikerjakan pada waktu sore.",
+    "time_sec": 13
   },
   {
     "id": 44,
@@ -569,7 +612,8 @@
       "Menjelang subuh"
     ],
     "answer": 1,
-    "explain": "Magrib dimulai setelah matahari terbenam."
+    "explain": "Magrib dimulai setelah matahari terbenam.",
+    "time_sec": 20
   },
   {
     "id": 45,
@@ -582,7 +626,8 @@
       "Malam"
     ],
     "answer": 3,
-    "explain": "Isya dikerjakan pada waktu malam."
+    "explain": "Isya dikerjakan pada waktu malam.",
+    "time_sec": 12
   },
   {
     "id": 46,
@@ -595,7 +640,8 @@
       "5"
     ],
     "answer": 0,
-    "explain": "Subuh terdiri dari 2 rakaat."
+    "explain": "Subuh terdiri dari 2 rakaat.",
+    "time_sec": 8
   },
   {
     "id": 47,
@@ -608,7 +654,8 @@
       "5"
     ],
     "answer": 2,
-    "explain": "Zuhur terdiri dari 4 rakaat."
+    "explain": "Zuhur terdiri dari 4 rakaat.",
+    "time_sec": 8
   },
   {
     "id": 48,
@@ -621,7 +668,8 @@
       "5"
     ],
     "answer": 2,
-    "explain": "Asar terdiri dari 4 rakaat."
+    "explain": "Asar terdiri dari 4 rakaat.",
+    "time_sec": 8
   },
   {
     "id": 49,
@@ -634,7 +682,8 @@
       "5"
     ],
     "answer": 1,
-    "explain": "Magrib terdiri dari 3 rakaat."
+    "explain": "Magrib terdiri dari 3 rakaat.",
+    "time_sec": 8
   },
   {
     "id": 50,
@@ -647,6 +696,7 @@
       "5"
     ],
     "answer": 2,
-    "explain": "Isya terdiri dari 4 rakaat."
+    "explain": "Isya terdiri dari 4 rakaat.",
+    "time_sec": 8
   }
 ]

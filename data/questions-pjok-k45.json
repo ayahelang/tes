@@ -12,7 +12,8 @@
       "Hanya dilakukan duduk sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Lokomotor = tubuh berpindah tempat, misalnya berjalan, berlari, melompat."
+    "explain": "Lokomotor = tubuh berpindah tempat, misalnya berjalan, berlari, melompat.",
+    "time_sec": 40
   },
   {
     "id": 402,
@@ -27,7 +28,8 @@
       "Mengayun lengan sambil duduk"
     ],
     "answer": 0,
-    "explain": "Berlari dan melompat memindahkan posisi tubuh."
+    "explain": "Berlari dan melompat memindahkan posisi tubuh.",
+    "time_sec": 20
   },
   {
     "id": 403,
@@ -43,7 +45,8 @@
     ],
     "answer": 0,
     "explain": "Gambar menunjukkan berlari → gerak lokomotor.",
-    "q_img": "assets/pjok/run.svg"
+    "q_img": "assets/pjok/run.svg",
+    "time_sec": 26
   },
   {
     "id": 404,
@@ -58,7 +61,8 @@
       "Hanya tidur sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Nonlokomotor: tubuh bergerak tetapi tidak berpindah tempat."
+    "explain": "Nonlokomotor: tubuh bergerak tetapi tidak berpindah tempat.",
+    "time_sec": 37
   },
   {
     "id": 405,
@@ -73,7 +77,8 @@
       "Berjalan ke depan terus sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Membungkuk/memutar di tempat tidak memindahkan posisi kaki jauh."
+    "explain": "Membungkuk/memutar di tempat tidak memindahkan posisi kaki jauh.",
+    "time_sec": 34
   },
   {
     "id": 406,
@@ -89,7 +94,8 @@
     ],
     "answer": 0,
     "explain": "Membungkuk di tempat = nonlokomotor.",
-    "q_img": "assets/pjok/bend.svg"
+    "q_img": "assets/pjok/bend.svg",
+    "time_sec": 28
   },
   {
     "id": 407,
@@ -104,7 +110,8 @@
       "Tidak memakai alat sama"
     ],
     "answer": 0,
-    "explain": "Manipulatif: mengontrol benda, mis. melempar, menangkap, menendang bola."
+    "explain": "Manipulatif: mengontrol benda, mis. melempar, menangkap, menendang bola.",
+    "time_sec": 25
   },
   {
     "id": 408,
@@ -120,7 +127,8 @@
     ],
     "answer": 0,
     "explain": "Menendang bola = manipulatif.",
-    "q_img": "assets/pjok/kick.svg"
+    "q_img": "assets/pjok/kick.svg",
+    "time_sec": 37
   },
   {
     "id": 409,
@@ -135,7 +143,8 @@
       "Tidur di lapangan sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Melangkah/berlari berkelok saat bermain bola adalah variasi lokomotor."
+    "explain": "Melangkah/berlari berkelok saat bermain bola adalah variasi lokomotor.",
+    "time_sec": 40
   },
   {
     "id": 410,
@@ -150,7 +159,8 @@
       "Menggiring bola jauh sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Meliuk dan mengayun lengan dilakukan tanpa berpindah jauh."
+    "explain": "Meliuk dan mengayun lengan dilakukan tanpa berpindah jauh.",
+    "time_sec": 39
   },
   {
     "id": 411,
@@ -165,7 +175,8 @@
       "Duduk lalu berdiri sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Geseran: kaki bergeser, kontak dengan lantai tetap ada."
+    "explain": "Geseran: kaki bergeser, kontak dengan lantai tetap ada.",
+    "time_sec": 41
   },
   {
     "id": 412,
@@ -180,7 +191,8 @@
       "Berbaring di matras sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Lompatan memakai tolakan dan menghasilkan perpindahan tempat."
+    "explain": "Lompatan memakai tolakan dan menghasilkan perpindahan tempat.",
+    "time_sec": 33
   },
   {
     "id": 413,
@@ -195,7 +207,8 @@
       "Melompat sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Memutar bahu di tempat = nonlokomotor."
+    "explain": "Memutar bahu di tempat = nonlokomotor.",
+    "time_sec": 30
   },
   {
     "id": 414,
@@ -210,7 +223,8 @@
       "Memandang langit saja sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Sikap lari efisien: sedikit condong ke depan, pandangan ke depan."
+    "explain": "Sikap lari efisien: sedikit condong ke depan, pandangan ke depan.",
+    "time_sec": 41
   },
   {
     "id": 415,
@@ -225,7 +239,8 @@
       "Tidak ada manfaatnya sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Ayunan lengan membantu keseimbangan dan koordinasi."
+    "explain": "Ayunan lengan membantu keseimbangan dan koordinasi.",
+    "time_sec": 37
   },
   {
     "id": 416,
@@ -240,7 +255,8 @@
       "Duduk diam"
     ],
     "answer": 0,
-    "explain": "Engklek menuntut lompatan dari kotak ke kotak."
+    "explain": "Engklek menuntut lompatan dari kotak ke kotak.",
+    "time_sec": 16
   },
   {
     "id": 417,
@@ -255,7 +271,8 @@
       "Menutup mata"
     ],
     "answer": 0,
-    "explain": "Pandangan ke depan membantu orientasi dan keseimbangan."
+    "explain": "Pandangan ke depan membantu orientasi dan keseimbangan.",
+    "time_sec": 17
   },
   {
     "id": 418,
@@ -270,7 +287,8 @@
       "Tidur telentang"
     ],
     "answer": 0,
-    "explain": "Mengejar membutuhkan berlari (lokomotor)."
+    "explain": "Mengejar membutuhkan berlari (lokomotor).",
+    "time_sec": 20
   },
   {
     "id": 419,
@@ -285,7 +303,8 @@
       "Hanya tidur sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Menendang/menghentikan bola butuh koordinasi mata dan kaki."
+    "explain": "Menendang/menghentikan bola butuh koordinasi mata dan kaki.",
+    "time_sec": 34
   },
   {
     "id": 420,
@@ -300,7 +319,8 @@
       "Membelakangi bola sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Sikap siap memudahkan bergerak cepat ke segala arah."
+    "explain": "Sikap siap memudahkan bergerak cepat ke segala arah.",
+    "time_sec": 40
   },
   {
     "id": 421,
@@ -315,7 +335,8 @@
       "{'text': 'Makan', 'img': 'assets/pjok/healthy.svg'}"
     ],
     "answer": 0,
-    "explain": "Berlari = lokomotor."
+    "explain": "Berlari = lokomotor.",
+    "time_sec": 25
   },
   {
     "id": 422,
@@ -330,7 +351,8 @@
       "{'text': 'Menendang bola', 'img': 'assets/pjok/kick.svg'}"
     ],
     "answer": 0,
-    "explain": "Membungkuk di tempat = nonlokomotor."
+    "explain": "Membungkuk di tempat = nonlokomotor.",
+    "time_sec": 30
   },
   {
     "id": 423,
@@ -345,7 +367,8 @@
       "Meninggalkan lapangan sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Beregu menuntut komunikasi dan kerja sama."
+    "explain": "Beregu menuntut komunikasi dan kerja sama.",
+    "time_sec": 35
   },
   {
     "id": 441,
@@ -360,7 +383,8 @@
       "Menghindari semua olahraga"
     ],
     "answer": 0,
-    "explain": "Kebugaran = tubuh siap beraktivitas dengan efisien."
+    "explain": "Kebugaran = tubuh siap beraktivitas dengan efisien.",
+    "time_sec": 34
   },
   {
     "id": 442,
@@ -375,7 +399,8 @@
       "Makan junk food"
     ],
     "answer": 0,
-    "explain": "Stretching meningkatkan fleksibilitas otot dan sendi."
+    "explain": "Stretching meningkatkan fleksibilitas otot dan sendi.",
+    "time_sec": 20
   },
   {
     "id": 443,
@@ -391,7 +416,8 @@
     ],
     "answer": 0,
     "explain": "Stretching melatih kelenturan.",
-    "q_img": "assets/pjok/stretch.svg"
+    "q_img": "assets/pjok/stretch.svg",
+    "time_sec": 24
   },
   {
     "id": 444,
@@ -407,7 +433,8 @@
     ],
     "answer": 0,
     "explain": "Sit-up fokus pada otot perut.",
-    "q_img": "assets/pjok/situp.svg"
+    "q_img": "assets/pjok/situp.svg",
+    "time_sec": 28
   },
   {
     "id": 445,
@@ -422,7 +449,8 @@
       "Ukuran sepatu"
     ],
     "answer": 0,
-    "explain": "Fleksibilitas = kelenturan."
+    "explain": "Fleksibilitas = kelenturan.",
+    "time_sec": 21
   },
   {
     "id": 446,
@@ -437,7 +465,8 @@
       "Makan besar"
     ],
     "answer": 0,
-    "explain": "Pemanasan menyiapkan otot dan mengurangi risiko cedera."
+    "explain": "Pemanasan menyiapkan otot dan mengurangi risiko cedera.",
+    "time_sec": 20
   },
   {
     "id": 447,
@@ -452,7 +481,8 @@
       "Langsung berhenti total tanpa gerakan ringan"
     ],
     "answer": 0,
-    "explain": "Pendinginan membantu tubuh kembali ke kondisi tenang."
+    "explain": "Pendinginan membantu tubuh kembali ke kondisi tenang.",
+    "time_sec": 26
   },
   {
     "id": 448,
@@ -467,7 +497,8 @@
       "Menonton pertandingan saja"
     ],
     "answer": 0,
-    "explain": "Push-up/sit-up melatih kekuatan otot."
+    "explain": "Push-up/sit-up melatih kekuatan otot.",
+    "time_sec": 21
   },
   {
     "id": 449,
@@ -482,7 +513,8 @@
       "Menahan napas lama tanpa gerak"
     ],
     "answer": 0,
-    "explain": "Aktivitas aerobik seperti lari meningkatkan dayatahan kardiovaskular."
+    "explain": "Aktivitas aerobik seperti lari meningkatkan dayatahan kardiovaskular.",
+    "time_sec": 24
   },
   {
     "id": 450,
@@ -497,7 +529,8 @@
       "Mengabaikan sinyal tubuh"
     ],
     "answer": 0,
-    "explain": "Dengarkan tubuh; istirahat dan hidrasi penting."
+    "explain": "Dengarkan tubuh; istirahat dan hidrasi penting.",
+    "time_sec": 27
   },
   {
     "id": 451,
@@ -512,7 +545,8 @@
       "Begadang setiap malam"
     ],
     "answer": 0,
-    "explain": "PHBS mencakup gerak, gizi, dan istirahat."
+    "explain": "PHBS mencakup gerak, gizi, dan istirahat.",
+    "time_sec": 27
   },
   {
     "id": 452,
@@ -527,7 +561,8 @@
       "{'text': 'Langsung tidur tanpa pendinginan'}"
     ],
     "answer": 0,
-    "explain": "Gizi dan cairan mendukung pemulihan."
+    "explain": "Gizi dan cairan mendukung pemulihan.",
+    "time_sec": 34
   },
   {
     "id": 453,
@@ -542,7 +577,8 @@
       "{'text': 'Makanan bergizi seimbang', 'img': 'assets/pjok/healthy.svg'}"
     ],
     "answer": 0,
-    "explain": "Junk food berlebih kurang mendukung kebugaran."
+    "explain": "Junk food berlebih kurang mendukung kebugaran.",
+    "time_sec": 34
   },
   {
     "id": 454,
@@ -557,7 +593,8 @@
       "Menyebabkan tidak bisa tidur"
     ],
     "answer": 0,
-    "explain": "Olahraga mendukung kebugaran dan konsentrasi."
+    "explain": "Olahraga mendukung kebugaran dan konsentrasi.",
+    "time_sec": 31
   },
   {
     "id": 455,
@@ -572,7 +609,8 @@
       "Menghafal nama otot"
     ],
     "answer": 0,
-    "explain": "Agility = ubah arah cepat dan terkendali."
+    "explain": "Agility = ubah arah cepat dan terkendali.",
+    "time_sec": 28
   },
   {
     "id": 456,
@@ -587,7 +625,8 @@
       "Duduk terus-menerus"
     ],
     "answer": 0,
-    "explain": "Latihan keseimbangan menuntut kontrol postur."
+    "explain": "Latihan keseimbangan menuntut kontrol postur.",
+    "time_sec": 29
   },
   {
     "id": 457,
@@ -602,7 +641,8 @@
       "Agar tidak perlu aturan permainan"
     ],
     "answer": 0,
-    "explain": "Pemanasan menyiapkan sistem gerak."
+    "explain": "Pemanasan menyiapkan sistem gerak.",
+    "time_sec": 35
   },
   {
     "id": 458,
@@ -617,7 +657,8 @@
       "Memberi hukuman sprint"
     ],
     "answer": 0,
-    "explain": "Penanganan kram: istirahat dan regang lembut."
+    "explain": "Penanganan kram: istirahat dan regang lembut.",
+    "time_sec": 33
   },
   {
     "id": 459,
@@ -632,7 +673,8 @@
       "Setiap menit tanpa istirahat"
     ],
     "answer": 0,
-    "explain": "Latihan teratur beberapa kali seminggu lebih aman dan efektif."
+    "explain": "Latihan teratur beberapa kali seminggu lebih aman dan efektif.",
+    "time_sec": 31
   },
   {
     "id": 460,
@@ -647,7 +689,8 @@
       "{'text': 'Sit-up saja', 'img': 'assets/pjok/situp.svg'}"
     ],
     "answer": 0,
-    "explain": "Stretching = kelenturan."
+    "explain": "Stretching = kelenturan.",
+    "time_sec": 26
   },
   {
     "id": 461,
@@ -662,7 +705,8 @@
       "{'text': 'Minuman bersoda saja'} karena hanya menyalin tanpa kreativitas"
     ],
     "answer": 0,
-    "explain": "Makanan bergizi mendukung energi dan pemulihan."
+    "explain": "Makanan bergizi mendukung energi dan pemulihan.",
+    "time_sec": 40
   },
   {
     "id": 462,
@@ -677,7 +721,8 @@
       "Mencontek skor pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Sportivitas = fair play dan hormat."
+    "explain": "Sportivitas = fair play dan hormat.",
+    "time_sec": 24
   },
   {
     "id": 501,
@@ -692,7 +737,8 @@
       "Tangan sebagai tumpuan utama"
     ],
     "answer": 0,
-    "explain": "Tolakan lompat jauh dilakukan satu kaki terkuat."
+    "explain": "Tolakan lompat jauh dilakukan satu kaki terkuat.",
+    "time_sec": 30
   },
   {
     "id": 502,
@@ -707,7 +753,8 @@
       "Naik turun tangga saja"
     ],
     "answer": 0,
-    "explain": "Awalan lari lompat jauh pada lintasan lurus."
+    "explain": "Awalan lari lompat jauh pada lintasan lurus.",
+    "time_sec": 18
   },
   {
     "id": 503,
@@ -722,7 +769,8 @@
       "Besi"
     ],
     "answer": 0,
-    "explain": "Bak pasir meredam pendaratan."
+    "explain": "Bak pasir meredam pendaratan.",
+    "time_sec": 14
   },
   {
     "id": 504,
@@ -738,7 +786,8 @@
     ],
     "answer": 0,
     "explain": "Pose melompat berkaitan dengan fase melayang.",
-    "q_img": "assets/pjok/jump.svg"
+    "q_img": "assets/pjok/jump.svg",
+    "time_sec": 30
   },
   {
     "id": 505,
@@ -753,7 +802,8 @@
       "Membelakangi bak pasir"
     ],
     "answer": 0,
-    "explain": "Mendarat dua kaki ke depan lebih aman dan efektif."
+    "explain": "Mendarat dua kaki ke depan lebih aman dan efektif.",
+    "time_sec": 28
   },
   {
     "id": 506,
@@ -769,7 +819,8 @@
     ],
     "answer": 0,
     "explain": "Lempar = manipulatif.",
-    "q_img": "assets/pjok/throw.svg"
+    "q_img": "assets/pjok/throw.svg",
+    "time_sec": 26
   },
   {
     "id": 507,
@@ -784,7 +835,8 @@
       "Pinggang tanpa lengan"
     ],
     "answer": 0,
-    "explain": "Ayunan lengan/tangan mengarahkan lemparan."
+    "explain": "Ayunan lengan/tangan mengarahkan lemparan.",
+    "time_sec": 24
   },
   {
     "id": 508,
@@ -799,7 +851,8 @@
       "Tidak terlihat sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Kontrol kaki efektif pada bola mendatar."
+    "explain": "Kontrol kaki efektif pada bola mendatar.",
+    "time_sec": 36
   },
   {
     "id": 509,
@@ -814,7 +867,8 @@
       "Hanya virtual"
     ],
     "answer": 0,
-    "explain": "Kasti memakai bola kecil."
+    "explain": "Kasti memakai bola kecil.",
+    "time_sec": 17
   },
   {
     "id": 510,
@@ -829,7 +883,8 @@
       "Tanpa aturan"
     ],
     "answer": 0,
-    "explain": "Kasti adalah permainan beregu."
+    "explain": "Kasti adalah permainan beregu.",
+    "time_sec": 18
   },
   {
     "id": 511,
@@ -844,7 +899,8 @@
       "Dahi pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Tendangan dasar sering memakai punggung kaki."
+    "explain": "Tendangan dasar sering memakai punggung kaki.",
+    "time_sec": 22
   },
   {
     "id": 512,
@@ -859,7 +915,8 @@
       "Hanya untuk wasit sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Dua tangan meningkatkan kontrol."
+    "explain": "Dua tangan meningkatkan kontrol.",
+    "time_sec": 37
   },
   {
     "id": 513,
@@ -874,7 +931,8 @@
       "Tidak bergerak sama sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Ritmik = gerak mengikuti irama."
+    "explain": "Ritmik = gerak mengikuti irama.",
+    "time_sec": 35
   },
   {
     "id": 514,
@@ -889,7 +947,8 @@
       "Berlari di jalan raya tanpa pengawasan"
     ],
     "answer": 0,
-    "explain": "Keselamatan = lingkungan aman + sikap hati-hati."
+    "explain": "Keselamatan = lingkungan aman + sikap hati-hati.",
+    "time_sec": 32
   },
   {
     "id": 515,
@@ -904,7 +963,8 @@
       "Tendangan ke wasit yang hanya fokus pada istirahat total"
     ],
     "answer": 0,
-    "explain": "Kontrol disesuaikan ketinggian bola secara aman."
+    "explain": "Kontrol disesuaikan ketinggian bola secara aman.",
+    "time_sec": 43
   },
   {
     "id": 516,
@@ -919,7 +979,8 @@
       "Meninggalkan lapangan"
     ],
     "answer": 0,
-    "explain": "Serangan beregu butuh umpan dan pergerakan tanpa bola."
+    "explain": "Serangan beregu butuh umpan dan pergerakan tanpa bola.",
+    "time_sec": 28
   },
   {
     "id": 517,
@@ -934,7 +995,8 @@
       "Menolak bersalaman"
     ],
     "answer": 0,
-    "explain": "Sportif menerima hasil dan hormati lawan."
+    "explain": "Sportif menerima hasil dan hormati lawan.",
+    "time_sec": 26
   },
   {
     "id": 518,
@@ -949,7 +1011,8 @@
       "Mengurangi fokus sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Bola kecil melatih banyak keterampilan gerak dan sosial."
+    "explain": "Bola kecil melatih banyak keterampilan gerak dan sosial.",
+    "time_sec": 39
   },
   {
     "id": 519,
@@ -964,7 +1027,8 @@
       "Tidak berpengaruh sama"
     ],
     "answer": 0,
-    "explain": "Awalan cepat mendukung momentum tolakan."
+    "explain": "Awalan cepat mendukung momentum tolakan.",
+    "time_sec": 32
   },
   {
     "id": 520,
@@ -979,7 +1043,8 @@
       "{'text': 'Stretching duduk', 'img': 'assets/pjok/stretch.svg'}"
     ],
     "answer": 0,
-    "explain": "Lompat jauh = gerakan melompat berpindah."
+    "explain": "Lompat jauh = gerakan melompat berpindah.",
+    "time_sec": 24
   },
   {
     "id": 521,
@@ -994,7 +1059,8 @@
       "{'text': 'Sit-up', 'img': 'assets/pjok/situp.svg'}"
     ],
     "answer": 0,
-    "explain": "Lempar bola = manipulatif."
+    "explain": "Lempar bola = manipulatif.",
+    "time_sec": 26
   },
   {
     "id": 522,
@@ -1009,7 +1075,8 @@
       "Melepas sepatu di aspal panas tanpa alasan"
     ],
     "answer": 0,
-    "explain": "Keselamatan didahulukan saat kondisi lapangan buruk."
+    "explain": "Keselamatan didahulukan saat kondisi lapangan buruk.",
+    "time_sec": 36
   },
   {
     "id": 541,
@@ -1024,7 +1091,8 @@
       "Begadang di kelas"
     ],
     "answer": 0,
-    "explain": "PHBS mencakup kebersihan, gizi, dan aktivitas fisik."
+    "explain": "PHBS mencakup kebersihan, gizi, dan aktivitas fisik.",
+    "time_sec": 32
   },
   {
     "id": 542,
@@ -1039,7 +1107,8 @@
       "{'text': 'Langsung tidur di lapangan basah'}"
     ],
     "answer": 0,
-    "explain": "Hidrasi dan gizi mendukung pemulihan."
+    "explain": "Hidrasi dan gizi mendukung pemulihan.",
+    "time_sec": 31
   },
   {
     "id": 543,
@@ -1054,7 +1123,8 @@
       "{'text': 'Air putih'}"
     ],
     "answer": 0,
-    "explain": "Junk food tinggi gula/lemak sebaiknya dibatasi."
+    "explain": "Junk food tinggi gula/lemak sebaiknya dibatasi.",
+    "time_sec": 21
   },
   {
     "id": 544,
@@ -1069,7 +1139,8 @@
       "Dipaksa terus dipakai berlari jarak jauh"
     ],
     "answer": 0,
-    "explain": "Luka lecet perlu dibersihkan agar tidak infeksi."
+    "explain": "Luka lecet perlu dibersihkan agar tidak infeksi.",
+    "time_sec": 33
   },
   {
     "id": 545,
@@ -1084,7 +1155,8 @@
       "Tidak ada tanda sama"
     ],
     "answer": 0,
-    "explain": "Dehidrasi ditandai haus, lemas, mulut kering."
+    "explain": "Dehidrasi ditandai haus, lemas, mulut kering.",
+    "time_sec": 28
   },
   {
     "id": 546,
@@ -1099,7 +1171,8 @@
       "Tidak ada hubungannya dengan sehat"
     ],
     "answer": 0,
-    "explain": "Tidur/istirahat bagian penting pemulihan."
+    "explain": "Tidur/istirahat bagian penting pemulihan.",
+    "time_sec": 30
   },
   {
     "id": 547,
@@ -1114,7 +1187,8 @@
       "Menahan napas saja"
     ],
     "answer": 0,
-    "explain": "Latihan aerobik bertahap membangun dayatahan."
+    "explain": "Latihan aerobik bertahap membangun dayatahan.",
+    "time_sec": 28
   },
   {
     "id": 548,
@@ -1129,7 +1203,8 @@
       "Agar tidak perlu minum"
     ],
     "answer": 0,
-    "explain": "Pendinginan menurunkan intensitas secara aman."
+    "explain": "Pendinginan menurunkan intensitas secara aman.",
+    "time_sec": 31
   },
   {
     "id": 549,
@@ -1144,7 +1219,8 @@
       "Ingin menang sendiri saja"
     ],
     "answer": 0,
-    "explain": "Inklusif dan empati penting di kelas PJOK."
+    "explain": "Inklusif dan empati penting di kelas PJOK.",
+    "time_sec": 30
   },
   {
     "id": 550,
@@ -1159,7 +1235,8 @@
       "Tidak bergerak sama"
     ],
     "answer": 0,
-    "explain": "Pemanasan dinamis melibatkan gerak ringan."
+    "explain": "Pemanasan dinamis melibatkan gerak ringan.",
+    "time_sec": 25
   },
   {
     "id": 551,
@@ -1174,7 +1251,8 @@
       "Menyembunyikan keluhan"
     ],
     "answer": 0,
-    "explain": "Saat sakit, istirahat lebih utama."
+    "explain": "Saat sakit, istirahat lebih utama.",
+    "time_sec": 34
   },
   {
     "id": 552,
@@ -1189,7 +1267,8 @@
       "Tidak ada manfaat"
     ],
     "answer": 0,
-    "explain": "Mengganti cairan mencegah dehidrasi."
+    "explain": "Mengganti cairan mencegah dehidrasi.",
+    "time_sec": 24
   },
   {
     "id": 553,
@@ -1204,7 +1283,8 @@
       "Membiarkan keringat mengundang kuman tanpa peduli"
     ],
     "answer": 0,
-    "explain": "Kebersihan setelah olahraga mencegah masalah kulit/kesahatan."
+    "explain": "Kebersihan setelah olahraga mencegah masalah kulit/kesahatan.",
+    "time_sec": 30
   },
   {
     "id": 554,
@@ -1219,7 +1299,8 @@
       "Menahan napas panjang"
     ],
     "answer": 0,
-    "explain": "Peregangan tidak boleh sampai nyeri tajam."
+    "explain": "Peregangan tidak boleh sampai nyeri tajam.",
+    "time_sec": 32
   },
   {
     "id": 555,
@@ -1234,7 +1315,8 @@
       "{'text': 'Begadang tanpa istirahat'}"
     ],
     "answer": 0,
-    "explain": "Gizi seimbang mendukung kesehatan."
+    "explain": "Gizi seimbang mendukung kesehatan.",
+    "time_sec": 31
   },
   {
     "id": 556,
@@ -1249,7 +1331,8 @@
       "{'text': 'Lempar bola', 'img': 'assets/pjok/throw.svg'}"
     ],
     "answer": 0,
-    "explain": "Sit-up fokus otot perut."
+    "explain": "Sit-up fokus otot perut.",
+    "time_sec": 37
   },
   {
     "id": 557,
@@ -1264,7 +1347,8 @@
       "Keluar lapangan marah-marah dengan cara yang merugikan teman"
     ],
     "answer": 0,
-    "explain": "Wasit ditegakkan untuk keadilan permainan."
+    "explain": "Wasit ditegakkan untuk keadilan permainan.",
+    "time_sec": 36
   },
   {
     "id": 558,
@@ -1279,7 +1363,8 @@
       "Menghindari kerja sama sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "PJOK holistik: fisik, skill, dan karakter."
+    "explain": "PJOK holistik: fisik, skill, dan karakter.",
+    "time_sec": 40
   },
   {
     "id": 559,
@@ -1294,7 +1379,8 @@
       "Memaksa berdiri meski cedera berat"
     ],
     "answer": 0,
-    "explain": "Kepedulian dan bantuan pertolongan pertama dasar."
+    "explain": "Kepedulian dan bantuan pertolongan pertama dasar.",
+    "time_sec": 29
   },
   {
     "id": 560,
@@ -1309,7 +1395,8 @@
       "{'text': 'Berdiri tanpa gerak'}"
     ],
     "answer": 0,
-    "explain": "Sit-up = kekuatan perut."
+    "explain": "Sit-up = kekuatan perut.",
+    "time_sec": 22
   },
   {
     "id": 561,
@@ -1324,7 +1411,8 @@
       "Mengganti semua makan"
     ],
     "answer": 0,
-    "explain": "Pagi sering nyaman untuk aktivitas fisik ringan-sedang."
+    "explain": "Pagi sering nyaman untuk aktivitas fisik ringan-sedang.",
+    "time_sec": 32
   },
   {
     "id": 562,
@@ -1339,6 +1427,7 @@
       "Hanya bermain game"
     ],
     "answer": 0,
-    "explain": "Latihan harus sesuai usia dan kemampuan."
+    "explain": "Latihan harus sesuai usia dan kemampuan.",
+    "time_sec": 30
   }
 ]

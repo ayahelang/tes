@@ -10,7 +10,8 @@
       "Tidak perlu salam dengan cara yang merugikan teman"
     ],
     "answer": 0,
-    "explain": "Aturan sekolah membantu ketertiban, misalnya tepat waktu dan seragam."
+    "explain": "Aturan sekolah membantu ketertiban, misalnya tepat waktu dan seragam.",
+    "time_sec": 32
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "Membuang sampah di kamar terus-menerus"
     ],
     "answer": 1,
-    "explain": "Di rumah kita patuhi aturan keluarga, seperti membantu dan merapikan."
+    "explain": "Di rumah kita patuhi aturan keluarga, seperti membantu dan merapikan.",
+    "time_sec": 30
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "Tidak ada yang bermain dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Tujuan aturan: tertib, aman, nyaman bersama."
+    "explain": "Tujuan aturan: tertib, aman, nyaman bersama.",
+    "time_sec": 36
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "Kerakyatan dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Sila ke-2: Kemanusiaan yang adil dan beradab."
+    "explain": "Sila ke-2: Kemanusiaan yang adil dan beradab.",
+    "time_sec": 35
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "Mengolok agama orang"
     ],
     "answer": 0,
-    "explain": "Berdoa dan beribadah adalah contoh sila ke-1 dalam keluarga."
+    "explain": "Berdoa dan beribadah adalah contoh sila ke-1 dalam keluarga.",
+    "time_sec": 30
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "Tidak peduli dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Gotong royong mencerminkan kebersamaan dan persatuan."
+    "explain": "Gotong royong mencerminkan kebersamaan dan persatuan.",
+    "time_sec": 36
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "Tidak mau belajar dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Pahlawan diteladani karena keberanian, kejujuran, dan cinta tanah air."
+    "explain": "Pahlawan diteladani karena keberanian, kejujuran, dan cinta tanah air.",
+    "time_sec": 39
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "Memakai barang orang tua tanpa izin selalu"
     ],
     "answer": 1,
-    "explain": "Hormat: patuh, sopan, dan suka membantu."
+    "explain": "Hormat: patuh, sopan, dan suka membantu.",
+    "time_sec": 37
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "Pergi tanpa izin dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Mendengarkan adalah bentuk hormat."
+    "explain": "Mendengarkan adalah bentuk hormat.",
+    "time_sec": 34
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "Tidak ada apa-apa selalu dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Pelanggaran aturan biasanya diikuti nasihat/sanksi agar tidak diulang."
+    "explain": "Pelanggaran aturan biasanya diikuti nasihat/sanksi agar tidak diulang.",
+    "time_sec": 40
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "Kemalasan dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Menolong sesama = kemanusiaan yang beradab."
+    "explain": "Menolong sesama = kemanusiaan yang beradab.",
+    "time_sec": 34
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "Tidak mengikuti upacara dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Teladan pahlawan: belajar, disiplin, cinta tanah air."
+    "explain": "Teladan pahlawan: belajar, disiplin, cinta tanah air.",
+    "time_sec": 39
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "Melarang adik belajar"
     ],
     "answer": 1,
-    "explain": "Adil dan berbagi menjaga kerukunan keluarga."
+    "explain": "Adil dan berbagi menjaga kerukunan keluarga.",
+    "time_sec": 32
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "Tidak perlu diajarkan karena mengabaikan hak orang lain"
     ],
     "answer": 1,
-    "explain": "Kebersihan diri bagian dari aturan/hidup sehat di rumah."
+    "explain": "Kebersihan diri bagian dari aturan/hidup sehat di rumah.",
+    "time_sec": 39
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "Mengobrol keras"
     ],
     "answer": 0,
-    "explain": "Upacara diikuti dengan khidmat sebagai rasa hormat."
+    "explain": "Upacara diikuti dengan khidmat sebagai rasa hormat.",
+    "time_sec": 30
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "Sila ke-3 hanya tentang perang"
     ],
     "answer": 1,
-    "explain": "Musyawarah mufakat terkait sila ke-4."
+    "explain": "Musyawarah mufakat terkait sila ke-4.",
+    "time_sec": 32
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "Hanya untuk kepala sekolah"
     ],
     "answer": 1,
-    "explain": "Salam kepada guru = sopan santun."
+    "explain": "Salam kepada guru = sopan santun.",
+    "time_sec": 29
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "Malas pada situasi yang berbeda"
     ],
     "answer": 1,
-    "explain": "Jujur mengakui salah adalah sikap terpuji."
+    "explain": "Jujur mengakui salah adalah sikap terpuji.",
+    "time_sec": 27
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Hanya untuk menghukum karena mengabaikan hak orang lain"
     ],
     "answer": 1,
-    "explain": "Aturan melindungi kepentingan bersama."
+    "explain": "Aturan melindungi kepentingan bersama.",
+    "time_sec": 42
   },
   {
     "id": 20,
@@ -257,6 +276,7 @@
       "Lupa identitas bangsa dengan cara yang merugikan teman"
     ],
     "answer": 1,
-    "explain": "Sejarah pahlawan menumbuhkan rasa hormat dan keteladanan."
+    "explain": "Sejarah pahlawan menumbuhkan rasa hormat dan keteladanan.",
+    "time_sec": 39
   }
 ]

@@ -10,7 +10,8 @@
       "Takut pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Mendapat nilai bagus membuat kita merasa senang dan bangga."
+    "explain": "Mendapat nilai bagus membuat kita merasa senang dan bangga.",
+    "time_sec": 25
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "Antusias"
     ],
     "answer": 0,
-    "explain": "Kehilangan atau rusaknya barang kesayangan biasanya membuat sedih."
+    "explain": "Kehilangan atau rusaknya barang kesayangan biasanya membuat sedih.",
+    "time_sec": 15
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "Tenang pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Diganggu dapat membuat kita merasa kesal atau marah."
+    "explain": "Diganggu dapat membuat kita merasa kesal atau marah.",
+    "time_sec": 26
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "Mendapat hadiah"
     ],
     "answer": 0,
-    "explain": "Tempat gelap atau situasi menakutkan dapat menimbulkan rasa takut."
+    "explain": "Tempat gelap atau situasi menakutkan dapat menimbulkan rasa takut.",
+    "time_sec": 22
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "Tanda baca"
     ],
     "answer": 0,
-    "explain": "Setiap awal kalimat dimulai dengan huruf kapital."
+    "explain": "Setiap awal kalimat dimulai dengan huruf kapital.",
+    "time_sec": 21
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "Angka pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Nama orang, tempat, dan hari ditulis dengan huruf kapital di awal."
+    "explain": "Nama orang, tempat, dan hari ditulis dengan huruf kapital di awal.",
+    "time_sec": 18
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "Koma (,)"
     ],
     "answer": 0,
-    "explain": "Kalimat berita diakhiri dengan tanda titik."
+    "explain": "Kalimat berita diakhiri dengan tanda titik.",
+    "time_sec": 16
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "Kamu sudah makan."
     ],
     "answer": 0,
-    "explain": "Kalimat tanya diakhiri dengan tanda tanya (?)."
+    "explain": "Kalimat tanya diakhiri dengan tanda tanya (?).",
+    "time_sec": 23
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "Adi adalah siswa"
     ],
     "answer": 0,
-    "explain": "Kata kerja aktif: subjek melakukan perbuatan (Adi membaca)."
+    "explain": "Kata kerja aktif: subjek melakukan perbuatan (Adi membaca).",
+    "time_sec": 20
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "Bola itu bulat"
     ],
     "answer": 0,
-    "explain": "Kata kerja pasif: subjek dikenai perbuatan (bola ditendang)."
+    "explain": "Kata kerja pasif: subjek dikenai perbuatan (bola ditendang).",
+    "time_sec": 20
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "Perintah"
     ],
     "answer": 0,
-    "explain": "Subjek (Ibu) melakukan pekerjaan, jadi kalimat aktif."
+    "explain": "Subjek (Ibu) melakukan pekerjaan, jadi kalimat aktif.",
+    "time_sec": 14
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "Berita biasa"
     ],
     "answer": 0,
-    "explain": "Subjek (Nasi) dikenai perbuatan, jadi kalimat pasif."
+    "explain": "Subjek (Nasi) dikenai perbuatan, jadi kalimat pasif.",
+    "time_sec": 15
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "Rumah sakit"
     ],
     "answer": 0,
-    "explain": "Lingkaran merah dengan garis miring menandakan larangan."
+    "explain": "Lingkaran merah dengan garis miring menandakan larangan.",
+    "time_sec": 20
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "Tempat istirahat"
     ],
     "answer": 0,
-    "explain": "Rambu segitiga merah adalah rambu peringatan."
+    "explain": "Rambu segitiga merah adalah rambu peringatan.",
+    "time_sec": 20
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "Denda pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Rambu biru umumnya berisi petunjuk atau perintah yang harus dipatuhi."
+    "explain": "Rambu biru umumnya berisi petunjuk atau perintah yang harus dipatuhi.",
+    "time_sec": 23
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "Menyalip pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Rambu Stop mengharuskan kendaraan berhenti sepenuhnya."
+    "explain": "Rambu Stop mengharuskan kendaraan berhenti sepenuhnya.",
+    "time_sec": 22
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "Tidak belajar pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Membantu orang tua adalah kegiatan positif di rumah."
+    "explain": "Membantu orang tua adalah kegiatan positif di rumah.",
+    "time_sec": 27
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "Bermain game tanpa batas"
     ],
     "answer": 0,
-    "explain": "Membaca dan mengerjakan tugas adalah kegiatan belajar di rumah."
+    "explain": "Membaca dan mengerjakan tugas adalah kegiatan belajar di rumah.",
+    "time_sec": 28
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Olahraga berat pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Menyapu adalah kegiatan menjaga kebersihan rumah."
+    "explain": "Menyapu adalah kegiatan menjaga kebersihan rumah.",
+    "time_sec": 25
   },
   {
     "id": 20,
@@ -257,7 +276,8 @@
       "Tidak tidur siang"
     ],
     "answer": 0,
-    "explain": "Olahraga ringan di rumah baik untuk kesehatan tubuh."
+    "explain": "Olahraga ringan di rumah baik untuk kesehatan tubuh.",
+    "time_sec": 27
   },
   {
     "id": 21,
@@ -270,7 +290,8 @@
       "Takut pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Menolong orang lain membuat kita merasa senang dan berguna."
+    "explain": "Menolong orang lain membuat kita merasa senang dan berguna.",
+    "time_sec": 24
   },
   {
     "id": 22,
@@ -283,7 +304,8 @@
       "sEnIn"
     ],
     "answer": 0,
-    "explain": "Nama hari ditulis dengan huruf kapital di awal."
+    "explain": "Nama hari ditulis dengan huruf kapital di awal.",
+    "time_sec": 13
   },
   {
     "id": 23,
@@ -296,7 +318,8 @@
       "Sinta surat ditulis"
     ],
     "answer": 0,
-    "explain": "Bentuk pasif: objek menjadi subjek + di- + kata kerja."
+    "explain": "Bentuk pasif: objek menjadi subjek + di- + kata kerja.",
+    "time_sec": 23
   },
   {
     "id": 24,
@@ -309,7 +332,8 @@
       "Kuning saja dengan teknik yang tidak diajarkan"
     ],
     "answer": 0,
-    "explain": "Rambu penyeberangan biasanya biru/hijau dengan simbol pejalan kaki."
+    "explain": "Rambu penyeberangan biasanya biru/hijau dengan simbol pejalan kaki.",
+    "time_sec": 35
   },
   {
     "id": 25,
@@ -322,7 +346,8 @@
       "Bertengkar pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Makan bersama dan berkomunikasi mempererat hubungan keluarga."
+    "explain": "Makan bersama dan berkomunikasi mempererat hubungan keluarga.",
+    "time_sec": 27
   },
   {
     "id": 26,
@@ -335,7 +360,8 @@
       "Kehilangan barang"
     ],
     "answer": 0,
-    "explain": "Keberhasilan membuat kita merasa bangga."
+    "explain": "Keberhasilan membuat kita merasa bangga.",
+    "time_sec": 30
   },
   {
     "id": 27,
@@ -348,7 +374,8 @@
       "Awas ada lubang"
     ],
     "answer": 0,
-    "explain": "Tanda seru digunakan untuk kalimat perintah, seruan, atau kejutan."
+    "explain": "Tanda seru digunakan untuk kalimat perintah, seruan, atau kejutan.",
+    "time_sec": 21
   },
   {
     "id": 28,
@@ -361,7 +388,8 @@
       "Perintah"
     ],
     "answer": 0,
-    "explain": "Awalan 'di-' biasanya menandai kata kerja pasif."
+    "explain": "Awalan 'di-' biasanya menandai kata kerja pasif.",
+    "time_sec": 12
   },
   {
     "id": 29,
@@ -374,7 +402,8 @@
       "Tidak ada alasan"
     ],
     "answer": 0,
-    "explain": "Rambu lalu lintas ada untuk menjaga keselamatan dan ketertiban."
+    "explain": "Rambu lalu lintas ada untuk menjaga keselamatan dan ketertiban.",
+    "time_sec": 26
   },
   {
     "id": 30,
@@ -387,6 +416,7 @@
       "Hanya tidur pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Menggambar dan kerajinan adalah kegiatan kreatif yang bermanfaat."
+    "explain": "Menggambar dan kerajinan adalah kegiatan kreatif yang bermanfaat.",
+    "time_sec": 25
   }
 ]

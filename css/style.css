@@ -2395,3 +2395,116 @@ footer {
   z-index: 9999;
   overflow: hidden;
 }
+
+
+/* ===== Mode floating panel (gabungan toggle) ===== */
+.float-mode {
+  position: fixed;
+  left: 12px;
+  bottom: 72px;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.float-mode:active { cursor: grabbing; }
+.mode-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 2px solid #99f6e4;
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+  color: #065f46;
+  font: inherit;
+  font-weight: 900;
+  font-size: 14px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12);
+  cursor: pointer;
+}
+.mode-main .mode-ico { font-size: 16px; }
+.mode-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.14);
+  min-width: 180px;
+}
+.mode-panel[hidden] { display: none !important; }
+.mode-panel .tg-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1.5px solid #e2e8f0;
+  background: #f8fafc;
+  font: inherit;
+  font-weight: 800;
+  font-size: 13px;
+  color: #334155;
+  cursor: pointer;
+  text-align: left;
+}
+.mode-panel .tg-btn.on {
+  background: #ecfdf5;
+  border-color: #6ee7b7;
+  color: #065f46;
+}
+#toggleTimer.on {
+  background: #fff7ed;
+  border-color: #fdba74;
+  color: #9a3412;
+}
+.mode-hint {
+  margin: 2px 4px 0;
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  line-height: 1.3;
+}
+
+/* Question timer bar */
+.q-timer-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 4px;
+}
+.q-timer-track {
+  flex: 1;
+  height: 10px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+.q-timer-fill {
+  height: 100%;
+  width: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #14b8a6, #22c55e);
+  transition: width 0.9s linear;
+}
+.q-timer-fill.urgent {
+  background: linear-gradient(90deg, #f97316, #ef4444);
+}
+.q-timer-label {
+  font-size: 13px;
+  font-weight: 900;
+  color: #0f766e;
+  white-space: nowrap;
+}
+.q-timer-fill.urgent + .q-timer-label,
+.q-timer-bar:has(.urgent) .q-timer-label {
+  color: #c2410c;
+}

@@ -1826,11 +1826,9 @@ function miniConfetti(isWin) {
 }
 
 function next() {
-  if (pos + 1 < set.length) {
-    pos++;
-    draw();
-    saveProgress();
-  } else finish();
+  clearQTimer();
+  clearCountdown();
+  goNextQuestion(false);
 }
 
 
@@ -2705,15 +2703,24 @@ function makeDraggable(el) {
 function updateToggleUI() {
   const cBtn = $("toggleCareful");
   const sBtn = $("toggleCelebrate");
+  const tBtn = $("toggleTimer");
   if (cBtn) {
     cBtn.classList.toggle("on", carefulMode);
     cBtn.setAttribute("aria-pressed", carefulMode ? "true" : "false");
-    cBtn.querySelector(".tg-label").textContent = carefulMode ? "Hati-hati ON" : "Hati-hati OFF";
+    const lab = cBtn.querySelector(".tg-label");
+    if (lab) lab.textContent = carefulMode ? "Hati-hati ON" : "Hati-hati OFF";
   }
   if (sBtn) {
     sBtn.classList.toggle("on", celebrateMode);
     sBtn.setAttribute("aria-pressed", celebrateMode ? "true" : "false");
-    sBtn.querySelector(".tg-label").textContent = celebrateMode ? "Selebrasi ON" : "Selebrasi OFF";
+    const lab = sBtn.querySelector(".tg-label");
+    if (lab) lab.textContent = celebrateMode ? "Selebrasi ON" : "Selebrasi OFF";
+  }
+  if (tBtn) {
+    tBtn.classList.toggle("on", timerMode);
+    tBtn.setAttribute("aria-pressed", timerMode ? "true" : "false");
+    const lab = tBtn.querySelector(".tg-label");
+    if (lab) lab.textContent = timerMode ? "Timer ON" : "Timer OFF";
   }
 }
 
@@ -2724,24 +2731,81 @@ function init() {
     else showAuth("login");
   } catch (e) { showAuth("login"); }
 
-  // Floating toggles
+  // Floating Mode panel
   updateToggleUI();
-  makeDraggable($("floatCareful"));
-  makeDraggable($("floatCelebrate"));
-
-  $("toggleCareful") && ($("toggleCareful").onclick = (e) => {
-    if ($("floatCareful") && $("floatCareful").dataset.wasDragged) return;
+  makeDraggable($("floatMode"));
+  $("btnModeMenu") && ($("btnModeMenu").onclick = (e) => {
+    if ($("floatMode") && $("floatMode").dataset.wasDragged) return;
+    const panel = $("modePanel");
+    const btn = $("btnModeMenu");
+    if (!panel) return;
+    const open = panel.hidden;
+    panel.hidden = !open;
+    if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  $("toggleCareful") && ($("toggleCareful").onclick = () => {
     carefulMode = !carefulMode;
     localStorage.setItem("pp_careful", carefulMode ? "1" : "0");
     updateToggleUI();
     if (!carefulMode) clearCountdown();
   });
   $("toggleCelebrate") && ($("toggleCelebrate").onclick = () => {
-    if ($("floatCelebrate") && $("floatCelebrate").dataset.wasDragged) return;
     celebrateMode = !celebrateMode;
     localStorage.setItem("pp_celebrate", celebrateMode ? "1" : "0");
     updateToggleUI();
   });
+  $("toggleTimer") && ($("toggleTimer").onclick = () => {
+    timerMode = !timerMode;
+    localStorage.setItem("pp_timer", timerMode ? "1" : "0");
+    updateToggleUI();
+    // Jika sedang di kuis, terapkan segera
+    if ($("quiz") && $("quiz").classList.contains("active") && set && set.length) {
+      if (timerMode && !qAnswered) startQTimer(set[pos]);
+      else clearQTimer();
+    }
+  });
+
+  // Keyboard: A–D jawab, Spasi next/skip (aktif di layar kuis)
+  if (!window.__quizKeysBound) {
+    window.__quizKeysBound = true;
+    document.addEventListener("keydown", (e) => {
+      const quiz = $("quiz");
+      if (!quiz || !quiz.classList.contains("active")) return;
+      const tag = (e.target && e.target.tagName) || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || e.target.isContentEditable) return;
+      const k = e.key;
+      if (k === "a" || k === "A" || k === "b" || k === "B" || k === "c" || k === "C" || k === "d" || k === "D") {
+        e.preventDefault();
+        if (qAnswered) return;
+        const map = { a: 0, b: 1, c: 2, d: 3, A: 0, B: 1, C: 2, D: 3 };
+        const idx = map[k];
+        const q = set[pos];
+        if (!q || !q.options || idx >= q.options.length) return;
+        onChoiceTap(idx);
+        return;
+      }
+      if (k === " " || k === "Spacebar" || e.code === "Space") {
+        e.preventDefault();
+        if (timerMode) {
+          // Skip / next
+          if (!qAnswered) {
+            // tandai belum jawab lalu lanjut
+            const q = set[pos];
+            if (q) {
+              qAnswered = true;
+              clearQTimer();
+              last.push({ q, choice: -1, ok: false });
+              saveProgress();
+              if (celebrateMode) { try { tone("no"); } catch (err) {} }
+            }
+          }
+          goNextQuestion(true);
+        } else if (qAnswered) {
+          goNextQuestion(false);
+        }
+      }
+    });
+  }
 
   $("sound").onclick = () => {
     soundOn = !soundOn;

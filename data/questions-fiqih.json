@@ -10,7 +10,8 @@
       "Pembelajaran Al-Qur'an"
     ],
     "answer": 0,
-    "explain": "Azan adalah panggilan atau seruan untuk memberitahu bahwa waktu salat telah tiba."
+    "explain": "Azan adalah panggilan atau seruan untuk memberitahu bahwa waktu salat telah tiba.",
+    "time_sec": 19
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "Pujian kepada nabi pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
-    "explain": "Ikamah adalah seruan yang dibaca agar jamaah segera berdiri dan bersiap melaksanakan salat berjamaah."
+    "explain": "Ikamah adalah seruan yang dibaca agar jamaah segera berdiri dan bersiap melaksanakan salat berjamaah.",
+    "time_sec": 36
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "Memulai pelajaran sekolah pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
-    "explain": "Azan dikumandangkan untuk memberitahukan kepada umat bahwa waktu salat fardu sudah masuk."
+    "explain": "Azan dikumandangkan untuk memberitahukan kepada umat bahwa waktu salat fardu sudah masuk.",
+    "time_sec": 42
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "Mengumumkan jual beli tanpa mengingat pentingnya sabar"
     ],
     "answer": 0,
-    "explain": "Azan mengajak umat untuk mengingat Allah dan segera menunaikan salat."
+    "explain": "Azan mengajak umat untuk mengingat Allah dan segera menunaikan salat.",
+    "time_sec": 35
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "La ilaha illallah"
     ],
     "answer": 0,
-    "explain": "Azan dimulai dengan 'Allahu Akbar' yang dibaca empat kali."
+    "explain": "Azan dimulai dengan 'Allahu Akbar' yang dibaca empat kali.",
+    "time_sec": 21
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "Tidak ada Tuhan selain Allah"
     ],
     "answer": 0,
-    "explain": "'Hayya 'alas-salah' artinya 'Mari menuju salat' atau 'Mari mengerjakan salat'."
+    "explain": "'Hayya 'alas-salah' artinya 'Mari menuju salat' atau 'Mari mengerjakan salat'.",
+    "time_sec": 22
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "Aku bersaksi pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
-    "explain": "'Hayya 'alal-falah' artinya 'Mari menuju keberuntungan' atau keselamatan."
+    "explain": "'Hayya 'alal-falah' artinya 'Mari menuju keberuntungan' atau keselamatan.",
+    "time_sec": 36
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "Makan dengan buru-buru pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
-    "explain": "Adab ketika mendengar azan adalah berhenti sejenak, mendengarkan dengan khusyuk, dan menjawabnya."
+    "explain": "Adab ketika mendengar azan adalah berhenti sejenak, mendengarkan dengan khusyuk, dan menjawabnya.",
+    "time_sec": 40
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "Tidur pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Sunnah menjawab bacaan azan sesuai dengan yang diucapkan muazin."
+    "explain": "Sunnah menjawab bacaan azan sesuai dengan yang diucapkan muazin.",
+    "time_sec": 24
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "Memulai pelajaran pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
-    "explain": "Ikamah dikumandangkan agar jamaah segera berdiri rapi dan memulai salat berjamaah."
+    "explain": "Ikamah dikumandangkan agar jamaah segera berdiri rapi dan memulai salat berjamaah.",
+    "time_sec": 41
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "1 rakaat"
     ],
     "answer": 0,
-    "explain": "Salat Subuh terdiri dari 2 rakaat."
+    "explain": "Salat Subuh terdiri dari 2 rakaat.",
+    "time_sec": 11
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "5 rakaat"
     ],
     "answer": 0,
-    "explain": "Salat Maghrib terdiri dari 3 rakaat."
+    "explain": "Salat Maghrib terdiri dari 3 rakaat.",
+    "time_sec": 11
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "Hanya Isya pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Salat Zuhur, Asar, dan Isya masing-masing 4 rakaat."
+    "explain": "Salat Zuhur, Asar, dan Isya masing-masing 4 rakaat.",
+    "time_sec": 24
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "Tinggi badan tertentu"
     ],
     "answer": 0,
-    "explain": "Syarat wajib salat antara lain: Islam, baligh (cukup umur), dan berakal sehat."
+    "explain": "Syarat wajib salat antara lain: Islam, baligh (cukup umur), dan berakal sehat.",
+    "time_sec": 23
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "Hanya pada hari Jumat"
     ],
     "answer": 0,
-    "explain": "Anak yang belum baligh belum wajib, tetapi sangat dianjurkan dilatih agar terbiasa."
+    "explain": "Anak yang belum baligh belum wajib, tetapi sangat dianjurkan dilatih agar terbiasa.",
+    "time_sec": 26
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "Duduk pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
-    "explain": "Setelah niat, gerakan pertama adalah takbiratul ihram (mengangkat tangan sambil mengucap Allahu Akbar)."
+    "explain": "Setelah niat, gerakan pertama adalah takbiratul ihram (mengangkat tangan sambil mengucap Allahu Akbar).",
+    "time_sec": 30
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "Tahiyat"
     ],
     "answer": 0,
-    "explain": "Gerakan membungkuk dengan tangan di lutut disebut rukuk."
+    "explain": "Gerakan membungkuk dengan tangan di lutut disebut rukuk.",
+    "time_sec": 14
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "Salam"
     ],
     "answer": 0,
-    "explain": "Sujud adalah gerakan meletakkan dahi, hidung, kedua tangan, lutut, dan kaki di lantai."
+    "explain": "Sujud adalah gerakan meletakkan dahi, hidung, kedua tangan, lutut, dan kaki di lantai.",
+    "time_sec": 14
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Astaghfirullah"
     ],
     "answer": 0,
-    "explain": "Saat takbiratul ihram kita mengucapkan 'Allahu Akbar'."
+    "explain": "Saat takbiratul ihram kita mengucapkan 'Allahu Akbar'.",
+    "time_sec": 18
   },
   {
     "id": 20,
@@ -257,7 +276,8 @@
       "Tidak perlu membaca apa-apa"
     ],
     "answer": 0,
-    "explain": "Setelah Al-Fatihah, dianjurkan membaca surat atau ayat pendek."
+    "explain": "Setelah Al-Fatihah, dianjurkan membaca surat atau ayat pendek.",
+    "time_sec": 33
   },
   {
     "id": 21,
@@ -270,7 +290,8 @@
       "Tidak perlu sama pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
-    "explain": "Niat salat cukup dalam hati, biasanya bersamaan dengan takbiratul ihram."
+    "explain": "Niat salat cukup dalam hati, biasanya bersamaan dengan takbiratul ihram.",
+    "time_sec": 37
   },
   {
     "id": 22,
@@ -283,7 +304,8 @@
       "Niat makan yang dilakukan tanpa niat yang benar"
     ],
     "answer": 0,
-    "explain": "Niat menyebutkan jenis salat, jumlah rakaat, dan karena Allah."
+    "explain": "Niat menyebutkan jenis salat, jumlah rakaat, dan karena Allah.",
+    "time_sec": 32
   },
   {
     "id": 23,
@@ -296,7 +318,8 @@
       "Sujud dengan tenang pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
-    "explain": "Berbicara sengaja (bukan bacaan salat) membatalkan salat."
+    "explain": "Berbicara sengaja (bukan bacaan salat) membatalkan salat.",
+    "time_sec": 36
   },
   {
     "id": 24,
@@ -309,7 +332,8 @@
       "Hanya di salat Subuh"
     ],
     "answer": 0,
-    "explain": "Makan atau minum dengan sengaja membatalkan salat."
+    "explain": "Makan atau minum dengan sengaja membatalkan salat.",
+    "time_sec": 21
   },
   {
     "id": 25,
@@ -322,7 +346,8 @@
       "Tidak berpengaruh"
     ],
     "answer": 0,
-    "explain": "Tertawa terbahak-bahak membatalkan salat."
+    "explain": "Tertawa terbahak-bahak membatalkan salat.",
+    "time_sec": 22
   },
   {
     "id": 26,
@@ -335,7 +360,8 @@
       "Isya"
     ],
     "answer": 0,
-    "explain": "Salat Subuh dikerjakan di waktu fajar sebelum matahari terbit."
+    "explain": "Salat Subuh dikerjakan di waktu fajar sebelum matahari terbit.",
+    "time_sec": 14
   },
   {
     "id": 27,
@@ -348,7 +374,8 @@
       "Tidak perlu apa-apa"
     ],
     "answer": 0,
-    "explain": "Sunnah membaca doa setelah azan selesai dikumandangkan."
+    "explain": "Sunnah membaca doa setelah azan selesai dikumandangkan.",
+    "time_sec": 23
   },
   {
     "id": 28,
@@ -361,7 +388,8 @@
       "Anak-anak saja"
     ],
     "answer": 0,
-    "explain": "Orang yang mengumandangkan azan disebut muazin."
+    "explain": "Orang yang mengumandangkan azan disebut muazin.",
+    "time_sec": 16
   },
   {
     "id": 29,
@@ -374,7 +402,8 @@
       "Salam"
     ],
     "answer": 0,
-    "explain": "I'tidal adalah berdiri tegak setelah rukuk."
+    "explain": "I'tidal adalah berdiri tegak setelah rukuk.",
+    "time_sec": 17
   },
   {
     "id": 30,
@@ -387,6 +416,7 @@
       "Tidak masalah"
     ],
     "answer": 0,
-    "explain": "Membelakangi kiblat dengan sengaja membatalkan salat."
+    "explain": "Membelakangi kiblat dengan sengaja membatalkan salat.",
+    "time_sec": 20
   }
 ]

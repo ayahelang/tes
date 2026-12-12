@@ -1,14 +1,17 @@
-Upload ke path sama di repo:
+Upload ke path sama:
 
-  js/app.js              → js/app.js
-  data/questions-*.json  → data/  (semua file questions)
+  index.html              → root
+  js/app.js               → js/
+  css/style.css           → css/
+  data/questions-*.json   → data/  (semua, ada field time_sec baru)
 
-Perubahan:
-1) Label skor di card mapel memilih "terbaik" dengan urutan:
-   - jawaban benar terbanyak
-   - jumlah soal terbanyak
-   - jika sama → tanggal TERLAMA (paling tua)
+Mode floating (⚙️ Mode) bisa digeser, berisi:
+  - Hati-hati
+  - Selebrasi
+  - Timer
 
-2) Opsi jawaban di semua bank soal dirombak:
-   - kunci tidak selalu yang paling panjang
-   - pengecoh lebih seimbang panjangnya
+Mode Timer:
+  - Countdown per soal dari suku kata (field time_sec)
+  - Habis waktu → auto soal berikutnya (belum jawab = kosong)
+  - Spasi = lewati / next
+  - A B C D = pilih jawaban (juga aktif tanpa timer)

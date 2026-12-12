@@ -10,7 +10,8 @@
       "بُرْتُقَالٌ (burtuqāl)"
     ],
     "answer": 0,
-    "explain": "Apel = تُفَّاحٌ (tuffāḥ)."
+    "explain": "Apel = تُفَّاحٌ (tuffāḥ).",
+    "time_sec": 11
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "Anggur"
     ],
     "answer": 0,
-    "explain": "مَوْزٌ = pisang."
+    "explain": "مَوْزٌ = pisang.",
+    "time_sec": 10
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "عِنَبٌ (ʿinab) pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Jeruk = بُرْتُقَالٌ."
+    "explain": "Jeruk = بُرْتُقَالٌ.",
+    "time_sec": 15
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "Nanas"
     ],
     "answer": 0,
-    "explain": "عِنَبٌ = anggur."
+    "explain": "عِنَبٌ = anggur.",
+    "time_sec": 10
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "فَرَاوْلَة (farāwlah)"
     ],
     "answer": 0,
-    "explain": "Semangka = بَطِّيخٌ."
+    "explain": "Semangka = بَطِّيخٌ.",
+    "time_sec": 11
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "Jeruk"
     ],
     "answer": 0,
-    "explain": "فَرَاوْلَة = stroberi."
+    "explain": "فَرَاوْلَة = stroberi.",
+    "time_sec": 10
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "بُرْتُقَالٌ (burtuqāl)"
     ],
     "answer": 0,
-    "explain": "Nanas = أَنَانَاسٌ."
+    "explain": "Nanas = أَنَانَاسٌ.",
+    "time_sec": 14
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "عِنَبٌ (ʿinab)"
     ],
     "answer": 0,
-    "explain": "Mangga = مَانْجَا (serapan yang umum diajarkan)."
+    "explain": "Mangga = مَانْجَا (serapan yang umum diajarkan).",
+    "time_sec": 11
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "بُرْتُقَالٌ = anggur"
     ],
     "answer": 0,
-    "explain": "تُفَّاحٌ artinya apel."
+    "explain": "تُفَّاحٌ artinya apel.",
+    "time_sec": 11
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "بَطِّيخٌ = semangka"
     ],
     "answer": 0,
-    "explain": "مَوْزٌ = pisang, bukan apel."
+    "explain": "مَوْزٌ = pisang, bukan apel.",
+    "time_sec": 11
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "Semangka 🍉"
     ],
     "answer": 0,
-    "explain": "مَوْزٌ = pisang."
+    "explain": "مَوْزٌ = pisang.",
+    "time_sec": 12
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "Nanas"
     ],
     "answer": 0,
-    "explain": "عِنَبٌ = anggur."
+    "explain": "عِنَبٌ = anggur.",
+    "time_sec": 12
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "Stroberi"
     ],
     "answer": 0,
-    "explain": "بُرْتُقَالٌ = jeruk."
+    "explain": "بُرْتُقَالٌ = jeruk.",
+    "time_sec": 9
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "بَطِّيخٌ"
     ],
     "answer": 0,
-    "explain": "Pisang = مَوْزٌ."
+    "explain": "Pisang = مَوْزٌ.",
+    "time_sec": 9
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "Nama hari pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Ketiganya kosakata buah."
+    "explain": "Ketiganya kosakata buah.",
+    "time_sec": 23
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "أَصْفَرُ (aṣfar)"
     ],
     "answer": 0,
-    "explain": "Merah = أَحْمَرُ."
+    "explain": "Merah = أَحْمَرُ.",
+    "time_sec": 12
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "Kuning"
     ],
     "answer": 0,
-    "explain": "أَزْرَقُ = biru."
+    "explain": "أَزْرَقُ = biru.",
+    "time_sec": 9
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "أَسْوَدُ (aswad)"
     ],
     "answer": 0,
-    "explain": "Hijau = أَخْضَرُ."
+    "explain": "Hijau = أَخْضَرُ.",
+    "time_sec": 12
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Putih"
     ],
     "answer": 0,
-    "explain": "أَصْفَرُ = kuning."
+    "explain": "أَصْفَرُ = kuning.",
+    "time_sec": 9
   },
   {
     "id": 20,
@@ -257,7 +276,8 @@
       "أَزْرَقُ (azraq)"
     ],
     "answer": 0,
-    "explain": "Putih = أَبْيَضُ."
+    "explain": "Putih = أَبْيَضُ.",
+    "time_sec": 12
   },
   {
     "id": 21,
@@ -270,7 +290,8 @@
       "Hijau"
     ],
     "answer": 0,
-    "explain": "أَسْوَدُ = hitam."
+    "explain": "أَسْوَدُ = hitam.",
+    "time_sec": 9
   },
   {
     "id": 22,
@@ -283,7 +304,8 @@
       "أَبْيَضُ (abyaḍ) dengan teknik yang tidak diajarkan"
     ],
     "answer": 0,
-    "explain": "Oranye = بُرْتُقَالِيّ (berasal dari kata jeruk)."
+    "explain": "Oranye = بُرْتُقَالِيّ (berasal dari kata jeruk).",
+    "time_sec": 27
   },
   {
     "id": 23,
@@ -296,7 +318,8 @@
       "أَصْفَرُ = biru"
     ],
     "answer": 0,
-    "explain": "أَحْمَرُ artinya merah."
+    "explain": "أَحْمَرُ artinya merah.",
+    "time_sec": 11
   },
   {
     "id": 24,
@@ -309,7 +332,8 @@
       "أَبْيَضُ = putih"
     ],
     "answer": 0,
-    "explain": "أَخْضَرُ = hijau, bukan biru."
+    "explain": "أَخْضَرُ = hijau, bukan biru.",
+    "time_sec": 11
   },
   {
     "id": 25,
@@ -322,7 +346,8 @@
       "أَخْضَرُ (hijau)"
     ],
     "answer": 0,
-    "explain": "Langit cerah ≈ biru = أَزْرَقُ."
+    "explain": "Langit cerah ≈ biru = أَزْرَقُ.",
+    "time_sec": 16
   },
   {
     "id": 26,
@@ -335,7 +360,8 @@
       "أَزْرَقُ (biru)"
     ],
     "answer": 0,
-    "explain": "Daun ≈ hijau = أَخْضَرُ."
+    "explain": "Daun ≈ hijau = أَخْضَرُ.",
+    "time_sec": 11
   },
   {
     "id": 27,
@@ -348,7 +374,8 @@
       "أَبْيَضُ (putih) saja"
     ],
     "answer": 0,
-    "explain": "Matahari ≈ kuning = أَصْفَرُ."
+    "explain": "Matahari ≈ kuning = أَصْفَرُ.",
+    "time_sec": 13
   },
   {
     "id": 28,
@@ -361,7 +388,8 @@
       "Hijau"
     ],
     "answer": 0,
-    "explain": "أَبْيَضُ = putih."
+    "explain": "أَبْيَضُ = putih.",
+    "time_sec": 9
   },
   {
     "id": 29,
@@ -374,7 +402,8 @@
       "أَصْفَرُ"
     ],
     "answer": 0,
-    "explain": "Hitam = أَسْوَدُ."
+    "explain": "Hitam = أَسْوَدُ.",
+    "time_sec": 9
   },
   {
     "id": 30,
@@ -387,7 +416,8 @@
       "Nama hari"
     ],
     "answer": 0,
-    "explain": "Ketiganya kosakata warna."
+    "explain": "Ketiganya kosakata warna.",
+    "time_sec": 12
   },
   {
     "id": 31,
@@ -400,7 +430,8 @@
       "Tidak punya warna dengan teknik yang tidak diajarkan"
     ],
     "answer": 0,
-    "explain": "Apel umum merah atau hijau."
+    "explain": "Apel umum merah atau hijau.",
+    "time_sec": 27
   },
   {
     "id": 32,
@@ -413,7 +444,8 @@
       "أَبْيَضُ saja"
     ],
     "answer": 0,
-    "explain": "Daging semangka sering merah."
+    "explain": "Daging semangka sering merah.",
+    "time_sec": 13
   },
   {
     "id": 33,
@@ -426,7 +458,8 @@
       "Hanya أَخْضَرُ dengan teknik yang tidak diajarkan"
     ],
     "answer": 0,
-    "explain": "Merah-putih = أَحْمَرُ وَأَبْيَضُ."
+    "explain": "Merah-putih = أَحْمَرُ وَأَبْيَضُ.",
+    "time_sec": 24
   },
   {
     "id": 34,
@@ -439,7 +472,8 @@
       "Anggur — semangka — nanas"
     ],
     "answer": 0,
-    "explain": "مَوْزٌ=pisang, عِنَبٌ=anggur, تُفَّاحٌ=apel."
+    "explain": "مَوْزٌ=pisang, عِنَبٌ=anggur, تُفَّاحٌ=apel.",
+    "time_sec": 17
   },
   {
     "id": 35,
@@ -452,6 +486,7 @@
       "Hijau — biru — merah"
     ],
     "answer": 0,
-    "explain": "أَحْمَرُ=merah, أَخْضَرُ=hijau, أَزْرَقُ=biru."
+    "explain": "أَحْمَرُ=merah, أَخْضَرُ=hijau, أَزْرَقُ=biru.",
+    "time_sec": 17
   }
 ]

@@ -10,7 +10,8 @@
       "Hanya memakai bola sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Non lokomotor: tubuh bergerak tetapi tidak berpindah tempat (misalnya membungkuk, memutar badan)."
+    "explain": "Non lokomotor: tubuh bergerak tetapi tidak berpindah tempat (misalnya membungkuk, memutar badan).",
+    "time_sec": 39
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "Melompat pindah ke kotak lain"
     ],
     "answer": 0,
-    "explain": "Membungkuk dan memutar di tempat tidak memindahkan posisi kaki jauh dari tempat semula."
+    "explain": "Membungkuk dan memutar di tempat tidak memindahkan posisi kaki jauh dari tempat semula.",
+    "time_sec": 30
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "Bukan gerakan tubuh"
     ],
     "answer": 0,
-    "explain": "Berdiri di tempat sambil mengayun lengan = non lokomotor."
+    "explain": "Berdiri di tempat sambil mengayun lengan = non lokomotor.",
+    "time_sec": 25
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "Mengangkat lutut di tempat sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Berlari memindahkan tubuh ke tempat lain, jadi lokomotor, bukan non lokomotor."
+    "explain": "Berlari memindahkan tubuh ke tempat lain, jadi lokomotor, bukan non lokomotor.",
+    "time_sec": 38
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "Tidak bisa divariasikan sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Variasi: arah, level (tinggi/sedang/rendah), dan tempo gerakan."
+    "explain": "Variasi: arah, level (tinggi/sedang/rendah), dan tempo gerakan.",
+    "time_sec": 42
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "Berenang di kolam"
     ],
     "answer": 0,
-    "explain": "Tingkat rendah: posisi tubuh lebih dekat ke lantai."
+    "explain": "Tingkat rendah: posisi tubuh lebih dekat ke lantai.",
+    "time_sec": 29
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "Tidak boleh menyentuh apa pun sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Manipulatif: mengontrol benda, seperti melempar, menangkap, menendang bola."
+    "explain": "Manipulatif: mengontrol benda, seperti melempar, menangkap, menendang bola.",
+    "time_sec": 41
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "Menutup mata saja"
     ],
     "answer": 0,
-    "explain": "Melempar dan menangkap bola melibatkan pengendalian benda."
+    "explain": "Melempar dan menangkap bola melibatkan pengendalian benda.",
+    "time_sec": 26
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "Gerakan tidur"
     ],
     "answer": 0,
-    "explain": "Menendang bola = mengendalikan benda = manipulatif."
+    "explain": "Menendang bola = mengendalikan benda = manipulatif.",
+    "time_sec": 21
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "Tidak ada variasi sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Lemparan bisa divariasikan: jauh/dekat, kiri/kanan, dari bawah atau atas kepala."
+    "explain": "Lemparan bisa divariasikan: jauh/dekat, kiri/kanan, dari bawah atau atas kepala.",
+    "time_sec": 41
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "Bukan olahraga sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Menangkap dengan dua tangan membantu mengontrol bola dengan aman."
+    "explain": "Menangkap dengan dua tangan membantu mengontrol bola dengan aman.",
+    "time_sec": 40
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "Bukan gerak dominan"
     ],
     "answer": 0,
-    "explain": "Memantulkan bola berarti mengendalikan bola = manipulatif."
+    "explain": "Memantulkan bola berarti mengendalikan bola = manipulatif.",
+    "time_sec": 26
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "Gerakan tanpa makna yang hanya fokus pada istirahat total"
     ],
     "answer": 0,
-    "explain": "Gerak dominan: gerakan dasar penting seperti lari, lompat, lempar, tangkap."
+    "explain": "Gerak dominan: gerakan dasar penting seperti lari, lompat, lempar, tangkap.",
+    "time_sec": 40
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "Hanya menonton pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Lari dan lompat memindahkan tubuh = gerak dominan lokomotor."
+    "explain": "Lari dan lompat memindahkan tubuh = gerak dominan lokomotor.",
+    "time_sec": 23
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "Bukan gerak"
     ],
     "answer": 0,
-    "explain": "Lempar-tangkap adalah gerak dominan manipulatif."
+    "explain": "Lempar-tangkap adalah gerak dominan manipulatif.",
+    "time_sec": 18
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "Hanya untuk orang dewasa sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Gerak dominan menjadi pondasi keterampilan olahraga selanjutnya."
+    "explain": "Gerak dominan menjadi pondasi keterampilan olahraga selanjutnya.",
+    "time_sec": 42
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "Bukan aktivitas jasmani"
     ],
     "answer": 0,
-    "explain": "Ketiganya memindahkan tubuh dari satu tempat ke tempat lain."
+    "explain": "Ketiganya memindahkan tubuh dari satu tempat ke tempat lain.",
+    "time_sec": 25
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "Naik sepeda jauh sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Memutar kiri-kanan = variasi arah tanpa berpindah tempat."
+    "explain": "Memutar kiri-kanan = variasi arah tanpa berpindah tempat.",
+    "time_sec": 39
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Bukan PJOK sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Menggelindingkan bola tetap mengendalikan benda = manipulatif."
+    "explain": "Menggelindingkan bola tetap mengendalikan benda = manipulatif.",
+    "time_sec": 31
   },
   {
     "id": 20,
@@ -257,7 +276,8 @@
       "Tanpa gerakan sama"
     ],
     "answer": 0,
-    "explain": "Gerakan di tempat + mengontrol bola = non lokomotor + manipulatif."
+    "explain": "Gerakan di tempat + mengontrol bola = non lokomotor + manipulatif.",
+    "time_sec": 30
   },
   {
     "id": 21,
@@ -270,7 +290,8 @@
       "Tidak ada manfaat sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Gerakan lengan di tempat melatih koordinasi dan kontrol tubuh."
+    "explain": "Gerakan lengan di tempat melatih koordinasi dan kontrol tubuh.",
+    "time_sec": 39
   },
   {
     "id": 22,
@@ -283,7 +304,8 @@
       "Bukan gerak dominan"
     ],
     "answer": 0,
-    "explain": "Lempar ke atas dan tangkap melatih koordinasi mata-tangan."
+    "explain": "Lempar ke atas dan tangkap melatih koordinasi mata-tangan.",
+    "time_sec": 26
   },
   {
     "id": 23,
@@ -296,7 +318,8 @@
       "Tidak bisa divariasikan sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Tinggi lompatan bisa diubah sebagai variasi."
+    "explain": "Tinggi lompatan bisa diubah sebagai variasi.",
+    "time_sec": 42
   },
   {
     "id": 24,
@@ -309,7 +332,8 @@
       "Tidak berhubungan dengan PJOK sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
-    "explain": "Membungkuk di tempat melatih kelenturan dan kontrol."
+    "explain": "Membungkuk di tempat melatih kelenturan dan kontrol.",
+    "time_sec": 41
   },
   {
     "id": 25,
@@ -322,6 +346,7 @@
       "Hanya menyanyi tanpa gerak"
     ],
     "answer": 0,
-    "explain": "Lari, lompat, lempar, tangkap adalah gerak dasar yang sering dipakai."
+    "explain": "Lari, lompat, lempar, tangkap adalah gerak dasar yang sering dipakai.",
+    "time_sec": 32
   }
 ]

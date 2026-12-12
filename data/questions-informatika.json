@@ -10,7 +10,8 @@
       "Lampu"
     ],
     "answer": 0,
-    "explain": "Kulkas (lemari es) menyimpan makanan agar tetap dingin dan awet."
+    "explain": "Kulkas (lemari es) menyimpan makanan agar tetap dingin dan awet.",
+    "time_sec": 21
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@
       "Blender"
     ],
     "answer": 0,
-    "explain": "Setrika dipakai untuk merapikan pakaian dengan panas."
+    "explain": "Setrika dipakai untuk merapikan pakaian dengan panas.",
+    "time_sec": 16
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@
       "Setrika"
     ],
     "answer": 0,
-    "explain": "Televisi menampilkan siaran gambar dan suara."
+    "explain": "Televisi menampilkan siaran gambar dan suara.",
+    "time_sec": 20
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@
       "Radio sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "Kipas angin atau AC membantu mendinginkan ruangan."
+    "explain": "Kipas angin atau AC membantu mendinginkan ruangan.",
+    "time_sec": 30
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@
       "Televisi sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "Rice cooker (magic com) digunakan untuk memasak nasi."
+    "explain": "Rice cooker (magic com) digunakan untuk memasak nasi.",
+    "time_sec": 31
   },
   {
     "id": 6,
@@ -75,7 +80,8 @@
       "Lampu"
     ],
     "answer": 0,
-    "explain": "Blender digunakan untuk menghaluskan bahan makanan atau membuat jus."
+    "explain": "Blender digunakan untuk menghaluskan bahan makanan atau membuat jus.",
+    "time_sec": 14
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@
       "Setrika"
     ],
     "answer": 0,
-    "explain": "Lampu memberikan cahaya agar rumah terang."
+    "explain": "Lampu memberikan cahaya agar rumah terang.",
+    "time_sec": 16
   },
   {
     "id": 8,
@@ -101,7 +108,8 @@
       "Kulkas"
     ],
     "answer": 0,
-    "explain": "Radio menghasilkan suara (lagu, berita) tanpa tampilan gambar."
+    "explain": "Radio menghasilkan suara (lagu, berita) tanpa tampilan gambar.",
+    "time_sec": 19
   },
   {
     "id": 9,
@@ -114,7 +122,8 @@
       "Tidak ada alasan sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "Alat elektronik memakai listrik, jadi harus dipakai dengan hati-hati supaya aman."
+    "explain": "Alat elektronik memakai listrik, jadi harus dipakai dengan hati-hati supaya aman.",
+    "time_sec": 41
   },
   {
     "id": 10,
@@ -127,7 +136,8 @@
       "Menekan semua tombol sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "Matikan dan cabut colokan dulu agar tidak terkena aliran listrik."
+    "explain": "Matikan dan cabut colokan dulu agar tidak terkena aliran listrik.",
+    "time_sec": 39
   },
   {
     "id": 11,
@@ -140,7 +150,8 @@
       "Printer"
     ],
     "answer": 0,
-    "explain": "Monitor adalah layar tempat kita melihat hasil kerja di komputer."
+    "explain": "Monitor adalah layar tempat kita melihat hasil kerja di komputer.",
+    "time_sec": 18
   },
   {
     "id": 12,
@@ -153,7 +164,8 @@
       "Menggeser panah sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "Monitor berfungsi menampilkan informasi visual dari komputer."
+    "explain": "Monitor berfungsi menampilkan informasi visual dari komputer.",
+    "time_sec": 32
   },
   {
     "id": 13,
@@ -166,7 +178,8 @@
       "PC pada situasi yang berbeda"
     ],
     "answer": 0,
-    "explain": "Keyboard (papan ketik) digunakan untuk mengetik huruf, angka, dan perintah."
+    "explain": "Keyboard (papan ketik) digunakan untuk mengetik huruf, angka, dan perintah.",
+    "time_sec": 20
   },
   {
     "id": 14,
@@ -179,7 +192,8 @@
       "Mengeluarkan suara saja sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "Keyboard dipakai untuk memasukkan data berupa tulisan dan perintah."
+    "explain": "Keyboard dipakai untuk memasukkan data berupa tulisan dan perintah.",
+    "time_sec": 33
   },
   {
     "id": 15,
@@ -192,7 +206,8 @@
       "Printer"
     ],
     "answer": 0,
-    "explain": "Mouse digunakan untuk menggerakkan kursor (panah) dan mengklik di layar."
+    "explain": "Mouse digunakan untuk menggerakkan kursor (panah) dan mengklik di layar.",
+    "time_sec": 18
   },
   {
     "id": 16,
@@ -205,7 +220,8 @@
       "Mencetak foto sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "Mouse membantu kita menunjuk, mengklik, dan memilih di layar komputer."
+    "explain": "Mouse membantu kita menunjuk, mengklik, dan memilih di layar komputer.",
+    "time_sec": 34
   },
   {
     "id": 17,
@@ -218,7 +234,8 @@
       "Mouse sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "PC (Personal Computer) atau unit sistem/CPU adalah bagian utama yang mengolah data."
+    "explain": "PC (Personal Computer) atau unit sistem/CPU adalah bagian utama yang mengolah data.",
+    "time_sec": 34
   },
   {
     "id": 18,
@@ -231,7 +248,8 @@
       "Hanya mencetak sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "PC/CPU mengolah data dan menjalankan semua program yang kita pakai."
+    "explain": "PC/CPU mengolah data dan menjalankan semua program yang kita pakai.",
+    "time_sec": 34
   },
   {
     "id": 19,
@@ -244,7 +262,8 @@
       "Keyboard"
     ],
     "answer": 0,
-    "explain": "Printer mencetak hasil kerja komputer ke atas kertas."
+    "explain": "Printer mencetak hasil kerja komputer ke atas kertas.",
+    "time_sec": 17
   },
   {
     "id": 20,
@@ -257,7 +276,8 @@
       "Menggerakkan panah sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "Printer mengubah hasil di layar menjadi cetakan di kertas."
+    "explain": "Printer mengubah hasil di layar menjadi cetakan di kertas.",
+    "time_sec": 32
   },
   {
     "id": 21,
@@ -270,7 +290,8 @@
       "Speaker"
     ],
     "answer": 0,
-    "explain": "Mengetik dilakukan dengan keyboard."
+    "explain": "Mengetik dilakukan dengan keyboard.",
+    "time_sec": 20
   },
   {
     "id": 22,
@@ -283,7 +304,8 @@
       "Kabel"
     ],
     "answer": 0,
-    "explain": "Mouse dipakai untuk mengarahkan kursor dan mengklik ikon."
+    "explain": "Mouse dipakai untuk mengarahkan kursor dan mengklik ikon.",
+    "time_sec": 16
   },
   {
     "id": 23,
@@ -296,7 +318,8 @@
       "Colokan listrik"
     ],
     "answer": 0,
-    "explain": "Monitor menampilkan tulisan yang kita ketik."
+    "explain": "Monitor menampilkan tulisan yang kita ketik.",
+    "time_sec": 15
   },
   {
     "id": 24,
@@ -309,7 +332,8 @@
       "Monitor saja"
     ],
     "answer": 0,
-    "explain": "Printer mencetak tugas ke kertas."
+    "explain": "Printer mencetak tugas ke kertas.",
+    "time_sec": 19
   },
   {
     "id": 25,
@@ -322,7 +346,8 @@
       "Bola dan sepatu"
     ],
     "answer": 0,
-    "explain": "Kulkas, TV, dan setrika bekerja dengan listrik, jadi termasuk alat elektronik."
+    "explain": "Kulkas, TV, dan setrika bekerja dengan listrik, jadi termasuk alat elektronik.",
+    "time_sec": 28
   },
   {
     "id": 26,
@@ -335,7 +360,8 @@
       "Tanah"
     ],
     "answer": 0,
-    "explain": "Sebagian besar alat elektronik di rumah membutuhkan aliran listrik."
+    "explain": "Sebagian besar alat elektronik di rumah membutuhkan aliran listrik.",
+    "time_sec": 15
   },
   {
     "id": 27,
@@ -348,7 +374,8 @@
       "PC = hanya untuk menghias meja"
     ],
     "answer": 0,
-    "explain": "Keyboard untuk mengetik; mouse untuk menggerakkan kursor di layar."
+    "explain": "Keyboard untuk mengetik; mouse untuk menggerakkan kursor di layar.",
+    "time_sec": 34
   },
   {
     "id": 28,
@@ -361,7 +388,8 @@
       "Mainan saja sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "Semua itu perangkat keras: bentuk fisik yang bisa dilihat dan disentuh."
+    "explain": "Semua itu perangkat keras: bentuk fisik yang bisa dilihat dan disentuh.",
+    "time_sec": 33
   },
   {
     "id": 29,
@@ -374,7 +402,8 @@
       "Meninggalkan setrika menyala tanpa pengawasan"
     ],
     "answer": 0,
-    "explain": "Tangan basah dan listrik berbahaya; colokan harus dipegang dengan tangan kering."
+    "explain": "Tangan basah dan listrik berbahaya; colokan harus dipegang dengan tangan kering.",
+    "time_sec": 34
   },
   {
     "id": 30,
@@ -387,6 +416,7 @@
       "Bola, sepatu, raket sebagai alat makan di ruang kelas"
     ],
     "answer": 0,
-    "explain": "Monitor, keyboard, mouse, PC, dan printer adalah perangkat pada komputer."
+    "explain": "Monitor, keyboard, mouse, PC, dan printer adalah perangkat pada komputer.",
+    "time_sec": 37
   }
 ]
