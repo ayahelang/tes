@@ -597,18 +597,27 @@
 <!-- Reaksi selebrasi / penyemangat singkat (tidak menutupi soal) -->
 <div id="reactOverlay" class="react-overlay" aria-hidden="true"></div>
 
-<!-- Floating toggles — default KIRI bawah biar tidak ketutup Follow Us di kanan -->
-<div id="floatCareful" class="float-toggle" title="Geser untuk pindah posisi">
-  <button id="toggleCareful" class="tg-btn" type="button" aria-pressed="false">
-    <span class="tg-icon">🛡️</span>
-    <span class="tg-label">Hati-hati OFF</span>
+<!-- Floating Mode panel (geser-geser) — gabungan Hati-hati / Selebrasi / Timer -->
+<div id="floatMode" class="float-mode" title="Geser untuk pindah posisi">
+  <button id="btnModeMenu" class="mode-main" type="button" aria-expanded="false" aria-controls="modePanel">
+    <span class="mode-ico">⚙️</span>
+    <span>Mode</span>
   </button>
-</div>
-<div id="floatCelebrate" class="float-toggle float-celebrate" title="Geser untuk pindah posisi">
-  <button id="toggleCelebrate" class="tg-btn" type="button" aria-pressed="true">
-    <span class="tg-icon">🎉</span>
-    <span class="tg-label">Selebrasi ON</span>
-  </button>
+  <div id="modePanel" class="mode-panel" hidden>
+    <button id="toggleCareful" class="tg-btn" type="button" aria-pressed="false">
+      <span class="tg-icon">🛡️</span>
+      <span class="tg-label">Hati-hati OFF</span>
+    </button>
+    <button id="toggleCelebrate" class="tg-btn" type="button" aria-pressed="true">
+      <span class="tg-icon">🎉</span>
+      <span class="tg-label">Selebrasi ON</span>
+    </button>
+    <button id="toggleTimer" class="tg-btn" type="button" aria-pressed="false">
+      <span class="tg-icon">⏱️</span>
+      <span class="tg-label">Timer OFF</span>
+    </button>
+    <p class="mode-hint">Timer: A–D jawab · Spasi skip/lanjut</p>
+  </div>
 </div>
 
 <footer>

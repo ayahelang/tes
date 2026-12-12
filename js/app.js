@@ -11,13 +11,18 @@ const ADMIN_WA = (typeof CONFIG !== "undefined" && CONFIG.ADMIN_WA) ? CONFIG.ADM
 
 let audio;
 
-/* Mode Hati-hati & Selebrasi (persist di localStorage) */
+/* Mode Hati-hati & Selebrasi & Timer (persist di localStorage) */
 let carefulMode = localStorage.getItem("pp_careful") === "1";
 let celebrateMode = localStorage.getItem("pp_celebrate") !== "0"; // default ON
+let timerMode = localStorage.getItem("pp_timer") === "1";
 let pendingAnswer = null;      // index jawaban yang sedang di-countdown
 let countdownTimer = null;
 let countdownLeft = 0;
 let lastTappedIndex = null;    // untuk deteksi double-tap jawaban yang sama
+let qAnswered = false;         // sudah jawab / lewat di soal aktif (timer/keyboard)
+let qTimerInterval = null;
+let qTimerLeft = 0;
+let qTimerTotal = 0;
 
 const $ = id => document.getElementById(id);
 
@@ -1525,6 +1530,7 @@ async function syncProgressFromCloud() {
 function pauseQuiz() {
   if (!set.length) return;
   clearCountdown();
+  clearQTimer();
   saveProgress({ immediate: true });
   alert("Progres " + (currentSubject ? currentSubject.name : "") + " disimpan di perangkat ini dan disinkronkan ke cloud. Buka mapel yang sama di HP/laptop lain untuk melanjutkan.");
   page("home");
@@ -1643,6 +1649,8 @@ function optionImg(opt) {
 
 function draw() {
   clearCountdown();
+  clearQTimer();
+  qAnswered = false;
   const q = set[pos];
   $("counter").textContent = `${pos + 1} / ${set.length}`;
   $("number").textContent = `PERTANYAAN ${pos + 1}`;
@@ -1665,8 +1673,9 @@ function draw() {
   $("feedback").className = "feedback";
   $("feedback").textContent = "";
   $("next").disabled = true;
-  $("next").textContent = "Pilih jawaban dulu ya 😊";
+  $("next").textContent = timerMode ? "Jawab (A–D) atau Spasi untuk skip" : "Pilih jawaban dulu ya 😊";
   document.querySelectorAll(".choice").forEach(b => b.onclick = () => onChoiceTap(+b.dataset.i));
+  if (timerMode) startQTimer(q);
 }
 
 /** Saat user menekan pilihan jawaban */
@@ -1725,7 +1734,10 @@ function onChoiceTap(i) {
 
 /** Tampilkan kunci + feedback + selebrasi/penyemangat */
 function revealAnswer(i) {
+  if (qAnswered) return;
   clearCountdown();
+  clearQTimer();
+  qAnswered = true;
   const q = set[pos];
   const ok = (typeof q.answer === "number") ? (i === q.answer) : false;
   last.push({ q, choice: i, ok });
@@ -1823,6 +1835,99 @@ function miniConfetti(isWin) {
     ? ["🎉", "⭐", "✨", "🌟", "💚", "🏆", "🎈"]
     : ["💪", "🌱", "✨", "💚", "🌟", "🙌"];
   spawnConfettiPieces(box, icons, isWin ? 36 : 22);
+}
+
+/** Detik per soal dari JSON (time_sec), fallback hitung kasar dari panjang teks */
+function getQuestionSeconds(q) {
+  if (!q) return 15;
+  let sec = Number(q.time_sec);
+  if (Number.isFinite(sec) && sec > 0) return Math.max(5, Math.min(120, Math.round(sec)));
+  // fallback: ~4 suku kata/detik (baca normal) dari teks soal + opsi
+  const texts = [String(q.q || "")];
+  (q.options || []).forEach(o => texts.push(optionText(o)));
+  const words = texts.join(" ").trim().split(/\s+/).filter(Boolean).length;
+  // perkiraan kasar: ~1.6 kata/detik + buffer berpikir
+  sec = Math.round(words / 1.6) + 6;
+  return Math.max(8, Math.min(90, sec));
+}
+
+function clearQTimer() {
+  if (qTimerInterval) {
+    clearInterval(qTimerInterval);
+    qTimerInterval = null;
+  }
+  qTimerLeft = 0;
+  qTimerTotal = 0;
+  const bar = $("qTimerBar");
+  const fill = $("qTimerFill");
+  if (bar) {
+    bar.hidden = true;
+  }
+  if (fill) {
+    fill.style.width = "100%";
+    fill.classList.remove("urgent");
+  }
+}
+
+function startQTimer(q) {
+  clearQTimer();
+  if (!timerMode || !q) return;
+  const total = getQuestionSeconds(q);
+  qTimerTotal = total;
+  qTimerLeft = total;
+  const bar = $("qTimerBar");
+  const fill = $("qTimerFill");
+  const num = $("qTimerNum");
+  if (bar) bar.hidden = false;
+  if (num) num.textContent = String(qTimerLeft);
+  if (fill) {
+    fill.style.width = "100%";
+    fill.classList.remove("urgent");
+  }
+  qTimerInterval = setInterval(() => {
+    qTimerLeft--;
+    if (num) num.textContent = String(Math.max(0, qTimerLeft));
+    if (fill && qTimerTotal > 0) {
+      const pct = Math.max(0, (qTimerLeft / qTimerTotal) * 100);
+      fill.style.width = pct + "%";
+      if (qTimerLeft <= Math.max(3, Math.floor(qTimerTotal * 0.2))) fill.classList.add("urgent");
+    }
+    if (qTimerLeft <= 0) {
+      clearQTimer();
+      // waktu habis → anggap belum jawab (salah) lalu lanjut otomatis
+      if (!qAnswered) {
+        qAnswered = true;
+        const cur = set[pos];
+        if (cur) {
+          last.push({ q: cur, choice: -1, ok: false });
+          saveProgress();
+          // feedback singkat + suara (pakai animasi/suara yang sudah ada)
+          document.querySelectorAll(".choice").forEach(b => { b.disabled = true; });
+          $("feedback").className = "feedback no";
+          $("feedback").textContent = "⏱️ Waktu habis! " + (cur.explain || "Lanjut ke soal berikutnya.");
+          tone("no");
+          if (celebrateMode) {
+            try { showReactOverlay("⏱️", "Waktu habis — semangat terus!", "encourage"); } catch (e) {}
+          }
+        }
+      }
+      // sedikit jeda agar user melihat feedback
+      setTimeout(() => goNextQuestion(true), 650);
+    }
+  }, 1000);
+}
+
+/** Lanjut ke soal berikutnya atau selesai. auto=true dari timer/spasi */
+function goNextQuestion(auto) {
+  clearQTimer();
+  clearCountdown();
+  if (pos + 1 < set.length) {
+    pos++;
+    draw();
+    saveProgress();
+  } else {
+    finish();
+  }
 }
 
 function next() {
