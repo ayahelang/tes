@@ -180,15 +180,21 @@
   <section id="result" class="screen">
     <article class="result">
       <div id="party" class="party">🎉🏆🎉</div>
-      <small>PETUALANGAN SELESAI</small>
+      <small class="result-kicker">PETUALANGAN SELESAI</small>
       <h1 id="resultTitle">Hebat!</h1>
-      <p id="message"></p>
+      <div class="result-identity">
+        <div class="result-user" id="resultUserName">—</div>
+        <div class="result-subject" id="resultSubjectName">—</div>
+        <div class="result-meta" id="resultMetaLine">—</div>
+        <div class="result-desc" id="resultSubjectDesc" hidden></div>
+      </div>
+      <p id="message" class="result-msg"></p>
       <p id="resultAchievedAt" class="fine result-achieved" hidden></p>
       <div class="score"><b id="score">100</b><small>NILAI</small></div>
       <div class="summary">
-        <div><b id="right">0</b>✅ Benar</div>
-        <div><b id="wrong">0</b>💪 Perlu latihan</div>
-        <div><b id="earned">0</b>⭐ Bintang</div>
+        <div><b id="right">0</b><span>✅ Benar</span></div>
+        <div><b id="wrong">0</b><span>💪 Latihan</span></div>
+        <div><b id="earned">0</b><span>⭐ Bintang</span></div>
       </div>
       <div class="actions">
         <button class="primary" id="btnShareResult">📲 Bagikan hasil ke WhatsApp</button>

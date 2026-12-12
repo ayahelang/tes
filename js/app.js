@@ -915,6 +915,53 @@ function renderSubjects(resetPage) {
   }
 }
 
+
+/** Isi blok identitas di kartu hasil (nama, mapel, jenjang/kelas/semester, ringkas materi) */
+function fillResultIdentity(sub, opts) {
+  opts = opts || {};
+  const nama = (currentUser && currentUser.name) || opts.name || "Siswa";
+  const userEl = $("resultUserName");
+  const subEl = $("resultSubjectName");
+  const metaEl = $("resultMetaLine");
+  const descEl = $("resultSubjectDesc");
+  if (userEl) userEl.textContent = "👤 " + nama;
+  if (!sub) {
+    if (subEl) subEl.textContent = opts.subjectLabel || "Latihan";
+    if (metaEl) metaEl.textContent = "";
+    if (descEl) { descEl.hidden = true; descEl.textContent = ""; }
+    return;
+  }
+  const emoji = sub.emoji ? sub.emoji + " " : "";
+  if (subEl) subEl.textContent = emoji + (sub.name || "Mapel");
+  const m = subjectMeta(sub);
+  const parts = [];
+  if (m.jenjang) parts.push(m.jenjang);
+  if (m.kelas != null) parts.push("Kelas " + m.kelas);
+  if (m.sem) parts.push("Semester " + m.sem);
+  if (metaEl) metaEl.textContent = parts.length ? parts.join(" · ") : (m.label || "");
+  // Ringkas materi: desc mapel, atau topik dari set/last
+  let desc = (sub.desc || "").trim();
+  if (!desc && opts.topics && opts.topics.length) {
+    desc = "Materi: " + opts.topics.slice(0, 4).join(", ");
+    if (opts.topics.length > 4) desc += "…";
+  } else if (!desc && last && last.length) {
+    const tops = [...new Set(last.map(a => a.q && a.q.topic).filter(Boolean))];
+    if (tops.length) {
+      desc = "Materi: " + tops.slice(0, 4).join(", ");
+      if (tops.length > 4) desc += "…";
+    }
+  }
+  if (descEl) {
+    if (desc) {
+      descEl.hidden = false;
+      descEl.textContent = desc;
+    } else {
+      descEl.hidden = true;
+      descEl.textContent = "";
+    }
+  }
+}
+
 /** Klik badge nilai di card → layar hasil penuh (ucapan + confetti + waktu) */
 function openScoreResultFromCard(subjectId) {
   const sub = (CONFIG.SUBJECTS || []).find(s => s.id === subjectId);
@@ -946,10 +993,9 @@ function openScoreResultFromCard(subjectId) {
     : score >= 80 ? "Hasil yang membanggakan! Sedikit lagi menuju nilai sempurna."
     : score >= 60 ? "Kamu sudah belajar banyak. Yuk, perbaiki beberapa soal."
     : "Tidak apa-apa. Kita belajar pelan-pelan bersama. Kamu pasti bisa!";
-  msg += " · Mapel: " + mapelLabel;
-  if (total) msg += ` · ${good} benar dari ${total} soal`;
+  if (total) msg += ` (${good}/${total})`;
   if (att.showBest && att.best && (att.best.score || 0) > score) {
-    msg += ` · Skor terbaik: ${att.best.score}%`;
+    msg += ` · Terbaik ${att.best.score}%`;
   }
   $("message").textContent = msg;
 
@@ -1704,6 +1750,7 @@ async function finish() {
   const score = Math.round(good / last.length * 100);
   const star = score === 100 ? 5 : score >= 80 ? 4 : score >= 60 ? 3 : score >= 40 ? 2 : 1;
 
+  fillResultIdentity(currentSubject);
   $("score").textContent = score;
   $("right").textContent = good;
   $("wrong").textContent = bad;
@@ -1913,36 +1960,59 @@ function buildResultCardBlob() {
     ctx.fillText(emoji, W / 2, 185);
 
     ctx.fillStyle = "#0b1220";
-    ctx.font = "bold 36px system-ui,Segoe UI,sans-serif";
-    wrapText(ctx, title, W / 2, 240, W - 160, 42);
+    ctx.font = "bold 32px system-ui,Segoe UI,sans-serif";
+    wrapText(ctx, title, W / 2, 235, W - 160, 38);
 
+    // Nama & mapel eye-catching
+    ctx.fillStyle = "#0f766e";
+    ctx.font = "bold 34px system-ui,Segoe UI,sans-serif";
+    ctx.fillText(nama, W / 2, 310);
+    ctx.fillStyle = "#134e4a";
+    ctx.font = "bold 28px system-ui,Segoe UI,sans-serif";
+    ctx.fillText(emoji + " " + mapel, W / 2, 348);
+
+    let metaLine = "";
+    let descLine = "";
+    if (currentSubject) {
+      const m = subjectMeta(currentSubject);
+      const parts = [];
+      if (m.jenjang) parts.push(m.jenjang);
+      if (m.kelas != null) parts.push("Kelas " + m.kelas);
+      if (m.sem) parts.push("Semester " + m.sem);
+      metaLine = parts.join(" · ");
+      descLine = (currentSubject.desc || "").trim();
+    }
     ctx.fillStyle = "#5a7a70";
-    ctx.font = "600 22px system-ui,Segoe UI,sans-serif";
-    ctx.fillText(nama + " · " + mapel, W / 2, 320);
+    ctx.font = "600 18px system-ui,Segoe UI,sans-serif";
+    if (metaLine) ctx.fillText(metaLine, W / 2, 380);
+    if (descLine) {
+      ctx.font = "600 16px system-ui,Segoe UI,sans-serif";
+      wrapText(ctx, descLine, W / 2, 408, W - 180, 22);
+    }
 
     // Score circle
     ctx.beginPath();
-    ctx.arc(W / 2, 480, 110, 0, Math.PI * 2);
+    ctx.arc(W / 2, 520, 110, 0, Math.PI * 2);
     ctx.fillStyle = "#16a34a";
     ctx.fill();
     ctx.fillStyle = "#fff";
     ctx.font = "bold 84px system-ui,Segoe UI,sans-serif";
-    ctx.fillText(String(score), W / 2, 510);
+    ctx.fillText(String(score), W / 2, 550);
     ctx.font = "600 22px system-ui,Segoe UI,sans-serif";
-    ctx.fillText("NILAI", W / 2, 545);
+    ctx.fillText("NILAI", W / 2, 585);
 
     ctx.fillStyle = "#0b1220";
     ctx.font = "600 26px system-ui,Segoe UI,sans-serif";
-    ctx.fillText("✅ Benar: " + right + "    💪 Latihan: " + wrong, W / 2, 640);
+    ctx.fillText("✅ Benar: " + right + "    💪 Latihan: " + wrong, W / 2, 680);
     if (stars) {
       ctx.font = "40px system-ui,Segoe UI,sans-serif";
-      ctx.fillText(stars, W / 2, 710);
+      ctx.fillText(stars, W / 2, 740);
     }
 
     ctx.fillStyle = "#5a7a70";
     ctx.font = "600 18px system-ui,Segoe UI,sans-serif";
-    ctx.fillText("tes.silverhawk.web.id", W / 2, 800);
-    ctx.fillText("Silverhawk Network", W / 2, 830);
+    ctx.fillText("tes.silverhawk.web.id", W / 2, 820);
+    ctx.fillText("Silverhawk Network", W / 2, 848);
 
     c.toBlob((blob) => resolve(blob), "image/png");
   });
