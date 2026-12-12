@@ -456,14 +456,17 @@ function logout() {
 function enterApp() {
   $("userName").textContent = currentUser.name;
   $("brandName").textContent = currentUser.name;
-  loadConfig();
-  wireSubjectFilters();
-  renderSubjects();
+  // Cepat ke beranda dulu — list mapel dirender bertahap
   page("home");
-  loadHall();
-  // Isi badge skor dari riwayat server (jika ada) tanpa mengganggu UI
-  setTimeout(() => { try { syncAttemptsFromServer(); } catch (e) {} }, 600);
-  setTimeout(offerResumeIfAny, 400);
+  wireSubjectFilters();
+  subjectsShownCount = SUBJECTS_PAGE_SIZE;
+  renderSubjects();
+  // Non-blocking secondary work
+  setTimeout(() => { try { loadConfig(); } catch (e) {} }, 50);
+  setTimeout(() => { try { loadHall(); } catch (e) {} }, 300);
+  setTimeout(() => { try { syncAttemptsFromServer(); } catch (e) {} }, 500);
+  setTimeout(() => { try { syncProgressFromCloud(); } catch (e) {} }, 700);
+  setTimeout(offerResumeIfAny, 900);
 }
 
 
@@ -821,9 +824,14 @@ function getSubjectFilters() {
   };
 }
 
-function renderSubjects() {
+const SUBJECTS_PAGE_SIZE = 8;
+let subjectsShownCount = SUBJECTS_PAGE_SIZE;
+let subjectsFilteredCache = [];
+
+function renderSubjects(resetPage) {
   const box = $("subjects");
   if (!box) return;
+  if (resetPage) subjectsShownCount = SUBJECTS_PAGE_SIZE;
   const f = getSubjectFilters();
   const list = CONFIG.SUBJECTS.filter(s => {
     const m = subjectMeta(s);
@@ -842,13 +850,17 @@ function renderSubjects() {
     }
     return true;
   });
+  subjectsFilteredCache = list;
 
   if (!list.length) {
     box.innerHTML = "<p class='muted' style='padding:12px'>Tidak ada mapel yang cocok dengan filter.</p>";
     return;
   }
 
-  box.innerHTML = list.map(s => {
+  const visible = list.slice(0, subjectsShownCount);
+  const remain = Math.max(0, list.length - visible.length);
+
+  box.innerHTML = visible.map(s => {
     const locked = isPaid(s.id) && !isUnlocked(s.id);
     const m = subjectMeta(s);
     const rest = getRestInfo(s.id);
@@ -863,7 +875,7 @@ function renderSubjects() {
       rest ? "has-rest" : "",
       att ? "has-score" : ""
     ].filter(Boolean).join(" ");
-    return `<button class="${classes}" data-id="${s.id}">
+    return `<button type="button" class="${classes}" data-id="${s.id}">
       <span class="emoji">${s.emoji || "📘"}</span>
       <strong>${s.name}</strong>
       <small>${s.desc || ""}</small>
@@ -872,12 +884,74 @@ function renderSubjects() {
       ${scoreBadge}
       ${locked ? '<span class="lock-badge">🔒 Berbayar</span>' : ''}
     </button>`;
-  }).join("");
+  }).join("") + (remain > 0
+    ? `<div class="subjects-more-wrap">
+         <button type="button" class="light" id="btnShowMoreSubjects">Tampilkan lebih banyak (${remain} lagi)</button>
+       </div>`
+    : "");
 
   box.querySelectorAll(".subject-card").forEach(btn => {
-    btn.onclick = () => selectSubject(btn.dataset.id);
+    btn.onclick = (e) => {
+      const badge = e.target.closest(".score-badge");
+      if (badge) {
+        e.preventDefault();
+        e.stopPropagation();
+        openScoreResultFromCard(btn.dataset.id);
+        return;
+      }
+      selectSubject(btn.dataset.id);
+    };
   });
+  const more = $("btnShowMoreSubjects");
+  if (more) {
+    more.onclick = () => {
+      subjectsShownCount += SUBJECTS_PAGE_SIZE;
+      renderSubjects(false);
+    };
+  }
 }
+
+/** Klik badge nilai di card → layar hasil seperti selesai mengerjakan */
+function openScoreResultFromCard(subjectId) {
+  const sub = (CONFIG.SUBJECTS || []).find(s => s.id === subjectId);
+  if (!sub) return;
+  const att = getAttemptInfo(subjectId);
+  if (!att) return;
+  const entry = att.latest || att.best;
+  if (!entry) return;
+  currentSubject = sub;
+  const score = Number(entry.score) || 0;
+  const good = Number(entry.correct) || 0;
+  const total = Number(entry.total) || 0;
+  const bad = Math.max(0, total - good);
+  const star = score === 100 ? 5 : score >= 80 ? 4 : score >= 60 ? 3 : score >= 40 ? 2 : 1;
+  const nama = (currentUser && currentUser.name) || "Siswa";
+
+  $("score").textContent = score;
+  $("right").textContent = total ? good : "-";
+  $("wrong").textContent = total ? bad : "-";
+  $("earned").textContent = "⭐".repeat(star);
+  $("resultTitle").textContent = score === 100 ? `MasyaAllah, ${nama}!`
+    : score >= 80 ? `Hebat sekali, ${nama}!`
+    : score >= 60 ? `Bagus, ${nama}!`
+    : `Hasil latihan ${sub.name}`;
+  $("message").textContent = total
+    ? (`Skor tersimpan untuk ${sub.name}: ${good} benar dari ${total} soal.` +
+       (att.showBest ? ` Skor terbaik: ${att.best.score}%.` : ""))
+    : (`Skor terbaik ${sub.name}: ${score}%.`);
+
+  // Tanpa set soal aktif: nonaktifkan ulangi yang butuh last[]
+  if ($("retry")) {
+    $("retry").disabled = true;
+    $("retry").textContent = "Buka mapel untuk latihan lagi";
+  }
+  last = [];
+  set = [];
+  bank = [];
+  page("result");
+  if (score >= 80) confetti();
+}
+
 
 function updateFilterActiveDot() {
   const dot = document.querySelector("#btnFilterToggle .filter-dot");
@@ -891,7 +965,7 @@ function updateFilterActiveDot() {
 function initSubjectFilterSelects() {
   if (typeof initCSelect !== "function") return;
   const onFilterChange = () => {
-    renderSubjects();
+    renderSubjects(true);
     updateFilterActiveDot();
   };
   if (!getCSelect("filterJenjangSelect") && $("filterJenjangSelect")) {
@@ -1049,6 +1123,7 @@ function shuffleOptions(q) {
 }
 
 
+
 function progressUid() {
   return (currentUser && currentUser.id) || "guest";
 }
@@ -1073,10 +1148,13 @@ function migrateOldProgress() {
   } catch (e) {}
 }
 
-function saveProgress() {
-  if (!currentUser || !currentSubject || !set.length) return;
+let _progressCloudTimer = null;
+let _progressCloudBusy = false;
+
+function buildProgressPayload() {
+  if (!currentUser || !currentSubject || !set.length) return null;
   const nextPos = last.length;
-  const payload = {
+  return {
     subjectId: currentSubject.id,
     subjectName: currentSubject.name,
     label: ($("topic") && $("topic").textContent) || currentSubject.name,
@@ -1091,24 +1169,90 @@ function saveProgress() {
     set: set,
     savedAt: new Date().toISOString()
   };
-  const key = progressKey(currentSubject.id);
+}
+
+function writeProgressLocal(payload) {
+  if (!payload || !payload.subjectId) return;
+  const key = progressKey(payload.subjectId);
   try {
     localStorage.setItem(key, JSON.stringify(payload));
   } catch (e) {
-    console.warn("Gagal simpan progres", e);
     try {
       const light = {
         ...payload,
-        set: set.map(q => ({
+        set: (payload.set || []).map(q => ({
           id: q.id, q: q.q, options: q.options, answer: q.answer,
-          explain: q.explain, topic: q.topic
+          explain: (q.explain || "").slice(0, 160), topic: q.topic
         }))
       };
       localStorage.setItem(key, JSON.stringify(light));
     } catch (e2) {
-      alert("Progres tidak bisa disimpan di HP ini (penyimpanan penuh/terbatas).");
+      console.warn("local progress full", e2);
     }
   }
+}
+
+/** Simpan ke Google Sheet (non-blocking). immediate=true saat Istirahat. */
+function pushProgressToCloud(payload, immediate) {
+  if (!payload || !currentUser || !currentUser.id) return;
+  if (String(currentUser.id).startsWith("local-")) return;
+  if (!CONFIG.GAS_URL || String(CONFIG.GAS_URL).includes("YOUR_DEPLOYMENT")) return;
+
+  const run = async () => {
+    if (_progressCloudBusy && !immediate) return;
+    _progressCloudBusy = true;
+    try {
+      // Compact set untuk cloud
+      const cloudPayload = {
+        subjectId: payload.subjectId,
+        subjectName: payload.subjectName,
+        label: payload.label,
+        pos: payload.pos,
+        answeredCount: payload.answeredCount,
+        savedAt: payload.savedAt,
+        last: (payload.last || []).map(a => ({
+          qid: a.qid || (a.q && a.q.id),
+          choice: a.choice,
+          ok: a.ok,
+          q: a.q ? {
+            id: a.q.id, q: a.q.q, options: a.q.options, answer: a.q.answer,
+            topic: a.q.topic, explain: (a.q.explain || "").slice(0, 160)
+          } : null
+        })),
+        set: (payload.set || []).map(q => ({
+          id: q.id, q: q.q, options: q.options, answer: q.answer,
+          topic: q.topic, explain: (q.explain || "").slice(0, 160)
+        }))
+      };
+      await api("saveProgress", {
+        userId: currentUser.id,
+        subjectId: payload.subjectId,
+        subjectName: payload.subjectName,
+        label: payload.label,
+        pos: payload.pos,
+        answeredCount: payload.answeredCount,
+        payload: cloudPayload
+      });
+    } catch (e) {
+      console.warn("cloud progress fail", e);
+    } finally {
+      _progressCloudBusy = false;
+    }
+  };
+
+  if (_progressCloudTimer) {
+    clearTimeout(_progressCloudTimer);
+    _progressCloudTimer = null;
+  }
+  if (immediate) run();
+  else _progressCloudTimer = setTimeout(run, 1600);
+}
+
+function saveProgress(opts) {
+  const payload = buildProgressPayload();
+  if (!payload) return;
+  writeProgressLocal(payload);
+  pushProgressToCloud(payload, !!(opts && opts.immediate));
 }
 
 function loadProgress(subjectId) {
@@ -1122,7 +1266,7 @@ function loadProgress(subjectId) {
   } catch (e) { return null; }
 }
 
-/** Semua progres tersimpan user ini (mapel berbeda) */
+/** Semua progres lokal user ini */
 function loadAllProgress() {
   migrateOldProgress();
   const prefix = "pp_progress_" + progressUid() + "_";
@@ -1145,13 +1289,53 @@ function clearProgress(subjectId) {
   const sid = subjectId || (currentSubject && currentSubject.id);
   if (!sid) return;
   try { localStorage.removeItem(progressKey(sid)); } catch (e) {}
+  // Hapus juga di cloud (background)
+  if (currentUser && currentUser.id && !String(currentUser.id).startsWith("local-")) {
+    api("clearProgress", { userId: currentUser.id, subjectId: sid }).catch(() => {});
+  }
+}
+
+/** Tarik progres cloud → merge ke localStorage (laptop lain bisa lanjut) */
+async function syncProgressFromCloud() {
+  if (!currentUser || !currentUser.id || String(currentUser.id).startsWith("local-")) return;
+  try {
+    const res = await api("getProgress", { userId: currentUser.id });
+    if (!res || !res.ok || !Array.isArray(res.items)) return;
+    let changed = false;
+    res.items.forEach(item => {
+      if (!item || !item.subjectId) return;
+      const cloud = item.payload || null;
+      if (!cloud || !cloud.set || !cloud.set.length) return;
+      // Lengkapi field dari kolom sheet
+      cloud.subjectId = cloud.subjectId || item.subjectId;
+      cloud.subjectName = cloud.subjectName || item.subjectName;
+      cloud.label = cloud.label || item.label;
+      cloud.pos = cloud.pos != null ? cloud.pos : item.pos;
+      cloud.answeredCount = cloud.answeredCount != null ? cloud.answeredCount : item.answeredCount;
+      cloud.savedAt = cloud.savedAt || item.savedAt;
+      const local = loadProgress(item.subjectId);
+      const cTime = new Date(cloud.savedAt || 0).getTime() || 0;
+      const lTime = local ? (new Date(local.savedAt || 0).getTime() || 0) : 0;
+      // Pakai yang lebih baru; jika lokal kosong, ambil cloud
+      if (!local || cTime >= lTime) {
+        writeProgressLocal(cloud);
+        changed = true;
+      }
+    });
+    if (changed) {
+      try { renderSubjects(); } catch (e) {}
+      try { offerResumeIfAny(); } catch (e) {}
+    }
+  } catch (e) {
+    console.warn("syncProgressFromCloud", e);
+  }
 }
 
 function pauseQuiz() {
   if (!set.length) return;
   clearCountdown();
-  saveProgress();
-  alert("Progres " + (currentSubject ? currentSubject.name : "") + " disimpan. Mapel lain tidak terpengaruh. Buka mapel yang sama untuk melanjutkan.");
+  saveProgress({ immediate: true });
+  alert("Progres " + (currentSubject ? currentSubject.name : "") + " disimpan di perangkat ini dan disinkronkan ke cloud. Buka mapel yang sama di HP/laptop lain untuk melanjutkan.");
   page("home");
   try { renderSubjects(); } catch (e) {}
 }
@@ -1217,6 +1401,7 @@ function offerResumeIfAny(subjectId) {
   el.classList.add("show");
   return true;
 }
+
 
 /** Mulai set baru, atau tawarkan lanjut jika ada progres mapel ini */
 function start(list, label, opts) {
@@ -1556,6 +1741,67 @@ async function loadHall() {
     html += `</ol></div>`;
   });
   box.innerHTML = html || "<p class='muted'>Belum ada rekor.</p>";
+}
+
+
+async function downloadScoresCsv() {
+  const btn = $("btnDownloadScores");
+  if (btn) { btn.disabled = true; btn.textContent = "Menyiapkan…"; }
+  try {
+    let rows = [];
+    const res = await api("listScores", { token: adminToken });
+    if (res && res.ok && Array.isArray(res.scores)) {
+      rows = res.scores;
+    } else {
+      // fallback: baca dari tabel yang sudah tampil
+      document.querySelectorAll("#scoresTable tbody tr").forEach(tr => {
+        const tds = tr.querySelectorAll("td");
+        if (tds.length >= 6) {
+          rows.push({
+            name: tds[1].innerText.trim(),
+            subject: tds[2].innerText.trim(),
+            score: tds[3].innerText.trim(),
+            correct: (tds[4].innerText || "").split("/")[0],
+            total: (tds[4].innerText || "").split("/")[1],
+            created_at: tds[5].innerText.trim()
+          });
+        }
+      });
+    }
+    if (!rows.length) {
+      alert("Belum ada data skor untuk diunduh.");
+      return;
+    }
+    const escCsv = (v) => {
+      const s = String(v == null ? "" : v);
+      if (/[",\n\r]/.test(s)) return '"' + s.replace(/"/g, '""') + '"';
+      return s;
+    };
+    const header = ["nama", "mapel", "skor", "benar", "total", "waktu", "user_id", "id"];
+    const lines = [header.join(",")];
+    rows.forEach(r => {
+      const ct = r.created_at ? (typeof r.created_at === "string" ? r.created_at : new Date(r.created_at).toISOString()) : "";
+      lines.push([
+        escCsv(r.name), escCsv(r.subject), escCsv(r.score),
+        escCsv(r.correct), escCsv(r.total), escCsv(ct),
+        escCsv(r.user_id || ""), escCsv(r.id || "")
+      ].join(","));
+    });
+    const blob = new Blob(["\ufeff" + lines.join("\n")], { type: "text/csv;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    const stamp = new Date().toISOString().slice(0, 10);
+    a.href = url;
+    a.download = "rekap-nilai-petualangan-pintar-" + stamp + ".csv";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  } catch (e) {
+    alert("Gagal mengunduh: " + (e.message || e));
+  } finally {
+    if (btn) { btn.disabled = false; btn.textContent = "⬇️ Unduh rekap CSV"; }
+  }
 }
 
 function shareWA() {
@@ -2238,6 +2484,7 @@ function init() {
   $("btnAdminLogout").onclick = adminLogout;
   $("btnRefreshUsers").onclick = loadAdminUsers;
   $("btnRefreshScores").onclick = loadAdminScores;
+  $("btnDownloadScores") && ($("btnDownloadScores").onclick = downloadScoresCsv);
   $("btnDeleteUsers") && ($("btnDeleteUsers").onclick = bulkDeleteUsers);
   $("btnDeleteScores") && ($("btnDeleteScores").onclick = bulkDeleteScores);
   $("btnSavePaid").onclick = savePaid;

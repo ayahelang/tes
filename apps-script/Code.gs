@@ -46,6 +46,7 @@ function bootstrapNewSpreadsheet_(ss) {
   ensureSheetHeaders_(ss, 'HallOfFame', ['subject', 'name', 'score', 'user_id', 'achieved_at', 'note', 'correct', 'total']);
   ensureSheetHeaders_(ss, 'Config', ['key', 'value', 'updated_at']);
   ensureSheetHeaders_(ss, 'Questions', ['id', 'subject', 'topic', 'q', 'options_json', 'answer', 'explain', 'active', 'updated_at']);
+  ensureSheetHeaders_(ss, 'Progress', ['user_id', 'subject_id', 'subject_name', 'label', 'pos', 'answered_count', 'payload_json', 'saved_at']);
   const cfg = ss.getSheetByName('Config');
   if (cfg.getLastRow() < 2) {
     cfg.appendRow(['paid_subjects', '[]', new Date().toISOString()]);
@@ -83,6 +84,7 @@ function ensureSheets() {
   ensureSheetHeaders_(ss, 'HallOfFame', ['subject', 'name', 'score', 'user_id', 'achieved_at', 'note', 'correct', 'total']);
   ensureSheetHeaders_(ss, 'Config', ['key', 'value', 'updated_at']);
   ensureSheetHeaders_(ss, 'Questions', ['id', 'subject', 'topic', 'q', 'options_json', 'answer', 'explain', 'active', 'updated_at']);
+  ensureSheetHeaders_(ss, 'Progress', ['user_id', 'subject_id', 'subject_name', 'label', 'pos', 'answered_count', 'payload_json', 'saved_at']);
   return ss;
 }
 
@@ -140,7 +142,10 @@ function normalizeAction_(raw) {
     scoreanswers: 'scoreAnswers',
     adminuploadquestions: 'adminUploadQuestions',
     adminsetquestionmode: 'adminSetQuestionMode',
-    admincountquestions: 'adminCountQuestions'
+    admincountquestions: 'adminCountQuestions',
+    saveprogress: 'saveProgress',
+    getprogress: 'getProgress',
+    clearprogress: 'clearProgress'
   };
   const key = a.toLowerCase().replace(/[^a-z0-9]/g, '');
   return map[key] || a;
@@ -176,6 +181,9 @@ function handle_(e, method) {
       case 'submitScore':        return submitScore_(body);
       case 'hallOfFame':         return hallOfFame_(body);
       case 'myScores':           return myScores_(body);
+      case 'saveProgress':       return saveProgress_(body);
+      case 'getProgress':        return getProgress_(body);
+      case 'clearProgress':      return clearProgressCloud_(body);
       case 'getConfig':          return getConfig_();
       case 'adminLogin':         return adminLogin_(body);
       case 'adminSetPaid':       return adminSetPaid_(body);
@@ -979,5 +987,104 @@ function adminBulkAddUsers_(body) {
     errors: errors.length,
     details: { added: added, skipped: skipped, errors: errors }
   });
+}
+
+
+/* ========== PROGRESS (ISTIRAHAT) CLOUD ========== */
+function saveProgress_(body) {
+  const userId = String(body.userId || '');
+  const subjectId = String(body.subjectId || '');
+  if (!userId || !subjectId) return jsonOut({ ok: false, error: 'userId & subjectId wajib' });
+  if (String(userId).indexOf('local-') === 0) return jsonOut({ ok: true, skipped: true });
+
+  const ss = getSS();
+  const sh = ss.getSheetByName('Progress');
+  const data = sh.getDataRange().getValues();
+  let payload = body.payload;
+  if (typeof payload === 'string') {
+    try { payload = JSON.parse(payload); } catch (e) { payload = body.payload; }
+  }
+  if (!payload || typeof payload !== 'object') return jsonOut({ ok: false, error: 'payload wajib' });
+
+  // Compact: strip long explain if huge
+  try {
+    let raw = JSON.stringify(payload);
+    if (raw.length > 45000 && payload.set) {
+      payload = JSON.parse(raw);
+      payload.set = (payload.set || []).map(function(q) {
+        return {
+          id: q.id, q: q.q, options: q.options, answer: q.answer,
+          topic: q.topic, explain: (q.explain || '').slice(0, 120)
+        };
+      });
+      raw = JSON.stringify(payload);
+    }
+    if (raw.length > 49000) {
+      return jsonOut({ ok: false, error: 'Progres terlalu besar untuk disimpan di cloud' });
+    }
+  } catch (e) {}
+
+  const subjectName = body.subjectName || (payload.subjectName || '');
+  const label = body.label || (payload.label || '');
+  const pos = body.pos != null ? body.pos : (payload.pos != null ? payload.pos : 0);
+  const answered = body.answeredCount != null ? body.answeredCount : (payload.answeredCount != null ? payload.answeredCount : 0);
+  const savedAt = nowISO();
+  const payloadStr = JSON.stringify(payload);
+
+  for (let i = 1; i < data.length; i++) {
+    if (String(data[i][0]) === userId && String(data[i][1]) === subjectId) {
+      sh.getRange(i + 1, 1, i + 1, 8).setValues([[
+        userId, subjectId, subjectName, label, pos, answered, payloadStr, savedAt
+      ]]);
+      return jsonOut({ ok: true, updated: true, savedAt: savedAt });
+    }
+  }
+  sh.appendRow([userId, subjectId, subjectName, label, pos, answered, payloadStr, savedAt]);
+  return jsonOut({ ok: true, created: true, savedAt: savedAt });
+}
+
+function getProgress_(body) {
+  const userId = String(body.userId || '');
+  if (!userId) return jsonOut({ ok: false, error: 'userId wajib' });
+  const subjectId = body.subjectId ? String(body.subjectId) : '';
+  const ss = getSS();
+  const sh = ss.getSheetByName('Progress');
+  if (!sh) return jsonOut({ ok: true, items: [] });
+  const data = sh.getDataRange().getValues();
+  const items = [];
+  for (let i = 1; i < data.length; i++) {
+    if (String(data[i][0]) !== userId) continue;
+    if (subjectId && String(data[i][1]) !== subjectId) continue;
+    let payload = null;
+    try { payload = JSON.parse(String(data[i][6] || '{}')); } catch (e) { payload = null; }
+    items.push({
+      userId: String(data[i][0]),
+      subjectId: String(data[i][1]),
+      subjectName: String(data[i][2] || ''),
+      label: String(data[i][3] || ''),
+      pos: Number(data[i][4]) || 0,
+      answeredCount: Number(data[i][5]) || 0,
+      payload: payload,
+      savedAt: data[i][7] ? String(data[i][7]) : ''
+    });
+  }
+  return jsonOut({ ok: true, items: items });
+}
+
+function clearProgressCloud_(body) {
+  const userId = String(body.userId || '');
+  const subjectId = String(body.subjectId || '');
+  if (!userId || !subjectId) return jsonOut({ ok: false, error: 'userId & subjectId wajib' });
+  const ss = getSS();
+  const sh = ss.getSheetByName('Progress');
+  if (!sh) return jsonOut({ ok: true });
+  const data = sh.getDataRange().getValues();
+  for (let i = data.length - 1; i >= 1; i--) {
+    if (String(data[i][0]) === userId && String(data[i][1]) === subjectId) {
+      sh.deleteRow(i + 1);
+      return jsonOut({ ok: true, deleted: true });
+    }
+  }
+  return jsonOut({ ok: true, deleted: false });
 }
 

@@ -1880,3 +1880,26 @@ footer {
   height: 16px;
   accent-color: #d97706;
 }
+
+
+/* Progressive subject list */
+.subjects-more-wrap {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding: 12px 0 4px;
+}
+.subjects-more-wrap button {
+  min-width: min(100%, 280px);
+  font-weight: 800;
+}
+.score-badge {
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+}
+.score-badge:hover {
+  filter: brightness(1.05);
+  outline: 2px solid rgba(22, 163, 74, 0.35);
+  outline-offset: 2px;
+}
