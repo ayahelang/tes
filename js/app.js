@@ -299,7 +299,7 @@ function showAuth(mode = "login") {
   try {
     const rec = JSON.parse(localStorage.getItem("pp_recent_accounts") || "[]");
     if (rec.length && mode === "login") {
-      box.innerHTML = `<small>Akun di HP ini:</small><div class="chips">` +
+      box.innerHTML = `<small>Akun di perangkat ini:</small><div class="chips">` +
         rec.map(r => `<button type="button" class="chip" data-n="${r.name.replace(/"/g,"")}">${r.name}</button>`).join("") +
         `</div>`;
       box.querySelectorAll(".chip").forEach(c => {
@@ -697,11 +697,21 @@ function saveAttempt(subjectId, entry) {
   };
   if (entry.wrongIds && entry.wrongIds.length) row.wrongIds = entry.wrongIds.slice(0, 80);
   if (entry.wrongQs && entry.wrongQs.length) {
-    // Snapshot ringkas agar "Perlu latihan" bisa dibuka lagi tanpa sesi aktif
-    row.wrongQs = entry.wrongQs.slice(0, 40).map(q => ({
+    row.wrongQs = entry.wrongQs.slice(0, 50).map(q => ({
       id: q.id, q: q.q, options: q.options, answer: q.answer,
       topic: q.topic, explain: q.explain
     }));
+  }
+  if (entry.answers && entry.answers.length) {
+    // Untuk pembahasan + rantai "perlu latihan"
+    row.answers = entry.answers.slice(0, 60).map(a => ({
+      ok: !!a.ok,
+      choice: a.choice,
+      q: a.q ? {
+        id: a.q.id, q: a.q.q, options: a.q.options, answer: a.q.answer,
+        topic: a.q.topic, explain: a.q.explain
+      } : null
+    })).filter(a => a.q);
   }
   list.push(row);
   while (list.length > 30) list.shift();
@@ -755,21 +765,18 @@ function getAttemptInfo(subjectId) {
 
 function buildScoreBadgeHtml(att) {
   if (!att) return "";
-  if (att.hasBestOnly) {
-    return `<span class="score-badge" title="Skor terbaik tersimpan">🏆 ${att.best.score}%</span>`;
-  }
-  const L = att.latest;
-  const t = formatAttemptTime(L.at);
-  const main = `✅ ${L.correct}/${L.total}${t ? " · " + t : ""}`;
+  // Selalu tampilkan SKOR TERTINGGI sebagai nilai utama di card mapel
+  const B = att.best || att.latest;
+  if (!B) return "";
+  const tBest = formatAttemptTime(B.at);
+  const frac = (B.total > 0) ? (B.correct + "/" + B.total) : ((B.score != null ? B.score : 0) + "%");
+  const main = "🏆 " + (B.score != null ? B.score : 0) + "% · " + frac;
   let extra = "";
-  if (att.showBest) {
-    const B = att.best;
-    const frac = (B.total > 0) ? `${B.correct}/${B.total}` : (B.score + "%");
-    extra = `<span class="score-best">🏆 terbaik ${frac}</span>`;
+  const L = att.latest;
+  if (L && att.showBest && (Number(L.score) || 0) < (Number(B.score) || 0)) {
+    extra = `<span class="score-best">terakhir ${L.score}%</span>`;
   }
-  const title = att.count > 1
-    ? `Percobaan terakhir · ${att.count}x dikerjakan`
-    : "Sudah dikerjakan";
+  const title = "Skor tertinggi" + (tBest ? " · " + tBest : "") + (att.count > 1 ? " · " + att.count + "x dikerjakan" : "");
   return `<span class="score-badge" title="${title}">${main}${extra}</span>`;
 }
 
@@ -995,7 +1002,7 @@ function openScoreResultFromCard(subjectId) {
   if (!sub) return;
   const att = getAttemptInfo(subjectId);
   if (!att) return;
-  const entry = att.latest || att.best;
+  const entry = att.best || att.latest;
   if (!entry) return;
   currentSubject = sub;
   const score = Number(entry.score) || 0;
@@ -1042,40 +1049,66 @@ function openScoreResultFromCard(subjectId) {
     }
   }
 
-  // Mode "lihat hasil tersimpan" — bukan sesi kuis aktif
+  // Mode "lihat hasil tersimpan"
   window.__resultFromHistory = true;
   window.__resultSubjectId = subjectId;
-  last = [];
+
+  // Pakai jawaban tersimpan agar pembahasan & perlu-latihan hidup
+  if (entry.answers && entry.answers.length) {
+    last = entry.answers.map(a => ({ ok: !!a.ok, choice: a.choice, q: a.q })).filter(a => a.q);
+  } else {
+    last = [];
+  }
   set = [];
   bank = [];
 
-  // Snapshot soal salah dari entry riwayat
   window.__lastWrongIds = (entry && entry.wrongIds) || [];
-  window.__lastWrongQs = (entry && entry.wrongQs) || [];
+  window.__lastWrongQs = (entry && entry.wrongQs) || last.filter(x => !x.ok).map(x => x.q);
   window.__lastOkCount = good;
   window.__lastTotal = total;
+  window.__lastAnswers = last.slice();
   fillResultIdentity(sub);
 
+  // Tampilkan skor terbaik di lingkaran jika ada yang lebih tinggi
+  const bestScore = (att.best && att.best.score != null) ? Number(att.best.score) : score;
+  $("score").textContent = bestScore;
+  if (att.best && att.best.total > 0 && (Number(att.best.score) || 0) >= score) {
+    $("right").textContent = att.best.correct;
+    $("wrong").textContent = Math.max(0, (att.best.total || 0) - (att.best.correct || 0));
+  }
+
   if ($("review")) {
-    $("review").disabled = true;
-    $("review").title = "Pembahasan hanya tersedia setelah baru saja menyelesaikan soal";
+    const canReview = last.length > 0;
+    $("review").disabled = !canReview;
+    $("review").title = canReview ? "Lihat pembahasan tiap soal" : "Pembahasan belum tersimpan untuk latihan ini (selesaikan sekali lagi setelah update)";
   }
   const hasWrong = (window.__lastWrongQs && window.__lastWrongQs.length) ||
     (window.__lastWrongIds && window.__lastWrongIds.length) || (bad > 0);
   const ws = $("wrongSummary");
   if (ws) {
-    // dari riwayat lama tanpa snapshot: tetap izinkan klik → akan coba load bank
-    ws.disabled = !(hasWrong || bad > 0);
-    ws.title = (hasWrong || bad > 0)
-      ? "Ketuk untuk mengerjakan ulang soal yang masih salah"
-      : "Tidak ada soal yang perlu dilatih";
+    ws.disabled = !hasWrong;
+    ws.title = hasWrong ? "Ketuk untuk mengerjakan ulang soal yang masih salah" : "Tidak ada soal yang perlu dilatih";
   }
-  if ($("retry")) $("retry").disabled = !(hasWrong || bad > 0);
+  if ($("retry")) $("retry").disabled = !hasWrong;
   if ($("again")) $("again").disabled = false;
+
+  // Pesan di bawah judul + pecahan bold
+  const tip = score === 100 ? "Semua jawaban benar! Terus pertahankan semangat belajarmu!"
+    : score >= 80 ? "Hasil yang membanggakan! Sedikit lagi menuju nilai sempurna."
+    : score >= 60 ? "Kamu sudah belajar banyak. Yuk, perbaiki beberapa soal."
+    : "Tidak apa-apa. Kita belajar pelan-pelan bersama. Kamu pasti bisa!";
+  let extraBest = "";
+  if (att.showBest && att.best && (Number(att.best.score) || 0) > score) {
+    extraBest = ` · Terbaik <b>${att.best.score}%</b>`;
+  }
+  if ($("message")) {
+    $("message").innerHTML = tip +
+      ` <span class="result-frac"><b>${good}</b>/<b>${total}</b> benar</span>` + extraBest;
+  }
 
   page("result");
   confetti();
-  if (score >= 80) tone("win");
+  if (bestScore >= 80) tone("win");
   else tone("finish");
 }
 
@@ -1824,10 +1857,13 @@ async function beginRetryWrong() {
   }
 
   window.__resultFromHistory = false;
+  const baseOkItems = (last || []).filter(x => x.ok).map(a => ({ q: a.q, choice: a.choice, ok: true }));
+  // Pastikan total selalu jumlah soal putaran awal (bukan sisa yang salah saja)
+  const baseTotal = Math.max(totalCount || 0, okCount + wrongQs.length);
   window.__scoreMerge = {
     baseCorrect: okCount,
-    baseTotal: totalCount || (okCount + wrongQs.length),
-    baseLastOk: [],
+    baseTotal: baseTotal,
+    baseLastOk: baseOkItems,
     subjectId: sid
   };
   start(wrongQs, "Latihan soal yang masih salah", { forceNew: true });
@@ -1844,10 +1880,20 @@ async function finish() {
   // Gabung dengan soal yang sudah benar sebelumnya (mode "perlu latihan")
   if (window.__scoreMerge && window.__scoreMerge.baseTotal > 0) {
     const m = window.__scoreMerge;
-    good = (Number(m.baseCorrect) || 0) + good;
-    total = Number(m.baseTotal) || total;
-    last = [...(m.baseLastOk || []), ...sessionLast];
-    mergedNote = " Nilai digabung: " + good + " benar dari " + total + " soal (termasuk yang sudah benar sebelumnya).";
+    const baseOk = (m.baseLastOk && m.baseLastOk.length)
+      ? m.baseLastOk.slice()
+      : [];
+    // Gabung jawaban benar sebelumnya + hasil putaran latihan ini
+    last = [...baseOk, ...sessionLast];
+    // Hitung ulang dari last agar konsisten
+    good = last.filter(x => x.ok).length;
+    total = Number(m.baseTotal) || last.length;
+    // Jika masih kurang dari total (baseOk kosong / data hilang), pakai aritmetika
+    if (baseOk.length === 0 && Number(m.baseCorrect) > 0) {
+      good = (Number(m.baseCorrect) || 0) + sessionLast.filter(x => x.ok).length;
+      total = Number(m.baseTotal) || total;
+    }
+    mergedNote = ""; // info skor digabung cukup lewat angka benar/total
     window.__scoreMerge = null;
   }
 
@@ -1864,10 +1910,13 @@ async function finish() {
     : score >= 80 ? `Hebat sekali, ${currentUser.name}!`
     : score >= 60 ? `Bagus, ${currentUser.name}!`
     : `Kamu hebat karena sudah mencoba, ${currentUser.name}!`;
-  $("message").textContent = (score === 100 ? "Semua jawaban benar! Terus pertahankan semangat belajarmu!"
+  const fracHtml = `<span class="result-frac"><b>${good}</b>/<b>${total}</b> benar</span>`;
+  const tip = score === 100 ? "Semua jawaban benar! Terus pertahankan semangat belajarmu!"
     : score >= 80 ? "Hasil yang membanggakan! Sedikit lagi menuju nilai sempurna."
     : score >= 60 ? "Kamu sudah belajar banyak. Yuk, perbaiki beberapa soal."
-    : "Tidak apa-apa. Kita belajar pelan-pelan bersama. Kamu pasti bisa!") + mergedNote;
+    : "Tidak apa-apa. Kita belajar pelan-pelan bersama. Kamu pasti bisa!";
+  // Pesan tepat di bawah judul ucapan
+  $("message").innerHTML = tip + " " + fracHtml + (mergedNote || "");
 
   if ($("retry")) {
     $("retry").disabled = !bad;
@@ -1884,20 +1933,23 @@ async function finish() {
 
   // Riwayat lokal + badge card = skor tertinggi yang menang
   if (currentSubject && currentSubject.id) {
-    const wrongNow = (sessionLast || last).filter(x => !x.ok);
+    // last sudah digabung di atas jika mode perlu-latihan
+    const wrongNow = (last || []).filter(x => !x.ok);
     const wrongQs = wrongNow.map(x => x.q).filter(Boolean);
     const wrongIds = wrongQs.map(q => q.id).filter(id => id != null);
     window.__lastWrongQs = wrongQs;
     window.__lastWrongIds = wrongIds;
     window.__lastOkCount = good;
     window.__lastTotal = total;
+    window.__lastAnswers = (last || []).slice();
     saveAttempt(currentSubject.id, {
       score,
       correct: good,
       total: total,
       at: new Date().toISOString(),
       wrongIds,
-      wrongQs
+      wrongQs,
+      answers: last
     });
   }
 
@@ -1920,7 +1972,8 @@ async function finish() {
   if ($("again")) { $("again").disabled = false; $("again").textContent = "🔁 Main lagi"; }
   setResultAchievedNow();
   page("result");
-  if (score >= 80) { confetti(); tone("win"); } else tone("finish");
+  confetti();
+  if (score >= 80) tone("win"); else tone("finish");
   try { renderSubjects(); } catch (e) {}
   loadHall();
 }

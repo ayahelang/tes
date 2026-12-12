@@ -1,15 +1,13 @@
-Upload ke path sama di repo ayahelang/tes:
-
-  index.html    → root
-  js/app.js     → js/
+Upload ke path sama:
+  index.html → root
+  js/app.js → js/
   css/style.css → css/
 
-Perubahan card hasil:
-- Desktop: card LEBAR (sampai ~900px), font terbaca
-- Skor hijau BESAR di tengah sendiri
-- Nama user besar, kuning kontras
-- Mapel + jenjang/kelas/semester + waktu: bold & menonjol
-- Tombol dibuang: "Buka mapel..." dan "Mapel"
-- Sisa 3 tombol satu baris: Bagikan | Bahas | Main lagi
-- Mobile: 3 tombol tetap 1 baris, IKON SAJA (tanpa label)
-- "Perlu latihan" menyimpan soal salah & bisa dibuka lagi (setelah tes baru)
+Perbaikan:
+- "Akun di perangkat ini" (bukan HP saja)
+- Confetti selalu muncul saat selesai tes
+- Badge card mapel = skor TERTINGGI
+- Pembahasan bisa dibuka dari badge (jika sudah ada data jawaban tersimpan)
+- "Perlu latihan" merge skor konsisten (total soal tetap seperti putaran awal)
+- (benar/total) bold & eye-catching
+- Pesan motivasi langsung di bawah judul ucapan
