@@ -689,12 +689,21 @@ function loadAttempts(subjectId) {
 function saveAttempt(subjectId, entry) {
   if (!subjectId || !entry) return;
   const list = loadAttempts(subjectId);
-  list.push({
+  const row = {
     score: Number(entry.score) || 0,
     correct: Number(entry.correct) || 0,
     total: Number(entry.total) || 0,
     at: entry.at || new Date().toISOString()
-  });
+  };
+  if (entry.wrongIds && entry.wrongIds.length) row.wrongIds = entry.wrongIds.slice(0, 80);
+  if (entry.wrongQs && entry.wrongQs.length) {
+    // Snapshot ringkas agar "Perlu latihan" bisa dibuka lagi tanpa sesi aktif
+    row.wrongQs = entry.wrongQs.slice(0, 40).map(q => ({
+      id: q.id, q: q.q, options: q.options, answer: q.answer,
+      topic: q.topic, explain: q.explain
+    }));
+  }
+  list.push(row);
   while (list.length > 30) list.shift();
   try {
     localStorage.setItem(attemptKey(subjectId), JSON.stringify(list));
@@ -930,7 +939,7 @@ function fillResultIdentity(sub, opts) {
   const subEl = $("resultSubjectName");
   const metaEl = $("resultMetaLine");
   const descEl = $("resultSubjectDesc");
-  if (userEl) userEl.textContent = "👤 " + nama;
+  if (userEl) userEl.textContent = nama;
   if (!sub) {
     if (subEl) subEl.textContent = opts.subjectLabel || "Latihan";
     if (metaEl) metaEl.textContent = "";
@@ -1040,18 +1049,29 @@ function openScoreResultFromCard(subjectId) {
   set = [];
   bank = [];
 
+  // Snapshot soal salah dari entry riwayat
+  window.__lastWrongIds = (entry && entry.wrongIds) || [];
+  window.__lastWrongQs = (entry && entry.wrongQs) || [];
+  window.__lastOkCount = good;
+  window.__lastTotal = total;
+  fillResultIdentity(sub);
+
   if ($("review")) {
     $("review").disabled = true;
     $("review").title = "Pembahasan hanya tersedia setelah baru saja menyelesaikan soal";
   }
-  if ($("retry")) {
-    $("retry").disabled = false;
-    $("retry").textContent = "📚 Buka mapel untuk latihan lagi";
+  const hasWrong = (window.__lastWrongQs && window.__lastWrongQs.length) ||
+    (window.__lastWrongIds && window.__lastWrongIds.length) || (bad > 0);
+  const ws = $("wrongSummary");
+  if (ws) {
+    // dari riwayat lama tanpa snapshot: tetap izinkan klik → akan coba load bank
+    ws.disabled = !(hasWrong || bad > 0);
+    ws.title = (hasWrong || bad > 0)
+      ? "Ketuk untuk mengerjakan ulang soal yang masih salah"
+      : "Tidak ada soal yang perlu dilatih";
   }
-  if ($("again")) {
-    $("again").disabled = false;
-    $("again").textContent = "🔁 Main lagi";
-  }
+  if ($("retry")) $("retry").disabled = !(hasWrong || bad > 0);
+  if ($("again")) $("again").disabled = false;
 
   page("result");
   confetti();
@@ -1763,24 +1783,54 @@ function next() {
 
 
 /** Mulai ujian khusus soal yang masih salah; skor nanti digabung dengan yang sudah benar */
-function beginRetryWrong() {
-  if (window.__resultFromHistory) {
-    alert("Buka mapel dan kerjakan dulu, lalu dari hasil itu kamu bisa melatih soal yang masih salah.");
+async function beginRetryWrong() {
+  // Sesi aktif
+  let wrongQs = (last || []).filter(x => !x.ok).map(x => x.q).filter(Boolean);
+  let okCount = (last || []).filter(x => x.ok).length;
+  let totalCount = (last || []).length;
+  const sid = window.__resultSubjectId || (currentSubject && currentSubject.id);
+
+  // Dari riwayat / setelah reload: pakai snapshot yang disimpan
+  if (!wrongQs.length && window.__lastWrongQs && window.__lastWrongQs.length) {
+    wrongQs = window.__lastWrongQs.slice();
+    okCount = Number(window.__lastOkCount) || 0;
+    totalCount = Number(window.__lastTotal) || (okCount + wrongQs.length);
+  }
+
+  // Riwayat lama: wrongIds → muat bank mapel
+  if (!wrongQs.length && window.__lastWrongIds && window.__lastWrongIds.length && sid) {
+    try {
+      showLoading("Menyiapkan soal latihan...");
+      const sub = (CONFIG.SUBJECTS || []).find(s => s.id === sid);
+      if (sub) currentSubject = sub;
+      const pack = await loadQuestionBank(sid, false);
+      const bankList = (pack && pack.list) || [];
+      const idset = new Set(window.__lastWrongIds.map(String));
+      wrongQs = bankList.filter(q => idset.has(String(q.id)));
+      hideLoading();
+    } catch (e) {
+      hideLoading();
+      console.warn(e);
+    }
+  }
+
+  if (!wrongQs.length) {
+    alert("Tidak ada data soal yang perlu dilatih. Silakan main lagi dari awal.");
     return;
   }
-  const wrongItems = last.filter(x => !x.ok);
-  const okItems = last.filter(x => x.ok);
-  if (!wrongItems.length) {
-    alert("Semua benar! Tidak ada soal yang perlu diulang.");
-    return;
+
+  if (!currentSubject && sid) {
+    currentSubject = (CONFIG.SUBJECTS || []).find(s => s.id === sid) || currentSubject;
   }
+
+  window.__resultFromHistory = false;
   window.__scoreMerge = {
-    baseCorrect: okItems.length,
-    baseTotal: last.length,
-    baseLastOk: okItems.map(a => ({ q: a.q, choice: a.choice, ok: true })),
-    subjectId: currentSubject && currentSubject.id
+    baseCorrect: okCount,
+    baseTotal: totalCount || (okCount + wrongQs.length),
+    baseLastOk: [],
+    subjectId: sid
   };
-  start(wrongItems.map(a => a.q), "Latihan soal yang masih salah", { forceNew: true });
+  start(wrongQs, "Latihan soal yang masih salah", { forceNew: true });
 }
 
 async function finish() {
@@ -1834,11 +1884,20 @@ async function finish() {
 
   // Riwayat lokal + badge card = skor tertinggi yang menang
   if (currentSubject && currentSubject.id) {
+    const wrongNow = (sessionLast || last).filter(x => !x.ok);
+    const wrongQs = wrongNow.map(x => x.q).filter(Boolean);
+    const wrongIds = wrongQs.map(q => q.id).filter(id => id != null);
+    window.__lastWrongQs = wrongQs;
+    window.__lastWrongIds = wrongIds;
+    window.__lastOkCount = good;
+    window.__lastTotal = total;
     saveAttempt(currentSubject.id, {
       score,
       correct: good,
       total: total,
-      at: new Date().toISOString()
+      at: new Date().toISOString(),
+      wrongIds,
+      wrongQs
     });
   }
 
@@ -2689,16 +2748,9 @@ function init() {
     review();
   };
   $("retry").onclick = async () => {
-    if (window.__resultFromHistory) {
-      const sid = window.__resultSubjectId || (currentSubject && currentSubject.id);
-      if (sid) await selectSubject(sid);
-      else page("home");
-      return;
-    }
-    beginRetryWrong();
+    await beginRetryWrong();
   };
   $("wrongSummary") && ($("wrongSummary").onclick = () => {
-    if (window.__resultFromHistory) return;
     beginRetryWrong();
   });
   $("btnHeaderHome") && ($("btnHeaderHome").onclick = () => {

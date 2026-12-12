@@ -180,22 +180,20 @@
   <!-- RESULT -->
   <section id="result" class="screen">
     <article class="result">
-      <div class="result-top">
+      <div class="result-hero">
         <span id="party" class="party" aria-hidden="true">🎉</span>
-        <div class="result-top-text">
-          <small class="result-kicker">SELESAI</small>
-          <h1 id="resultTitle">Hebat!</h1>
-        </div>
+        <small class="result-kicker">SELESAI</small>
         <div class="score"><b id="score">100</b><small>NILAI</small></div>
+        <h1 id="resultTitle">Hebat!</h1>
+        <div class="result-user" id="resultUserName">—</div>
       </div>
       <div class="result-identity">
-        <div class="result-user" id="resultUserName">—</div>
         <div class="result-subject" id="resultSubjectName">—</div>
         <div class="result-meta" id="resultMetaLine">—</div>
         <div class="result-desc" id="resultSubjectDesc"></div>
+        <p id="resultAchievedAt" class="result-achieved" hidden></p>
       </div>
       <p id="message" class="result-msg"></p>
-      <p id="resultAchievedAt" class="fine result-achieved" hidden></p>
       <div class="summary">
         <div class="summary-item si-ok"><b id="right">0</b><span>Benar</span></div>
         <button type="button" class="summary-item summary-wrong" id="wrongSummary" title="Kerjakan ulang soal yang masih salah">
@@ -210,16 +208,12 @@
         <button type="button" class="ra-btn ra-review" id="review" title="Lihat pembahasan">
           <span class="ra-ico">🔎</span><span class="ra-label">Bahas</span>
         </button>
-        <button type="button" class="ra-btn ra-retry" id="retry" title="Coba soal yang salah">
-          <span class="ra-ico">💪</span><span class="ra-label" id="retryLabel">Latihan</span>
-        </button>
         <button type="button" class="ra-btn ra-again" id="again" title="Main lagi (semua soal)">
-          <span class="ra-ico">🔁</span><span class="ra-label">Ulang</span>
-        </button>
-        <button type="button" class="ra-btn ra-mapel" id="btnResultOpenSubject" title="Buka mapel ini lagi">
-          <span class="ra-ico">📚</span><span class="ra-label">Mapel</span>
+          <span class="ra-ico">🔁</span><span class="ra-label">Main lagi</span>
         </button>
       </div>
+      <!-- retry tetap ada di DOM untuk handler, dipicu dari "Perlu latihan" -->
+      <button type="button" id="retry" hidden aria-hidden="true"><span id="retryLabel">Latihan</span></button>
     </article>
   </section>
 
