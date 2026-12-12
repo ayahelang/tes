@@ -29,7 +29,12 @@
     "id": 3,
     "topic": "There is / There are",
     "q": "There is dipakai ketika jumlah bendanya ...",
-    "options": ["Satu (tunggal)", "Lebih dari satu", "Selalu banyak", "Tidak tentu"],
+    "options": [
+      "Satu (tunggal)",
+      "Lebih dari satu",
+      "Selalu banyak",
+      "Tidak tentu"
+    ],
     "answer": 0,
     "explain": "There is = ada (untuk satu benda)."
   },
@@ -37,7 +42,12 @@
     "id": 4,
     "topic": "There is / There are",
     "q": "There are dipakai ketika jumlah bendanya ...",
-    "options": ["Lebih dari satu (jamak)", "Hanya satu", "Nol saja", "Tidak ada aturan"],
+    "options": [
+      "Lebih dari satu (jamak)",
+      "Hanya satu dalam contoh yang lain",
+      "Nol saja menurut versi yang berbeda",
+      "Tidak ada aturan"
+    ],
     "answer": 0,
     "explain": "There are = ada (untuk lebih dari satu benda)."
   },
@@ -71,7 +81,12 @@
     "id": 7,
     "topic": "Classroom Objects",
     "q": "Bagasa Inggris dari 'tas' adalah ...",
-    "options": ["Bag", "Ball", "Book", "Clock"],
+    "options": [
+      "Bag",
+      "Ball",
+      "Book",
+      "Clock"
+    ],
     "answer": 0,
     "explain": "Bag = tas."
   },
@@ -79,7 +94,12 @@
     "id": 8,
     "topic": "Classroom Objects",
     "q": "Bahasa Inggris dari 'bola' adalah ...",
-    "options": ["Ball", "Bag", "Desk", "Chair"],
+    "options": [
+      "Ball",
+      "Bag",
+      "Desk",
+      "Chair"
+    ],
     "answer": 0,
     "explain": "Ball = bola."
   },
@@ -87,7 +107,12 @@
     "id": 9,
     "topic": "Classroom Objects",
     "q": "Blackboard artinya ...",
-    "options": ["Papan tulis", "Rak buku", "Jam dinding", "Bola dunia"],
+    "options": [
+      "Papan tulis",
+      "Rak buku",
+      "Jam dinding",
+      "Bola dunia"
+    ],
     "answer": 0,
     "explain": "Blackboard = papan tulis."
   },
@@ -95,7 +120,12 @@
     "id": 10,
     "topic": "Classroom Objects",
     "q": "Clock di kelas biasanya berarti ...",
-    "options": ["Jam dinding", "Kursi", "Meja", "Buku"],
+    "options": [
+      "Jam dinding",
+      "Kursi dalam contoh yang lain",
+      "Meja menurut versi yang berbeda",
+      "Buku pada situasi yang berbeda"
+    ],
     "answer": 0,
     "explain": "Clock = jam (dinding)."
   },
@@ -103,7 +133,12 @@
     "id": 11,
     "topic": "Classroom Objects",
     "q": "Bookshelf artinya ...",
-    "options": ["Rak buku", "Papan tulis", "Piala", "Tanaman"],
+    "options": [
+      "Rak buku",
+      "Papan tulis",
+      "Piala",
+      "Tanaman"
+    ],
     "answer": 0,
     "explain": "Bookshelf = rak buku."
   },
@@ -111,7 +146,12 @@
     "id": 12,
     "topic": "Classroom Objects",
     "q": "Desk atau table artinya ...",
-    "options": ["Meja", "Kursi", "Tas", "Bola"],
+    "options": [
+      "Meja",
+      "Kursi",
+      "Tas",
+      "Bola"
+    ],
     "answer": 0,
     "explain": "Desk / table = meja."
   },
@@ -119,7 +159,12 @@
     "id": 13,
     "topic": "Classroom Objects",
     "q": "Chair artinya ...",
-    "options": ["Kursi", "Meja", "Jam", "Buku"],
+    "options": [
+      "Kursi",
+      "Meja",
+      "Jam",
+      "Buku"
+    ],
     "answer": 0,
     "explain": "Chair = kursi."
   },
@@ -127,7 +172,12 @@
     "id": 14,
     "topic": "Classroom Objects",
     "q": "Globe artinya ...",
-    "options": ["Bola dunia", "Piala", "Tanaman", "Tas"],
+    "options": [
+      "Bola dunia",
+      "Piala",
+      "Tanaman",
+      "Tas pada situasi yang berbeda"
+    ],
     "answer": 0,
     "explain": "Globe = bola dunia."
   },
@@ -135,7 +185,12 @@
     "id": 15,
     "topic": "Classroom Objects",
     "q": "Trophy artinya ...",
-    "options": ["Piala", "Rak buku", "Papan tulis", "Jam"],
+    "options": [
+      "Piala",
+      "Rak buku",
+      "Papan tulis",
+      "Jam"
+    ],
     "answer": 0,
     "explain": "Trophy = piala."
   },
@@ -143,7 +198,12 @@
     "id": 16,
     "topic": "Classroom Objects",
     "q": "Plant artinya ...",
-    "options": ["Tanaman", "Buku", "Bola", "Kursi"],
+    "options": [
+      "Tanaman",
+      "Buku",
+      "Bola",
+      "Kursi"
+    ],
     "answer": 0,
     "explain": "Plant = tanaman."
   },
@@ -151,7 +211,12 @@
     "id": 17,
     "topic": "Classroom Objects",
     "q": "Book artinya ...",
-    "options": ["Buku", "Tas", "Meja", "Piala"],
+    "options": [
+      "Buku",
+      "Tas",
+      "Meja",
+      "Piala"
+    ],
     "answer": 0,
     "explain": "Book = buku."
   },
@@ -185,7 +250,12 @@
     "id": 20,
     "topic": "Numbers 1–20",
     "q": "Angka 11 dalam bahasa Inggris adalah ...",
-    "options": ["Eleven", "Twelve", "Ten", "Twenty"],
+    "options": [
+      "Eleven",
+      "Twelve",
+      "Ten",
+      "Twenty"
+    ],
     "answer": 0,
     "explain": "11 = eleven."
   },
@@ -193,7 +263,12 @@
     "id": 21,
     "topic": "Numbers 1–20",
     "q": "Angka 12 dalam bahasa Inggris adalah ...",
-    "options": ["Twelve", "Eleven", "Thirteen", "Twenty"],
+    "options": [
+      "Twelve",
+      "Eleven",
+      "Thirteen",
+      "Twenty"
+    ],
     "answer": 0,
     "explain": "12 = twelve."
   },
@@ -201,7 +276,12 @@
     "id": 22,
     "topic": "Numbers 1–20",
     "q": "Angka 15 dalam bahasa Inggris adalah ...",
-    "options": ["Fifteen", "Fourteen", "Sixteen", "Fifty"],
+    "options": [
+      "Fifteen",
+      "Fourteen",
+      "Sixteen",
+      "Fifty"
+    ],
     "answer": 0,
     "explain": "15 = fifteen."
   },
@@ -209,7 +289,12 @@
     "id": 23,
     "topic": "Numbers 1–20",
     "q": "Angka 20 dalam bahasa Inggris adalah ...",
-    "options": ["Twenty", "Twelve", "Two", "Thirteen"],
+    "options": [
+      "Twenty",
+      "Twelve",
+      "Two",
+      "Thirteen"
+    ],
     "answer": 0,
     "explain": "20 = twenty."
   },
@@ -217,7 +302,12 @@
     "id": 24,
     "topic": "Numbers 1–20",
     "q": "Thirteen artinya ...",
-    "options": ["13", "14", "15", "30"],
+    "options": [
+      "13",
+      "14",
+      "15",
+      "30"
+    ],
     "answer": 0,
     "explain": "Thirteen = 13."
   },
@@ -225,7 +315,12 @@
     "id": 25,
     "topic": "Numbers 1–20",
     "q": "What number comes AFTER five?",
-    "options": ["Six", "Four", "Seven", "Three"],
+    "options": [
+      "Six",
+      "Four",
+      "Seven",
+      "Three"
+    ],
     "answer": 0,
     "explain": "After five = setelah lima → six."
   },
@@ -233,7 +328,12 @@
     "id": 26,
     "topic": "Numbers 1–20",
     "q": "What number comes BEFORE ten?",
-    "options": ["Nine", "Eleven", "Eight", "Twelve"],
+    "options": [
+      "Nine",
+      "Eleven",
+      "Eight",
+      "Twelve"
+    ],
     "answer": 0,
     "explain": "Before ten = sebelum sepuluh → nine."
   },
@@ -241,7 +341,12 @@
     "id": 27,
     "topic": "Numbers 1–20",
     "q": "What number is BETWEEN eight and ten?",
-    "options": ["Nine", "Seven", "Eleven", "Six"],
+    "options": [
+      "Nine",
+      "Seven",
+      "Eleven",
+      "Six"
+    ],
     "answer": 0,
     "explain": "Between 8 and 10 = nine."
   },
@@ -249,7 +354,12 @@
     "id": 28,
     "topic": "Numbers 1–20",
     "q": "What number comes AFTER eighteen?",
-    "options": ["Nineteen", "Seventeen", "Twenty", "Sixteen"],
+    "options": [
+      "Nineteen",
+      "Seventeen",
+      "Twenty",
+      "Sixteen"
+    ],
     "answer": 0,
     "explain": "After eighteen → nineteen."
   },
@@ -257,7 +367,12 @@
     "id": 29,
     "topic": "Numbers 1–20",
     "q": "What number is BETWEEN eleven and thirteen?",
-    "options": ["Twelve", "Ten", "Fourteen", "Fifteen"],
+    "options": [
+      "Twelve",
+      "Ten",
+      "Fourteen",
+      "Fifteen"
+    ],
     "answer": 0,
     "explain": "Between 11 and 13 = twelve."
   },
@@ -265,7 +380,12 @@
     "id": 30,
     "topic": "Penjumlahan Sederhana",
     "q": "Four + Three = ...",
-    "options": ["Seven", "Six", "Eight", "Five"],
+    "options": [
+      "Seven",
+      "Six",
+      "Eight",
+      "Five"
+    ],
     "answer": 0,
     "explain": "4 + 3 = 7 → seven."
   },
@@ -273,7 +393,12 @@
     "id": 31,
     "topic": "Penjumlahan Sederhana",
     "q": "Seven + Five = ...",
-    "options": ["Twelve", "Eleven", "Thirteen", "Ten"],
+    "options": [
+      "Twelve",
+      "Eleven",
+      "Thirteen",
+      "Ten"
+    ],
     "answer": 0,
     "explain": "7 + 5 = 12 → twelve."
   },
@@ -281,7 +406,12 @@
     "id": 32,
     "topic": "Penjumlahan Sederhana",
     "q": "Eleven + Three = ...",
-    "options": ["Fourteen", "Thirteen", "Fifteen", "Twelve"],
+    "options": [
+      "Fourteen",
+      "Thirteen",
+      "Fifteen",
+      "Twelve"
+    ],
     "answer": 0,
     "explain": "11 + 3 = 14 → fourteen."
   },
@@ -289,7 +419,12 @@
     "id": 33,
     "topic": "Penjumlahan Sederhana",
     "q": "Eight + Eight = ...",
-    "options": ["Sixteen", "Fourteen", "Eighteen", "Fifteen"],
+    "options": [
+      "Sixteen",
+      "Fourteen",
+      "Eighteen",
+      "Fifteen"
+    ],
     "answer": 0,
     "explain": "8 + 8 = 16 → sixteen."
   },
@@ -297,7 +432,12 @@
     "id": 34,
     "topic": "Penjumlahan Sederhana",
     "q": "Two + Nine = ... (dalam kata bahasa Inggris)",
-    "options": ["Eleven", "Twelve", "Ten", "Thirteen"],
+    "options": [
+      "Eleven",
+      "Twelve",
+      "Ten",
+      "Thirteen"
+    ],
     "answer": 0,
     "explain": "2 + 9 = 11 → eleven."
   },
@@ -305,7 +445,12 @@
     "id": 35,
     "topic": "Penjumlahan Sederhana",
     "q": "Ten + Ten = ...",
-    "options": ["Twenty", "Twelve", "Eighteen", "Nineteen"],
+    "options": [
+      "Twenty",
+      "Twelve",
+      "Eighteen",
+      "Nineteen"
+    ],
     "answer": 0,
     "explain": "10 + 10 = 20 → twenty."
   },
@@ -317,7 +462,7 @@
       "One, two, three, four, five",
       "One, two, three, five, four",
       "First, second, third, four, five",
-      "A, b, c, d, e"
+      "A, b, c, d, e pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "1–5: one, two, three, four, five."
@@ -326,7 +471,12 @@
     "id": 37,
     "topic": "Classroom Objects",
     "q": "There is a plant. Benda yang dimaksud adalah ...",
-    "options": ["Tanaman", "Piala", "Jam", "Tas"],
+    "options": [
+      "Tanaman",
+      "Piala",
+      "Jam",
+      "Tas"
+    ],
     "answer": 0,
     "explain": "Plant = tanaman."
   },
@@ -347,7 +497,12 @@
     "id": 39,
     "topic": "Numbers 1–20",
     "q": "What number comes BEFORE twenty?",
-    "options": ["Nineteen", "Eighteen", "Twenty-one", "Twelve"],
+    "options": [
+      "Nineteen",
+      "Eighteen",
+      "Twenty-one",
+      "Twelve"
+    ],
     "answer": 0,
     "explain": "Before twenty → nineteen."
   },
@@ -355,7 +510,12 @@
     "id": 40,
     "topic": "Penjumlahan Sederhana",
     "q": "Six + Seven = ... (kata bahasa Inggris)",
-    "options": ["Thirteen", "Twelve", "Fourteen", "Fifteen"],
+    "options": [
+      "Thirteen",
+      "Twelve",
+      "Fourteen",
+      "Fifteen"
+    ],
     "answer": 0,
     "explain": "6 + 7 = 13 → thirteen."
   }

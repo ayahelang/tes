@@ -5,9 +5,9 @@
     "q": "Ketika mendapat nilai bagus, perasaan kita biasanya ...",
     "options": [
       "Senang dan bangga",
-      "Marah",
-      "Sedih",
-      "Takut"
+      "Marah dalam contoh yang lain",
+      "Sedih menurut versi yang berbeda",
+      "Takut pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Mendapat nilai bagus membuat kita merasa senang dan bangga."
@@ -31,9 +31,9 @@
     "q": "Ketika diganggu teman, perasaan yang mungkin muncul adalah ...",
     "options": [
       "Kesal atau marah",
-      "Senang sekali",
-      "Bangga",
-      "Tenang"
+      "Senang dalam contoh yang lain",
+      "Bangga menurut versi yang berbeda",
+      "Tenang pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Diganggu dapat membuat kita merasa kesal atau marah."
@@ -44,7 +44,7 @@
     "q": "Perasaan takut biasanya muncul ketika ...",
     "options": [
       "Berada di tempat gelap sendirian",
-      "Makan es krim",
+      "Makan es krim dalam contoh yang lain",
       "Bermain dengan teman",
       "Mendapat hadiah"
     ],
@@ -58,7 +58,7 @@
     "options": [
       "Huruf kapital",
       "Huruf kecil",
-      "Angka",
+      "Angka menurut versi yang berbeda",
       "Tanda baca"
     ],
     "answer": 0,
@@ -72,7 +72,7 @@
       "Huruf kapital",
       "Huruf kecil",
       "Tanda petik",
-      "Angka"
+      "Angka pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Nama orang, tempat, dan hari ditulis dengan huruf kapital di awal."
@@ -187,9 +187,9 @@
     "q": "Rambu berwarna biru biasanya berisi ...",
     "options": [
       "Petunjuk atau perintah",
-      "Larangan",
+      "Larangan dalam contoh yang lain",
       "Peringatan bahaya",
-      "Denda"
+      "Denda pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Rambu biru umumnya berisi petunjuk atau perintah yang harus dipatuhi."
@@ -202,7 +202,7 @@
       "Berhenti total",
       "Jalan lebih cepat",
       "Klakson keras",
-      "Menyalip"
+      "Menyalip pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Rambu Stop mengharuskan kendaraan berhenti sepenuhnya."
@@ -215,7 +215,7 @@
       "Membantu orang tua membersihkan rumah",
       "Bermain HP seharian",
       "Membiarkan kamar berantakan",
-      "Tidak belajar"
+      "Tidak belajar pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Membantu orang tua adalah kegiatan positif di rumah."
@@ -227,7 +227,7 @@
     "options": [
       "Membaca buku dan mengerjakan PR",
       "Menonton TV terus-menerus",
-      "Tidur seharian",
+      "Tidur seharian menurut versi yang berbeda",
       "Bermain game tanpa batas"
     ],
     "answer": 0,
@@ -239,9 +239,9 @@
     "q": "Menyapu halaman termasuk kegiatan ...",
     "options": [
       "Membersihkan lingkungan rumah",
-      "Bermain",
+      "Bermain dalam contoh yang lain",
       "Belajar matematika",
-      "Olahraga berat"
+      "Olahraga berat pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Menyapu adalah kegiatan menjaga kebersihan rumah."
@@ -252,7 +252,7 @@
     "q": "Kegiatan yang berguna untuk kesehatan di rumah adalah ...",
     "options": [
       "Olahraga ringan atau senam",
-      "Duduk diam seharian",
+      "Duduk diam seharian menurut pendapat yang berbeda",
       "Makan camilan terus",
       "Tidak tidur siang"
     ],
@@ -265,9 +265,9 @@
     "q": "Ketika membantu teman, perasaan kita biasanya ...",
     "options": [
       "Senang dan puas",
-      "Marah",
-      "Sedih",
-      "Takut"
+      "Marah dalam contoh yang lain",
+      "Sedih menurut versi yang berbeda",
+      "Takut pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Menolong orang lain membuat kita merasa senang dan berguna."
@@ -304,9 +304,9 @@
     "q": "Rambu yang menunjukkan tempat penyeberangan orang biasanya berwarna ...",
     "options": [
       "Biru atau hijau dengan gambar orang",
-      "Merah menyala",
-      "Hitam polos",
-      "Kuning saja"
+      "Merah menyala dengan teknik yang tidak diajarkan",
+      "Hitam polos dengan teknik yang tidak diajarkan",
+      "Kuning saja dengan teknik yang tidak diajarkan"
     ],
     "answer": 0,
     "explain": "Rambu penyeberangan biasanya biru/hijau dengan simbol pejalan kaki."
@@ -319,7 +319,7 @@
       "Makan bersama dan bercerita",
       "Masing-masing di kamar dengan HP",
       "Tidak saling tegur",
-      "Bertengkar"
+      "Bertengkar pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Makan bersama dan berkomunikasi mempererat hubungan keluarga."
@@ -330,8 +330,8 @@
     "q": "Perasaan 'bangga' biasanya muncul ketika ...",
     "options": [
       "Berhasil menyelesaikan tugas dengan baik",
-      "Gagal terus",
-      "Dimarahi",
+      "Gagal terus dalam contoh yang lain menurut pendapat yang berbeda",
+      "Dimarahi menurut versi yang berbeda",
       "Kehilangan barang"
     ],
     "answer": 0,
@@ -383,8 +383,8 @@
     "options": [
       "Menggambar atau membuat kerajinan",
       "Membiarkan sampah menumpuk",
-      "Tidak membantu sama sekali",
-      "Hanya tidur"
+      "Tidak membantu sama",
+      "Hanya tidur pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Menggambar dan kerajinan adalah kegiatan kreatif yang bermanfaat."

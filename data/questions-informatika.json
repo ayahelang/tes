@@ -3,7 +3,12 @@
     "id": 1,
     "topic": "Alat Elektronik di Rumah",
     "q": "Alat elektronik di rumah yang digunakan untuk menyimpan makanan agar tetap dingin adalah ...",
-    "options": ["Kulkas", "Setrika", "Kipas angin", "Lampu"],
+    "options": [
+      "Kulkas",
+      "Setrika",
+      "Kipas angin",
+      "Lampu"
+    ],
     "answer": 0,
     "explain": "Kulkas (lemari es) menyimpan makanan agar tetap dingin dan awet."
   },
@@ -11,7 +16,12 @@
     "id": 2,
     "topic": "Alat Elektronik di Rumah",
     "q": "Alat yang digunakan untuk menyetrika baju adalah ...",
-    "options": ["Setrika", "Kulkas", "Televisi", "Blender"],
+    "options": [
+      "Setrika",
+      "Kulkas",
+      "Televisi",
+      "Blender"
+    ],
     "answer": 0,
     "explain": "Setrika dipakai untuk merapikan pakaian dengan panas."
   },
@@ -19,7 +29,12 @@
     "id": 3,
     "topic": "Alat Elektronik di Rumah",
     "q": "Alat elektronik yang menampilkan gambar dan suara untuk menonton adalah ...",
-    "options": ["Televisi", "Kipas angin", "Rice cooker", "Setrika"],
+    "options": [
+      "Televisi",
+      "Kipas angin",
+      "Rice cooker",
+      "Setrika"
+    ],
     "answer": 0,
     "explain": "Televisi menampilkan siaran gambar dan suara."
   },
@@ -27,7 +42,12 @@
     "id": 4,
     "topic": "Alat Elektronik di Rumah",
     "q": "Alat yang membuat ruangan menjadi sejuk dengan angin adalah ...",
-    "options": ["Kipas angin atau AC", "Kulkas", "Lampu", "Radio"],
+    "options": [
+      "Kipas angin atau AC",
+      "Kulkas sebagai alat makan di ruang kelas",
+      "Lampu sebagai alat makan di ruang kelas",
+      "Radio sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "Kipas angin atau AC membantu mendinginkan ruangan."
   },
@@ -35,7 +55,12 @@
     "id": 5,
     "topic": "Alat Elektronik di Rumah",
     "q": "Alat untuk memasak nasi secara otomatis disebut ...",
-    "options": ["Rice cooker / magic com", "Blender", "Setrika", "Televisi"],
+    "options": [
+      "Rice cooker / magic com",
+      "Blender sebagai alat makan di ruang kelas",
+      "Setrika sebagai alat makan di ruang kelas",
+      "Televisi sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "Rice cooker (magic com) digunakan untuk memasak nasi."
   },
@@ -43,7 +68,12 @@
     "id": 6,
     "topic": "Alat Elektronik di Rumah",
     "q": "Alat yang menghancurkan buah atau membuat jus adalah ...",
-    "options": ["Blender", "Kulkas", "Kipas angin", "Lampu"],
+    "options": [
+      "Blender",
+      "Kulkas",
+      "Kipas angin",
+      "Lampu"
+    ],
     "answer": 0,
     "explain": "Blender digunakan untuk menghaluskan bahan makanan atau membuat jus."
   },
@@ -51,7 +81,12 @@
     "id": 7,
     "topic": "Alat Elektronik di Rumah",
     "q": "Alat elektronik yang memberi penerangan di rumah adalah ...",
-    "options": ["Lampu", "Kulkas", "Televisi", "Setrika"],
+    "options": [
+      "Lampu",
+      "Kulkas",
+      "Televisi",
+      "Setrika"
+    ],
     "answer": 0,
     "explain": "Lampu memberikan cahaya agar rumah terang."
   },
@@ -59,7 +94,12 @@
     "id": 8,
     "topic": "Alat Elektronik di Rumah",
     "q": "Alat yang mengeluarkan suara lagu atau berita tanpa gambar biasanya disebut ...",
-    "options": ["Radio", "Televisi", "Kipas angin", "Kulkas"],
+    "options": [
+      "Radio",
+      "Televisi",
+      "Kipas angin",
+      "Kulkas"
+    ],
     "answer": 0,
     "explain": "Radio menghasilkan suara (lagu, berita) tanpa tampilan gambar."
   },
@@ -67,7 +107,12 @@
     "id": 9,
     "topic": "Alat Elektronik di Rumah",
     "q": "Mengapa kita harus hati-hati memakai alat elektronik di rumah?",
-    "options": ["Agar tidak tersengat listrik dan tetap aman", "Agar alat cepat rusak", "Supaya boros listrik", "Tidak ada alasan"],
+    "options": [
+      "Agar tidak tersengat listrik dan tetap aman",
+      "Agar alat cepat rusak sebagai alat makan di ruang kelas",
+      "Supaya boros listrik sebagai alat makan di ruang kelas",
+      "Tidak ada alasan sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "Alat elektronik memakai listrik, jadi harus dipakai dengan hati-hati supaya aman."
   },
@@ -75,7 +120,12 @@
     "id": 10,
     "topic": "Alat Elektronik di Rumah",
     "q": "Sebelum membersihkan alat elektronik, sebaiknya kita ...",
-    "options": ["Mematikan dan mencabut colokan dari stopkontak", "Menyiram dengan air", "Membiarkan tetap menyala", "Menekan semua tombol"],
+    "options": [
+      "Mematikan dan mencabut colokan dari stopkontak",
+      "Menyiram dengan air sebagai alat makan di ruang kelas",
+      "Membiarkan tetap menyala sebagai alat makan di ruang kelas",
+      "Menekan semua tombol sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "Matikan dan cabut colokan dulu agar tidak terkena aliran listrik."
   },
@@ -83,7 +133,12 @@
     "id": 11,
     "topic": "Perangkat Komputer",
     "q": "Bagian komputer yang berupa layar untuk menampilkan tulisan dan gambar disebut ...",
-    "options": ["Monitor", "Keyboard", "Mouse", "Printer"],
+    "options": [
+      "Monitor",
+      "Keyboard",
+      "Mouse",
+      "Printer"
+    ],
     "answer": 0,
     "explain": "Monitor adalah layar tempat kita melihat hasil kerja di komputer."
   },
@@ -91,7 +146,12 @@
     "id": 12,
     "topic": "Perangkat Komputer",
     "q": "Apa fungsi utama monitor?",
-    "options": ["Menampilkan gambar, tulisan, dan video", "Mengetik huruf", "Mencetak ke kertas", "Menggeser panah"],
+    "options": [
+      "Menampilkan gambar, tulisan, dan video",
+      "Mengetik huruf sebagai alat makan di ruang kelas",
+      "Mencetak ke kertas sebagai alat makan di ruang kelas",
+      "Menggeser panah sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "Monitor berfungsi menampilkan informasi visual dari komputer."
   },
@@ -99,7 +159,12 @@
     "id": 13,
     "topic": "Perangkat Komputer",
     "q": "Alat berbentuk papan dengan tombol huruf dan angka untuk mengetik disebut ...",
-    "options": ["Keyboard", "Monitor", "Mouse", "PC"],
+    "options": [
+      "Keyboard",
+      "Monitor",
+      "Mouse",
+      "PC pada situasi yang berbeda"
+    ],
     "answer": 0,
     "explain": "Keyboard (papan ketik) digunakan untuk mengetik huruf, angka, dan perintah."
   },
@@ -107,7 +172,12 @@
     "id": 14,
     "topic": "Perangkat Komputer",
     "q": "Apa fungsi keyboard?",
-    "options": ["Mengetik huruf, angka, dan memberi perintah", "Menampilkan gambar", "Mencetak kertas", "Mengeluarkan suara saja"],
+    "options": [
+      "Mengetik huruf, angka, dan memberi perintah",
+      "Menampilkan gambar sebagai alat makan di ruang kelas",
+      "Mencetak kertas sebagai alat makan di ruang kelas",
+      "Mengeluarkan suara saja sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "Keyboard dipakai untuk memasukkan data berupa tulisan dan perintah."
   },
@@ -115,7 +185,12 @@
     "id": 15,
     "topic": "Perangkat Komputer",
     "q": "Alat kecil yang digeser di meja untuk menggerakkan panah di layar disebut ...",
-    "options": ["Mouse", "Keyboard", "Monitor", "Printer"],
+    "options": [
+      "Mouse",
+      "Keyboard",
+      "Monitor",
+      "Printer"
+    ],
     "answer": 0,
     "explain": "Mouse digunakan untuk menggerakkan kursor (panah) dan mengklik di layar."
   },
@@ -123,7 +198,12 @@
     "id": 16,
     "topic": "Perangkat Komputer",
     "q": "Apa fungsi mouse?",
-    "options": ["Menggerakkan kursor dan memilih sesuatu di layar", "Menampilkan video", "Mengetik paragraf panjang", "Mencetak foto"],
+    "options": [
+      "Menggerakkan kursor dan memilih sesuatu di layar",
+      "Menampilkan video sebagai alat makan di ruang kelas",
+      "Mengetik paragraf panjang sebagai alat makan di ruang kelas",
+      "Mencetak foto sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "Mouse membantu kita menunjuk, mengklik, dan memilih di layar komputer."
   },
@@ -131,7 +211,12 @@
     "id": 17,
     "topic": "Perangkat Komputer",
     "q": "Kotak atau unit utama komputer yang berisi otak pengolah data biasanya disebut ...",
-    "options": ["PC / CPU / unit sistem", "Monitor", "Keyboard", "Mouse"],
+    "options": [
+      "PC / CPU / unit sistem",
+      "Monitor sebagai alat makan di ruang kelas",
+      "Keyboard sebagai alat makan di ruang kelas",
+      "Mouse sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "PC (Personal Computer) atau unit sistem/CPU adalah bagian utama yang mengolah data."
   },
@@ -139,7 +224,12 @@
     "id": 18,
     "topic": "Perangkat Komputer",
     "q": "Apa fungsi PC atau unit sistem komputer?",
-    "options": ["Mengolah data dan menjalankan program", "Hanya menampilkan gambar", "Hanya mengetik", "Hanya mencetak"],
+    "options": [
+      "Mengolah data dan menjalankan program",
+      "Hanya menampilkan gambar sebagai alat makan di ruang kelas",
+      "Hanya mengetik sebagai alat makan di ruang kelas",
+      "Hanya mencetak sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "PC/CPU mengolah data dan menjalankan semua program yang kita pakai."
   },
@@ -147,7 +237,12 @@
     "id": 19,
     "topic": "Perangkat Komputer",
     "q": "Alat yang mencetak tulisan atau gambar dari komputer ke kertas disebut ...",
-    "options": ["Printer", "Monitor", "Mouse", "Keyboard"],
+    "options": [
+      "Printer",
+      "Monitor",
+      "Mouse",
+      "Keyboard"
+    ],
     "answer": 0,
     "explain": "Printer mencetak hasil kerja komputer ke atas kertas."
   },
@@ -155,7 +250,12 @@
     "id": 20,
     "topic": "Perangkat Komputer",
     "q": "Apa fungsi printer?",
-    "options": ["Mencetak dokumen atau gambar ke kertas", "Menampilkan layar", "Mengetik huruf", "Menggerakkan panah"],
+    "options": [
+      "Mencetak dokumen atau gambar ke kertas",
+      "Menampilkan layar sebagai alat makan di ruang kelas",
+      "Mengetik huruf sebagai alat makan di ruang kelas",
+      "Menggerakkan panah sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "Printer mengubah hasil di layar menjadi cetakan di kertas."
   },
@@ -163,7 +263,12 @@
     "id": 21,
     "topic": "Perangkat Komputer",
     "q": "Jika ingin mengetik nama kamu di komputer, alat yang paling tepat dipakai adalah ...",
-    "options": ["Keyboard", "Printer", "Monitor saja", "Speaker"],
+    "options": [
+      "Keyboard",
+      "Printer",
+      "Monitor saja",
+      "Speaker"
+    ],
     "answer": 0,
     "explain": "Mengetik dilakukan dengan keyboard."
   },
@@ -171,7 +276,12 @@
     "id": 22,
     "topic": "Perangkat Komputer",
     "q": "Jika ingin memilih ikon di layar, alat yang biasa dipakai adalah ...",
-    "options": ["Mouse", "Printer", "Speaker", "Kabel"],
+    "options": [
+      "Mouse",
+      "Printer",
+      "Speaker",
+      "Kabel"
+    ],
     "answer": 0,
     "explain": "Mouse dipakai untuk mengarahkan kursor dan mengklik ikon."
   },
@@ -179,7 +289,12 @@
     "id": 23,
     "topic": "Perangkat Komputer",
     "q": "Hasil tugas yang sudah diketik bisa dilihat di ...",
-    "options": ["Monitor", "Keyboard", "Mouse", "Colokan listrik"],
+    "options": [
+      "Monitor",
+      "Keyboard",
+      "Mouse",
+      "Colokan listrik"
+    ],
     "answer": 0,
     "explain": "Monitor menampilkan tulisan yang kita ketik."
   },
@@ -187,7 +302,12 @@
     "id": 24,
     "topic": "Perangkat Komputer",
     "q": "Agar tugas sekolah bisa dibawa dalam bentuk kertas, kita menggunakan ...",
-    "options": ["Printer", "Mouse", "Keyboard saja", "Monitor saja"],
+    "options": [
+      "Printer",
+      "Mouse",
+      "Keyboard saja",
+      "Monitor saja"
+    ],
     "answer": 0,
     "explain": "Printer mencetak tugas ke kertas."
   },
@@ -195,7 +315,12 @@
     "id": 25,
     "topic": "Alat Elektronik di Rumah",
     "q": "Manakah yang termasuk alat elektronik di rumah?",
-    "options": ["Kulkas, televisi, dan setrika", "Meja, kursi, dan lemari kayu", "Buku dan pensil saja", "Bola dan sepatu"],
+    "options": [
+      "Kulkas, televisi, dan setrika",
+      "Meja, kursi, dan lemari kayu menurut pendapat yang berbeda",
+      "Buku dan pensil saja",
+      "Bola dan sepatu"
+    ],
     "answer": 0,
     "explain": "Kulkas, TV, dan setrika bekerja dengan listrik, jadi termasuk alat elektronik."
   },
@@ -203,7 +328,12 @@
     "id": 26,
     "topic": "Alat Elektronik di Rumah",
     "q": "Alat elektronik membutuhkan ... agar bisa menyala.",
-    "options": ["Listrik", "Air hujan", "Angin saja", "Tanah"],
+    "options": [
+      "Listrik",
+      "Air hujan",
+      "Angin saja",
+      "Tanah"
+    ],
     "answer": 0,
     "explain": "Sebagian besar alat elektronik di rumah membutuhkan aliran listrik."
   },
@@ -211,7 +341,12 @@
     "id": 27,
     "topic": "Perangkat Komputer",
     "q": "Pasangan yang benar antara perangkat dan fungsinya adalah ...",
-    "options": ["Keyboard = mengetik, Mouse = mengarahkan kursor", "Monitor = mengetik, Printer = menggeser panah", "Mouse = mencetak, Keyboard = menampilkan gambar", "PC = hanya untuk menghias meja"],
+    "options": [
+      "Keyboard = mengetik, Mouse = mengarahkan kursor",
+      "Monitor = mengetik, Printer = menggeser panah menurut pendapat yang berbeda",
+      "Mouse = mencetak, Keyboard = menampilkan gambar",
+      "PC = hanya untuk menghias meja"
+    ],
     "answer": 0,
     "explain": "Keyboard untuk mengetik; mouse untuk menggerakkan kursor di layar."
   },
@@ -219,7 +354,12 @@
     "id": 28,
     "topic": "Perangkat Komputer",
     "q": "Monitor, keyboard, mouse, PC, dan printer termasuk perangkat ...",
-    "options": ["Keras (bisa dilihat dan disentuh)", "Lunak (hanya program)", "Makanan", "Mainan saja"],
+    "options": [
+      "Keras (bisa dilihat dan disentuh)",
+      "Lunak (hanya program) sebagai alat makan di ruang kelas",
+      "Makanan sebagai alat makan di ruang kelas",
+      "Mainan saja sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "Semua itu perangkat keras: bentuk fisik yang bisa dilihat dan disentuh."
   },
@@ -227,7 +367,12 @@
     "id": 29,
     "topic": "Alat Elektronik di Rumah",
     "q": "Contoh sikap aman terhadap alat elektronik di rumah adalah ...",
-    "options": ["Tidak memegang colokan dengan tangan basah", "Memasukkan jari ke stopkontak", "Menarik kabel dengan kasar saat masih menyala", "Meninggalkan setrika menyala tanpa pengawasan"],
+    "options": [
+      "Tidak memegang colokan dengan tangan basah",
+      "Memasukkan jari ke stopkontak",
+      "Menarik kabel dengan kasar saat masih menyala",
+      "Meninggalkan setrika menyala tanpa pengawasan"
+    ],
     "answer": 0,
     "explain": "Tangan basah dan listrik berbahaya; colokan harus dipegang dengan tangan kering."
   },
@@ -235,7 +380,12 @@
     "id": 30,
     "topic": "Perangkat Komputer",
     "q": "Di bawah ini yang merupakan perangkat komputer adalah ...",
-    "options": ["Monitor, keyboard, mouse, PC, printer", "Kulkas, setrika, blender", "Buku, pensil, penghapus", "Bola, sepatu, raket"],
+    "options": [
+      "Monitor, keyboard, mouse, PC, printer",
+      "Kulkas, setrika, blender sebagai alat makan di ruang kelas",
+      "Buku, pensil, penghapus sebagai alat makan di ruang kelas",
+      "Bola, sepatu, raket sebagai alat makan di ruang kelas"
+    ],
     "answer": 0,
     "explain": "Monitor, keyboard, mouse, PC, dan printer adalah perangkat pada komputer."
   }

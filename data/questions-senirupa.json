@@ -4,10 +4,10 @@
     "topic": "Garis",
     "q": "Garis yang lurus dari kiri ke kanan disebut garis ...",
     "options": [
-      "Lengkung",
+      "Lengkung dengan teknik yang tidak diajarkan",
       "Lurus mendatar (horizontal)",
-      "Zig-zag",
-      "Putus-putus"
+      "Zig-zag dengan teknik yang tidak diajarkan",
+      "Putus-putus dengan teknik yang tidak diajarkan"
     ],
     "answer": 1,
     "explain": "Garis mendatar/horizontal adalah garis lurus ke samping."
@@ -30,10 +30,10 @@
     "topic": "Garis",
     "q": "Garis yang memutar seperti lingkaran disebut garis ...",
     "options": [
-      "Lurus",
-      "Putus-putus",
+      "Lurus dengan teknik yang tidak diajarkan",
+      "Putus-putus dengan teknik yang tidak diajarkan",
       "Lengkung / melingkar",
-      "Tegak"
+      "Tegak dengan teknik yang tidak diajarkan"
     ],
     "answer": 2,
     "explain": "Garis lengkung bisa membentuk putaran atau lengkungan halus."
@@ -43,10 +43,10 @@
     "topic": "Garis",
     "q": "Garis tegak dari atas ke bawah disebut garis ...",
     "options": [
-      "Horizontal",
+      "Horizontal dengan teknik yang tidak diajarkan",
       "Vertikal / tegak lurus",
-      "Diagonal",
-      "Zig-zag"
+      "Diagonal dengan teknik yang tidak diajarkan",
+      "Zig-zag dengan teknik yang tidak diajarkan"
     ],
     "answer": 1,
     "explain": "Garis vertikal berdiri tegak dari atas ke bawah."
@@ -69,10 +69,10 @@
     "topic": "Warna",
     "q": "Jika merah dicampur kuning, hasilnya warna ...",
     "options": [
-      "Hijau",
-      "Ungu",
+      "Hijau dengan teknik yang tidak diajarkan",
+      "Ungu dengan teknik yang tidak diajarkan",
       "Oranye / jingga",
-      "Abu-abu"
+      "Abu-abu dengan teknik yang tidak diajarkan"
     ],
     "answer": 2,
     "explain": "Merah + kuning = oranye (warna sekunder)."
@@ -161,9 +161,9 @@
     "q": "Contoh benda berbentuk beraturan adalah ...",
     "options": [
       "Batu di sungai yang tidak rata",
-      "Awan",
+      "Awan dalam contoh yang lain",
       "Buku tulis berbentuk persegi panjang",
-      "Genangan air"
+      "Genangan air pada situasi yang berbeda"
     ],
     "answer": 2,
     "explain": "Benda beraturan punya bentuk yang teratur dan mudah dikenali."
@@ -173,10 +173,10 @@
     "topic": "Bentuk",
     "q": "Contoh benda tidak beraturan adalah ...",
     "options": [
-      "Papan catur",
+      "Papan catur dengan cara yang merugikan teman",
       "Batu kali yang bentuknya tidak sama",
-      "Uang koin",
-      "Kertas origami persegi"
+      "Uang koin dengan cara yang merugikan teman",
+      "Kertas origami persegi dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Benda tidak beraturan bentuknya tidak tetap/tidak simetris sederhana."
@@ -186,10 +186,10 @@
     "topic": "Unsur 2D",
     "q": "Unsur karya dua dimensi yang dapat dilihat dan diraba pada kertas gambar adalah ...",
     "options": [
-      "Suara",
+      "Suara dengan teknik yang tidak diajarkan",
       "Garis, warna, dan bentuk",
-      "Bau",
-      "Gerak film saja"
+      "Bau dengan teknik yang tidak diajarkan",
+      "Gerak film saja dengan teknik yang tidak diajarkan"
     ],
     "answer": 1,
     "explain": "Karya 2D memakai garis, warna, bentuk, tekstur pada permukaan datar."
@@ -199,9 +199,9 @@
     "topic": "Unsur 2D",
     "q": "Lukisan di kertas adalah karya ...",
     "options": [
-      "Tiga dimensi karena bisa digenggam seperti patung",
+      "Tiga dimensi karena bisa digenggam seperti patung menurut pendapat yang berbeda",
       "Dua dimensi karena memiliki panjang dan lebar pada permukaan datar",
-      "Empat dimensi",
+      "Empat dimensi menurut versi yang berbeda",
       "Bukan karya seni"
     ],
     "answer": 1,
@@ -212,10 +212,10 @@
     "topic": "Warna",
     "q": "Warna putih sering disebut warna ...",
     "options": [
-      "Primer",
-      "Sekunder",
+      "Primer dengan teknik yang tidak diajarkan",
+      "Sekunder dengan teknik yang tidak diajarkan",
       "Netral / dasar netral",
-      "Pelangi"
+      "Pelangi dengan teknik yang tidak diajarkan"
     ],
     "answer": 2,
     "explain": "Hitam, putih, abu sering disebut warna netral."
@@ -225,10 +225,10 @@
     "topic": "Garis",
     "q": "Garis putus-putus biasanya dipakai untuk ...",
     "options": [
-      "Menggambar jalan rahasia saja",
+      "Menggambar jalan rahasia saja dengan teknik yang tidak diajarkan",
       "Menunjukkan batas atau jalur yang tidak utuh",
-      "Mengganti warna primer",
-      "Menghapus gambar"
+      "Mengganti warna primer dengan teknik yang tidak diajarkan",
+      "Menghapus gambar dengan teknik yang tidak diajarkan"
     ],
     "answer": 1,
     "explain": "Garis putus-putus menandai batas, lipatan, atau jalur tidak kontinu."
@@ -238,7 +238,7 @@
     "topic": "Bangun datar",
     "q": "Persegi panjang berbeda dengan persegi karena ...",
     "options": [
-      "Tidak punya sudut",
+      "Tidak punya sudut menurut pendapat yang berbeda",
       "Sisi panjang dan lebarnya tidak semua sama",
       "Berbentuk bulat",
       "Hanya punya 3 sisi"
@@ -252,9 +252,9 @@
     "q": "Agar mendapat warna hijau muda, biasanya kita ...",
     "options": [
       "Mencampur hijau dengan putih atau menambah sedikit kuning",
-      "Mencampur hitam dengan merah saja",
-      "Hanya memakai biru tua",
-      "Menghapus semua warna"
+      "Mencampur hitam dengan merah saja dengan teknik yang tidak diajarkan",
+      "Hanya memakai biru tua dengan teknik yang tidak diajarkan",
+      "Menghapus semua warna yang tidak termasuk unsur seni rupa"
     ],
     "answer": 0,
     "explain": "Menambah putih/kuning pada hijau membuat nuansa lebih muda/terang."

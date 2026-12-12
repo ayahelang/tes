@@ -4,7 +4,7 @@
     "topic": "Tata krama",
     "q": "Lamun patepung jeung bapak/ibu guru di jalan, urang kedah ...",
     "options": [
-      "Noléh wé atawa ari teu puguh",
+      "Noléh wé atawa ari teu puguh menurut pendapat yang berbeda",
       "Sapa / diguhkeun jeung hormat",
       "Lumpat ngajauhan",
       "Cicarios sora nyaring teuing"
@@ -30,7 +30,7 @@
     "topic": "Lingkungan",
     "q": "Miceun runtah sembarangan bisa ngabalukarkeun ...",
     "options": [
-      "Hadiah",
+      "Hadiah pada situasi yang berbeda menurut pendapat yang berbeda",
       "Lingkungan kotor jeung musibah (banjir/panyakit)",
       "Nilai bagus otomatis",
       "Halaman jadi leuwih éndah"
@@ -43,7 +43,7 @@
     "topic": "Sakola",
     "q": "Conto tata tertib di sakola nyaéta ...",
     "options": [
-      "Datang telat unggal poé",
+      "Datang telat unggal poé menurut pendapat yang berbeda",
       "Maké seragam, datang tepat waktu, hormat ka guru",
       "Ngagorowok di kelas",
       "Miceun runtah di lanté"
@@ -57,9 +57,9 @@
     "q": "Cara ngajaga kabersihan sakola anu bener nyaéta ...",
     "options": [
       "Miceun runtah kana bak sampah jeung gotong royong beberesih",
-      "Ninggalkeun karet di meja",
-      "Nyoret méja",
-      "Teu perlu ngabersihan"
+      "Ninggalkeun karet di meja tanpa ngajaga kabersihan diri menurut pendapat yang berbeda",
+      "Nyoret méja tanpa ngajaga kabersihan diri",
+      "Teu perlu ngabersihan tanpa ngajaga kabersihan diri"
     ],
     "answer": 0,
     "explain": "Jaga kabersihan ku miceun runtah bener jeung gotong royong."
@@ -69,7 +69,7 @@
     "topic": "Lingkungan",
     "q": "Lingkungan séhat nyaéta lingkungan anu ...",
     "options": [
-      "Kotor jeung bau",
+      "Kotor jeung bau menurut pendapat yang berbeda",
       "Bersih, hawa seger, teu aya runtah ngaruyuk",
       "Pinuh runtah plastik",
       "Teu aya tatangkalan"
@@ -82,10 +82,10 @@
     "topic": "Sato",
     "q": "Sato anu sok diingu di imah sarta bisa ngajaga imah nyaéta ...",
     "options": [
-      "Macan",
+      "Macan pada situasi yang berbeda",
       "Anjing atawa ucing (sato piaraan)",
-      "Hiu",
-      "Gajah liar"
+      "Hiu menurut versi yang berbeda",
+      "Gajah liar pada situasi yang berbeda"
     ],
     "answer": 1,
     "explain": "Sato piaraan (diingu) contona anjing, ucing, hayam."
@@ -95,10 +95,10 @@
     "topic": "Sato",
     "q": "Sato anu buntutna cucukan (sapatu/cucuk) nyaéta ...",
     "options": [
-      "Monyét",
-      "Ikan",
+      "Monyét pada situasi yang berbeda",
+      "Ikan dalam contoh yang lain",
       "Kalajengking",
-      "Embe"
+      "Embe pada situasi yang berbeda"
     ],
     "answer": 2,
     "explain": "Kalajengking boga cucuk di tungtung buntut."
@@ -147,10 +147,10 @@
     "topic": "Alat tulis",
     "q": "Potlot (patlot) digunakeun pikeun ...",
     "options": [
-      "Nyeuseuh baju",
+      "Nyeuseuh baju pada situasi yang berbeda",
       "Nulis atawa ngagambar",
-      "Masak",
-      "Nyapu"
+      "Masak menurut versi yang berbeda",
+      "Nyapu pada situasi yang berbeda"
     ],
     "answer": 1,
     "explain": "Potlot paranti nulis/ngagambar."
@@ -163,7 +163,7 @@
       "Ulah nulungan batur",
       "Kudu gotong royong jeung silih bantu",
       "Gawe nyalira wé",
-      "Ribut di kelas"
+      "Ribut di kelas pada situasi yang berbeda"
     ],
     "answer": 1,
     "explain": "Gawe babarengan = gotong royong, silih tulungan."
@@ -173,7 +173,7 @@
     "topic": "Tata krama",
     "q": "Nalika nembongan ka nu sepuh, urang kedah ...",
     "options": [
-      "Nyarios kasar",
+      "Nyarios kasar anu teu luyu jeung tatakrama",
       "Nyarios sopan jeung lemah lembut",
       "Ngajawabin teu diguhkeun",
       "Ninggalkeun tanpa omongan"
@@ -187,7 +187,7 @@
     "q": "Di sakola urang kedah ...",
     "options": [
       "Ngahormat ka guru jeung batur",
-      "Ngagorowok ka guru",
+      "Ngagorowok ka guru menurut pendapat yang berbeda",
       "Ngaganggu batur diajar",
       "Teu make seragam"
     ],
@@ -199,10 +199,10 @@
     "topic": "Kabersihan",
     "q": "Sabada make WC sakola, urang kedah ...",
     "options": [
-      "Ninggalkeun kotor",
+      "Ninggalkeun kotor anu teu luyu jeung tatakrama",
       "Ngumbah leungeun jeung ngabersihan",
-      "Nyoret témbok",
-      "Miceun runtah di jero WC"
+      "Nyoret témbok anu teu luyu jeung tatakrama",
+      "Miceun runtah di jero WC anu teu luyu jeung tatakrama"
     ],
     "answer": 1,
     "explain": "Jaga kabersihan WC jeung leungeun."
@@ -214,8 +214,8 @@
     "options": [
       "Liar di leuweung jero",
       "Piaraan anu bisa diingu",
-      "Laut",
-      "Teu hirup"
+      "Laut menurut versi yang berbeda",
+      "Teu hirup pada situasi yang berbeda"
     ],
     "answer": 1,
     "explain": "Hayam bisa diingu di imah."
@@ -251,10 +251,10 @@
     "topic": "Tata tertib",
     "q": "Lamun aya aturan sakola, tujuanna sangkan ...",
     "options": [
-      "Murid sieun wé",
+      "Murid sieun wé dengan cara yang merugikan teman",
       "Kahirupan sakola tertib, aman, jeung nyaman",
-      "Guru bébéja",
-      "Ulah diajar"
+      "Guru bébéja dengan cara yang merugikan teman",
+      "Ulah diajar dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Aturan pikeun katertiban jeung kaamanan babarengan."

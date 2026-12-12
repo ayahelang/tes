@@ -18,9 +18,9 @@
     "q": "Apa yang dimaksud dengan ikamah?",
     "options": [
       "Panggilan agar jamaah berdiri siap salat",
-      "Bacaan setelah salat",
-      "Doa sebelum makan",
-      "Pujian kepada nabi"
+      "Bacaan setelah salat pada urutan yang tidak sesuai rukun",
+      "Doa sebelum makan pada urutan yang tidak sesuai rukun",
+      "Pujian kepada nabi pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
     "explain": "Ikamah adalah seruan yang dibaca agar jamaah segera berdiri dan bersiap melaksanakan salat berjamaah."
@@ -31,9 +31,9 @@
     "q": "Apa tujuan utama dikumandangkannya azan?",
     "options": [
       "Memberitahu bahwa waktu salat telah tiba",
-      "Mengajak orang berolahraga",
-      "Mengumumkan berita desa",
-      "Memulai pelajaran sekolah"
+      "Mengajak orang berolahraga pada urutan yang tidak sesuai rukun",
+      "Mengumumkan berita desa pada urutan yang tidak sesuai rukun",
+      "Memulai pelajaran sekolah pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
     "explain": "Azan dikumandangkan untuk memberitahukan kepada umat bahwa waktu salat fardu sudah masuk."
@@ -44,9 +44,9 @@
     "q": "Selain memberitahu waktu salat, azan juga berfungsi untuk ...",
     "options": [
       "Mengajak orang mengingat Allah",
-      "Mengajak bermain",
-      "Menyuruh tidur",
-      "Mengumumkan jual beli"
+      "Mengajak bermain tanpa mengingat pentingnya sabar",
+      "Menyuruh tidur tanpa mengingat pentingnya sabar",
+      "Mengumumkan jual beli tanpa mengingat pentingnya sabar"
     ],
     "answer": 0,
     "explain": "Azan mengajak umat untuk mengingat Allah dan segera menunaikan salat."
@@ -83,9 +83,9 @@
     "q": "Apa arti dari 'Hayya 'alal-falah'?",
     "options": [
       "Mari menuju keberuntungan/keselamatan",
-      "Mari menuju salat",
-      "Allah Maha Besar",
-      "Aku bersaksi"
+      "Mari menuju salat pada urutan yang tidak sesuai rukun",
+      "Allah Maha Besar pada urutan yang tidak sesuai rukun",
+      "Aku bersaksi pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
     "explain": "'Hayya 'alal-falah' artinya 'Mari menuju keberuntungan' atau keselamatan."
@@ -96,9 +96,9 @@
     "q": "Apa yang sebaiknya dilakukan ketika mendengar azan?",
     "options": [
       "Berhenti sejenak dan mendengarkan dengan tenang",
-      "Terus bermain dan mengabaikan",
-      "Berteriak keras",
-      "Makan dengan buru-buru"
+      "Terus bermain dan mengabaikan pada urutan yang tidak sesuai rukun",
+      "Berteriak keras pada urutan yang tidak sesuai rukun",
+      "Makan dengan buru-buru pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
     "explain": "Adab ketika mendengar azan adalah berhenti sejenak, mendengarkan dengan khusyuk, dan menjawabnya."
@@ -110,8 +110,8 @@
     "options": [
       "Menjawab bacaan azan",
       "Menyanyi bersama",
-      "Bermain HP",
-      "Tidur"
+      "Bermain HP menurut versi yang berbeda",
+      "Tidur pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Sunnah menjawab bacaan azan sesuai dengan yang diucapkan muazin."
@@ -122,9 +122,9 @@
     "q": "Apa tujuan dikumandangkannya ikamah?",
     "options": [
       "Agar jamaah segera berdiri dan melaksanakan salat",
-      "Memberitahu waktu istirahat",
-      "Mengajak pulang ke rumah",
-      "Memulai pelajaran"
+      "Memberitahu waktu istirahat pada urutan yang tidak sesuai rukun",
+      "Mengajak pulang ke rumah pada urutan yang tidak sesuai rukun",
+      "Memulai pelajaran pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
     "explain": "Ikamah dikumandangkan agar jamaah segera berdiri rapi dan memulai salat berjamaah."
@@ -162,8 +162,8 @@
     "options": [
       "Zuhur, Asar, dan Isya",
       "Subuh dan Maghrib",
-      "Hanya Subuh",
-      "Hanya Isya"
+      "Hanya Subuh menurut versi yang berbeda",
+      "Hanya Isya pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Salat Zuhur, Asar, dan Isya masing-masing 4 rakaat."
@@ -175,7 +175,7 @@
     "options": [
       "Islam, baligh, dan berakal",
       "Bisa membaca dan menulis",
-      "Punya HP",
+      "Punya HP menurut versi yang berbeda",
       "Tinggi badan tertentu"
     ],
     "answer": 0,
@@ -187,8 +187,8 @@
     "q": "Apakah anak kecil yang belum baligh wajib salat?",
     "options": [
       "Belum wajib, tetapi dilatih",
-      "Wajib sejak lahir",
-      "Tidak perlu sama sekali",
+      "Wajib sejak lahir menurut pendapat yang berbeda",
+      "Tidak perlu sama",
       "Hanya pada hari Jumat"
     ],
     "answer": 0,
@@ -200,9 +200,9 @@
     "q": "Gerakan pertama dalam salat setelah niat adalah ...",
     "options": [
       "Takbiratul ihram",
-      "Rukuk",
-      "Sujud",
-      "Duduk"
+      "Rukuk pada urutan yang tidak sesuai rukun",
+      "Sujud pada urutan yang tidak sesuai rukun",
+      "Duduk pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
     "explain": "Setelah niat, gerakan pertama adalah takbiratul ihram (mengangkat tangan sambil mengucap Allahu Akbar)."
@@ -252,7 +252,7 @@
     "q": "Surat yang wajib dibaca setelah Al-Fatihah pada rakaat pertama dan kedua adalah ...",
     "options": [
       "Surat pendek (seperti Al-Ikhlas)",
-      "Surat Al-Baqarah lengkap",
+      "Surat Al-Baqarah lengkap menurut pendapat yang berbeda",
       "Doa sebelum tidur",
       "Tidak perlu membaca apa-apa"
     ],
@@ -265,9 +265,9 @@
     "q": "Niat salat dilakukan ...",
     "options": [
       "Dalam hati sebelum atau saat takbiratul ihram",
-      "Setelah salat selesai",
-      "Hanya diucapkan keras-keras",
-      "Tidak perlu sama sekali"
+      "Setelah salat selesai pada urutan yang tidak sesuai rukun",
+      "Hanya diucapkan keras-keras pada urutan yang tidak sesuai rukun",
+      "Tidak perlu sama pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
     "explain": "Niat salat cukup dalam hati, biasanya bersamaan dengan takbiratul ihram."
@@ -278,9 +278,9 @@
     "q": "Contoh niat salat Subuh adalah ...",
     "options": [
       "Niat salat Subuh dua rakaat karena Allah Ta'ala",
-      "Niat bermain",
-      "Niat tidur",
-      "Niat makan"
+      "Niat bermain pada urutan yang tidak sesuai rukun",
+      "Niat tidur yang dilakukan tanpa niat yang benar",
+      "Niat makan yang dilakukan tanpa niat yang benar"
     ],
     "answer": 0,
     "explain": "Niat menyebutkan jenis salat, jumlah rakaat, dan karena Allah."
@@ -291,9 +291,9 @@
     "q": "Manakah yang dapat membatalkan salat?",
     "options": [
       "Berbicara sengaja di luar bacaan salat",
-      "Membaca Al-Fatihah",
-      "Rukuk dengan benar",
-      "Sujud dengan tenang"
+      "Membaca Al-Fatihah pada urutan yang tidak sesuai rukun",
+      "Rukuk dengan benar pada urutan yang tidak sesuai rukun",
+      "Sujud dengan tenang pada urutan yang tidak sesuai rukun"
     ],
     "answer": 0,
     "explain": "Berbicara sengaja (bukan bacaan salat) membatalkan salat."
@@ -344,7 +344,7 @@
     "options": [
       "Doa setelah azan",
       "Surat Al-Baqarah",
-      "Nyanyian",
+      "Nyanyian menurut versi yang berbeda",
       "Tidak perlu apa-apa"
     ],
     "answer": 0,

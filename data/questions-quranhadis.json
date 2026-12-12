@@ -4,19 +4,24 @@
     "topic": "Surat Al-Asr",
     "q": "Apa pengertian surat Al-Asr?",
     "options": [
-      "Surat yang berbicara tentang masa/waktu dan pentingnya beriman serta beramal saleh",
-      "Surat tentang binatang",
-      "Surat tentang makanan",
-      "Surat tentang perjalanan"
+      "Surat tentang masa/waktu serta ajakan beriman dan beramal saleh",
+      "Surat tentang jenis-jenis binatang yang halal dimakan menurut cerita rakyat setempat",
+      "Surat tentang aturan makanan dan minuman sehari-hari dalam pelajaran sejarah singkat",
+      "Surat tentang tata cara perjalanan jauh yang populer di kalangan anak-anak"
     ],
     "answer": 0,
-    "explain": "Al-Asr membahas masa/waktu dan mengajak manusia beriman, beramal saleh, saling menasihati dalam kebenaran dan kesabaran."
+    "explain": "Al-Asr membahas masa/waktu dan mengajak beriman, beramal saleh, saling menasihati."
   },
   {
     "id": 2,
     "topic": "Surat Al-Asr",
     "q": "Apa arti nama Al-Asr?",
-    "options": ["Masa atau waktu", "Malam", "Pagi", "Harta"],
+    "options": [
+      "Masa atau waktu",
+      "Malam hari",
+      "Pagi buta menurut versi yang berbeda",
+      "Harta benda"
+    ],
     "answer": 0,
     "explain": "Al-Asr artinya masa atau waktu."
   },
@@ -24,7 +29,12 @@
     "id": 3,
     "topic": "Surat Al-Asr",
     "q": "Surat Al-Asr terdiri dari berapa ayat?",
-    "options": ["3 ayat", "5 ayat", "8 ayat", "1 ayat"],
+    "options": [
+      "3 ayat",
+      "5 ayat",
+      "8 ayat",
+      "1 ayat"
+    ],
     "answer": 0,
     "explain": "Surat Al-Asr terdiri dari 3 ayat."
   },
@@ -32,7 +42,12 @@
     "id": 4,
     "topic": "Surat Al-Asr",
     "q": "Surat Al-Asr adalah surat ke berapa dalam Al-Qur'an?",
-    "options": ["103", "102", "112", "1"],
+    "options": [
+      "103",
+      "102",
+      "112",
+      "1"
+    ],
     "answer": 0,
     "explain": "Al-Asr adalah surat ke-103."
   },
@@ -41,10 +56,10 @@
     "topic": "Surat Al-Asr",
     "q": "Isi kandungan utama surat Al-Asr mengajarkan kita untuk ...",
     "options": [
-      "Beriman, beramal saleh, saling menasihati dalam kebenaran dan kesabaran",
-      "Mengumpulkan harta sebanyak-banyaknya",
-      "Bermalas-malasan",
-      "Bermegah-megahan"
+      "Beriman, beramal saleh, dan saling menasihati dalam kesabaran",
+      "Mengumpulkan harta sebanyak mungkin setiap hari menurut pendapat yang berbeda",
+      "Bermalas-malasan setelah selesai bekerja",
+      "Bermegah-megahan di hadapan teman"
     ],
     "answer": 0,
     "explain": "Kandungan Al-Asr: beriman, beramal saleh, saling menasihati dalam kebenaran dan kesabaran."
@@ -55,9 +70,9 @@
     "q": "Menurut surat Al-Asr, manusia yang merugi adalah yang ...",
     "options": [
       "Tidak beriman dan tidak beramal saleh",
-      "Rajin belajar",
-      "Suka menolong",
-      "Sabar dan jujur"
+      "Rajin belajar setiap hari menurut pendapat yang berbeda",
+      "Suka menolong teman sekelas",
+      "Sabar dan jujur dalam berkata"
     ],
     "answer": 0,
     "explain": "Manusia dalam kerugian kecuali yang beriman, beramal saleh, dan saling menasihati."
@@ -68,9 +83,9 @@
     "q": "Apa yang dimaksud beramal saleh?",
     "options": [
       "Berbuat kebaikan karena Allah",
-      "Berbuat nakal",
-      "Mengejek teman",
-      "Berbohong"
+      "Berbuat nakal kepada teman menurut pendapat yang berbeda",
+      "Mengejek teman di kelas",
+      "Berbohong kepada orang tua"
     ],
     "answer": 0,
     "explain": "Amal saleh adalah perbuatan baik yang dilakukan karena Allah."
@@ -80,10 +95,10 @@
     "topic": "Amal Saleh",
     "q": "Contoh perilaku beramal saleh adalah ...",
     "options": [
-      "Menolong teman yang kesulitan",
-      "Mengolok-olok teman",
-      "Mengambil milik orang lain",
-      "Berbicara kasar"
+      "Menolong teman yang sedang kesulitan",
+      "Mengolok-olok teman yang salah menurut pendapat yang berbeda",
+      "Mengambil milik orang lain diam-diam",
+      "Berbicara kasar kepada guru"
     ],
     "answer": 0,
     "explain": "Menolong teman adalah contoh amal saleh."
@@ -94,9 +109,9 @@
     "q": "Manakah contoh amal saleh di rumah?",
     "options": [
       "Membantu orang tua membersihkan rumah",
-      "Membiarkan kamar berantakan",
-      "Membantah orang tua",
-      "Tidak mengerjakan PR"
+      "Membiarkan kamar tetap berantakan menurut pendapat yang berbeda",
+      "Membantah perintah baik orang tua",
+      "Tidak mengerjakan tugas sekolah"
     ],
     "answer": 0,
     "explain": "Membantu orang tua adalah amal saleh."
@@ -105,7 +120,12 @@
     "id": 10,
     "topic": "Amal Saleh",
     "q": "Memberi sedekah atau berbagi bekal kepada teman termasuk ...",
-    "options": ["Amal saleh", "Perbuatan sia-sia", "Sikap sombong", "Perbuatan tercela"],
+    "options": [
+      "Amal saleh yang dianjurkan",
+      "Perbuatan sia-sia saja",
+      "Sikap sombong kepada teman",
+      "Perbuatan tercela di sekolah"
+    ],
     "answer": 0,
     "explain": "Berbagi dan sedekah termasuk amal saleh."
   },
@@ -114,19 +134,24 @@
     "topic": "Surat At-Takasur",
     "q": "Apa pengertian surat At-Takasur?",
     "options": [
-      "Surat yang memperingatkan agar tidak bermegah-megahan dan lupa kepada Allah",
-      "Surat tentang salat saja",
-      "Surat tentang hewan",
-      "Surat tentang angka"
+      "Peringatan agar tidak bermegah-megahan dan lupa kepada Allah",
+      "Surat yang hanya membahas tata cara salat menurut pendapat yang berbeda",
+      "Surat tentang hewan peliharaan di rumah",
+      "Surat tentang angka dan hitungan"
     ],
     "answer": 0,
-    "explain": "At-Takasur memperingatkan manusia agar tidak terlena bermegah-megahan."
+    "explain": "At-Takasur memperingatkan agar tidak terlena bermegah-megahan."
   },
   {
     "id": 12,
     "topic": "Surat At-Takasur",
     "q": "Apa arti At-Takasur?",
-    "options": ["Bermegah-megahan", "Waktu", "Kesabaran", "Kebenaran"],
+    "options": [
+      "Bermegah-megahan",
+      "Waktu siang",
+      "Kesabaran hati",
+      "Kebenaran ilmu"
+    ],
     "answer": 0,
     "explain": "At-Takasur berarti bermegah-megahan."
   },
@@ -134,7 +159,12 @@
     "id": 13,
     "topic": "Surat At-Takasur",
     "q": "Surat At-Takasur terdiri dari berapa ayat?",
-    "options": ["8 ayat", "3 ayat", "5 ayat", "10 ayat"],
+    "options": [
+      "8 ayat",
+      "3 ayat",
+      "5 ayat",
+      "10 ayat"
+    ],
     "answer": 0,
     "explain": "Surat At-Takasur terdiri dari 8 ayat."
   },
@@ -142,7 +172,12 @@
     "id": 14,
     "topic": "Surat At-Takasur",
     "q": "Surat At-Takasur adalah surat ke berapa?",
-    "options": ["102", "103", "113", "1"],
+    "options": [
+      "102",
+      "103",
+      "113",
+      "1"
+    ],
     "answer": 0,
     "explain": "At-Takasur adalah surat ke-102."
   },
@@ -151,10 +186,10 @@
     "topic": "Surat At-Takasur",
     "q": "Isi kandungan surat At-Takasur mengajarkan agar kita ...",
     "options": [
-      "Tidak sombong dan tidak lupa bersyukur kepada Allah",
-      "Bermegah-megahan terus",
-      "Mengabaikan ibadah",
-      "Mengejek orang lain"
+      "Tidak sombong dan selalu bersyukur kepada Allah",
+      "Bermegah-megahan di depan orang lain menurut pendapat yang berbeda",
+      "Mengabaikan ibadah karena sibuk",
+      "Mengejek teman yang kurang mampu"
     ],
     "answer": 0,
     "explain": "Jangan terlena kebanggaan duniawi; ingat Allah dan bersyukur."
@@ -164,10 +199,10 @@
     "topic": "Surat At-Takasur",
     "q": "Bermegah-megahan yang dimaksud dalam At-Takasur contohnya ...",
     "options": [
-      "Membanggakan harta, mainan, atau barang lebih banyak dari orang lain",
-      "Rajin salat",
-      "Menolong teman",
-      "Belajar dengan sungguh-sungguh"
+      "Membanggakan harta atau barang lebih banyak dari orang lain",
+      "Rajin salat tepat waktu setiap hari menurut pendapat yang berbeda",
+      "Menolong teman yang kesulitan belajar",
+      "Belajar dengan sungguh-sungguh di kelas"
     ],
     "answer": 0,
     "explain": "Bermegah-megahan: saling membanggakan kelebihan harta atau kesenangan dunia."
@@ -176,7 +211,12 @@
     "id": 17,
     "topic": "Sikap Terpuji",
     "q": "Contoh sikap terpuji dalam kehidupan sehari-hari adalah ...",
-    "options": ["Jujur dan menepati janji", "Berbohong", "Mengejek", "Berkelahi"],
+    "options": [
+      "Jujur dan menepati janji",
+      "Berbohong kepada teman",
+      "Mengejek teman sekelas",
+      "Berkelahi di halaman sekolah"
+    ],
     "answer": 0,
     "explain": "Jujur dan menepati janji adalah sikap terpuji."
   },
@@ -186,9 +226,9 @@
     "q": "Sikap terpuji kepada orang tua adalah ...",
     "options": [
       "Hormat dan patuh dalam kebaikan",
-      "Membentak",
-      "Mengabaikan perintah baik mereka",
-      "Berbicara kasar"
+      "Membentak saat dinasihati menurut pendapat yang berbeda",
+      "Mengabaikan perintah yang baik",
+      "Berbicara kasar di rumah"
     ],
     "answer": 0,
     "explain": "Hormat dan patuh kepada orang tua dalam kebaikan adalah sikap terpuji."
@@ -197,7 +237,12 @@
     "id": 19,
     "topic": "Sikap Terpuji",
     "q": "Jika mendapat nikmat, sikap terpuji yang tepat adalah ...",
-    "options": ["Bersyukur kepada Allah", "Sombong", "Pamer", "Mengejek teman yang belum dapat"],
+    "options": [
+      "Bersyukur kepada Allah",
+      "Menjadi sombong kepada teman",
+      "Pamer di depan orang lain",
+      "Mengejek teman yang belum dapat"
+    ],
     "answer": 0,
     "explain": "Nikmat dari Allah harus disyukuri."
   },
@@ -206,10 +251,10 @@
     "topic": "Sikap Terpuji",
     "q": "Menasihati teman agar berkata jujur termasuk ...",
     "options": [
-      "Saling menasihati dalam kebenaran (sesuai pesan Al-Asr)",
-      "Campur tangan yang tidak baik",
-      "Perbuatan sia-sia",
-      "Sikap sombong"
+      "Saling menasihati dalam kebenaran sesuai Al-Asr",
+      "Campur tangan yang tidak baik menurut pendapat yang berbeda",
+      "Perbuatan yang sia-sia saja",
+      "Sikap sombong kepada teman"
     ],
     "answer": 0,
     "explain": "Saling menasihati dalam kebenaran adalah ajaran surat Al-Asr."
@@ -219,10 +264,10 @@
     "topic": "Sikap Terpuji",
     "q": "Contoh sikap terpuji di sekolah adalah ...",
     "options": [
-      "Membantu teman yang belum bisa dan tidak menyontek",
-      "Menyontek",
-      "Mengganggu teman belajar",
-      "Membuang sampah sembarangan"
+      "Membantu teman belajar dan tidak menyontek",
+      "Menyontek saat ulangan harian menurut pendapat yang berbeda",
+      "Mengganggu teman yang sedang belajar",
+      "Membuang sampah di sembarang tempat"
     ],
     "answer": 0,
     "explain": "Membantu teman dan jujur saat ujian adalah sikap terpuji."
@@ -231,7 +276,12 @@
     "id": 22,
     "topic": "Surat Al-Asr",
     "q": "Sabar termasuk ajaran penting dalam surat ...",
-    "options": ["Al-Asr", "Hanya At-Takasur", "Tidak ada di Al-Qur'an", "Hanya surat panjang"],
+    "options": [
+      "Al-Asr",
+      "Hanya At-Takasur saja",
+      "Tidak ada di Al-Qur'an",
+      "Hanya surat-surat panjang"
+    ],
     "answer": 0,
     "explain": "Al-Asr menekankan saling menasihati dalam kesabaran."
   },
@@ -241,9 +291,9 @@
     "q": "Pesan penting At-Takasur agar kita tidak ...",
     "options": [
       "Terlena kesibukan mengumpulkan dan membanggakan harta",
-      "Belajar",
-      "Beribadah",
-      "Berteman"
+      "Belajar dengan tekun setiap hari menurut pendapat yang berbeda",
+      "Beribadah tepat pada waktunya",
+      "Berteman dengan siapa saja"
     ],
     "answer": 0,
     "explain": "Jangan sampai kesibukan dunia membuat lupa kepada Allah."
@@ -252,7 +302,12 @@
     "id": 24,
     "topic": "Amal Saleh",
     "q": "Membaca Al-Qur'an dan mengamalkannya termasuk ...",
-    "options": ["Amal saleh", "Bukan ibadah", "Perbuatan biasa saja", "Tidak berguna"],
+    "options": [
+      "Amal saleh yang sangat baik",
+      "Bukan termasuk ibadah",
+      "Perbuatan biasa tanpa pahala",
+      "Kegiatan yang tidak berguna"
+    ],
     "answer": 0,
     "explain": "Membaca dan mengamalkan Al-Qur'an adalah amal saleh."
   },
@@ -260,7 +315,12 @@
     "id": 25,
     "topic": "Sikap Terpuji",
     "q": "Mengucapkan terima kasih dan maaf termasuk sikap ...",
-    "options": ["Terpuji", "Tercela", "Sombong", "Tidak penting"],
+    "options": [
+      "Terpuji dalam pergaulan",
+      "Tercela di mata teman",
+      "Sombong kepada orang lain",
+      "Tidak penting di sekolah"
+    ],
     "answer": 0,
     "explain": "Berterima kasih dan meminta maaf adalah sikap terpuji sehari-hari."
   }

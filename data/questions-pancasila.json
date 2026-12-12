@@ -5,9 +5,9 @@
     "q": "Contoh aturan di sekolah adalah ...",
     "options": [
       "Datang tepat waktu dan memakai seragam",
-      "Ribut saat guru menjelaskan",
+      "Ribut saat guru menjelaskan dengan cara yang merugikan teman",
       "Membuang sampah di laci teman",
-      "Tidak perlu salam"
+      "Tidak perlu salam dengan cara yang merugikan teman"
     ],
     "answer": 0,
     "explain": "Aturan sekolah membantu ketertiban, misalnya tepat waktu dan seragam."
@@ -17,7 +17,7 @@
     "topic": "Aturan",
     "q": "Contoh aturan di rumah adalah ...",
     "options": [
-      "Tidur larut setiap malam tanpa batas",
+      "Tidur larut setiap malam tanpa batas menurut pendapat yang berbeda",
       "Membantu orang tua dan merapikan mainan",
       "Berteriak kepada nenek",
       "Membuang sampah di kamar terus-menerus"
@@ -30,10 +30,10 @@
     "topic": "Tujuan aturan",
     "q": "Aturan di sekolah dibuat agar ...",
     "options": [
-      "Murid takut saja",
+      "Murid takut saja dengan cara yang merugikan teman",
       "Kegiatan belajar tertib, aman, dan nyaman",
-      "Guru tidak perlu mengajar",
-      "Tidak ada yang bermain"
+      "Guru tidak perlu mengajar dengan cara yang merugikan teman",
+      "Tidak ada yang bermain dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Tujuan aturan: tertib, aman, nyaman bersama."
@@ -43,10 +43,10 @@
     "topic": "Pancasila",
     "q": "Bunyi sila kedua Pancasila adalah ...",
     "options": [
-      "Ketuhanan Yang Maha Esa",
+      "Ketuhanan Yang Maha Esa dengan cara yang merugikan teman",
       "Kemanusiaan yang adil dan beradab",
-      "Persatuan Indonesia",
-      "Kerakyatan..."
+      "Persatuan Indonesia dengan cara yang merugikan teman",
+      "Kerakyatan dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Sila ke-2: Kemanusiaan yang adil dan beradab."
@@ -57,7 +57,7 @@
     "q": "Contoh penerapan sila Ketuhanan di keluarga adalah ...",
     "options": [
       "Berdoa sebelum makan bersama",
-      "Bertengkar dengan saudara",
+      "Bertengkar dengan saudara menurut pendapat yang berbeda",
       "Membolos salat tanpa alasan",
       "Mengolok agama orang"
     ],
@@ -69,10 +69,10 @@
     "topic": "Pancasila",
     "q": "Gotong royong membersihkan rumah bersama termasuk nilai ...",
     "options": [
-      "Sombong",
+      "Sombong tanpa menghargai perbedaan di kelas",
       "Kerja sama / sila persatuan dan kekeluargaan",
-      "Meniru teman yang malas",
-      "Tidak peduli"
+      "Meniru teman yang malas dengan cara yang merugikan teman",
+      "Tidak peduli dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Gotong royong mencerminkan kebersamaan dan persatuan."
@@ -82,10 +82,10 @@
     "topic": "Pahlawan",
     "q": "Sikap positif yang bisa diteladani dari pahlawan adalah ...",
     "options": [
-      "Menyerah sebelum mencoba",
+      "Menyerah sebelum mencoba dengan cara yang merugikan teman",
       "Berani, jujur, dan mencintai tanah air",
-      "Berbohong demi menang",
-      "Tidak mau belajar"
+      "Berbohong demi menang dengan cara yang merugikan teman",
+      "Tidak mau belajar dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Pahlawan diteladani karena keberanian, kejujuran, dan cinta tanah air."
@@ -95,9 +95,9 @@
     "topic": "Hormat",
     "q": "Contoh menghormati orang tua di rumah adalah ...",
     "options": [
-      "Membantah dengan kasar",
+      "Membantah dengan kasar dengan cara yang merugikan teman",
       "Mendengarkan nasihat dan membantu pekerjaan rumah",
-      "Mengabaikan saat dipanggil",
+      "Mengabaikan saat dipanggil dengan cara yang merugikan teman",
       "Memakai barang orang tua tanpa izin selalu"
     ],
     "answer": 1,
@@ -108,10 +108,10 @@
     "topic": "Hormat",
     "q": "Saat orang tua berbicara, sikap yang baik adalah ...",
     "options": [
-      "Memotong pembicaraan",
+      "Memotong pembicaraan dengan cara yang merugikan teman",
       "Mendengarkan dengan seksama",
-      "Sibuk dengan HP saja",
-      "Pergi tanpa izin"
+      "Sibuk dengan HP saja dengan cara yang merugikan teman",
+      "Pergi tanpa izin dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Mendengarkan adalah bentuk hormat."
@@ -121,10 +121,10 @@
     "topic": "Aturan",
     "q": "Jika melanggar aturan sekolah, akibatnya bisa ...",
     "options": [
-      "Dipuji karena berani",
+      "Dipuji karena berani dengan cara yang merugikan teman",
       "Dinasihati atau mendapat sanksi yang mendidik",
-      "Dapat hadiah",
-      "Tidak ada apa-apa selalu"
+      "Dapat hadiah dengan cara yang merugikan teman",
+      "Tidak ada apa-apa selalu dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Pelanggaran aturan biasanya diikuti nasihat/sanksi agar tidak diulang."
@@ -134,10 +134,10 @@
     "topic": "Pancasila",
     "q": "Menolong teman yang jatuh di halaman sekolah menunjukkan nilai ...",
     "options": [
-      "Egois",
+      "Egois dengan cara yang merugikan teman",
       "Kemanusiaan dan kepedulian",
-      "Keserakahan",
-      "Kemalasan"
+      "Keserakahan dengan cara yang merugikan teman",
+      "Kemalasan dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Menolong sesama = kemanusiaan yang beradab."
@@ -147,10 +147,10 @@
     "topic": "Pahlawan",
     "q": "Kita menghormati pahlawan dengan cara ...",
     "options": [
-      "Melupakan jasa mereka",
+      "Melupakan jasa mereka dengan cara yang merugikan teman",
       "Belajar tekun dan mencintai Indonesia",
-      "Merusak fasilitas umum",
-      "Tidak mengikuti upacara"
+      "Merusak fasilitas umum dengan cara yang merugikan teman",
+      "Tidak mengikuti upacara dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Teladan pahlawan: belajar, disiplin, cinta tanah air."
@@ -160,7 +160,7 @@
     "topic": "Keluarga",
     "q": "Sikap adil kepada kakak dan adik di rumah contohnya ...",
     "options": [
-      "Hanya memihak satu orang saja",
+      "Hanya memihak satu orang saja menurut pendapat yang berbeda",
       "Berbagi mainan dan tidak bertengkar",
       "Mengambil semua makanan sendiri",
       "Melarang adik belajar"
@@ -173,10 +173,10 @@
     "topic": "Aturan rumah",
     "q": "Mencuci tangan sebelum makan termasuk ...",
     "options": [
-      "Aturan yang tidak berguna",
+      "Aturan yang tidak berguna dengan cara yang merugikan teman",
       "Kebiasaan baik menjaga kesehatan sesuai aturan keluarga",
-      "Hanya untuk restoran",
-      "Tidak perlu diajarkan"
+      "Hanya untuk restoran karena mengabaikan hak orang lain",
+      "Tidak perlu diajarkan karena mengabaikan hak orang lain"
     ],
     "answer": 1,
     "explain": "Kebersihan diri bagian dari aturan/hidup sehat di rumah."
@@ -187,7 +187,7 @@
     "q": "Sikap saat upacara bendera yang benar adalah ...",
     "options": [
       "Berdiri khidmat dan menghormati bendera",
-      "Bercanda terus",
+      "Bercanda terus dalam contoh yang lain",
       "Duduk seenaknya di barisan belakang saja tanpa alasan",
       "Mengobrol keras"
     ],
@@ -199,7 +199,7 @@
     "topic": "Pancasila",
     "q": "Musyawarah memilih permainan bersama teman mencerminkan sila ...",
     "options": [
-      "Ke-1 saja",
+      "Ke-1 saja pada situasi yang berbeda menurut pendapat yang berbeda",
       "Kerakyatan / musyawarah (sila ke-4)",
       "Tidak terkait Pancasila",
       "Sila ke-3 hanya tentang perang"
@@ -212,9 +212,9 @@
     "topic": "Hormat",
     "q": "Mengucapkan salam saat pulang sekolah kepada guru adalah ...",
     "options": [
-      "Tidak sopan",
+      "Tidak sopan pada situasi yang berbeda",
       "Sikap hormat yang baik",
-      "Membuang waktu",
+      "Membuang waktu menurut versi yang berbeda",
       "Hanya untuk kepala sekolah"
     ],
     "answer": 1,
@@ -225,10 +225,10 @@
     "topic": "Nilai",
     "q": "Mengakui kesalahan saat berbuat salah di rumah menunjukkan sikap ...",
     "options": [
-      "Bohong",
+      "Bohong pada situasi yang berbeda",
       "Jujur dan bertanggung jawab",
       "Penakut tanpa arti",
-      "Malas"
+      "Malas pada situasi yang berbeda"
     ],
     "answer": 1,
     "explain": "Jujur mengakui salah adalah sikap terpuji."
@@ -238,10 +238,10 @@
     "topic": "Aturan",
     "q": "Mengapa aturan tidak boleh dilanggar sembarangan?",
     "options": [
-      "Karena tidak ada manfaatnya sama sekali",
+      "Karena tidak ada manfaatnya sama dengan cara yang merugikan teman",
       "Agar hak orang lain terjaga dan lingkungan tetap tertib",
-      "Supaya tidak ada yang bermain",
-      "Hanya untuk menghukum"
+      "Supaya tidak ada yang bermain dengan cara yang merugikan teman",
+      "Hanya untuk menghukum karena mengabaikan hak orang lain"
     ],
     "answer": 1,
     "explain": "Aturan melindungi kepentingan bersama."
@@ -251,10 +251,10 @@
     "topic": "Pahlawan",
     "q": "Belajar sejarah pahlawan bermanfaat agar kita ...",
     "options": [
-      "Meniru permusuhan",
+      "Meniru permusuhan dengan cara yang merugikan teman",
       "Mengenal jasa mereka dan meneladani sikap baik",
-      "Tidak perlu sekolah",
-      "Lupa identitas bangsa"
+      "Tidak perlu sekolah dengan cara yang merugikan teman",
+      "Lupa identitas bangsa dengan cara yang merugikan teman"
     ],
     "answer": 1,
     "explain": "Sejarah pahlawan menumbuhkan rasa hormat dan keteladanan."

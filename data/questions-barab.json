@@ -33,7 +33,7 @@
       "بُرْتُقَالٌ (burtuqāl)",
       "تُفَّاحٌ (tuffāḥ)",
       "بَطِّيخٌ (baṭṭīkh)",
-      "عِنَبٌ (ʿinab)"
+      "عِنَبٌ (ʿinab) pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Jeruk = بُرْتُقَالٌ."
@@ -83,7 +83,7 @@
     "q": "Manakah kosakata Arab untuk 'nanas'?",
     "options": [
       "أَنَانَاسٌ (anānās)",
-      "مَوْزٌ (mawz)",
+      "مَوْزٌ (mawz) dalam contoh yang lain",
       "عِنَبٌ (ʿinab)",
       "بُرْتُقَالٌ (burtuqāl)"
     ],
@@ -187,9 +187,9 @@
     "q": "تُفَّاحٌ — مَوْزٌ — بُرْتُقَالٌ semuanya termasuk ...",
     "options": [
       "Nama buah-buahan",
-      "Nama warna",
-      "Nama angka",
-      "Nama hari"
+      "Nama warna dalam contoh yang lain",
+      "Nama angka menurut versi yang berbeda",
+      "Nama hari pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Ketiganya kosakata buah."
@@ -278,9 +278,9 @@
     "q": "Warna oranye/oranye dalam bahasa Arab sering disebut ...",
     "options": [
       "بُرْتُقَالِيّ (burtuqālī)",
-      "أَحْمَرُ (aḥmar)",
-      "أَخْضَرُ (akhḍar)",
-      "أَبْيَضُ (abyaḍ)"
+      "أَحْمَرُ (aḥmar) dengan teknik yang tidak diajarkan",
+      "أَخْضَرُ (akhḍar) dengan teknik yang tidak diajarkan",
+      "أَبْيَضُ (abyaḍ) dengan teknik yang tidak diajarkan"
     ],
     "answer": 0,
     "explain": "Oranye = بُرْتُقَالِيّ (berasal dari kata jeruk)."
@@ -395,9 +395,9 @@
     "q": "Buah تُفَّاحٌ biasanya berwarna ...",
     "options": [
       "أَحْمَرُ atau أَخْضَرُ (merah/hijau)",
-      "أَزْرَقُ saja (biru)",
-      "أَسْوَدُ saja (hitam)",
-      "Tidak punya warna"
+      "أَزْرَقُ saja (biru) dengan teknik yang tidak diajarkan",
+      "أَسْوَدُ saja (hitam) dengan teknik yang tidak diajarkan",
+      "Tidak punya warna dengan teknik yang tidak diajarkan"
     ],
     "answer": 0,
     "explain": "Apel umum merah atau hijau."
@@ -421,9 +421,9 @@
     "q": "Bendera Indonesia punya warna ...",
     "options": [
       "أَحْمَرُ dan أَبْيَضُ (merah-putih)",
-      "أَزْرَقُ dan أَخْضَرُ",
-      "أَسْوَدُ dan أَصْفَرُ",
-      "Hanya أَخْضَرُ"
+      "أَزْرَقُ dan أَخْضَرُ dengan teknik yang tidak diajarkan",
+      "أَسْوَدُ dan أَصْفَرُ dengan teknik yang tidak diajarkan",
+      "Hanya أَخْضَرُ dengan teknik yang tidak diajarkan"
     ],
     "answer": 0,
     "explain": "Merah-putih = أَحْمَرُ وَأَبْيَضُ."

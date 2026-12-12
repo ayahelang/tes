@@ -7,9 +7,9 @@
     "q": "Gerak lokomotor adalah gerakan yang ...",
     "options": [
       "Berpindah tempat dari satu titik ke titik lain",
-      "Dilakukan tanpa berpindah tempat",
-      "Hanya menggerakkan bola",
-      "Hanya dilakukan duduk"
+      "Dilakukan tanpa berpindah tempat sambil memindahkan posisi tubuh jauh",
+      "Hanya menggerakkan bola sambil memindahkan posisi tubuh jauh",
+      "Hanya dilakukan duduk sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Lokomotor = tubuh berpindah tempat, misalnya berjalan, berlari, melompat."
@@ -36,21 +36,10 @@
     "topic": "Gerak dasar · K4 Ganjil",
     "q": "Perhatikan gambar. Gerakan ini termasuk ...",
     "options": [
-      {
-        "text": "Lokomotor",
-        "img": "assets/pjok/run.svg"
-      },
-      {
-        "text": "Nonlokomotor",
-        "img": "assets/pjok/bend.svg"
-      },
-      {
-        "text": "Hanya istirahat"
-      },
-      {
-        "text": "Bukan olahraga",
-        "img": "assets/pjok/junk.svg"
-      }
+      "{'text': 'Lokomotor', 'img': 'assets/pjok/run.svg'}",
+      "{'text': 'Nonlokomotor', 'img': 'assets/pjok/bend.svg'}",
+      "{'text': 'Hanya istirahat'}",
+      "{'text': 'Bukan olahraga', 'img': 'assets/pjok/junk.svg'}"
     ],
     "answer": 0,
     "explain": "Gambar menunjukkan berlari → gerak lokomotor.",
@@ -64,9 +53,9 @@
     "q": "Gerak nonlokomotor adalah gerakan yang ...",
     "options": [
       "Dilakukan di tempat tanpa berpindah jauh",
-      "Selalu berlari jarak jauh",
-      "Hanya menendang bola",
-      "Hanya tidur"
+      "Selalu berlari jarak jauh sambil memindahkan posisi tubuh jauh",
+      "Hanya menendang bola sambil memindahkan posisi tubuh jauh",
+      "Hanya tidur sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Nonlokomotor: tubuh bergerak tetapi tidak berpindah tempat."
@@ -80,8 +69,8 @@
     "options": [
       "Membungkuk dan memutar badan di tempat",
       "Berlari mengelilingi lapangan",
-      "Melompat ke kotak lain",
-      "Berjalan ke depan terus"
+      "Melompat ke kotak lain sambil memindahkan posisi tubuh jauh",
+      "Berjalan ke depan terus sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Membungkuk/memutar di tempat tidak memindahkan posisi kaki jauh."
@@ -93,22 +82,10 @@
     "topic": "Gerak dasar · K4 Ganjil",
     "q": "Gambar di bawah termasuk gerak ...",
     "options": [
-      {
-        "text": "Nonlokomotor",
-        "img": "assets/pjok/bend.svg"
-      },
-      {
-        "text": "Lokomotor",
-        "img": "assets/pjok/run.svg"
-      },
-      {
-        "text": "Lompat jauh",
-        "img": "assets/pjok/jump.svg"
-      },
-      {
-        "text": "Tendangan",
-        "img": "assets/pjok/kick.svg"
-      }
+      "{'text': 'Nonlokomotor', 'img': 'assets/pjok/bend.svg'}",
+      "{'text': 'Lokomotor', 'img': 'assets/pjok/run.svg'} menurut pendapat yang berbeda",
+      "{'text': 'Lompat jauh', 'img': 'assets/pjok/jump.svg'}",
+      "{'text': 'Tendangan', 'img': 'assets/pjok/kick.svg'}"
     ],
     "answer": 0,
     "explain": "Membungkuk di tempat = nonlokomotor.",
@@ -123,8 +100,8 @@
     "options": [
       "Menggerakkan atau mengontrol benda",
       "Hanya berdiri diam",
-      "Hanya bernapas",
-      "Tidak memakai alat sama sekali"
+      "Hanya bernapas menurut versi yang berbeda",
+      "Tidak memakai alat sama"
     ],
     "answer": 0,
     "explain": "Manipulatif: mengontrol benda, mis. melempar, menangkap, menendang bola."
@@ -136,22 +113,10 @@
     "topic": "Gerak dasar · K4 Ganjil",
     "q": "Kegiatan pada gambar termasuk gerak manipulatif karena ...",
     "options": [
-      {
-        "text": "Mengontrol bola dengan kaki",
-        "img": "assets/pjok/kick.svg"
-      },
-      {
-        "text": "Hanya membungkuk",
-        "img": "assets/pjok/bend.svg"
-      },
-      {
-        "text": "Hanya berlari tanpa alat",
-        "img": "assets/pjok/run.svg"
-      },
-      {
-        "text": "Hanya duduk",
-        "img": "assets/pjok/situp.svg"
-      }
+      "{'text': 'Mengontrol bola dengan kaki', 'img': 'assets/pjok/kick.svg'}",
+      "{'text': 'Hanya membungkuk', 'img': 'assets/pjok/bend.svg'} menurut pendapat yang berbeda",
+      "{'text': 'Hanya berlari tanpa alat', 'img': 'assets/pjok/run.svg'}",
+      "{'text': 'Hanya duduk', 'img': 'assets/pjok/situp.svg'}"
     ],
     "answer": 0,
     "explain": "Menendang bola = manipulatif.",
@@ -165,9 +130,9 @@
     "q": "Variasi gerak dasar lokomotor dalam permainan sepak bola contohnya ...",
     "options": [
       "Melangkah dan berlari berkelok-kelok",
-      "Hanya duduk di bangku",
-      "Hanya makan bekal",
-      "Tidur di lapangan"
+      "Hanya duduk di bangku sambil memindahkan posisi tubuh jauh",
+      "Hanya makan bekal sambil memindahkan posisi tubuh jauh",
+      "Tidur di lapangan sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Melangkah/berlari berkelok saat bermain bola adalah variasi lokomotor."
@@ -180,9 +145,9 @@
     "q": "Contoh variasi nonlokomotor dalam sepak bola adalah ...",
     "options": [
       "Meliukkan badan dan mengayun lengan",
-      "Melangkah ke samping terus",
-      "Berlari lurus saja",
-      "Menggiring bola jauh"
+      "Melangkah ke samping terus sambil memindahkan posisi tubuh jauh",
+      "Berlari lurus saja sambil memindahkan posisi tubuh jauh",
+      "Menggiring bola jauh sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Meliuk dan mengayun lengan dilakukan tanpa berpindah jauh."
@@ -195,9 +160,9 @@
     "q": "Langkah geseran pada gerak dasar kaki dilakukan dengan ...",
     "options": [
       "Menggeser kaki, ujung kaki masih menempel lantai",
-      "Melompat setinggi mungkin",
-      "Berputar di udara",
-      "Duduk lalu berdiri"
+      "Melompat setinggi mungkin sambil memindahkan posisi tubuh jauh",
+      "Berputar di udara sambil memindahkan posisi tubuh jauh",
+      "Duduk lalu berdiri sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Geseran: kaki bergeser, kontak dengan lantai tetap ada."
@@ -211,8 +176,8 @@
     "options": [
       "Menolakkan kaki dan berpindah tempat",
       "Hanya menggeser telapak kaki",
-      "Memutar badan di tempat",
-      "Berbaring di matras"
+      "Memutar badan di tempat sambil memindahkan posisi tubuh jauh",
+      "Berbaring di matras sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Lompatan memakai tolakan dan menghasilkan perpindahan tempat."
@@ -225,9 +190,9 @@
     "q": "Manakah yang BUKAN gerak lokomotor?",
     "options": [
       "Memutar bahu di tempat",
-      "Berjalan",
-      "Berlari",
-      "Melompat"
+      "Berjalan sambil memindahkan posisi tubuh jauh",
+      "Berlari sambil memindahkan posisi tubuh jauh",
+      "Melompat sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Memutar bahu di tempat = nonlokomotor."
@@ -240,9 +205,9 @@
     "q": "Saat berlari, posisi tubuh yang baik cenderung ...",
     "options": [
       "Sedikit condong ke depan dengan pandangan ke depan",
-      "Terlalu condong ke belakang",
-      "Menunduk menatap kaki terus",
-      "Memandang langit saja"
+      "Terlalu condong ke belakang sambil memindahkan posisi tubuh jauh",
+      "Menunduk menatap kaki terus sambil memindahkan posisi tubuh jauh",
+      "Memandang langit saja sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Sikap lari efisien: sedikit condong ke depan, pandangan ke depan."
@@ -255,9 +220,9 @@
     "q": "Mengayunkan lengan saat berjalan berfungsi untuk ...",
     "options": [
       "Menjaga keseimbangan dan irama gerak",
-      "Menghambat langkah",
-      "Mengganti fungsi kaki",
-      "Tidak ada manfaatnya"
+      "Menghambat langkah sambil memindahkan posisi tubuh jauh",
+      "Mengganti fungsi kaki sambil memindahkan posisi tubuh jauh",
+      "Tidak ada manfaatnya sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Ayunan lengan membantu keseimbangan dan koordinasi."
@@ -315,9 +280,9 @@
     "q": "Koordinasi mata-kaki penting saat ...",
     "options": [
       "Menendang atau menghentikan bola",
-      "Hanya bernyanyi",
-      "Hanya membaca buku",
-      "Hanya tidur"
+      "Hanya bernyanyi sambil memindahkan posisi tubuh jauh",
+      "Hanya membaca buku sambil memindahkan posisi tubuh jauh",
+      "Hanya tidur sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Menendang/menghentikan bola butuh koordinasi mata dan kaki."
@@ -330,9 +295,9 @@
     "q": "Sikap siap dalam permainan bola biasanya ...",
     "options": [
       "Kaki dibuka selebar bahu, lutut sedikit ditekuk",
-      "Berdiri kaku tanpa tekukan lutut",
-      "Tidur di tanah",
-      "Membelakangi bola"
+      "Berdiri kaku tanpa tekukan lutut sambil memindahkan posisi tubuh jauh",
+      "Tidur di tanah sambil memindahkan posisi tubuh jauh",
+      "Membelakangi bola sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Sikap siap memudahkan bergerak cepat ke segala arah."
@@ -344,22 +309,10 @@
     "topic": "Gerak dasar · K4 Ganjil",
     "q": "Pilih gambar yang menunjukkan gerak lokomotor.",
     "options": [
-      {
-        "text": "Berlari",
-        "img": "assets/pjok/run.svg"
-      },
-      {
-        "text": "Membungkuk",
-        "img": "assets/pjok/bend.svg"
-      },
-      {
-        "text": "Stretching di tempat",
-        "img": "assets/pjok/stretch.svg"
-      },
-      {
-        "text": "Makan",
-        "img": "assets/pjok/healthy.svg"
-      }
+      "{'text': 'Berlari', 'img': 'assets/pjok/run.svg'}",
+      "{'text': 'Membungkuk', 'img': 'assets/pjok/bend.svg'}",
+      "{'text': 'Stretching di tempat', 'img': 'assets/pjok/stretch.svg'}",
+      "{'text': 'Makan', 'img': 'assets/pjok/healthy.svg'}"
     ],
     "answer": 0,
     "explain": "Berlari = lokomotor."
@@ -371,22 +324,10 @@
     "topic": "Gerak dasar · K4 Ganjil",
     "q": "Pilih gambar gerak nonlokomotor.",
     "options": [
-      {
-        "text": "Membungkuk di tempat",
-        "img": "assets/pjok/bend.svg"
-      },
-      {
-        "text": "Berlari",
-        "img": "assets/pjok/run.svg"
-      },
-      {
-        "text": "Melompat pindah",
-        "img": "assets/pjok/jump.svg"
-      },
-      {
-        "text": "Menendang bola",
-        "img": "assets/pjok/kick.svg"
-      }
+      "{'text': 'Membungkuk di tempat', 'img': 'assets/pjok/bend.svg'}",
+      "{'text': 'Berlari', 'img': 'assets/pjok/run.svg'} menurut pendapat yang berbeda",
+      "{'text': 'Melompat pindah', 'img': 'assets/pjok/jump.svg'}",
+      "{'text': 'Menendang bola', 'img': 'assets/pjok/kick.svg'}"
     ],
     "answer": 0,
     "explain": "Membungkuk di tempat = nonlokomotor."
@@ -400,8 +341,8 @@
     "options": [
       "Saling bantu dan atur strategi bersama",
       "Hanya main sendiri tanpa teman",
-      "Menyalahkan teman terus",
-      "Meninggalkan lapangan"
+      "Menyalahkan teman terus sambil memindahkan posisi tubuh jauh",
+      "Meninggalkan lapangan sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Beregu menuntut komunikasi dan kerja sama."
@@ -414,7 +355,7 @@
     "q": "Kebugaran jasmani adalah kemampuan tubuh untuk ...",
     "options": [
       "Melakukan aktivitas sehari-hari tanpa kelelahan berlebih",
-      "Hanya tidur sepanjang hari",
+      "Hanya tidur sepanjang hari menurut pendapat yang berbeda",
       "Tidak pernah bergerak",
       "Menghindari semua olahraga"
     ],
@@ -443,22 +384,10 @@
     "topic": "Kebugaran & sehat · K4 Genap",
     "q": "Gambar menunjukkan latihan untuk ...",
     "options": [
-      {
-        "text": "Kelenturan",
-        "img": "assets/pjok/stretch.svg"
-      },
-      {
-        "text": "Hanya menendang",
-        "img": "assets/pjok/kick.svg"
-      },
-      {
-        "text": "Hanya makan",
-        "img": "assets/pjok/junk.svg"
-      },
-      {
-        "text": "Lari sprint",
-        "img": "assets/pjok/run.svg"
-      }
+      "{'text': 'Kelenturan', 'img': 'assets/pjok/stretch.svg'}",
+      "{'text': 'Hanya menendang', 'img': 'assets/pjok/kick.svg'}",
+      "{'text': 'Hanya makan', 'img': 'assets/pjok/junk.svg'}",
+      "{'text': 'Lari sprint', 'img': 'assets/pjok/run.svg'}"
     ],
     "answer": 0,
     "explain": "Stretching melatih kelenturan.",
@@ -471,22 +400,10 @@
     "topic": "Kebugaran & sehat · K4 Genap",
     "q": "Latihan yang terutama membangun otot perut adalah ...",
     "options": [
-      {
-        "text": "Sit-up",
-        "img": "assets/pjok/situp.svg"
-      },
-      {
-        "text": "Stretching lengan",
-        "img": "assets/pjok/stretch.svg"
-      },
-      {
-        "text": "Berlari pelan",
-        "img": "assets/pjok/run.svg"
-      },
-      {
-        "text": "Melempar bola",
-        "img": "assets/pjok/throw.svg"
-      }
+      "{'text': 'Sit-up', 'img': 'assets/pjok/situp.svg'}",
+      "{'text': 'Stretching lengan', 'img': 'assets/pjok/stretch.svg'}",
+      "{'text': 'Berlari pelan', 'img': 'assets/pjok/run.svg'}",
+      "{'text': 'Melempar bola', 'img': 'assets/pjok/throw.svg'}"
     ],
     "answer": 0,
     "explain": "Sit-up fokus pada otot perut.",
@@ -517,7 +434,7 @@
       "Pemanasan",
       "Langsung sprint maksimal",
       "Tidur dulu 2 jam di lapangan",
-      "Makan besar sekali"
+      "Makan besar"
     ],
     "answer": 0,
     "explain": "Pemanasan menyiapkan otot dan mengurangi risiko cedera."
@@ -560,7 +477,7 @@
     "q": "Dayatahan jantung-paru dilatih dengan aktivitas ...",
     "options": [
       "Lari atau jalan cepat berkala",
-      "Hanya mengangkat bahu sekali",
+      "Hanya mengangkat bahu",
       "Duduk diam 1 jam",
       "Menahan napas lama tanpa gerak"
     ],
@@ -576,7 +493,7 @@
     "options": [
       "Istirahat sejenak dan minum air",
       "Memaksa terus tanpa henti",
-      "Menahan haus",
+      "Menahan haus menurut versi yang berbeda",
       "Mengabaikan sinyal tubuh"
     ],
     "answer": 0,
@@ -590,7 +507,7 @@
     "q": "Pola hidup sehat mencakup ...",
     "options": [
       "Olahraga, makan bergizi, istirahat cukup",
-      "Hanya bermain game seharian",
+      "Hanya bermain game seharian menurut pendapat yang berbeda",
       "Tidak pernah bergerak",
       "Begadang setiap malam"
     ],
@@ -604,20 +521,10 @@
     "topic": "Kebugaran & sehat · K4 Genap",
     "q": "Manakah pilihan yang mendukung kesehatan setelah olahraga?",
     "options": [
-      {
-        "text": "Makanan bergizi & air putih",
-        "img": "assets/pjok/healthy.svg"
-      },
-      {
-        "text": "Junk food berlebih",
-        "img": "assets/pjok/junk.svg"
-      },
-      {
-        "text": "Tidak minum sama sekali"
-      },
-      {
-        "text": "Langsung tidur tanpa pendinginan"
-      }
+      "{'text': 'Makanan bergizi & air putih', 'img': 'assets/pjok/healthy.svg'}",
+      "{'text': 'Junk food berlebih', 'img': 'assets/pjok/junk.svg'} menurut pendapat yang berbeda",
+      "{'text': 'Tidak minum sama'}",
+      "{'text': 'Langsung tidur tanpa pendinginan'}"
     ],
     "answer": 0,
     "explain": "Gizi dan cairan mendukung pemulihan."
@@ -629,21 +536,10 @@
     "topic": "Kebugaran & sehat · K4 Genap",
     "q": "Makanan yang sebaiknya dibatasi agar tubuh tetap bugar adalah ...",
     "options": [
-      {
-        "text": "Junk food tinggi gula/lemak",
-        "img": "assets/pjok/junk.svg"
-      },
-      {
-        "text": "Buah dan sayur",
-        "img": "assets/pjok/healthy.svg"
-      },
-      {
-        "text": "Air putih"
-      },
-      {
-        "text": "Makanan bergizi seimbang",
-        "img": "assets/pjok/healthy.svg"
-      }
+      "{'text': 'Junk food tinggi gula/lemak', 'img': 'assets/pjok/junk.svg'}",
+      "{'text': 'Buah dan sayur', 'img': 'assets/pjok/healthy.svg'} menurut pendapat yang berbeda",
+      "{'text': 'Air putih'}",
+      "{'text': 'Makanan bergizi seimbang', 'img': 'assets/pjok/healthy.svg'}"
     ],
     "answer": 0,
     "explain": "Junk food berlebih kurang mendukung kebugaran."
@@ -656,7 +552,7 @@
     "q": "Manfaat olahraga rutin bagi anak SD adalah ...",
     "options": [
       "Tubuh lebih bugar dan fokus belajar meningkat",
-      "Membuat malas bergerak",
+      "Membuat malas bergerak menurut pendapat yang berbeda",
       "Mengurangi nafsu makan sehat",
       "Menyebabkan tidak bisa tidur"
     ],
@@ -671,7 +567,7 @@
     "q": "Kelincahan (agility) berhubungan dengan kemampuan ...",
     "options": [
       "Mengubah arah gerak dengan cepat dan tepat",
-      "Hanya berdiri diam",
+      "Hanya berdiri diam menurut pendapat yang berbeda",
       "Tidur nyenyak saja",
       "Menghafal nama otot"
     ],
@@ -686,7 +582,7 @@
     "q": "Keseimbangan tubuh dilatih saat ...",
     "options": [
       "Berdiri satu kaki atau gerak lambat terkendali",
-      "Hanya berlari tanpa kontrol",
+      "Hanya berlari tanpa kontrol menurut pendapat yang berbeda",
       "Menutup mata lalu jatuh",
       "Duduk terus-menerus"
     ],
@@ -701,7 +597,7 @@
     "q": "Mengapa pemanasan penting sebelum permainan bola?",
     "options": [
       "Menyiapkan otot dan mengurangi risiko cedera",
-      "Agar pertandingan lebih lama tanpa manfaat",
+      "Agar pertandingan lebih lama tanpa manfaat menurut pendapat yang berbeda",
       "Supaya tidak perlu minum",
       "Agar tidak perlu aturan permainan"
     ],
@@ -716,8 +612,8 @@
     "q": "Jika teman mengalami kram ringan, bantuan awal yang tepat ...",
     "options": [
       "Istirahatkan, regangkan pelan, kompres jika perlu",
-      "Memaksa terus berlari",
-      "Mengabaikannya",
+      "Memaksa terus berlari menurut pendapat yang berbeda",
+      "Mengabaikannya menurut versi yang berbeda",
       "Memberi hukuman sprint"
     ],
     "answer": 0,
@@ -731,8 +627,8 @@
     "q": "Frekuensi latihan kebugaran yang disarankan untuk anak umumnya ...",
     "options": [
       "Beberapa kali seminggu secara teratur",
-      "Tidak pernah sama sekali",
-      "Hanya sekali setahun",
+      "Tidak pernah sama",
+      "Hanya setahun menurut versi yang berbeda",
       "Setiap menit tanpa istirahat"
     ],
     "answer": 0,
@@ -745,22 +641,10 @@
     "topic": "Kebugaran & sehat · K4 Genap",
     "q": "Pilih gambar yang mewakili latihan kelenturan.",
     "options": [
-      {
-        "text": "Stretching",
-        "img": "assets/pjok/stretch.svg"
-      },
-      {
-        "text": "Menendang bola",
-        "img": "assets/pjok/kick.svg"
-      },
-      {
-        "text": "Junk food",
-        "img": "assets/pjok/junk.svg"
-      },
-      {
-        "text": "Sit-up saja",
-        "img": "assets/pjok/situp.svg"
-      }
+      "{'text': 'Stretching', 'img': 'assets/pjok/stretch.svg'}",
+      "{'text': 'Menendang bola', 'img': 'assets/pjok/kick.svg'}",
+      "{'text': 'Junk food', 'img': 'assets/pjok/junk.svg'}",
+      "{'text': 'Sit-up saja', 'img': 'assets/pjok/situp.svg'}"
     ],
     "answer": 0,
     "explain": "Stretching = kelenturan."
@@ -772,20 +656,10 @@
     "topic": "Kebugaran & sehat · K4 Genap",
     "q": "Pilih gambar makanan yang lebih mendukung kebugaran.",
     "options": [
-      {
-        "text": "Buah/sayur & gizi seimbang",
-        "img": "assets/pjok/healthy.svg"
-      },
-      {
-        "text": "Junk food",
-        "img": "assets/pjok/junk.svg"
-      },
-      {
-        "text": "Hanya permen"
-      },
-      {
-        "text": "Minuman bersoda saja"
-      }
+      "{'text': 'Buah/sayur & gizi seimbang', 'img': 'assets/pjok/healthy.svg'}",
+      "{'text': 'Junk food', 'img': 'assets/pjok/junk.svg'} dengan teknik yang tidak diajarkan",
+      "{'text': 'Hanya permen'} karena hanya menyalin tanpa kreativitas",
+      "{'text': 'Minuman bersoda saja'} karena hanya menyalin tanpa kreativitas"
     ],
     "answer": 0,
     "explain": "Makanan bergizi mendukung energi dan pemulihan."
@@ -800,7 +674,7 @@
       "Menghargai lawan, wasit, dan teman",
       "Menyakiti lawan",
       "Menolak kalah dengan marah",
-      "Mencontek skor"
+      "Mencontek skor pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Sportivitas = fair play dan hormat."
@@ -857,22 +731,10 @@
     "topic": "Lompat & permainan · K5 Ganjil",
     "q": "Gambar menunjukkan fase ... dalam lompat jauh.",
     "options": [
-      {
-        "text": "Melompat / melayang",
-        "img": "assets/pjok/jump.svg"
-      },
-      {
-        "text": "Hanya duduk",
-        "img": "assets/pjok/situp.svg"
-      },
-      {
-        "text": "Makan",
-        "img": "assets/pjok/healthy.svg"
-      },
-      {
-        "text": "Membungkuk diam",
-        "img": "assets/pjok/bend.svg"
-      }
+      "{'text': 'Melompat / melayang', 'img': 'assets/pjok/jump.svg'}",
+      "{'text': 'Hanya duduk', 'img': 'assets/pjok/situp.svg'} menurut pendapat yang berbeda",
+      "{'text': 'Makan', 'img': 'assets/pjok/healthy.svg'}",
+      "{'text': 'Membungkuk diam', 'img': 'assets/pjok/bend.svg'}"
     ],
     "answer": 0,
     "explain": "Pose melompat berkaitan dengan fase melayang.",
@@ -886,7 +748,7 @@
     "q": "Saat mendarat lompat jauh, sebaiknya ...",
     "options": [
       "Kedua kaki ke depan dan badan mengikuti",
-      "Mendarat dengan kepala",
+      "Mendarat dengan kepala menurut pendapat yang berbeda",
       "Mendarat satu tangan saja",
       "Membelakangi bak pasir"
     ],
@@ -900,21 +762,10 @@
     "topic": "Lompat & permainan · K5 Ganjil",
     "q": "Melempar bola termasuk keterampilan ...",
     "options": [
-      {
-        "text": "Manipulatif",
-        "img": "assets/pjok/throw.svg"
-      },
-      {
-        "text": "Hanya nonlokomotor murni",
-        "img": "assets/pjok/bend.svg"
-      },
-      {
-        "text": "Tidur"
-      },
-      {
-        "text": "Tidak terkait olahraga",
-        "img": "assets/pjok/junk.svg"
-      }
+      "{'text': 'Manipulatif', 'img': 'assets/pjok/throw.svg'}",
+      "{'text': 'Hanya nonlokomotor murni', 'img': 'assets/pjok/bend.svg'}",
+      "{'text': 'Tidur'}",
+      "{'text': 'Tidak terkait olahraga', 'img': 'assets/pjok/junk.svg'}"
     ],
     "answer": 0,
     "explain": "Lempar = manipulatif.",
@@ -929,7 +780,7 @@
     "options": [
       "Tangan dan lengan",
       "Kaki saja tanpa tangan",
-      "Kepala",
+      "Kepala menurut versi yang berbeda",
       "Pinggang tanpa lengan"
     ],
     "answer": 0,
@@ -943,9 +794,9 @@
     "q": "Mengontrol bola dengan kaki paling tepat bila bola ...",
     "options": [
       "Mendatar / dekat dengan tanah",
-      "Setinggi kepala terus",
-      "Di luar lapangan",
-      "Tidak terlihat"
+      "Setinggi kepala terus sambil memindahkan posisi tubuh jauh",
+      "Di luar lapangan sambil memindahkan posisi tubuh jauh",
+      "Tidak terlihat sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Kontrol kaki efektif pada bola mendatar."
@@ -989,8 +840,8 @@
     "options": [
       "Punggung kaki",
       "Ujung rambut",
-      "Siku",
-      "Dahi"
+      "Siku menurut versi yang berbeda",
+      "Dahi pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Tendangan dasar sering memakai punggung kaki."
@@ -1003,9 +854,9 @@
     "q": "Menangkap bola dengan dua tangan lebih aman karena ...",
     "options": [
       "Kontrol lebih stabil dan bola jarang jatuh",
-      "Lebih sulit",
-      "Tidak diperbolehkan",
-      "Hanya untuk wasit"
+      "Lebih sulit sambil memindahkan posisi tubuh jauh",
+      "Tidak diperbolehkan sambil memindahkan posisi tubuh jauh",
+      "Hanya untuk wasit sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Dua tangan meningkatkan kontrol."
@@ -1018,9 +869,9 @@
     "q": "Gerak ritmik menekankan ...",
     "options": [
       "Keselarasan gerak dengan irama/musik",
-      "Kecepatan tanpa irama",
-      "Diam total",
-      "Tidak bergerak sama sekali"
+      "Kecepatan tanpa irama sambil memindahkan posisi tubuh jauh",
+      "Diam total sambil memindahkan posisi tubuh jauh",
+      "Tidak bergerak sama sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Ritmik = gerak mengikuti irama."
@@ -1033,7 +884,7 @@
     "q": "Keselamatan diri saat berolahraga meliputi ...",
     "options": [
       "Pakai area aman, pemanasan, patuhi aturan",
-      "Sengaja mendorong teman",
+      "Sengaja mendorong teman menurut pendapat yang berbeda",
       "Mengabaikan wasit",
       "Berlari di jalan raya tanpa pengawasan"
     ],
@@ -1048,9 +899,9 @@
     "q": "Jika bola datang setinggi dada, kontrol yang tepat cenderung memakai ...",
     "options": [
       "Dada atau kaki sesuai situasi, bukan tinju keras ke wajah",
-      "Kepala dibenturkan kuat",
-      "Gigitan",
-      "Tendangan ke wasit"
+      "Kepala dibenturkan kuat sambil memindahkan posisi tubuh jauh",
+      "Gigitan tanpa melibatkan gerakan tubuh sama",
+      "Tendangan ke wasit yang hanya fokus pada istirahat total"
     ],
     "answer": 0,
     "explain": "Kontrol disesuaikan ketinggian bola secara aman."
@@ -1063,7 +914,7 @@
     "q": "Kerja sama saat menyerang dalam permainan bola artinya ...",
     "options": [
       "Saling mengumpan dan buka ruang",
-      "Menahan bola sendiri terus",
+      "Menahan bola sendiri terus menurut pendapat yang berbeda",
       "Tidak mau mengumpan",
       "Meninggalkan lapangan"
     ],
@@ -1079,7 +930,7 @@
     "options": [
       "Mengucapkan selamat dan evaluasi diri",
       "Marah dan menyalahkan wasit saja",
-      "Merusak alat",
+      "Merusak alat menurut versi yang berbeda",
       "Menolak bersalaman"
     ],
     "answer": 0,
@@ -1093,9 +944,9 @@
     "q": "Manfaat permainan bola kecil bagi siswa adalah ...",
     "options": [
       "Melatih koordinasi, kelincahan, dan kerja sama",
-      "Membuat tidak mau bergerak",
-      "Menghindari teman",
-      "Mengurangi fokus"
+      "Membuat tidak mau bergerak sambil memindahkan posisi tubuh jauh",
+      "Menghindari teman sambil memindahkan posisi tubuh jauh",
+      "Mengurangi fokus sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Bola kecil melatih banyak keterampilan gerak dan sosial."
@@ -1108,9 +959,9 @@
     "q": "Pada lompat jauh, kecepatan awalan yang baik membantu ...",
     "options": [
       "Menghasilkan tolakan lebih kuat dan jarak lebih jauh",
-      "Mengurangi jarak lompatan",
+      "Mengurangi jarak lompatan menurut pendapat yang berbeda",
       "Membuat gagal tolakan selalu",
-      "Tidak berpengaruh sama sekali"
+      "Tidak berpengaruh sama"
     ],
     "answer": 0,
     "explain": "Awalan cepat mendukung momentum tolakan."
@@ -1122,22 +973,10 @@
     "topic": "Lompat & permainan · K5 Ganjil",
     "q": "Pilih gambar yang paling terkait lompat jauh.",
     "options": [
-      {
-        "text": "Melompat",
-        "img": "assets/pjok/jump.svg"
-      },
-      {
-        "text": "Makan junk food",
-        "img": "assets/pjok/junk.svg"
-      },
-      {
-        "text": "Membungkuk diam",
-        "img": "assets/pjok/bend.svg"
-      },
-      {
-        "text": "Stretching duduk",
-        "img": "assets/pjok/stretch.svg"
-      }
+      "{'text': 'Melompat', 'img': 'assets/pjok/jump.svg'}",
+      "{'text': 'Makan junk food', 'img': 'assets/pjok/junk.svg'}",
+      "{'text': 'Membungkuk diam', 'img': 'assets/pjok/bend.svg'}",
+      "{'text': 'Stretching duduk', 'img': 'assets/pjok/stretch.svg'}"
     ],
     "answer": 0,
     "explain": "Lompat jauh = gerakan melompat berpindah."
@@ -1149,22 +988,10 @@
     "topic": "Lompat & permainan · K5 Ganjil",
     "q": "Pilih gambar keterampilan manipulatif.",
     "options": [
-      {
-        "text": "Melempar bola",
-        "img": "assets/pjok/throw.svg"
-      },
-      {
-        "text": "Berlari tanpa alat",
-        "img": "assets/pjok/run.svg"
-      },
-      {
-        "text": "Membungkuk",
-        "img": "assets/pjok/bend.svg"
-      },
-      {
-        "text": "Sit-up",
-        "img": "assets/pjok/situp.svg"
-      }
+      "{'text': 'Melempar bola', 'img': 'assets/pjok/throw.svg'}",
+      "{'text': 'Berlari tanpa alat', 'img': 'assets/pjok/run.svg'}",
+      "{'text': 'Membungkuk', 'img': 'assets/pjok/bend.svg'}",
+      "{'text': 'Sit-up', 'img': 'assets/pjok/situp.svg'}"
     ],
     "answer": 0,
     "explain": "Lempar bola = manipulatif."
@@ -1177,7 +1004,7 @@
     "q": "Jika lapangan licin, sikap aman adalah ...",
     "options": [
       "Hati-hati, laporkan ke guru, kurangi gerakan berisiko",
-      "Tetap sprint penuh tanpa peduli",
+      "Tetap sprint penuh tanpa peduli menurut pendapat yang berbeda",
       "Mendorong teman agar jatuh",
       "Melepas sepatu di aspal panas tanpa alasan"
     ],
@@ -1192,7 +1019,7 @@
     "q": "Pola hidup bersih dan sehat (PHBS) di sekolah contohnya ...",
     "options": [
       "Cuci tangan, buang sampah pada tempatnya, olahraga teratur",
-      "Membiarkan sampah berserakan",
+      "Membiarkan sampah berserakan menurut pendapat yang berbeda",
       "Tidak pernah mencuci tangan",
       "Begadang di kelas"
     ],
@@ -1206,20 +1033,10 @@
     "topic": "Sehat & bugar · K5 Genap",
     "q": "Setelah berolahraga, pilihan terbaik adalah ...",
     "options": [
-      {
-        "text": "Minum air & makan bergizi",
-        "img": "assets/pjok/healthy.svg"
-      },
-      {
-        "text": "Hanya junk food",
-        "img": "assets/pjok/junk.svg"
-      },
-      {
-        "text": "Tidak minum sama sekali"
-      },
-      {
-        "text": "Langsung tidur di lapangan basah"
-      }
+      "{'text': 'Minum air & makan bergizi', 'img': 'assets/pjok/healthy.svg'}",
+      "{'text': 'Hanya junk food', 'img': 'assets/pjok/junk.svg'} menurut pendapat yang berbeda",
+      "{'text': 'Tidak minum sama'}",
+      "{'text': 'Langsung tidur di lapangan basah'}"
     ],
     "answer": 0,
     "explain": "Hidrasi dan gizi mendukung pemulihan."
@@ -1231,21 +1048,10 @@
     "topic": "Sehat & bugar · K5 Genap",
     "q": "Makanan yang perlu dibatasi frekuensinya ...",
     "options": [
-      {
-        "text": "Junk food",
-        "img": "assets/pjok/junk.svg"
-      },
-      {
-        "text": "Buah segar",
-        "img": "assets/pjok/healthy.svg"
-      },
-      {
-        "text": "Sayur",
-        "img": "assets/pjok/healthy.svg"
-      },
-      {
-        "text": "Air putih"
-      }
+      "{'text': 'Junk food', 'img': 'assets/pjok/junk.svg'}",
+      "{'text': 'Buah segar', 'img': 'assets/pjok/healthy.svg'}",
+      "{'text': 'Sayur', 'img': 'assets/pjok/healthy.svg'}",
+      "{'text': 'Air putih'}"
     ],
     "answer": 0,
     "explain": "Junk food tinggi gula/lemak sebaiknya dibatasi."
@@ -1258,8 +1064,8 @@
     "q": "Cedera ringan seperti lecet sebaiknya ...",
     "options": [
       "Dibersihkan dan dilindungi sesuai petunjuk guru/UK S",
-      "Dibiarkan kotor",
-      "Ditutup tanah",
+      "Dibiarkan kotor menurut pendapat yang berbeda",
+      "Ditutup tanah menurut versi yang berbeda",
       "Dipaksa terus dipakai berlari jarak jauh"
     ],
     "answer": 0,
@@ -1273,9 +1079,9 @@
     "q": "Tanda dehidrasi yang perlu diwaspadai ...",
     "options": [
       "Haus berlebih, lemas, bibir kering",
-      "Merasa sangat segar",
+      "Merasa sangat segar menurut pendapat yang berbeda",
       "Ingin terus berlari tanpa henti",
-      "Tidak ada tanda sama sekali"
+      "Tidak ada tanda sama"
     ],
     "answer": 0,
     "explain": "Dehidrasi ditandai haus, lemas, mulut kering."
@@ -1288,7 +1094,7 @@
     "q": "Istirahat cukup penting karena ...",
     "options": [
       "Tubuh memulihkan energi dan pertumbuhan",
-      "Membuat otot menghilang",
+      "Membuat otot menghilang menurut pendapat yang berbeda",
       "Menghilangkan semua manfaat olahraga",
       "Tidak ada hubungannya dengan sehat"
     ],
@@ -1303,7 +1109,7 @@
     "q": "Latihan dayatahan dapat menggunakan ...",
     "options": [
       "Lari jarak menengah secara bertahap",
-      "Hanya satu kali push-up setahun",
+      "Hanya satu kali push-up setahun menurut pendapat yang berbeda",
       "Tidak pernah bergerak",
       "Menahan napas saja"
     ],
@@ -1318,7 +1124,7 @@
     "q": "Mengapa pendinginan perlu dilakukan?",
     "options": [
       "Menurunkan intensitas gerak secara bertahap",
-      "Agar cedera pasti terjadi",
+      "Agar cedera pasti terjadi menurut pendapat yang berbeda",
       "Supaya detak jantung naik drastis",
       "Agar tidak perlu minum"
     ],
@@ -1333,8 +1139,8 @@
     "q": "Sikap menghargai perbedaan kemampuan teman saat olahraga menunjukkan ...",
     "options": [
       "Nilai kerja sama dan empati",
-      "Sikap egois",
-      "Tidak peduli",
+      "Sikap egois dalam contoh yang lain",
+      "Tidak peduli menurut versi yang berbeda",
       "Ingin menang sendiri saja"
     ],
     "answer": 0,
@@ -1348,9 +1154,9 @@
     "q": "Pemanasan dinamis contohnya ...",
     "options": [
       "Jalan di tempat, ayunan lengan, joging ringan",
-      "Duduk diam memegang es",
+      "Duduk diam memegang es menurut pendapat yang berbeda",
       "Tidur telungkup",
-      "Tidak bergerak sama sekali"
+      "Tidak bergerak sama"
     ],
     "answer": 0,
     "explain": "Pemanasan dinamis melibatkan gerak ringan."
@@ -1363,8 +1169,8 @@
     "q": "Jika hidung tersumbat dan badan demam, sebaiknya ...",
     "options": [
       "Izin istirahat dan tidak memaksakan olahraga berat",
-      "Tetap ikut pertandingan penuh",
-      "Memaksa sprint",
+      "Tetap ikut pertandingan penuh menurut pendapat yang berbeda",
+      "Memaksa sprint menurut versi yang berbeda",
       "Menyembunyikan keluhan"
     ],
     "answer": 0,
@@ -1378,7 +1184,7 @@
     "q": "Manfaat minum air putih saat latihan ...",
     "options": [
       "Mengganti cairan tubuh yang hilang",
-      "Membuat dehidrasi",
+      "Membuat dehidrasi menurut pendapat yang berbeda",
       "Menghilangkan energi",
       "Tidak ada manfaat"
     ],
@@ -1408,7 +1214,7 @@
     "q": "Latihan kelenturan yang aman dilakukan dengan ...",
     "options": [
       "Peregangan terkendali tanpa memaksa nyeri tajam",
-      "Menarik paksa hingga cedera",
+      "Menarik paksa hingga cedera menurut pendapat yang berbeda",
       "Melompat ke beton tanpa alas",
       "Menahan napas panjang"
     ],
@@ -1422,20 +1228,10 @@
     "topic": "Sehat & bugar · K5 Genap",
     "q": "Gambar manakah yang mewakili gaya hidup lebih sehat?",
     "options": [
-      {
-        "text": "Makanan bergizi",
-        "img": "assets/pjok/healthy.svg"
-      },
-      {
-        "text": "Junk food terus",
-        "img": "assets/pjok/junk.svg"
-      },
-      {
-        "text": "Tidak pernah gerak"
-      },
-      {
-        "text": "Begadang tanpa istirahat"
-      }
+      "{'text': 'Makanan bergizi', 'img': 'assets/pjok/healthy.svg'}",
+      "{'text': 'Junk food terus', 'img': 'assets/pjok/junk.svg'} menurut pendapat yang berbeda",
+      "{'text': 'Tidak pernah gerak'}",
+      "{'text': 'Begadang tanpa istirahat'}"
     ],
     "answer": 0,
     "explain": "Gizi seimbang mendukung kesehatan."
@@ -1447,22 +1243,10 @@
     "topic": "Sehat & bugar · K5 Genap",
     "q": "Komponen kebugaran yang dilatih sit-up adalah ...",
     "options": [
-      {
-        "text": "Kekuatan/dayatahan otot perut",
-        "img": "assets/pjok/situp.svg"
-      },
-      {
-        "text": "Kelenturan bahu saja",
-        "img": "assets/pjok/stretch.svg"
-      },
-      {
-        "text": "Kecepatan lari saja",
-        "img": "assets/pjok/run.svg"
-      },
-      {
-        "text": "Lempar bola",
-        "img": "assets/pjok/throw.svg"
-      }
+      "{'text': 'Kekuatan/dayatahan otot perut', 'img': 'assets/pjok/situp.svg'}",
+      "{'text': 'Kelenturan bahu saja', 'img': 'assets/pjok/stretch.svg'} menurut pendapat yang berbeda",
+      "{'text': 'Kecepatan lari saja', 'img': 'assets/pjok/run.svg'}",
+      "{'text': 'Lempar bola', 'img': 'assets/pjok/throw.svg'}"
     ],
     "answer": 0,
     "explain": "Sit-up fokus otot perut."
@@ -1475,9 +1259,9 @@
     "q": "Menghormati wasit berarti ...",
     "options": [
       "Menerima keputusan dan berbicara sopan",
-      "Memaki wasit",
-      "Menolak semua aturan",
-      "Keluar lapangan marah-marah"
+      "Memaki wasit dengan cara yang merugikan teman",
+      "Menolak semua aturan dengan cara yang merugikan teman",
+      "Keluar lapangan marah-marah dengan cara yang merugikan teman"
     ],
     "answer": 0,
     "explain": "Wasit ditegakkan untuk keadilan permainan."
@@ -1490,9 +1274,9 @@
     "q": "Tujuan utama PJOK di SD mencakup ...",
     "options": [
       "Membangun kebugaran, keterampilan gerak, dan karakter",
-      "Hanya menang turnamen",
-      "Hanya nilai teori tanpa gerak",
-      "Menghindari kerja sama"
+      "Hanya menang turnamen sambil memindahkan posisi tubuh jauh",
+      "Hanya nilai teori tanpa gerak sambil memindahkan posisi tubuh jauh",
+      "Menghindari kerja sama sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "PJOK holistik: fisik, skill, dan karakter."
@@ -1505,7 +1289,7 @@
     "q": "Jika teman terjatuh, respons yang tepat ...",
     "options": [
       "Membantu dan memanggil guru jika perlu",
-      "Menertawakan saja",
+      "Menertawakan saja menurut pendapat yang berbeda",
       "Merekan tanpa bantuan",
       "Memaksa berdiri meski cedera berat"
     ],
@@ -1519,20 +1303,10 @@
     "topic": "Sehat & bugar · K5 Genap",
     "q": "Pilih pasangan gambar: latihan kekuatan perut.",
     "options": [
-      {
-        "text": "Sit-up",
-        "img": "assets/pjok/situp.svg"
-      },
-      {
-        "text": "Junk food",
-        "img": "assets/pjok/junk.svg"
-      },
-      {
-        "text": "Hanya tidur"
-      },
-      {
-        "text": "Berdiri tanpa gerak"
-      }
+      "{'text': 'Sit-up', 'img': 'assets/pjok/situp.svg'}",
+      "{'text': 'Junk food', 'img': 'assets/pjok/junk.svg'}",
+      "{'text': 'Hanya tidur'}",
+      "{'text': 'Berdiri tanpa gerak'}"
     ],
     "answer": 0,
     "explain": "Sit-up = kekuatan perut."
@@ -1545,7 +1319,7 @@
     "q": "Olahraga di pagi hari terasa lega karena ...",
     "options": [
       "Udara relatif lebih segar dan tubuh siap beraktivitas",
-      "Tidak ada manfaat sama sekali",
+      "Tidak ada manfaat sama menurut pendapat yang berbeda",
       "Menyebabkan insomnia pasti",
       "Mengganti semua makan"
     ],

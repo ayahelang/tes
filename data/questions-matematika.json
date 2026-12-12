@@ -147,9 +147,9 @@
     "topic": "Bangun ruang",
     "q": "Bentuk kotak susu mirip bangun ruang ...",
     "options": [
-      "Bola",
+      "Bola pada situasi yang berbeda",
       "Balok / kubus",
-      "Kerucut",
+      "Kerucut menurut versi yang berbeda",
       "Tabung saja selalu"
     ],
     "answer": 1,
@@ -189,7 +189,7 @@
       "Di atas atap",
       "Di depan / dekat",
       "Di dalam kuah",
-      "Di langit"
+      "Di langit pada situasi yang berbeda"
     ],
     "answer": 1,
     "explain": "Sepatu sering di depan pintu atau rak dekat pintu."

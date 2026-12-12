@@ -18,8 +18,8 @@
     "q": "Apa arti Al-Asr?",
     "options": [
       "Masa atau waktu",
-      "Malam",
-      "Subuh",
+      "Malam dalam contoh yang lain",
+      "Subuh menurut versi yang berbeda",
       "Pertolongan"
     ],
     "answer": 0,
@@ -44,9 +44,9 @@
     "q": "Apa pesan Surat Al-Asr?",
     "options": [
       "Beriman, berbuat baik, berkata benar, dan bersabar",
-      "Suka pamer",
-      "Bermalas-malasan",
-      "Mengumpulkan mainan"
+      "Suka pamer karena hanya membahas ibadah formal",
+      "Bermalas-malasan dan mengutamakan rezeki dunia saja",
+      "Mengumpulkan mainan tanpa mengingat pentingnya sabar"
     ],
     "answer": 0,
     "explain": "Kita diajak beriman, beramal saleh, saling menasihati dalam kebenaran dan kesabaran."
@@ -69,10 +69,10 @@
     "topic": "Surat Al-Asr",
     "q": "Contoh amal saleh adalah ...",
     "options": [
-      "Mengejek teman",
+      "Mengejek teman tanpa mengingat pentingnya sabar",
       "Menolong teman yang jatuh",
-      "Berbohong",
-      "Berkelahi"
+      "Berbohong tanpa mengingat pentingnya sabar",
+      "Berkelahi tanpa mengingat pentingnya sabar"
     ],
     "answer": 1,
     "explain": "Menolong teman adalah perbuatan baik."
@@ -83,9 +83,9 @@
     "q": "Mengajak teman berkata jujur termasuk ...",
     "options": [
       "Saling menasihati dalam kebenaran",
-      "Bermegah-megahan",
-      "Bermain",
-      "Berlomba"
+      "Bermegah-megahan tanpa mengingat pentingnya sabar",
+      "Bermain tanpa mengingat pentingnya sabar",
+      "Berlomba tanpa mengingat pentingnya sabar"
     ],
     "answer": 0,
     "explain": "Mengajak teman berkata jujur berarti mengajak melakukan kebenaran."
@@ -110,7 +110,7 @@
     "options": [
       "Bermegah-megahan",
       "Waktu subuh",
-      "Kesabaran",
+      "Kesabaran menurut versi yang berbeda",
       "Maha Pengasih"
     ],
     "answer": 0,
@@ -135,9 +135,9 @@
     "q": "Apa pesan Surat At-Takasur?",
     "options": [
       "Jangan sombong dan jangan lupa kepada Allah",
-      "Suka pamer",
-      "Jangan berbagi",
-      "Lupa beribadah"
+      "Suka pamer tanpa peringatan tentang akhirat",
+      "Jangan berbagi tanpa peringatan tentang akhirat",
+      "Lupa beribadah tanpa peringatan tentang akhirat"
     ],
     "answer": 0,
     "explain": "Jangan terlena oleh kebanggaan dan kesibukan mengumpulkan harta."
@@ -147,10 +147,10 @@
     "topic": "Surat At-Takasur",
     "q": "Jika mendapat nikmat, kita sebaiknya ...",
     "options": [
-      "Sombong",
+      "Sombong tanpa peringatan tentang akhirat",
       "Bersyukur kepada Allah",
-      "Pamer",
-      "Mengejek teman"
+      "Pamer tanpa peringatan tentang akhirat",
+      "Mengejek teman tanpa peringatan tentang akhirat"
     ],
     "answer": 1,
     "explain": "Nikmat dari Allah harus disyukuri."
@@ -173,10 +173,10 @@
     "topic": "Surat Al-Falaq",
     "q": "Apa arti Al-Falaq?",
     "options": [
-      "Masa",
+      "Masa pada situasi yang berbeda",
       "Fajar atau subuh",
-      "Malam",
-      "Harta"
+      "Malam menurut versi yang berbeda",
+      "Harta pada situasi yang berbeda"
     ],
     "answer": 1,
     "explain": "Al-Falaq berarti waktu subuh atau fajar."
@@ -200,7 +200,7 @@
     "q": "Apa isi pokok Surat Al-Falaq?",
     "options": [
       "Memohon perlindungan kepada Allah dari kejahatan",
-      "Ajakan pamer",
+      "Ajakan pamer dalam contoh yang lain menurut pendapat yang berbeda",
       "Cerita permainan",
       "Mengumpulkan harta"
     ],
@@ -225,10 +225,10 @@
     "topic": "Amal Saleh dan Sikap Terpuji",
     "q": "Bagaimana sikap kepada orang tua?",
     "options": [
-      "Membentak",
+      "Membentak tanpa mengingat pentingnya sabar",
       "Hormat dan patuh dalam kebaikan",
-      "Mengabaikan",
-      "Mengejek"
+      "Mengabaikan tanpa mengingat pentingnya sabar",
+      "Mengejek tanpa mengingat pentingnya sabar"
     ],
     "answer": 1,
     "explain": "Kita harus menghormati orang tua."
@@ -241,7 +241,7 @@
       "Menyalahkan teman",
       "Meminta maaf",
       "Berbohong",
-      "Marah"
+      "Marah pada situasi yang berbeda"
     ],
     "answer": 1,
     "explain": "Meminta maaf adalah sikap terpuji."
@@ -252,9 +252,9 @@
     "q": "Jika teman berbagi makanan, kita mengucapkan ...",
     "options": [
       "Terima kasih",
-      "Pergi",
-      "Jangan",
-      "Diam"
+      "Pergi dalam contoh yang lain",
+      "Jangan menurut versi yang berbeda",
+      "Diam pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Ucapkan terima kasih saat menerima kebaikan."
@@ -343,9 +343,9 @@
     "q": "Mengapa kita perlu memotong kuku?",
     "options": [
       "Agar bersih dan tidak menyimpan kotoran",
-      "Agar panjang",
+      "Agar panjang dalam contoh yang lain menurut pendapat yang berbeda",
       "Untuk menggaruk teman",
-      "Agar kotor"
+      "Agar kotor pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Kuku yang bersih dan pendek membantu menjaga kebersihan."
@@ -356,9 +356,9 @@
     "q": "Apa arti Asmaul Husna?",
     "options": [
       "Nama-nama Allah yang indah",
-      "Nama malaikat",
-      "Nama nabi",
-      "Nama kitab"
+      "Nama malaikat dalam contoh yang lain",
+      "Nama nabi menurut versi yang berbeda",
+      "Nama kitab pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Asmaul Husna adalah nama-nama Allah yang indah dan baik."
@@ -409,8 +409,8 @@
     "options": [
       "Maha Pemberi Rezeki",
       "Maha Mengetahui",
-      "Maha Pengasih",
-      "Maha Merajai"
+      "Maha Pengasih menurut versi yang berbeda",
+      "Maha Merajai pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Ar-Razzaq artinya Maha Pemberi Rezeki."
@@ -422,7 +422,7 @@
     "options": [
       "Maha Mendengar",
       "Maha Mengetahui",
-      "Maha Suci",
+      "Maha Suci menurut versi yang berbeda",
       "Maha Pencipta"
     ],
     "answer": 1,
@@ -459,8 +459,8 @@
     "topic": "Kebersihan Sekolah",
     "q": "Di mana kita harus membuang sampah?",
     "options": [
-      "Di lantai",
-      "Di laci",
+      "Di lantai pada situasi yang berbeda",
+      "Di laci dalam contoh yang lain",
       "Di tempat sampah",
       "Di bawah meja"
     ],
@@ -473,7 +473,7 @@
     "q": "Kapan sebaiknya kita mencuci tangan?",
     "options": [
       "Sebelum makan dan setelah dari toilet",
-      "Tidak perlu",
+      "Tidak perlu dalam contoh yang lain menurut pendapat yang berbeda",
       "Hanya sebelum tidur",
       "Hanya saat mandi"
     ],
@@ -485,7 +485,7 @@
     "topic": "Kebersihan Sekolah",
     "q": "Siapa yang menjaga kebersihan kelas?",
     "options": [
-      "Guru saja",
+      "Guru saja pada situasi yang berbeda",
       "Petugas saja",
       "Semua warga kelas",
       "Ketua kelas saja"
@@ -498,10 +498,10 @@
     "topic": "Kebersihan Sekolah",
     "q": "Jika melihat sampah di lantai kelas, kita ...",
     "options": [
-      "Membiarkannya",
+      "Membiarkannya pada situasi yang berbeda",
       "Mengambil dan membuangnya",
-      "Menendangnya",
-      "Menutupinya"
+      "Menendangnya menurut versi yang berbeda",
+      "Menutupinya pada situasi yang berbeda"
     ],
     "answer": 1,
     "explain": "Ambil sampah dan buang ke tempat sampah."
@@ -525,9 +525,9 @@
     "q": "Salat Subuh dikerjakan pada waktu ...",
     "options": [
       "Pagi atau fajar",
-      "Siang",
-      "Sore",
-      "Malam"
+      "Siang tanpa mengingat pentingnya sabar",
+      "Sore tanpa mengingat pentingnya sabar",
+      "Malam tanpa mengingat pentingnya sabar"
     ],
     "answer": 0,
     "explain": "Subuh dikerjakan pada waktu fajar."
@@ -537,9 +537,9 @@
     "topic": "Salat Fardu",
     "q": "Salat Zuhur dikerjakan pada waktu ...",
     "options": [
-      "Pagi",
+      "Pagi pada situasi yang berbeda",
       "Tengah hari",
-      "Malam",
+      "Malam menurut versi yang berbeda",
       "Sebelum subuh"
     ],
     "answer": 1,
@@ -565,7 +565,7 @@
     "options": [
       "Matahari terbit",
       "Matahari terbenam",
-      "Tengah hari",
+      "Tengah hari menurut versi yang berbeda",
       "Menjelang subuh"
     ],
     "answer": 1,

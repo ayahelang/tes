@@ -5,9 +5,9 @@
     "q": "Gerakan non lokomotor adalah gerakan yang ...",
     "options": [
       "Dilakukan di tempat tanpa berpindah tempat",
-      "Selalu berlari jauh",
-      "Hanya dilakukan di air",
-      "Hanya memakai bola"
+      "Selalu berlari jauh sambil memindahkan posisi tubuh jauh",
+      "Hanya dilakukan di air sambil memindahkan posisi tubuh jauh",
+      "Hanya memakai bola sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Non lokomotor: tubuh bergerak tetapi tidak berpindah tempat (misalnya membungkuk, memutar badan)."
@@ -19,7 +19,7 @@
     "options": [
       "Membungkuk dan memutar tubuh di tempat",
       "Berlari mengelilingi lapangan",
-      "Berjalan ke depan terus",
+      "Berjalan ke depan terus sambil memindahkan posisi tubuh jauh",
       "Melompat pindah ke kotak lain"
     ],
     "answer": 0,
@@ -44,9 +44,9 @@
     "q": "Manakah yang BUKAN gerakan non lokomotor?",
     "options": [
       "Berlari dari garis start ke garis finish",
-      "Membungkuk di tempat",
-      "Memutar pinggang di tempat",
-      "Mengangkat lutut di tempat"
+      "Membungkuk di tempat sambil memindahkan posisi tubuh jauh",
+      "Memutar pinggang di tempat sambil memindahkan posisi tubuh jauh",
+      "Mengangkat lutut di tempat sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Berlari memindahkan tubuh ke tempat lain, jadi lokomotor, bukan non lokomotor."
@@ -57,9 +57,9 @@
     "q": "Variasi non lokomotor bisa dilakukan dengan mengubah ...",
     "options": [
       "Arah, tingkat (tinggi-rendah), dan kecepatan gerakan",
-      "Hanya warna baju",
-      "Hanya ukuran lapangan",
-      "Tidak bisa divariasikan"
+      "Hanya warna baju sambil memindahkan posisi tubuh jauh",
+      "Hanya ukuran lapangan sambil memindahkan posisi tubuh jauh",
+      "Tidak bisa divariasikan sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Variasi: arah, level (tinggi/sedang/rendah), dan tempo gerakan."
@@ -71,7 +71,7 @@
     "options": [
       "Duduk atau berlutut lalu memutar badan",
       "Melompat setinggi mungkin sambil lari",
-      "Memanjat tiang",
+      "Memanjat tiang menurut versi yang berbeda",
       "Berenang di kolam"
     ],
     "answer": 0,
@@ -83,9 +83,9 @@
     "q": "Gerakan manipulatif adalah gerakan yang ...",
     "options": [
       "Menggunakan atau mengendalikan benda (misalnya bola)",
-      "Hanya diam tanpa bergerak",
-      "Hanya tidur",
-      "Tidak boleh menyentuh apa pun"
+      "Hanya diam tanpa bergerak sambil memindahkan posisi tubuh jauh",
+      "Hanya tidur tanpa melibatkan gerakan tubuh sama",
+      "Tidak boleh menyentuh apa pun sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Manipulatif: mengontrol benda, seperti melempar, menangkap, menendang bola."
@@ -96,7 +96,7 @@
     "q": "Contoh gerakan manipulatif adalah ...",
     "options": [
       "Melempar dan menangkap bola",
-      "Berdiri diam tanpa benda",
+      "Berdiri diam tanpa benda menurut pendapat yang berbeda",
       "Hanya menarik napas",
       "Menutup mata saja"
     ],
@@ -122,9 +122,9 @@
     "q": "Variasi manipulatif melempar bola bisa dibedakan berdasarkan ...",
     "options": [
       "Jarak, arah, dan cara melempar (bawah/atas)",
-      "Hanya warna bola",
-      "Hanya merek sepatu",
-      "Tidak ada variasi"
+      "Hanya warna bola sambil memindahkan posisi tubuh jauh",
+      "Hanya merek sepatu sambil memindahkan posisi tubuh jauh",
+      "Tidak ada variasi sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Lemparan bisa divariasikan: jauh/dekat, kiri/kanan, dari bawah atau atas kepala."
@@ -135,9 +135,9 @@
     "q": "Menangkap bola dengan dua tangan di dada adalah contoh ...",
     "options": [
       "Manipulatif yang aman untuk pemula",
-      "Gerakan yang dilarang",
-      "Non lokomotor tanpa benda",
-      "Bukan olahraga"
+      "Gerakan yang dilarang sambil memindahkan posisi tubuh jauh",
+      "Non lokomotor tanpa benda sambil memindahkan posisi tubuh jauh",
+      "Bukan olahraga sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Menangkap dengan dua tangan membantu mengontrol bola dengan aman."
@@ -149,7 +149,7 @@
     "options": [
       "Variasi manipulatif",
       "Hanya teori tanpa praktik",
-      "Gerakan tidur",
+      "Gerakan tidur menurut versi yang berbeda",
       "Bukan gerak dominan"
     ],
     "answer": 0,
@@ -161,9 +161,9 @@
     "q": "Gerak dominan adalah ...",
     "options": [
       "Gerakan dasar yang sering dipakai dalam aktivitas jasmani",
-      "Gerakan yang tidak pernah dipakai",
-      "Hanya gerakan di air",
-      "Gerakan tanpa makna"
+      "Gerakan yang tidak pernah dipakai sambil memindahkan posisi tubuh jauh",
+      "Hanya gerakan di air sambil memindahkan posisi tubuh jauh",
+      "Gerakan tanpa makna yang hanya fokus pada istirahat total"
     ],
     "answer": 0,
     "explain": "Gerak dominan: gerakan dasar penting seperti lari, lompat, lempar, tangkap."
@@ -172,12 +172,11 @@
     "id": 14,
     "topic": "Gerak Dominan",
     "q": "Contoh gerak dominan lokomotor adalah ...",
-
     "options": [
       "Berlari dan melompat",
       "Hanya duduk diam",
       "Hanya membaca buku",
-      "Hanya menonton"
+      "Hanya menonton pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Lari dan lompat memindahkan tubuh = gerak dominan lokomotor."
@@ -201,9 +200,9 @@
     "q": "Mengapa anak perlu belajar gerak dominan?",
     "options": [
       "Sebagai dasar keterampilan bermain dan olahraga",
-      "Agar tidak boleh bermain",
-      "Agar tidak bergerak sama sekali",
-      "Hanya untuk orang dewasa"
+      "Agar tidak boleh bermain sambil memindahkan posisi tubuh jauh",
+      "Agar tidak bergerak sama sambil memindahkan posisi tubuh jauh",
+      "Hanya untuk orang dewasa sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Gerak dominan menjadi pondasi keterampilan olahraga selanjutnya."
@@ -214,7 +213,7 @@
     "q": "Berjalan, berlari, dan bergeser ke samping termasuk ...",
     "options": [
       "Gerak dominan lokomotor",
-      "Gerak tanpa perpindahan sama sekali",
+      "Gerak tanpa perpindahan sama",
       "Hanya manipulatif bola",
       "Bukan aktivitas jasmani"
     ],
@@ -227,9 +226,9 @@
     "q": "Memutar tubuh ke kiri dan ke kanan di tempat adalah contoh ...",
     "options": [
       "Variasi arah pada gerakan non lokomotor",
-      "Berlari marathon",
-      "Renang gaya bebas",
-      "Naik sepeda jauh"
+      "Berlari marathon sambil memindahkan posisi tubuh jauh",
+      "Renang gaya bebas sambil memindahkan posisi tubuh jauh",
+      "Naik sepeda jauh sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Memutar kiri-kanan = variasi arah tanpa berpindah tempat."
@@ -241,8 +240,8 @@
     "options": [
       "Manipulatif dengan kontrol pelan",
       "Non lokomotor tanpa benda",
-      "Gerakan yang salah",
-      "Bukan PJOK"
+      "Gerakan yang salah sambil memindahkan posisi tubuh jauh",
+      "Bukan PJOK sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Menggelindingkan bola tetap mengendalikan benda = manipulatif."
@@ -253,9 +252,9 @@
     "q": "Saat senam di tempat (tanpa pindah jauh) lalu melempar bola, kita memadukan ...",
     "options": [
       "Non lokomotor dan manipulatif",
-      "Hanya tidur",
-      "Hanya teori",
-      "Tanpa gerakan sama sekali"
+      "Hanya tidur dalam contoh yang lain",
+      "Hanya teori menurut versi yang berbeda",
+      "Tanpa gerakan sama"
     ],
     "answer": 0,
     "explain": "Gerakan di tempat + mengontrol bola = non lokomotor + manipulatif."
@@ -266,9 +265,9 @@
     "q": "Mengangkat kedua lengan ke atas lalu ke samping di tempat melatih ...",
     "options": [
       "Kontrol tubuh dan variasi non lokomotor",
-      "Hanya kecepatan lari",
-      "Hanya renang",
-      "Tidak ada manfaat"
+      "Hanya kecepatan lari sambil memindahkan posisi tubuh jauh",
+      "Hanya renang sambil memindahkan posisi tubuh jauh",
+      "Tidak ada manfaat sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Gerakan lengan di tempat melatih koordinasi dan kontrol tubuh."
@@ -292,9 +291,9 @@
     "q": "Melompat di tempat dengan dua kaki termasuk gerak dominan yang bisa divariasikan dengan ...",
     "options": [
       "Lompatan rendah atau lebih tinggi",
-      "Hanya duduk",
-      "Hanya berbaring",
-      "Tidak bisa divariasikan"
+      "Hanya duduk sambil memindahkan posisi tubuh jauh",
+      "Hanya berbaring sambil memindahkan posisi tubuh jauh",
+      "Tidak bisa divariasikan sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Tinggi lompatan bisa diubah sebagai variasi."
@@ -305,9 +304,9 @@
     "q": "Sikap tubuh tegak lalu membungkuk perlahan di tempat membantu ...",
     "options": [
       "Kelenturan dan kontrol gerakan non lokomotor",
-      "Hanya kecepatan sprint",
-      "Hanya melempar jauh",
-      "Tidak berhubungan dengan PJOK"
+      "Hanya kecepatan sprint sambil memindahkan posisi tubuh jauh",
+      "Hanya melempar jauh sambil memindahkan posisi tubuh jauh",
+      "Tidak berhubungan dengan PJOK sambil memindahkan posisi tubuh jauh"
     ],
     "answer": 0,
     "explain": "Membungkuk di tempat melatih kelenturan dan kontrol."
@@ -318,7 +317,7 @@
     "q": "Dalam permainan sederhana di kelas 2, gerak dominan yang sering muncul adalah ...",
     "options": [
       "Lari, lompat, lempar, dan tangkap",
-      "Hanya menulis di buku",
+      "Hanya menulis di buku sambil memindahkan posisi tubuh jauh",
       "Hanya duduk diam seharian",
       "Hanya menyanyi tanpa gerak"
     ],

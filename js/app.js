@@ -755,11 +755,30 @@ function getAttemptInfo(subjectId) {
     return null;
   }
   const latest = list[list.length - 1];
+  // Skor "terbaik": (1) jawaban benar terbanyak, (2) jumlah soal terbanyak,
+  // (3) jika masih sama → tanggal TERLAMA (paling tua).
+  function attemptRank(a) {
+    const correct = Number(a.correct) || 0;
+    const total = Number(a.total) || 0;
+    const ts = a.at ? new Date(a.at).getTime() : 0;
+    const time = isNaN(ts) ? Number.MAX_SAFE_INTEGER : ts; // tanpa tanggal = dianggap baru
+    return { correct, total, time };
+  }
+  function isBetter(a, b) {
+    const A = attemptRank(a), B = attemptRank(b);
+    if (A.correct !== B.correct) return A.correct > B.correct;
+    if (A.total !== B.total) return A.total > B.total;
+    return A.time < B.time; // lebih tua menang
+  }
   let best = list[0];
   for (let i = 1; i < list.length; i++) {
-    if ((list[i].score || 0) > (best.score || 0)) best = list[i];
+    if (isBetter(list[i], best)) best = list[i];
   }
-  const showBest = list.length > 1 && (best.score || 0) > (latest.score || 0);
+  const showBest = list.length > 1 && (
+    (Number(best.correct) || 0) !== (Number(latest.correct) || 0) ||
+    (Number(best.total) || 0) !== (Number(latest.total) || 0) ||
+    (Number(best.score) || 0) !== (Number(latest.score) || 0)
+  );
   return { latest, best, showBest, count: list.length, hasBestOnly: false };
 }
 

@@ -5,7 +5,7 @@
     "q": "Taawuz adalah ...",
     "options": [
       "Mohon perlindungan kepada Allah dari godaan setan",
-      "Doa sebelum makan saja",
+      "Doa sebelum makan saja menurut pendapat yang berbeda",
       "Nama surah dalam Al-Qur'an",
       "Ucapan terima kasih kepada guru"
     ],
@@ -18,7 +18,7 @@
     "q": "Bacaan taawuz adalah ...",
     "options": [
       "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
-      "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ menurut pendapat yang berbeda",
       "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
       "سُبْحَانَ اللَّهِ"
     ],
@@ -44,7 +44,7 @@
     "q": "Manfaat membaca taawuz antara lain ...",
     "options": [
       "Dilindungi Allah dari godaan setan",
-      "Membuat lupa mengaji",
+      "Membuat lupa mengaji menurut pendapat yang berbeda",
       "Mengganti kewajiban salat",
       "Supaya tidak perlu belajar"
     ],
@@ -70,7 +70,7 @@
     "q": "Mengapa kita perlu berlindung dari setan?",
     "options": [
       "Karena setan menggoda manusia agar berbuat buruk",
-      "Karena setan selalu menolong manusia",
+      "Karena setan selalu menolong manusia menurut pendapat yang berbeda",
       "Karena setan tidak ada",
       "Karena setan mengajarkan kebaikan"
     ],
@@ -83,7 +83,7 @@
     "q": "Kalimat yang tepat tentang taawuz adalah ...",
     "options": [
       "Taawuz memohon perlindungan kepada Allah",
-      "Taawuz adalah nama malaikat",
+      "Taawuz adalah nama malaikat menurut pendapat yang berbeda",
       "Taawuz hanya dibaca saat makan",
       "Taawuz artinya mengucapkan salam"
     ],
@@ -96,7 +96,7 @@
     "q": "Asmaul Husna adalah ...",
     "options": [
       "Nama-nama indah milik Allah SWT",
-      "Nama-nama nabi saja",
+      "Nama-nama nabi saja menurut pendapat yang berbeda",
       "Nama surah pendek saja",
       "Nama sahabat Rasulullah saja"
     ],
@@ -122,7 +122,7 @@
     "q": "Arti Asmaul Husna Al-Mu'min adalah ...",
     "options": [
       "Yang Maha Memberi Keamanan / Yang Maha Memelihara keamanan",
-      "Yang Maha Pengasih",
+      "Yang Maha Pengasih menurut pendapat yang berbeda",
       "Yang Maha Mendengar",
       "Yang Maha Melihat"
     ],
@@ -135,7 +135,7 @@
     "q": "Meneladani Asmaul Husna Al-Mu'min di sekolah bisa dengan ...",
     "options": [
       "Menjaga keamanan teman dan tidak menakut-nakuti",
-      "Mengganggu teman saat belajar",
+      "Mengganggu teman saat belajar menurut pendapat yang berbeda",
       "Mengambil barang teman",
       "Berbohong kepada guru"
     ],
@@ -148,7 +148,7 @@
     "q": "Arti Asmaul Husna As-Salam adalah ...",
     "options": [
       "Yang Maha Sejahtera / Yang Maha Pemberi keselamatan",
-      "Yang Maha Membalas",
+      "Yang Maha Membalas menurut pendapat yang berbeda",
       "Yang Maha Keras",
       "Yang Maha Menyiksa"
     ],
@@ -161,7 +161,7 @@
     "q": "Meneladani Asmaul Husna As-Salam di sekolah berarti ...",
     "options": [
       "Menjaga kedamaian, tidak berkelahi, dan menyebarkan salam",
-      "Ribut di kelas terus-menerus",
+      "Ribut di kelas terus-menerus menurut pendapat yang berbeda",
       "Mengolok-olok teman",
       "Tidak mau menyapa guru"
     ],
@@ -200,7 +200,7 @@
     "q": "Adab ketika bersin yang dianjurkan adalah ...",
     "options": [
       "Menutup mulut/hidung dan mengucapkan alhamdulillah",
-      "Membuka mulut lebar ke arah teman",
+      "Membuka mulut lebar ke arah teman menurut pendapat yang berbeda",
       "Tertawa keras tanpa ucapan",
       "Langsung lari dari tempat duduk"
     ],
@@ -215,7 +215,7 @@
       "الْحَمْدُ لِلَّهِ (Alhamdulillah)",
       "أَعُوذُ بِاللَّهِ",
       "السَّلَامُ عَلَيْكُمْ",
-      "إِنَّا لِلَّهِ"
+      "إِنَّا لِلَّهِ pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Orang yang bersin mengucapkan Alhamdulillah."
@@ -239,7 +239,7 @@
     "q": "Jawaban orang yang mendengar temannya bersin (setelah Alhamdulillah) adalah ...",
     "options": [
       "يَرْحَمُكَ اللَّهُ (Yarhamukallah)",
-      "وَعَلَيْكُمُ السَّلَامُ",
+      "وَعَلَيْكُمُ السَّلَامُ menurut pendapat yang berbeda",
       "آمِينَ saja tanpa arti",
       "Tidak perlu menjawab"
     ],
@@ -253,8 +253,8 @@
     "options": [
       "Semoga Allah merahmatimu",
       "Segala puji bagi Allah",
-      "Selamat pagi",
-      "Terima kasih"
+      "Selamat pagi menurut versi yang berbeda",
+      "Terima kasih pada situasi yang berbeda"
     ],
     "answer": 0,
     "explain": "Yarhamukallah = semoga Allah merahmatimu."
@@ -265,7 +265,7 @@
     "q": "Setelah dijawab Yarhamukallah, orang yang bersin menganjurkan menjawab ...",
     "options": [
       "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ (Yahdikumullah wa yushlihu balakum)",
-      "Assalamu'alaikum saja",
+      "Assalamu'alaikum saja menurut pendapat yang berbeda",
       "Tidak ada jawaban lanjutan",
       "Alhamdulillah lagi tanpa makna"
     ],
@@ -291,9 +291,9 @@
     "q": "Mengapa saat menguap mulut ditutup?",
     "options": [
       "Supaya lebih sopan dan menjaga adab",
-      "Supaya teman tertawa",
+      "Supaya teman tertawa menurut pendapat yang berbeda",
       "Supaya tidak perlu belajar",
-      "Tidak ada alasan sama sekali"
+      "Tidak ada alasan sama"
     ],
     "answer": 0,
     "explain": "Menutup mulut saat menguap adalah adab kesopanan."
@@ -304,7 +304,7 @@
     "q": "Sikap jujur artinya ...",
     "options": [
       "Mengatakan dan berbuat sesuai kebenaran",
-      "Berbohong agar tidak dimarahi",
+      "Berbohong agar tidak dimarahi menurut pendapat yang berbeda",
       "Menyontek saat ulangan",
       "Menyembunyikan kesalahan dengan dusta"
     ],
@@ -317,7 +317,7 @@
     "q": "Contoh sikap jujur di sekolah adalah ...",
     "options": [
       "Mengakui kesalahan dan tidak menyontek",
-      "Menyalin jawaban teman diam-diam",
+      "Menyalin jawaban teman diam-diam menurut pendapat yang berbeda",
       "Berbohong kepada guru",
       "Menuduh teman tanpa bukti"
     ],
@@ -330,7 +330,7 @@
     "q": "Sikap terima kasih kepada guru di sekolah dapat ditunjukkan dengan ...",
     "options": [
       "Mengucapkan terima kasih dan memperhatikan pelajaran",
-      "Ribut saat guru menjelaskan",
+      "Ribut saat guru menjelaskan menurut pendapat yang berbeda",
       "Tidak menyapa guru",
       "Membuang sampah di kelas"
     ],
@@ -343,7 +343,7 @@
     "q": "Mengucapkan 'jazakallahu khairan' kepada guru berarti ...",
     "options": [
       "Semoga Allah membalasmu dengan kebaikan",
-      "Saya tidak suka pelajaran ini",
+      "Saya tidak suka pelajaran ini menurut pendapat yang berbeda",
       "Saya ingin pulang cepat",
       "Tidak ada artinya"
     ],
@@ -356,7 +356,7 @@
     "q": "Pengertian rendah hati adalah ...",
     "options": [
       "Tidak sombong dan tidak merasa lebih hebat dari orang lain",
-      "Membanggakan diri di depan teman",
+      "Membanggakan diri di depan teman menurut pendapat yang berbeda",
       "Menghina teman yang nilainya kurang",
       "Menolak semua bantuan orang"
     ],
@@ -369,7 +369,7 @@
     "q": "Contoh perilaku rendah hati di kelas adalah ...",
     "options": [
       "Membantu teman yang kesulitan tanpa pamer",
-      "Menyombongkan nilai tertinggi",
+      "Menyombongkan nilai tertinggi menurut pendapat yang berbeda",
       "Menolak kerja kelompok",
       "Mengejek teman yang salah"
     ],
