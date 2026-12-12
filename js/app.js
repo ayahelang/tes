@@ -911,7 +911,7 @@ function renderSubjects(resetPage) {
   }
 }
 
-/** Klik badge nilai di card → layar hasil seperti selesai mengerjakan */
+/** Klik badge nilai di card → layar hasil penuh (ucapan + confetti + waktu) */
 function openScoreResultFromCard(subjectId) {
   const sub = (CONFIG.SUBJECTS || []).find(s => s.id === subjectId);
   if (!sub) return;
@@ -926,30 +926,69 @@ function openScoreResultFromCard(subjectId) {
   const bad = Math.max(0, total - good);
   const star = score === 100 ? 5 : score >= 80 ? 4 : score >= 60 ? 3 : score >= 40 ? 2 : 1;
   const nama = (currentUser && currentUser.name) || "Siswa";
+  const mapelLabel = (sub.emoji ? sub.emoji + " " : "") + sub.name;
 
   $("score").textContent = score;
   $("right").textContent = total ? good : "-";
   $("wrong").textContent = total ? bad : "-";
   $("earned").textContent = "⭐".repeat(star);
+
   $("resultTitle").textContent = score === 100 ? `MasyaAllah, ${nama}!`
     : score >= 80 ? `Hebat sekali, ${nama}!`
     : score >= 60 ? `Bagus, ${nama}!`
-    : `Hasil latihan ${sub.name}`;
-  $("message").textContent = total
-    ? (`Skor tersimpan untuk ${sub.name}: ${good} benar dari ${total} soal.` +
-       (att.showBest ? ` Skor terbaik: ${att.best.score}%.` : ""))
-    : (`Skor terbaik ${sub.name}: ${score}%.`);
+    : `Kamu hebat karena sudah mencoba, ${nama}!`;
 
-  // Tanpa set soal aktif: nonaktifkan ulangi yang butuh last[]
+  let msg = score === 100 ? "Semua jawaban benar! Terus pertahankan semangat belajarmu!"
+    : score >= 80 ? "Hasil yang membanggakan! Sedikit lagi menuju nilai sempurna."
+    : score >= 60 ? "Kamu sudah belajar banyak. Yuk, perbaiki beberapa soal."
+    : "Tidak apa-apa. Kita belajar pelan-pelan bersama. Kamu pasti bisa!";
+  msg += " · Mapel: " + mapelLabel;
+  if (total) msg += ` · ${good} benar dari ${total} soal`;
+  if (att.showBest && att.best && (att.best.score || 0) > score) {
+    msg += ` · Skor terbaik: ${att.best.score}%`;
+  }
+  $("message").textContent = msg;
+
+  const atEl = $("resultAchievedAt");
+  if (atEl) {
+    const when = entry.at ? new Date(entry.at) : null;
+    if (when && !isNaN(when.getTime())) {
+      const tanggal = when.toLocaleDateString("id-ID", {
+        weekday: "long", day: "numeric", month: "long", year: "numeric"
+      });
+      const jam = when.toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" });
+      atEl.hidden = false;
+      atEl.textContent = "📅 Dicapai: " + tanggal + " · ⏰ " + jam;
+    } else {
+      atEl.hidden = false;
+      atEl.textContent = "📅 Skor tersimpan di riwayat latihanmu";
+    }
+  }
+
   if ($("retry")) {
     $("retry").disabled = true;
     $("retry").textContent = "Buka mapel untuk latihan lagi";
   }
+  if ($("review")) $("review").disabled = true;
   last = [];
   set = [];
   bank = [];
   page("result");
-  if (score >= 80) confetti();
+  confetti();
+  if (score >= 80) tone("win");
+  else tone("finish");
+}
+
+function setResultAchievedNow() {
+  const atEl = $("resultAchievedAt");
+  if (!atEl) return;
+  const when = new Date();
+  const tanggal = when.toLocaleDateString("id-ID", {
+    weekday: "long", day: "numeric", month: "long", year: "numeric"
+  });
+  const jam = when.toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" });
+  atEl.hidden = false;
+  atEl.textContent = "📅 Dicapai: " + tanggal + " · ⏰ " + jam;
 }
 
 
@@ -1687,6 +1726,8 @@ async function finish() {
   } catch (e) {}
   hideLoading();
 
+  if ($("review")) $("review").disabled = false;
+  setResultAchievedNow();
   page("result");
   if (score >= 80) { confetti(); tone("win"); } else tone("finish");
   loadHall();
@@ -2464,23 +2505,30 @@ function init() {
   $("btnAll").onclick = () => start(bank, "Semua Materi " + currentSubject.name);
   $("btnTen").onclick = () => start(mix(bank).slice(0, 10), "Tantangan 10 Soal");
   $("btnBackSubject").onclick = () => { try { renderSubjects(); } catch (e) {} page("home"); };
+  $("btnHomeFromSubject") && ($("btnHomeFromSubject").onclick = () => page("home"));
   $("homeBtn").onclick = () => {
-    if (confirm("Simpan progres & kembali? Kamu bisa lanjut nanti.")) {
-      saveProgress();
-      page("subjectHome");
+    if (confirm("Simpan progres & kembali ke beranda? Kamu bisa lanjut nanti.")) {
+      saveProgress({ immediate: true });
+      page("home");
+      try { renderSubjects(); } catch (e) {}
     }
   };
 
   $("next").onclick = next;
   $("review").onclick = review;
   $("retry").onclick = () => start(last.filter(x => !x.ok).map(x => x.q), "Ulangi Soal yang Salah");
-  $("again").onclick = () => start(bank, "Semua Materi");
+  $("again").onclick = () => {
+    if (bank && bank.length) start(bank, "Semua Materi");
+    else page("home");
+  };
+  $("btnResultHome") && ($("btnResultHome").onclick = () => { try { renderSubjects(); } catch (e) {} page("home"); });
   $("back").onclick = () => page("result");
   $("return").onclick = () => { try { renderSubjects(); } catch (e) {} page("home"); };
 
   $("btnAdminEntry").onclick = showAdmin;
   $("btnAdminLogin").onclick = doAdminLogin;
   $("btnAdminCancel").onclick = () => showAuth("login");
+  $("btnAdminHome") && ($("btnAdminHome").onclick = () => { page("home"); });
   $("btnAdminLogout").onclick = adminLogout;
   $("btnRefreshUsers").onclick = loadAdminUsers;
   $("btnRefreshScores").onclick = loadAdminScores;

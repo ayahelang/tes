@@ -128,7 +128,10 @@
 
   <!-- SUBJECT HOME -->
   <section id="subjectHome" class="screen">
-    <button class="light" id="btnBackSubject">← Semua Mapel</button>
+    <div class="nav-back-row">
+      <button class="light" id="btnBackSubject">← Semua Mapel</button>
+      <button class="light" id="btnHomeFromSubject">🏡 Beranda</button>
+    </div>
     <div class="hero small">
       <div>
         <h1 id="subjectTitle">Mapel</h1>
@@ -180,6 +183,7 @@
       <small>PETUALANGAN SELESAI</small>
       <h1 id="resultTitle">Hebat!</h1>
       <p id="message"></p>
+      <p id="resultAchievedAt" class="fine result-achieved" hidden></p>
       <div class="score"><b id="score">100</b><small>NILAI</small></div>
       <div class="summary">
         <div><b id="right">0</b>✅ Benar</div>
@@ -191,6 +195,7 @@
         <button class="light" id="review">🔎 Lihat pembahasan</button>
         <button class="light" id="retry">💪 Coba soal yang salah</button>
         <button class="outline" id="again">🔁 Main lagi</button>
+        <button class="light" id="btnResultHome">🏡 Beranda</button>
       </div>
     </article>
   </section>
@@ -200,7 +205,7 @@
     <button class="light" id="back">← Hasil</button>
     <h2>Yuk, kita periksa!</h2>
     <div id="reviews" class="reviews"></div>
-    <button class="primary next" id="return">🏡 Kembali</button>
+    <button class="primary next" id="return">🏡 Beranda</button>
   </section>
 
   <!-- HALL OF FAME -->
@@ -226,7 +231,7 @@
 
   <!-- GUIDE -->
   <section id="guide" class="screen">
-    <button class="light" id="btnGuideBack">← Kembali</button>
+    <button class="light" id="btnGuideBack">← Beranda</button>
     <div class="guide-card">
       <h2>❓ Panduan Penggunaan</h2>
       <ol class="guide-list">
@@ -290,6 +295,7 @@
   <section id="admin" class="screen">
     <div class="admin-header">
       <h2>🔐 Panel Admin</h2>
+      <button class="light" id="btnAdminHome">← Beranda</button>
       <button class="light" id="btnAdminLogout">Keluar Admin</button>
     </div>
 
