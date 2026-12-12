@@ -945,17 +945,25 @@ function fillResultIdentity(sub, opts) {
   if (m.kelas != null) parts.push("Kelas " + m.kelas);
   if (m.sem) parts.push("Semester " + m.sem);
   if (metaEl) metaEl.textContent = parts.length ? parts.join(" · ") : (m.label || "");
-  // Ringkas materi: desc mapel, atau topik dari set/last
-  let desc = (sub.desc || "").trim();
-  if (!desc && opts.topics && opts.topics.length) {
-    desc = "Materi: " + opts.topics.slice(0, 4).join(", ");
-    if (opts.topics.length > 4) desc += "…";
-  } else if (!desc && last && last.length) {
-    const tops = [...new Set(last.map(a => a.q && a.q.topic).filter(Boolean))];
-    if (tops.length) {
-      desc = "Materi: " + tops.slice(0, 4).join(", ");
-      if (tops.length > 4) desc += "…";
-    }
+  // Ringkas materi: gabung desc mapel + topik soal yang dikerjakan
+  const tops = [];
+  if (opts.topics && opts.topics.length) {
+    opts.topics.forEach(x => { if (x && !tops.includes(x)) tops.push(x); });
+  } else if (last && last.length) {
+    last.forEach(a => {
+      const tp = a.q && a.q.topic;
+      if (tp && !tops.includes(tp)) tops.push(tp);
+    });
+  } else if (typeof set !== "undefined" && set && set.length) {
+    set.forEach(q => {
+      if (q && q.topic && !tops.includes(q.topic)) tops.push(q.topic);
+    });
+  }
+  const baseDesc = (sub.desc || "").trim();
+  let desc = baseDesc;
+  if (tops.length) {
+    const topLine = tops.slice(0, 5).join(", ") + (tops.length > 5 ? "…" : "");
+    desc = baseDesc ? (baseDesc + " · " + topLine) : ("Materi: " + topLine);
   }
   if (descEl) {
     if (desc) {
@@ -965,6 +973,10 @@ function fillResultIdentity(sub, opts) {
       descEl.hidden = true;
       descEl.textContent = "";
     }
+  }
+  // Pastikan meta jenjang/kelas selalu terisi
+  if (metaEl && !metaEl.textContent) {
+    metaEl.textContent = m.label || "";
   }
 }
 
@@ -1808,8 +1820,11 @@ async function finish() {
     : "Tidak apa-apa. Kita belajar pelan-pelan bersama. Kamu pasti bisa!") + mergedNote;
 
   if ($("retry")) {
-    $("retry").textContent = bad ? `💪 Coba ${bad} soal yang salah` : "🌟 Semua benar! Main lagi";
     $("retry").disabled = !bad;
+    $("retry").title = bad ? ("Coba " + bad + " soal yang masih salah") : "Semua benar";
+    const rl = $("retryLabel");
+    if (rl) rl.textContent = bad ? ("Latihan " + bad) : "OK";
+    else $("retry").textContent = bad ? ("💪 Coba " + bad + " soal yang salah") : "🌟 Semua benar! Main lagi";
   }
   const ws = $("wrongSummary");
   if (ws) {
@@ -2604,6 +2619,11 @@ function init() {
   };
   $("btnShare").onclick = shareWA;
   $("btnShareResult") && ($("btnShareResult").onclick = shareResultWA);
+  $("btnResultOpenSubject") && ($("btnResultOpenSubject").onclick = async () => {
+    const sid = window.__resultSubjectId || (currentSubject && currentSubject.id);
+    if (sid) await selectSubject(sid);
+    else page("home");
+  });
   $("btnPause") && ($("btnPause").onclick = pauseQuiz);
   $("btnResumeYes") && ($("btnResumeYes").onclick = async () => {
     $("resumeModal").classList.remove("show");

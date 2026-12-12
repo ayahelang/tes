@@ -1,0 +1,12 @@
+Upload ke path sama di repo ayahelang/tes:
+
+  index.html     → root
+  js/app.js      → js/
+  css/style.css  → css/
+
+Perubahan:
+- Card hasil hemat vertikal; mobile portrait-friendly
+- Tombol aksi ringkas ikon: Bagikan / Bahas / Latihan / Ulang / Mapel (warna beda, serasi)
+- Info jenjang·kelas·semester + materi yang diujikan ditampilkan
+- Tombol "Perlu latihan" / Latihan N aktif untuk soal yang salah
+- Navigasi beranda hanya di header (🏡 kiri speaker)
