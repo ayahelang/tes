@@ -306,6 +306,8 @@
         <label style="margin-top:12px;display:block">Mata pelajaran</label>
         <div id="reqSubjectSelect" class="cselect" data-placeholder="Pilih atau ketik mapel baru..."></div>
         <p class="fine" style="text-align:left;margin:6px 0 0">Boleh ketik nama mapel baru jika belum ada di daftar.</p>
+        <label style="margin-top:12px;display:block">Nomor WA Anda (opsional, agar admin bisa balas)</label>
+        <input id="reqWa" type="tel" inputmode="numeric" placeholder="08… atau 628…" maxlength="20" style="width:100%;margin-top:6px">
         <label style="margin-top:12px;display:block">Catatan / ringkas kisi-kisi (opsional)</label>
         <textarea id="reqNote" rows="3" placeholder="Contoh: 20 soal PG tentang Surat Al-Falaq untuk kelas 2 SD semester ganjil" maxlength="500"></textarea>
         <button id="btnSendRequestWA" class="primary" style="width:100%;margin-top:14px">💬 Lanjut ke WhatsApp Admin</button>
@@ -339,6 +341,7 @@
       <div class="admin-tabs">
         <button class="tab active" data-tab="users">👥 Users</button>
         <button class="tab" data-tab="scores">📊 Scores</button>
+        <button class="tab" data-tab="requests">📨 Request Soal</button>
         <button class="tab" data-tab="config">⚙️ Config</button>
       </div>
 
@@ -439,6 +442,66 @@
             </thead>
             <tbody></tbody>
           </table>
+        </div>
+      </div>
+
+      <div id="tab-requests" class="tab-panel">
+        <div class="admin-toolbar">
+          <button id="btnRefreshRequests" class="light">🔄 Refresh</button>
+        </div>
+        <p id="reqAdminMsg" class="fine" style="text-align:left;margin:0 0 8px"></p>
+        <div class="admin-field">
+          <label for="reqPickSelect">Pilih permintaan tersimpan</label>
+          <select id="reqPickSelect" style="width:100%;padding:10px;border-radius:10px;border:1.5px solid #cbd5e1;font:inherit;font-weight:700"></select>
+        </div>
+        <div class="notify-form">
+          <h3 style="margin:16px 0 8px;font-size:16px">📢 Kabari user — soal sudah ditambahkan</h3>
+          <div class="admin-field">
+            <label>Nama pemohon</label>
+            <input id="notifyName" type="text" placeholder="Nama siswa">
+          </div>
+          <div class="admin-field">
+            <label>Jenjang / kelas</label>
+            <input id="notifyKelas" type="text" placeholder="Contoh: SD Kelas 4">
+          </div>
+          <div class="admin-field">
+            <label>Semester</label>
+            <input id="notifySemester" type="text" placeholder="Ganjil / Genap">
+          </div>
+          <div class="admin-field">
+            <label>Mapel (teks)</label>
+            <input id="notifyMapel" type="text" placeholder="Nama mapel">
+          </div>
+          <div class="admin-field">
+            <label>Mapel di aplikasi (opsional, untuk kartu)</label>
+            <select id="notifySubjectId" style="width:100%;padding:10px;border-radius:10px;border:1.5px solid #cbd5e1;font:inherit">
+              <option value="">— pilih mapel di app —</option>
+            </select>
+          </div>
+          <div class="admin-field">
+            <label>Nomor WA penerima</label>
+            <input id="notifyWa" type="tel" inputmode="numeric" placeholder="62812… (wajib)">
+          </div>
+          <div class="admin-field">
+            <label>Template pesan</label>
+            <select id="notifyTemplate" style="width:100%;padding:10px;border-radius:10px;border:1.5px solid #cbd5e1;font:inherit">
+              <option value="added">Soal sudah berhasil ditambahkan</option>
+              <option value="processing">Sedang diproses</option>
+            </select>
+          </div>
+          <div class="admin-field">
+            <label>Pesan WhatsApp</label>
+            <textarea id="notifyMsg" rows="7" placeholder="Pesan akan terisi otomatis"></textarea>
+            <button type="button" id="btnBuildNotifyMsg" class="light" style="margin-top:8px">🔄 Susun ulang pesan</button>
+          </div>
+          <div class="admin-field">
+            <label>Pratinjau kartu header soal</label>
+            <div id="notifyCardPreview" class="notify-card-preview"></div>
+          </div>
+          <div class="admin-actions-row">
+            <button id="btnSendNotifyWA" class="primary">💬 Unduh kartu + buka WhatsApp</button>
+          </div>
+          <p class="fine">Kartu PNG diunduh otomatis; lampirkan manual di chat WA (batasan browser).</p>
         </div>
       </div>
 

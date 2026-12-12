@@ -47,6 +47,7 @@ function bootstrapNewSpreadsheet_(ss) {
   ensureSheetHeaders_(ss, 'Config', ['key', 'value', 'updated_at']);
   ensureSheetHeaders_(ss, 'Questions', ['id', 'subject', 'topic', 'q', 'options_json', 'answer', 'explain', 'active', 'updated_at']);
   ensureSheetHeaders_(ss, 'Progress', ['user_id', 'subject_id', 'subject_name', 'label', 'pos', 'answered_count', 'payload_json', 'saved_at']);
+  ensureSheetHeaders_(ss, 'QuestionRequests', ['id', 'user_id', 'name', 'kelas', 'semester', 'mapel', 'note', 'wa', 'status', 'created_at']);
   const cfg = ss.getSheetByName('Config');
   if (cfg.getLastRow() < 2) {
     cfg.appendRow(['paid_subjects', '[]', new Date().toISOString()]);
@@ -85,6 +86,7 @@ function ensureSheets() {
   ensureSheetHeaders_(ss, 'Config', ['key', 'value', 'updated_at']);
   ensureSheetHeaders_(ss, 'Questions', ['id', 'subject', 'topic', 'q', 'options_json', 'answer', 'explain', 'active', 'updated_at']);
   ensureSheetHeaders_(ss, 'Progress', ['user_id', 'subject_id', 'subject_name', 'label', 'pos', 'answered_count', 'payload_json', 'saved_at']);
+  ensureSheetHeaders_(ss, 'QuestionRequests', ['id', 'user_id', 'name', 'kelas', 'semester', 'mapel', 'note', 'wa', 'status', 'created_at']);
   return ss;
 }
 
@@ -119,6 +121,9 @@ function normalizeAction_(raw) {
     login: 'login',
     updateprofile: 'updateProfile',
     submitscore: 'submitScore',
+    submitquestionrequest: 'submitQuestionRequest',
+    listquestionrequests: 'listQuestionRequests',
+    markquestionrequestdone: 'markQuestionRequestDone',
     halloffame: 'hallOfFame',
     myscores: 'myScores',
     getconfig: 'getConfig',
@@ -179,6 +184,9 @@ function handle_(e, method) {
       case 'login':              return login_(body);
       case 'updateProfile':      return updateProfile_(body);
       case 'submitScore':        return submitScore_(body);
+      case 'submitQuestionRequest': return submitQuestionRequest_(body);
+      case 'listQuestionRequests': return listQuestionRequests_(body);
+      case 'markQuestionRequestDone': return markQuestionRequestDone_(body);
       case 'hallOfFame':         return hallOfFame_(body);
       case 'myScores':           return myScores_(body);
       case 'saveProgress':       return saveProgress_(body);
@@ -1091,5 +1099,66 @@ function clearProgressCloud_(body) {
     }
   }
   return jsonOut({ ok: true, deleted: false });
+}
+
+
+/* ========== Question Requests ========== */
+function submitQuestionRequest_(body) {
+  const ss = getSS();
+  ensureSheetHeaders_(ss, 'QuestionRequests', ['id', 'user_id', 'name', 'kelas', 'semester', 'mapel', 'note', 'wa', 'status', 'created_at']);
+  const sh = ss.getSheetByName('QuestionRequests');
+  const id = Utilities.getUuid();
+  const ts = nowISO();
+  const name = String(body.name || '').trim();
+  const kelas = String(body.kelas || '').trim();
+  const semester = String(body.semester || '').trim();
+  const mapel = String(body.mapel || '').trim();
+  const note = String(body.note || '').trim();
+  const wa = String(body.wa || '').trim();
+  const userId = body.userId || '';
+  if (!name || !kelas || !mapel) return jsonOut({ ok: false, error: 'Data permintaan tidak lengkap' });
+  sh.appendRow([id, userId, name, kelas, semester, mapel, note, wa, 'open', ts]);
+  return jsonOut({ ok: true, id: id });
+}
+
+function listQuestionRequests_(body) {
+  const deny = requireAdmin_(body);
+  if (deny) return deny;
+  const ss = getSS();
+  ensureSheetHeaders_(ss, 'QuestionRequests', ['id', 'user_id', 'name', 'kelas', 'semester', 'mapel', 'note', 'wa', 'status', 'created_at']);
+  const sh = ss.getSheetByName('QuestionRequests');
+  const data = sh.getDataRange().getValues();
+  const rows = data.slice(1).map(r => ({
+    id: r[0],
+    userId: r[1],
+    name: r[2],
+    kelas: r[3],
+    semester: r[4],
+    mapel: r[5],
+    note: r[6],
+    wa: r[7],
+    status: r[8],
+    created_at: r[9]
+  })).sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
+  return jsonOut({ ok: true, requests: rows.slice(0, 200) });
+}
+
+function markQuestionRequestDone_(body) {
+  const deny = requireAdmin_(body);
+  if (deny) return deny;
+  const id = body.id;
+  if (!id) return jsonOut({ ok: false, error: 'id wajib' });
+  const ss = getSS();
+  const sh = ss.getSheetByName('QuestionRequests');
+  if (!sh) return jsonOut({ ok: false, error: 'Sheet tidak ada' });
+  const data = sh.getDataRange().getValues();
+  for (let i = 1; i < data.length; i++) {
+    if (String(data[i][0]) === String(id)) {
+      sh.getRange(i + 1, 9).setValue('done');
+      if (body.wa) sh.getRange(i + 1, 8).setValue(String(body.wa));
+      return jsonOut({ ok: true });
+    }
+  }
+  return jsonOut({ ok: false, error: 'Permintaan tidak ditemukan' });
 }
 

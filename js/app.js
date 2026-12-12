@@ -264,16 +264,28 @@ function sendRequestWA() {
   const mapel = sub ? sub.getValue() : '';
   const semester = sem ? sem.getValue() : '';
   const note = ($('reqNote') && $('reqNote').value || '').trim();
+  const waUser = ($('reqWa') && $('reqWa').value || '').trim();
   if (!kelas) { alert('Pilih atau ketik kelas dulu ya.'); return; }
   if (!semester) { alert('Pilih semester dulu ya.'); return; }
   if (!mapel) { alert('Pilih atau ketik mata pelajaran dulu ya.'); return; }
   const nama = (currentUser && currentUser.name) || 'Pengguna';
+  const userId = (currentUser && currentUser.id) || '';
+  // Simpan ke Google Sheet (seamless; gagal pun WA tetap dibuka)
+  api("submitQuestionRequest", {
+    userId, name: nama, kelas, semester, mapel, note, wa: waUser
+  }).then(r => {
+    if (r && r.ok) {
+      try { localStorage.setItem("pp_last_req_wa", waUser || ""); } catch (e) {}
+    }
+  }).catch(() => {});
+
   let text = `Assalamu'alaikum Admin Petualangan Pintar (Teddy Mulyana),%0A%0A` +
     `Saya ingin mengajukan *pembuatan soal baru*.%0A%0A` +
     `*Nama:* ${encodeURIComponent(nama)}%0A` +
     `*Kelas:* ${encodeURIComponent(kelas)}%0A` +
     `*Semester:* ${encodeURIComponent(semester)}%0A` +
     `*Mapel:* ${encodeURIComponent(mapel)}%0A`;
+  if (waUser) text += `*WA saya:* ${encodeURIComponent(waUser)}%0A`;
   if (note) text += `*Catatan / kisi-kisi:* ${encodeURIComponent(note)}%0A`;
   text += `%0ASaya akan lampirkan *kisi-kisi soal* dan *screenshot donasi pengembangan (min. Rp 5.000)*.%0A` +
     `Mohon dibuatkan ya. Terima kasih.`;
@@ -1111,6 +1123,10 @@ function openScoreResultFromCard(subjectId) {
       timeEl.hidden = true;
       timeEl.textContent = "";
     }
+  }
+  if (window.__scoreMergePendingClear) {
+    window.__scoreMerge = null;
+    window.__scoreMergePendingClear = false;
   }
 
   // Mode "lihat hasil tersimpan"
@@ -2094,11 +2110,25 @@ async function beginRetryWrong() {
   const baseOkItems = (last || []).filter(x => x.ok).map(a => ({ q: a.q, choice: a.choice, ok: true }));
   // Pastikan total selalu jumlah soal putaran awal (bukan sisa yang salah saja)
   const baseTotal = Math.max(totalCount || 0, okCount + wrongQs.length);
+  // Ambil total waktu putaran sebelumnya (dari sesi aktif atau riwayat attempt)
+  let baseTime = totalSessionSeconds();
+  if (!baseTime && sid) {
+    try {
+      const att = getAttemptInfo(sid);
+      const entry = (att && (att.latest || att.best)) || null;
+      if (entry && entry.time_sec) baseTime = Number(entry.time_sec) || 0;
+    } catch (e) {}
+  }
+  // Juga dari flag yang disimpan saat finish sebelumnya
+  if (!baseTime && window.__lastTimeSec) baseTime = Number(window.__lastTimeSec) || 0;
+
   window.__scoreMerge = {
     baseCorrect: okCount,
     baseTotal: baseTotal,
     baseLastOk: baseOkItems,
-    subjectId: sid
+    subjectId: sid,
+    baseTimeSec: baseTime || 0,
+    baseMode: sessionModeUsed || window.__lastModeUsed || ""
   };
   start(wrongQs, "Latihan soal yang masih salah", { forceNew: true });
 }
@@ -2128,7 +2158,8 @@ async function finish() {
       total = Number(m.baseTotal) || total;
     }
     mergedNote = ""; // info skor digabung cukup lewat angka benar/total
-    window.__scoreMerge = null;
+    // Jangan null dulu — masih dipakai untuk akumulasi waktu di bawah
+    window.__scoreMergePendingClear = true;
   }
 
   const bad = Math.max(0, total - good);
@@ -2160,9 +2191,15 @@ async function finish() {
     else $("retry").textContent = bad ? ("💪 Coba " + bad + " soal yang salah") : "🌟 Semua benar! Main lagi";
   }
 
-  // Badge mode + total waktu (Timer / Non-stop)
-  const modeUsed = sessionModeUsed || "";
-  const timeSec = totalSessionSeconds();
+  // Badge mode + total waktu (Timer / Non-stop) — termasuk waktu putaran sebelumnya bila merge
+  let modeUsed = sessionModeUsed || "";
+  let timeSec = totalSessionSeconds();
+  if (window.__scoreMerge && (window.__scoreMerge.baseTimeSec > 0 || window.__scoreMerge.baseMode)) {
+    timeSec = (Number(window.__scoreMerge.baseTimeSec) || 0) + timeSec;
+    if (!modeUsed) modeUsed = window.__scoreMerge.baseMode || "";
+  }
+  window.__lastTimeSec = timeSec;
+  window.__lastModeUsed = modeUsed;
   const badge = $("resultModeBadge");
   const timeEl = $("resultTimeSpent");
   if (badge) {
@@ -2184,6 +2221,10 @@ async function finish() {
       timeEl.hidden = true;
       timeEl.textContent = "";
     }
+  }
+  if (window.__scoreMergePendingClear) {
+    window.__scoreMerge = null;
+    window.__scoreMergePendingClear = false;
   }
   const ws = $("wrongSummary");
   if (ws) {
@@ -2585,6 +2626,212 @@ function confetti() {
   spawnConfettiPieces(box, icons, 55);
 }
 
+
+/* ========== Admin: permintaan soal & notifikasi WA ========== */
+async function loadAdminRequests() {
+  const msg = $("reqAdminMsg");
+  const sel = $("reqPickSelect");
+  // isi dropdown mapel app
+  const ns = $("notifySubjectId");
+  if (ns && !ns._filled) {
+    ns._filled = true;
+    (CONFIG.SUBJECTS || []).forEach(s => {
+      const o = document.createElement("option");
+      o.value = s.id;
+      o.textContent = (s.emoji ? s.emoji + " " : "") + s.name;
+      ns.appendChild(o);
+    });
+  }
+  if (msg) msg.textContent = "Memuat permintaan…";
+  const res = await api("listQuestionRequests", { token: adminToken });
+  if (!res.ok) {
+    if (msg) msg.textContent = res.error || "Gagal memuat permintaan";
+    window.__adminRequests = [];
+    if (sel) sel.innerHTML = "<option value=\"\">— tidak ada data —</option>";
+    return;
+  }
+  const rows = res.requests || [];
+  window.__adminRequests = rows;
+  if (msg) msg.textContent = rows.length + " permintaan";
+  if (!sel) return;
+  if (!rows.length) {
+    sel.innerHTML = "<option value=\"\">— belum ada permintaan —</option>";
+    return;
+  }
+  sel.innerHTML = rows.map((r, i) => {
+    const label = `${r.name || "?"} · ${r.mapel || "?"} · ${r.kelas || "?"} · ${r.semester || ""} · ${(r.created_at || "").slice(0, 16)}`;
+    return `<option value="${i}">${esc(label)}</option>`;
+  }).join("");
+  fillNotifyFormFromRequest(0);
+}
+
+function fillNotifyFormFromRequest(idx) {
+  const rows = window.__adminRequests || [];
+  const r = rows[idx];
+  if (!r) return;
+  if ($("notifyName")) $("notifyName").value = r.name || "";
+  if ($("notifyKelas")) $("notifyKelas").value = r.kelas || "";
+  if ($("notifySemester")) $("notifySemester").value = r.semester || "";
+  if ($("notifyMapel")) $("notifyMapel").value = r.mapel || "";
+  if ($("notifyWa")) $("notifyWa").value = r.wa || "";
+  if ($("notifySubjectId")) {
+    // coba cocokkan mapel ke subject id
+    const sub = (CONFIG.SUBJECTS || []).find(s =>
+      s.id === r.mapel || s.name.toLowerCase() === String(r.mapel || "").toLowerCase()
+    );
+    $("notifySubjectId").value = sub ? sub.id : "";
+  }
+  buildNotifyMessage();
+  renderNotifyPreviewCard();
+}
+
+function buildNotifyMessage() {
+  const nama = ($("notifyName") && $("notifyName").value) || "Siswa";
+  const mapel = ($("notifyMapel") && $("notifyMapel").value) || "mapel";
+  const kelas = ($("notifyKelas") && $("notifyKelas").value) || "";
+  const sem = ($("notifySemester") && $("notifySemester").value) || "";
+  const tpl = ($("notifyTemplate") && $("notifyTemplate").value) || "added";
+  let body = "";
+  if (tpl === "added") {
+    body =
+      `Assalamu'alaikum ${nama},%0A%0A` +
+      `Alhamdulillah, permintaan penambahan soal Anda sudah *berhasil ditambahkan* di Petualangan Pintar.%0A%0A` +
+      `*Mapel:* ${mapel}%0A` +
+      (kelas ? `*Kelas / jenjang:* ${kelas}%0A` : "") +
+      (sem ? `*Semester:* ${sem}%0A` : "") +
+      `%0ASilakan buka aplikasi dan coba latihan soalnya ya. Semangat belajar! 🌟%0A` +
+      `tes.silverhawk.web.id`;
+  } else {
+    body =
+      `Assalamu'alaikum ${nama},%0A%0A` +
+      `Terima kasih atas permintaannya. Tim kami sedang memproses penambahan soal *${mapel}*.%0A` +
+      `Kami kabari lagi setelah siap.`;
+  }
+  // tampilkan versi readable di textarea (tanpa %0A)
+  if ($("notifyMsg")) $("notifyMsg").value = body.replace(/%0A/g, "\n");
+  return body;
+}
+
+function resolveNotifySubject() {
+  const sid = ($("notifySubjectId") && $("notifySubjectId").value) || "";
+  if (sid) return (CONFIG.SUBJECTS || []).find(s => s.id === sid) || null;
+  const mapel = ($("notifyMapel") && $("notifyMapel").value) || "";
+  return (CONFIG.SUBJECTS || []).find(s =>
+    s.name.toLowerCase() === mapel.toLowerCase() || s.id === mapel
+  ) || null;
+}
+
+function renderNotifyPreviewCard() {
+  const box = $("notifyCardPreview");
+  if (!box) return;
+  const sub = resolveNotifySubject();
+  const mapel = (sub && sub.name) || ($("notifyMapel") && $("notifyMapel").value) || "Mapel";
+  const emoji = (sub && sub.emoji) || "📚";
+  const kelas = ($("notifyKelas") && $("notifyKelas").value) || "";
+  const sem = ($("notifySemester") && $("notifySemester").value) || "";
+  const meta = [kelas, sem].filter(Boolean).join(" · ");
+  box.innerHTML = `
+    <div class="notify-card-mock">
+      <div class="ncm-emoji">${emoji}</div>
+      <div class="ncm-body">
+        <div class="ncm-title">${esc(mapel)}</div>
+        <div class="ncm-meta">${esc(meta || "Siap dilatih")}</div>
+        <div class="ncm-badge">✅ Soal baru tersedia</div>
+      </div>
+    </div>`;
+}
+
+async function generateSubjectHeaderBlob() {
+  const sub = resolveNotifySubject();
+  const mapel = (sub && sub.name) || ($("notifyMapel") && $("notifyMapel").value) || "Mapel";
+  const emoji = (sub && sub.emoji) || "📚";
+  const kelas = ($("notifyKelas") && $("notifyKelas").value) || "";
+  const sem = ($("notifySemester") && $("notifySemester").value) || "";
+  const W = 900, H = 500;
+  const c = document.createElement("canvas");
+  c.width = W; c.height = H;
+  const ctx = c.getContext("2d");
+  // background
+  const grd = ctx.createLinearGradient(0, 0, W, H);
+  grd.addColorStop(0, "#ecfdf5");
+  grd.addColorStop(1, "#d1fae5");
+  ctx.fillStyle = grd;
+  ctx.fillRect(0, 0, W, H);
+  // card
+  ctx.fillStyle = "#ffffff";
+  roundRect(ctx, 48, 48, W - 96, H - 96, 28);
+  ctx.fill();
+  ctx.strokeStyle = "#99f6e4";
+  ctx.lineWidth = 4;
+  roundRect(ctx, 48, 48, W - 96, H - 96, 28);
+  ctx.stroke();
+  // emoji
+  ctx.font = "90px system-ui,Segoe UI,sans-serif";
+  ctx.textAlign = "center";
+  ctx.fillText(emoji, W / 2, 180);
+  // title
+  ctx.fillStyle = "#065f46";
+  ctx.font = "800 42px system-ui,Segoe UI,sans-serif";
+  ctx.fillText(mapel, W / 2, 250);
+  // meta
+  ctx.fillStyle = "#0f766e";
+  ctx.font = "700 24px system-ui,Segoe UI,sans-serif";
+  const meta = [kelas, sem].filter(Boolean).join(" · ") || "Paket soal siap";
+  ctx.fillText(meta, W / 2, 295);
+  // badge
+  ctx.fillStyle = "#176b55";
+  roundRect(ctx, W / 2 - 160, 330, 320, 52, 26);
+  ctx.fill();
+  ctx.fillStyle = "#fff";
+  ctx.font = "800 22px system-ui,Segoe UI,sans-serif";
+  ctx.fillText("✅ Soal baru tersedia", W / 2, 364);
+  // footer
+  ctx.fillStyle = "#64748b";
+  ctx.font = "600 18px system-ui,Segoe UI,sans-serif";
+  ctx.fillText("Petualangan Pintar · tes.silverhawk.web.id", W / 2, 440);
+  return new Promise(resolve => c.toBlob(b => resolve(b), "image/png"));
+}
+
+async function sendNotifyWA() {
+  let wa = ($("notifyWa") && $("notifyWa").value || "").replace(/\D/g, "");
+  if (!wa) { alert("Isi nomor WA penerima dulu (contoh 62812…)."); return; }
+  if (wa.startsWith("0")) wa = "62" + wa.slice(1);
+  buildNotifyMessage();
+  const text = ($("notifyMsg") && $("notifyMsg").value || "").trim();
+  const encoded = encodeURIComponent(text);
+
+  // Generate kartu header soal → unduh + buka WA
+  try {
+    showLoading("Menyiapkan kartu soal…");
+    const blob = await generateSubjectHeaderBlob();
+    hideLoading();
+    if (blob) {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "soal-siap-" + Date.now() + ".png";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+    }
+  } catch (e) {
+    hideLoading();
+  }
+
+  // Tandai selesai di sheet (opsional)
+  const idx = $("reqPickSelect") ? $("reqPickSelect").value : "";
+  const rows = window.__adminRequests || [];
+  const req = rows[idx];
+  if (req && req.id) {
+    api("markQuestionRequestDone", { token: adminToken, id: req.id, wa }).catch(() => {});
+  }
+
+  const url = `https://wa.me/${wa}?text=${encoded}`;
+  window.open(url, "_blank");
+  alert("Kartu gambar sudah diunduh. Lampirkan manual di chat WhatsApp ya (browser membatasi kirim gambar otomatis).");
+}
+
+
 /* ADMIN */
 function showAdmin() {
   adminToken = sessionStorage.getItem("pp_admin_token") || null;
@@ -2952,21 +3199,41 @@ async function doUnlock() {
   if (res.ok) loadAdminUsers();
 }
 
-function makeDraggable(el) {
+function clampFloatEl(el) {
   if (!el) return;
-  let startX, startY, origX, origY, dragging = false, moved = false;
-  const THRESH = 8; // px — di bawah ini dianggap klik, bukan drag
+  const w = el.offsetWidth || 120;
+  const h = el.offsetHeight || 48;
+  const maxL = Math.max(4, window.innerWidth - w - 4);
+  const maxT = Math.max(4, window.innerHeight - h - 4);
+  let left = parseFloat(el.style.left);
+  let top = parseFloat(el.style.top);
+  // Jika masih pakai bottom/right default tanpa left/top numerik
+  if (isNaN(left) || isNaN(top)) {
+    const r = el.getBoundingClientRect();
+    left = r.left;
+    top = r.top;
+  }
+  left = Math.max(4, Math.min(maxL, left));
+  top = Math.max(4, Math.min(maxT, top));
+  el.style.left = left + "px";
+  el.style.top = top + "px";
+  el.style.right = "auto";
+  el.style.bottom = "auto";
+  try {
+    localStorage.setItem("pp_float_v2_" + el.id, JSON.stringify({ left: el.style.left, top: el.style.top }));
+  } catch (err) {}
+}
 
+function makeDraggable(el) {
+  if (!el || el._dragBound) return;
+  el._dragBound = true;
+  let dragging = false, moved = false, startX = 0, startY = 0, origX = 0, origY = 0;
   const onStart = (e) => {
-    // Hanya mulai drag dari area tombol, biarkan klik tetap jalan
     const t = e.touches ? e.touches[0] : e;
-    dragging = true;
-    moved = false;
-    startX = t.clientX;
-    startY = t.clientY;
-    const rect = el.getBoundingClientRect();
-    origX = rect.left;
-    origY = rect.top;
+    dragging = true; moved = false;
+    startX = t.clientX; startY = t.clientY;
+    const r = el.getBoundingClientRect();
+    origX = r.left; origY = r.top;
     el.style.transition = "none";
   };
   const onMove = (e) => {
@@ -2974,10 +3241,8 @@ function makeDraggable(el) {
     const t = e.touches ? e.touches[0] : e;
     const dx = t.clientX - startX;
     const dy = t.clientY - startY;
-    if (!moved && Math.abs(dx) < THRESH && Math.abs(dy) < THRESH) return;
-    moved = true;
-    el.dataset.wasDragged = "1";
-    e.preventDefault();
+    if (Math.abs(dx) > 4 || Math.abs(dy) > 4) el.dataset.wasDragged = "1";
+    if (e.cancelable) e.preventDefault();
     let nx = origX + dx;
     let ny = origY + dy;
     nx = Math.max(4, Math.min(window.innerWidth - el.offsetWidth - 4, nx));
@@ -2986,18 +3251,14 @@ function makeDraggable(el) {
     el.style.top = ny + "px";
     el.style.right = "auto";
     el.style.bottom = "auto";
+    moved = true;
   };
   const onEnd = () => {
     if (!dragging) return;
     dragging = false;
     el.style.transition = "";
     if (moved) {
-      try {
-        localStorage.setItem("pp_float_v2_" + el.id, JSON.stringify({
-          left: el.style.left, top: el.style.top
-        }));
-      } catch (err) {}
-      // Cegah click setelah drag
+      clampFloatEl(el);
       setTimeout(() => { delete el.dataset.wasDragged; }, 50);
     }
   };
@@ -3017,6 +3278,18 @@ function makeDraggable(el) {
       el.style.bottom = "auto";
     }
   } catch (err) {}
+  // Pastikan selalu di dalam viewport (termasuk setelah restore / ganti lebar layar)
+  requestAnimationFrame(() => clampFloatEl(el));
+  if (!window.__floatClampResizeBound) {
+    window.__floatClampResizeBound = true;
+    let rt = null;
+    window.addEventListener("resize", () => {
+      clearTimeout(rt);
+      rt = setTimeout(() => {
+        ["floatMode"].forEach(id => clampFloatEl($(id)));
+      }, 80);
+    });
+  }
 }
 
 function updateToggleUI() {
@@ -3329,6 +3602,24 @@ function init() {
   $("btnAdminLogout").onclick = adminLogout;
   $("btnRefreshUsers").onclick = loadAdminUsers;
   $("btnRefreshScores").onclick = loadAdminScores;
+  $("btnRefreshRequests") && ($("btnRefreshRequests").onclick = loadAdminRequests);
+  $("reqPickSelect") && ($("reqPickSelect").onchange = () => {
+    const i = Number($("reqPickSelect").value) || 0;
+    fillNotifyFormFromRequest(i);
+  });
+  ["notifyName","notifyKelas","notifySemester","notifyMapel","notifyTemplate"].forEach(id => {
+    const el = $(id);
+    if (el) el.addEventListener("input", () => { buildNotifyMessage(); renderNotifyPreviewCard(); });
+    if (el) el.addEventListener("change", () => { buildNotifyMessage(); renderNotifyPreviewCard(); });
+  });
+  $("notifySubjectId") && ($("notifySubjectId").onchange = () => {
+    const sub = resolveNotifySubject();
+    if (sub && $("notifyMapel")) $("notifyMapel").value = sub.name;
+    buildNotifyMessage();
+    renderNotifyPreviewCard();
+  });
+  $("btnSendNotifyWA") && ($("btnSendNotifyWA").onclick = sendNotifyWA);
+  $("btnBuildNotifyMsg") && ($("btnBuildNotifyMsg").onclick = () => { buildNotifyMessage(); renderNotifyPreviewCard(); });
   $("btnDownloadScores") && ($("btnDownloadScores").onclick = downloadScoresCsv);
   $("btnDeleteUsers") && ($("btnDeleteUsers").onclick = bulkDeleteUsers);
   $("btnDeleteScores") && ($("btnDeleteScores").onclick = bulkDeleteScores);
@@ -3379,6 +3670,7 @@ function init() {
       tab.classList.add("active");
       $("tab-" + tab.dataset.tab).classList.add("active");
       if (tab.dataset.tab === "scores") loadAdminScores();
+      if (tab.dataset.tab === "requests") loadAdminRequests();
       if (tab.dataset.tab === "users") loadAdminUsers();
       if (tab.dataset.tab === "config") { loadAdminUsers().then(refreshUnlockSelects); loadAdminConfig(); refreshQuestionModeFromServer().then(loadQModeRadios); setupUploadSubjectSelect(); refreshSheetCounts(); refreshQuestionModeFromServer().then(loadQModeRadios); setupUploadSubjectSelect(); refreshSheetCounts(); }
     };

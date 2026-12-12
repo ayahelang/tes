@@ -2569,3 +2569,66 @@ footer {
 #scoresTable td.mode-cell { font-weight: 800; font-size: 12px; }
 #scoresTable td.mode-cell.mode-timer { color: #c2410c; }
 #scoresTable td.mode-cell.mode-nonstop { color: #4f46e5; }
+
+
+/* Float mode: jaga tetap di viewport */
+.float-mode {
+  max-width: calc(100vw - 8px);
+}
+@media (max-width: 480px) {
+  .float-mode {
+    left: 8px !important;
+    bottom: 64px;
+  }
+  .mode-main {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+  .mode-panel {
+    min-width: min(180px, calc(100vw - 24px));
+  }
+}
+
+/* Admin notify form */
+.notify-form .admin-field { margin-bottom: 10px; }
+.notify-form input[type="text"],
+.notify-form input[type="tel"],
+.notify-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  font: inherit;
+  font-weight: 600;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+.notify-card-preview {
+  margin-top: 8px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 14px;
+  border: 1.5px dashed #cbd5e1;
+}
+.notify-card-mock {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 16px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+  border: 2px solid #99f6e4;
+}
+.ncm-emoji { font-size: 40px; line-height: 1; }
+.ncm-title { font-weight: 900; font-size: 18px; color: #065f46; }
+.ncm-meta { font-size: 13px; font-weight: 700; color: #0f766e; margin-top: 2px; }
+.ncm-badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #176b55;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+}
