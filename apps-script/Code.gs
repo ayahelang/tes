@@ -42,7 +42,7 @@ function getSS() {
 /** Hanya untuk spreadsheet BARU (kosong). Jangan dipanggil pada DB yang sudah ada. */
 function bootstrapNewSpreadsheet_(ss) {
   ensureSheetHeaders_(ss, 'Users', ['id', 'name', 'password', 'created_at', 'last_login', 'unlocked_paid']);
-  ensureSheetHeaders_(ss, 'Scores', ['id', 'user_id', 'name', 'subject', 'score', 'correct', 'total', 'created_at']);
+  ensureSheetHeaders_(ss, 'Scores', ['id', 'user_id', 'name', 'subject', 'score', 'correct', 'total', 'created_at', 'mode', 'time_sec']);
   ensureSheetHeaders_(ss, 'HallOfFame', ['subject', 'name', 'score', 'user_id', 'achieved_at', 'note', 'correct', 'total']);
   ensureSheetHeaders_(ss, 'Config', ['key', 'value', 'updated_at']);
   ensureSheetHeaders_(ss, 'Questions', ['id', 'subject', 'topic', 'q', 'options_json', 'answer', 'explain', 'active', 'updated_at']);
@@ -80,7 +80,7 @@ function ensureSheetHeaders_(ss, name, headers) {
 function ensureSheets() {
   const ss = getSS();
   ensureSheetHeaders_(ss, 'Users', ['id', 'name', 'password', 'created_at', 'last_login', 'unlocked_paid']);
-  ensureSheetHeaders_(ss, 'Scores', ['id', 'user_id', 'name', 'subject', 'score', 'correct', 'total', 'created_at']);
+  ensureSheetHeaders_(ss, 'Scores', ['id', 'user_id', 'name', 'subject', 'score', 'correct', 'total', 'created_at', 'mode', 'time_sec']);
   ensureSheetHeaders_(ss, 'HallOfFame', ['subject', 'name', 'score', 'user_id', 'achieved_at', 'note', 'correct', 'total']);
   ensureSheetHeaders_(ss, 'Config', ['key', 'value', 'updated_at']);
   ensureSheetHeaders_(ss, 'Questions', ['id', 'subject', 'topic', 'q', 'options_json', 'answer', 'explain', 'active', 'updated_at']);
@@ -318,17 +318,20 @@ function submitScore_(body) {
   const score = Number(body.score) || 0;
   const correct = Number(body.correct) || 0;
   const total = Number(body.total) || 0;
+  const mode = String(body.mode || '').trim();
+  const timeSec = Number(body.time_sec) || 0;
 
   if (!userId || !name || !subject) return jsonOut({ ok: false, error: 'Data tidak lengkap' });
   if (score < 0 || score > 100) return jsonOut({ ok: false, error: 'Skor tidak valid' });
 
   const ss = getSS();
   const sh = ss.getSheetByName('Scores');
+  ensureSheetHeaders_(ss, 'Scores', ['id', 'user_id', 'name', 'subject', 'score', 'correct', 'total', 'created_at', 'mode', 'time_sec']);
   const id = Utilities.getUuid();
   const ts = nowISO();
-  sh.appendRow([id, userId, name, subject, score, correct, total, ts]);
+  sh.appendRow([id, userId, name, subject, score, correct, total, ts, mode, timeSec]);
   updateHallOfFame_(ss, subject, name, score, userId, ts, correct, total);
-  return jsonOut({ ok: true, msg: 'Skor tersimpan', id, score });
+  return jsonOut({ ok: true, msg: 'Skor tersimpan', id, score, mode: mode, time_sec: timeSec });
 }
 
 function updateHallOfFame_(ss, subject, name, score, userId, ts, correct, total) {
@@ -617,7 +620,9 @@ function listScores_(body) {
     score: r[4],
     correct: r[5],
     total: r[6],
-    created_at: r[7]
+    created_at: r[7],
+    mode: r.length > 8 ? String(r[8] || '') : '',
+    time_sec: r.length > 9 ? (Number(r[9]) || 0) : 0
   })).sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
   return jsonOut({ ok: true, scores: rows.slice(0, 300) });
 }

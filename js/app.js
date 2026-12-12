@@ -11,10 +11,19 @@ const ADMIN_WA = (typeof CONFIG !== "undefined" && CONFIG.ADMIN_WA) ? CONFIG.ADM
 
 let audio;
 
-/* Mode Hati-hati & Selebrasi & Timer (persist di localStorage) */
+/* Mode Hati-hati & Selebrasi & Timer / Non-stop (persist di localStorage) */
 let carefulMode = localStorage.getItem("pp_careful") === "1";
 let celebrateMode = localStorage.getItem("pp_celebrate") !== "0"; // default ON
-let timerMode = localStorage.getItem("pp_timer") === "1";
+/** quizSpeedMode: "" | "timer" | "nonstop" — saling eksklusif */
+let quizSpeedMode = (function () {
+  const v = localStorage.getItem("pp_speed_mode");
+  if (v === "timer" || v === "nonstop") return v;
+  // migrasi dari flag lama
+  if (localStorage.getItem("pp_timer") === "1") return "timer";
+  return "";
+})();
+function isTimerLike() { return quizSpeedMode === "timer" || quizSpeedMode === "nonstop"; }
+function isNonstop() { return quizSpeedMode === "nonstop"; }
 let pendingAnswer = null;      // index jawaban yang sedang di-countdown
 let countdownTimer = null;
 let countdownLeft = 0;
@@ -23,6 +32,9 @@ let qAnswered = false;         // sudah jawab / lewat di soal aktif (timer/keybo
 let qTimerInterval = null;
 let qTimerLeft = 0;
 let qTimerTotal = 0;
+let qStartedAt = 0;            // performance.now() saat soal ditampilkan
+let sessionTimeParts = [];     // detik per soal dalam sesi aktif
+let sessionModeUsed = "";      // mode kecepatan yang dipakai di sesi ini
 
 const $ = id => document.getElementById(id);
 
@@ -698,7 +710,9 @@ function saveAttempt(subjectId, entry) {
     score: Number(entry.score) || 0,
     correct: Number(entry.correct) || 0,
     total: Number(entry.total) || 0,
-    at: entry.at || new Date().toISOString()
+    at: entry.at || new Date().toISOString(),
+    mode: entry.mode || "",
+    time_sec: Number(entry.time_sec) || 0
   };
   if (entry.wrongIds && entry.wrongIds.length) row.wrongIds = entry.wrongIds.slice(0, 80);
   if (entry.wrongQs && entry.wrongQs.length) {
@@ -1070,6 +1084,32 @@ function openScoreResultFromCard(subjectId) {
     } else {
       atEl.hidden = false;
       atEl.textContent = "📅 Skor tersimpan di riwayat latihanmu";
+    }
+  }
+
+  // Badge mode + durasi dari riwayat lokal
+  const badge = $("resultModeBadge");
+  const timeEl = $("resultTimeSpent");
+  const modeUsed = entry.mode || "";
+  const timeSec = Number(entry.time_sec) || 0;
+  if (badge) {
+    if (modeUsed === "timer" || modeUsed === "nonstop") {
+      badge.hidden = false;
+      badge.className = "result-mode-badge mode-" + modeUsed;
+      badge.innerHTML = `<span class="mode-badge-ico">${modeIcon(modeUsed)}</span><span>${modeLabel(modeUsed)}</span>`;
+    } else {
+      badge.hidden = true;
+      badge.innerHTML = "";
+      badge.className = "result-mode-badge";
+    }
+  }
+  if (timeEl) {
+    if ((modeUsed === "timer" || modeUsed === "nonstop") && timeSec > 0) {
+      timeEl.hidden = false;
+      timeEl.textContent = "⏳ Total waktu: " + formatDuration(timeSec);
+    } else {
+      timeEl.hidden = true;
+      timeEl.textContent = "";
     }
   }
 
@@ -1616,6 +1656,9 @@ function start(list, label, opts) {
   if (sid) clearProgress(sid);
   set = mix(list).map(shuffleOptions);
   pos = 0; last = [];
+  sessionTimeParts = [];
+  sessionModeUsed = quizSpeedMode || "";
+  qStartedAt = 0;
   $("topic").textContent = label || (currentSubject && currentSubject.name) || "";
   page("quiz"); draw();
   saveProgress();
@@ -1673,9 +1716,10 @@ function draw() {
   $("feedback").className = "feedback";
   $("feedback").textContent = "";
   $("next").disabled = true;
-  $("next").textContent = timerMode ? "Jawab (A–D) atau Spasi untuk skip" : "Pilih jawaban dulu ya 😊";
+  $("next").textContent = isTimerLike() ? (isNonstop() ? "Jawab (A–D) — auto lanjut" : "Jawab (A–D) atau Spasi untuk skip") : "Pilih jawaban dulu ya 😊";
   document.querySelectorAll(".choice").forEach(b => b.onclick = () => onChoiceTap(+b.dataset.i));
-  if (timerMode) startQTimer(q);
+  qStartedAt = (typeof performance !== "undefined" && performance.now) ? performance.now() : Date.now();
+  if (isTimerLike()) startQTimer(q);
 }
 
 /** Saat user menekan pilihan jawaban */
@@ -1737,6 +1781,7 @@ function revealAnswer(i) {
   if (qAnswered) return;
   clearCountdown();
   clearQTimer();
+  recordQuestionTime();
   qAnswered = true;
   const q = set[pos];
   const ok = (typeof q.answer === "number") ? (i === q.answer) : false;
@@ -1763,6 +1808,13 @@ function revealAnswer(i) {
   if (celebrateMode) {
     if (ok) playCelebration();
     else playEncouragement();
+  }
+
+  // Non-stop: langsung lanjut setelah jawaban (tanpa tunggu Next/Spasi)
+  if (isNonstop()) {
+    $("next").disabled = true;
+    $("next").textContent = "Lanjut otomatis…";
+    setTimeout(() => goNextQuestion(true), 420);
   }
 }
 
@@ -1842,13 +1894,46 @@ function getQuestionSeconds(q) {
   if (!q) return 15;
   let sec = Number(q.time_sec);
   if (Number.isFinite(sec) && sec > 0) return Math.max(5, Math.min(120, Math.round(sec)));
-  // fallback: ~4 suku kata/detik (baca normal) dari teks soal + opsi
   const texts = [String(q.q || "")];
   (q.options || []).forEach(o => texts.push(optionText(o)));
   const words = texts.join(" ").trim().split(/\s+/).filter(Boolean).length;
-  // perkiraan kasar: ~1.6 kata/detik + buffer berpikir
   sec = Math.round(words / 1.6) + 6;
   return Math.max(8, Math.min(90, sec));
+}
+
+function recordQuestionTime() {
+  if (!qStartedAt) return;
+  const now = (typeof performance !== "undefined" && performance.now) ? performance.now() : Date.now();
+  let sec = Math.max(0, Math.round((now - qStartedAt) / 1000));
+  // batasi masuk akal: max time_sec * 2 atau 180
+  const cap = Math.max(30, (qTimerTotal || 20) * 2);
+  sec = Math.min(sec, cap);
+  sessionTimeParts.push(sec);
+  qStartedAt = 0;
+}
+
+function totalSessionSeconds() {
+  return (sessionTimeParts || []).reduce((a, b) => a + (Number(b) || 0), 0);
+}
+
+function formatDuration(sec) {
+  sec = Math.max(0, Math.round(Number(sec) || 0));
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  if (m <= 0) return s + " detik";
+  return m + " menit " + s + " detik";
+}
+
+function modeLabel(mode) {
+  if (mode === "nonstop") return "Non-stop Timer";
+  if (mode === "timer") return "Mode Timer";
+  return "";
+}
+
+function modeIcon(mode) {
+  if (mode === "nonstop") return "⚡🏆";
+  if (mode === "timer") return "⏱️🏅";
+  return "";
 }
 
 function clearQTimer() {
@@ -1860,18 +1945,38 @@ function clearQTimer() {
   qTimerTotal = 0;
   const bar = $("qTimerBar");
   const fill = $("qTimerFill");
-  if (bar) {
-    bar.hidden = true;
-  }
+  if (bar) bar.hidden = true;
   if (fill) {
     fill.style.width = "100%";
     fill.classList.remove("urgent");
   }
 }
 
+/** Beep naik nada (non-stop 5 detik terakhir). long=true → bip panjang */
+function timerBeep(remaining, longBeep) {
+  if (!soundOn) return;
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    if (audio.state === "suspended") audio.resume();
+    const o = audio.createOscillator(), g = audio.createGain();
+    const t = audio.currentTime;
+    // 5→880, 4→990, 3→1100, 2→1240, 1→1400+ panjang
+    const base = 820 + (5 - Math.max(1, Math.min(5, remaining))) * 140;
+    o.frequency.value = longBeep ? base + 200 : base;
+    o.type = "square";
+    const peak = longBeep ? 0.22 : 0.14;
+    const dur = longBeep ? 0.38 : 0.09;
+    g.gain.setValueAtTime(0.001, t);
+    g.gain.exponentialRampToValueAtTime(peak, t + 0.015);
+    g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+    o.connect(g); g.connect(audio.destination);
+    o.start(t); o.stop(t + dur + 0.02);
+  } catch (e) {}
+}
+
 function startQTimer(q) {
   clearQTimer();
-  if (!timerMode || !q) return;
+  if (!isTimerLike() || !q) return;
   const total = getQuestionSeconds(q);
   qTimerTotal = total;
   qTimerLeft = total;
@@ -1892,16 +1997,19 @@ function startQTimer(q) {
       fill.style.width = pct + "%";
       if (qTimerLeft <= Math.max(3, Math.floor(qTimerTotal * 0.2))) fill.classList.add("urgent");
     }
+    // Non-stop: bip naik di 5 detik terakhir
+    if (isNonstop() && qTimerLeft > 0 && qTimerLeft <= 5) {
+      timerBeep(qTimerLeft, qTimerLeft === 1);
+    }
     if (qTimerLeft <= 0) {
       clearQTimer();
-      // waktu habis → anggap belum jawab (salah) lalu lanjut otomatis
       if (!qAnswered) {
+        recordQuestionTime();
         qAnswered = true;
         const cur = set[pos];
         if (cur) {
           last.push({ q: cur, choice: -1, ok: false });
           saveProgress();
-          // feedback singkat + suara (pakai animasi/suara yang sudah ada)
           document.querySelectorAll(".choice").forEach(b => { b.disabled = true; });
           $("feedback").className = "feedback no";
           $("feedback").textContent = "⏱️ Waktu habis! " + (cur.explain || "Lanjut ke soal berikutnya.");
@@ -1911,13 +2019,13 @@ function startQTimer(q) {
           }
         }
       }
-      // sedikit jeda agar user melihat feedback
-      setTimeout(() => goNextQuestion(true), 650);
+      const delay = isNonstop() ? 280 : 650;
+      setTimeout(() => goNextQuestion(true), delay);
     }
   }, 1000);
 }
 
-/** Lanjut ke soal berikutnya atau selesai. auto=true dari timer/spasi */
+/** Lanjut ke soal berikutnya atau selesai. auto=true dari timer/spasi/nonstop */
 function goNextQuestion(auto) {
   clearQTimer();
   clearCountdown();
@@ -1931,10 +2039,14 @@ function goNextQuestion(auto) {
 }
 
 function next() {
+  if (!qAnswered && isTimerLike()) {
+    // paksa catat waktu jika user tekan Next tanpa jawab di mode normal-ish
+  }
   clearQTimer();
   clearCountdown();
   goNextQuestion(false);
 }
+
 
 
 /** Mulai ujian khusus soal yang masih salah; skor nanti digabung dengan yang sudah benar */
@@ -2047,6 +2159,32 @@ async function finish() {
     if (rl) rl.textContent = bad ? ("Latihan " + bad) : "OK";
     else $("retry").textContent = bad ? ("💪 Coba " + bad + " soal yang salah") : "🌟 Semua benar! Main lagi";
   }
+
+  // Badge mode + total waktu (Timer / Non-stop)
+  const modeUsed = sessionModeUsed || "";
+  const timeSec = totalSessionSeconds();
+  const badge = $("resultModeBadge");
+  const timeEl = $("resultTimeSpent");
+  if (badge) {
+    if (modeUsed === "timer" || modeUsed === "nonstop") {
+      badge.hidden = false;
+      badge.className = "result-mode-badge mode-" + modeUsed;
+      badge.innerHTML = `<span class="mode-badge-ico">${modeIcon(modeUsed)}</span><span>${modeLabel(modeUsed)}</span>`;
+    } else {
+      badge.hidden = true;
+      badge.innerHTML = "";
+      badge.className = "result-mode-badge";
+    }
+  }
+  if (timeEl) {
+    if ((modeUsed === "timer" || modeUsed === "nonstop") && timeSec > 0) {
+      timeEl.hidden = false;
+      timeEl.textContent = "⏳ Total waktu: " + formatDuration(timeSec);
+    } else {
+      timeEl.hidden = true;
+      timeEl.textContent = "";
+    }
+  }
   const ws = $("wrongSummary");
   if (ws) {
     ws.disabled = !bad;
@@ -2071,16 +2209,20 @@ async function finish() {
       at: new Date().toISOString(),
       wrongIds,
       wrongQs,
-      answers: last
+      answers: last,
+      mode: modeUsed || "",
+      time_sec: timeSec || 0
     });
   }
 
   showLoading("Sedang menghitung & menyimpan hasilmu...");
   await new Promise(r => setTimeout(r, 350));
   try {
-    await api("submitScore", {
+    await submitScoreSeamless({
       userId: currentUser.id, name: currentUser.name, subject: currentSubject.id,
-      score, correct: good, total: total
+      score, correct: good, total: total,
+      mode: modeUsed || "",
+      time_sec: timeSec || 0
     });
   } catch (e) {}
   hideLoading();
@@ -2611,45 +2753,35 @@ async function bulkDeleteUsers() {
   }
 }
 
-async function loadAdminScores() {
-  const tbody = $("scoresTable").querySelector("tbody");
-  const msg = $("scoresMsg");
-  if (msg) msg.textContent = "Memuat…";
-  const res = await api("listScores", { token: adminToken });
-  if (!res.ok) {
-    if (msg) msg.textContent = "";
-    const h = await api("hallOfFame", {});
-    if (!h.ok) {
-      tbody.innerHTML = `<tr><td colspan="7"><b style="color:#c0392b">${esc(res.error || "Gagal")}</b><br><small>Deploy ulang Code.gs & login admin lagi.</small></td></tr>`;
-      syncBulkBtn("scoresTable", "btnDeleteScores", "checkAllScores");
-      return;
-    }
-    if (msg) msg.textContent = "Fallback Hall of Fame (listScores gagal: " + (res.error || "") + ")";
-    const rows = (h.hall || []).slice(0, 50);
-    tbody.innerHTML = rows.map(r => {
-      const t = r.achieved_at ? new Date(r.achieved_at).toLocaleString("id-ID") : "-";
-      return `<tr><td></td><td>${esc(r.name)}</td><td>${esc(r.subject)}</td><td><b>${r.score}</b></td><td>-</td><td>${t}</td><td>-</td></tr>`;
-    }).join("") || `<tr><td colspan="7">Belum ada data</td></tr>`;
-    syncBulkBtn("scoresTable", "btnDeleteScores", "checkAllScores");
-    return;
-  }
-  const rows = (res.scores || []).slice(0, 300);
-  if (msg) msg.textContent = rows.length + " skor";
-  tbody.innerHTML = rows.map(r => {
+
+function modeCellHtml(mode) {
+  if (mode === "nonstop") return `<td class="mode-cell mode-nonstop" title="Non-stop Timer">⚡ Non-stop</td>`;
+  if (mode === "timer") return `<td class="mode-cell mode-timer" title="Mode Timer">⏱️ Timer</td>`;
+  return `<td class="mode-cell">—</td>`;
+}
+
+function renderAdminScoresTable(rows) {
+  const tbody = document.querySelector("#scoresTable tbody");
+  if (!tbody) return;
+  const sorted = sortAdminScores(rows || []);
+  tbody.innerHTML = sorted.map(r => {
     const t = r.created_at ? new Date(r.created_at).toLocaleString("id-ID") : "-";
+    const dur = (r.time_sec != null && Number(r.time_sec) > 0) ? formatDuration(r.time_sec) : "—";
     return `<tr data-sid="${esc(r.id)}">
       <td class="td-check"><input type="checkbox" class="row-check" value="${esc(r.id)}"></td>
       <td>${esc(r.name)}</td>
       <td>${esc(r.subject)}</td>
       <td><b>${r.score}</b></td>
       <td>${r.correct}/${r.total}</td>
+      ${modeCellHtml(r.mode)}
+      <td>${esc(dur)}</td>
       <td>${t}</td>
       <td class="aksi-cell">
         <button class="mini" data-editscore="${esc(r.id)}" data-score="${r.score}" data-correct="${r.correct}" data-total="${r.total}" title="Ubah skor">✏️</button>
         <button class="mini danger" data-delscore="${esc(r.id)}" data-name="${esc(r.name)}" title="Hapus skor">🗑️</button>
       </td>
     </tr>`;
-  }).join("") || `<tr><td colspan="7">Belum ada data</td></tr>`;
+  }).join("") || `<tr><td colspan="9">Belum ada data</td></tr>`;
 
   wireRowChecks("scoresTable", "btnDeleteScores", "checkAllScores");
 
@@ -2674,6 +2806,88 @@ async function loadAdminScores() {
       if (r.ok) loadAdminScores();
     };
   });
+  updateScoreSortIndicators();
+}
+
+let adminScoreSort = { key: "created_at", dir: "desc" };
+
+function sortAdminScores(rows) {
+  const key = adminScoreSort.key || "created_at";
+  const dir = adminScoreSort.dir === "asc" ? 1 : -1;
+  const arr = (rows || []).slice();
+  arr.sort((a, b) => {
+    let va, vb;
+    if (key === "score") { va = Number(a.score) || 0; vb = Number(b.score) || 0; }
+    else if (key === "time_sec") { va = Number(a.time_sec) || 0; vb = Number(b.time_sec) || 0; }
+    else if (key === "ratio") {
+      va = (Number(a.total) || 0) ? (Number(a.correct) || 0) / Number(a.total) : 0;
+      vb = (Number(b.total) || 0) ? (Number(b.correct) || 0) / Number(b.total) : 0;
+    } else if (key === "created_at") {
+      va = a.created_at ? new Date(a.created_at).getTime() : 0;
+      vb = b.created_at ? new Date(b.created_at).getTime() : 0;
+    } else {
+      va = String(a[key] || "").toLowerCase();
+      vb = String(b[key] || "").toLowerCase();
+    }
+    if (va < vb) return -1 * dir;
+    if (va > vb) return 1 * dir;
+    return 0;
+  });
+  return arr;
+}
+
+function updateScoreSortIndicators() {
+  document.querySelectorAll("#scoresTable th.sortable").forEach(th => {
+    th.classList.remove("asc", "desc");
+    if (th.dataset.sort === adminScoreSort.key) th.classList.add(adminScoreSort.dir);
+  });
+}
+
+function bindAdminScoreSorting() {
+  if (window.__scoreSortBound) return;
+  window.__scoreSortBound = true;
+  document.querySelectorAll("#scoresTable th.sortable").forEach(th => {
+    th.addEventListener("click", () => {
+      const key = th.dataset.sort;
+      if (!key) return;
+      if (adminScoreSort.key === key) {
+        adminScoreSort.dir = adminScoreSort.dir === "asc" ? "desc" : "asc";
+      } else {
+        adminScoreSort.key = key;
+        adminScoreSort.dir = (key === "name" || key === "subject" || key === "mode") ? "asc" : "desc";
+      }
+      renderAdminScoresTable(window.__adminScoresCache || []);
+    });
+  });
+}
+
+async function loadAdminScores() {
+  const tbody = $("scoresTable").querySelector("tbody");
+  const msg = $("scoresMsg");
+  if (msg) msg.textContent = "Memuat…";
+  const res = await api("listScores", { token: adminToken });
+  if (!res.ok) {
+    if (msg) msg.textContent = "";
+    const h = await api("hallOfFame", {});
+    if (!h.ok) {
+      tbody.innerHTML = `<tr><td colspan="9"><b style="color:#c0392b">${esc(res.error || "Gagal")}</b><br><small>Deploy ulang Code.gs & login admin lagi.</small></td></tr>`;
+      syncBulkBtn("scoresTable", "btnDeleteScores", "checkAllScores");
+      return;
+    }
+    if (msg) msg.textContent = "Fallback Hall of Fame (listScores gagal: " + (res.error || "") + ")";
+    const rows = (h.hall || []).slice(0, 50);
+    tbody.innerHTML = rows.map(r => {
+      const t = r.achieved_at ? new Date(r.achieved_at).toLocaleString("id-ID") : "-";
+      return `<tr><td></td><td>${esc(r.name)}</td><td>${esc(r.subject)}</td><td><b>${r.score}</b></td><td>-</td><td>${t}</td><td>-</td></tr>`;
+    }).join("") || `<tr><td colspan="9">Belum ada data</td></tr>`;
+    syncBulkBtn("scoresTable", "btnDeleteScores", "checkAllScores");
+    return;
+  }
+  const rows = (res.scores || []).slice(0, 300);
+  if (msg) msg.textContent = rows.length + " skor";
+  window.__adminScoresCache = rows.slice();
+  renderAdminScoresTable(rows);
+  bindAdminScoreSorting();
 }
 
 async function bulkDeleteScores() {
@@ -2809,6 +3023,7 @@ function updateToggleUI() {
   const cBtn = $("toggleCareful");
   const sBtn = $("toggleCelebrate");
   const tBtn = $("toggleTimer");
+  const nBtn = $("toggleNonstop");
   if (cBtn) {
     cBtn.classList.toggle("on", carefulMode);
     cBtn.setAttribute("aria-pressed", carefulMode ? "true" : "false");
@@ -2822,11 +3037,88 @@ function updateToggleUI() {
     if (lab) lab.textContent = celebrateMode ? "Selebrasi ON" : "Selebrasi OFF";
   }
   if (tBtn) {
-    tBtn.classList.toggle("on", timerMode);
-    tBtn.setAttribute("aria-pressed", timerMode ? "true" : "false");
+    const on = quizSpeedMode === "timer";
+    tBtn.classList.toggle("on", on);
+    tBtn.setAttribute("aria-pressed", on ? "true" : "false");
     const lab = tBtn.querySelector(".tg-label");
-    if (lab) lab.textContent = timerMode ? "Timer ON" : "Timer OFF";
+    if (lab) lab.textContent = on ? "Timer ON" : "Timer OFF";
   }
+  if (nBtn) {
+    const on = quizSpeedMode === "nonstop";
+    nBtn.classList.toggle("on", on);
+    nBtn.setAttribute("aria-pressed", on ? "true" : "false");
+    const lab = nBtn.querySelector(".tg-label");
+    if (lab) lab.textContent = on ? "Non-stop ON" : "Non-stop OFF";
+  }
+}
+
+function applySpeedModeToActiveQuiz() {
+  if (!($("quiz") && $("quiz").classList.contains("active") && set && set.length)) return;
+  if (isTimerLike() && !qAnswered) startQTimer(set[pos]);
+  else clearQTimer();
+}
+
+/** Antrian skor offline → Sheet (seamless) */
+function scoreQueueKey() {
+  return "pp_score_queue_" + ((currentUser && currentUser.id) || "anon");
+}
+function loadScoreQueue() {
+  try {
+    const arr = JSON.parse(localStorage.getItem(scoreQueueKey()) || "[]");
+    return Array.isArray(arr) ? arr : [];
+  } catch (e) { return []; }
+}
+function saveScoreQueue(arr) {
+  try { localStorage.setItem(scoreQueueKey(), JSON.stringify(arr.slice(-40))); } catch (e) {}
+}
+async function submitScoreSeamless(payload) {
+  // selalu coba kirim dulu; gagal → antrian lokal
+  try {
+    const res = await api("submitScore", payload);
+    if (res && res.ok) {
+      // coba flush antrian lama juga
+      flushScoreQueue();
+      return res;
+    }
+  } catch (e) {}
+  const q = loadScoreQueue();
+  q.push({ ...payload, queued_at: new Date().toISOString() });
+  saveScoreQueue(q);
+  // coba lagi sebentar lagi
+  setTimeout(() => flushScoreQueue(), 2500);
+  return { ok: false, queued: true };
+}
+let __flushScoreBusy = false;
+async function flushScoreQueue() {
+  if (__flushScoreBusy) return;
+  const q = loadScoreQueue();
+  if (!q.length) return;
+  __flushScoreBusy = true;
+  const remain = [];
+  for (const item of q) {
+    try {
+      const res = await api("submitScore", item);
+      if (!(res && res.ok)) remain.push(item);
+    } catch (e) {
+      remain.push(item);
+    }
+  }
+  saveScoreQueue(remain);
+  __flushScoreBusy = false;
+}
+function bindScoreFlushHooks() {
+  if (window.__scoreFlushBound) return;
+  window.__scoreFlushBound = true;
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") flushScoreQueue();
+    else setTimeout(() => flushScoreQueue(), 400);
+  });
+  window.addEventListener("pagehide", () => { try { flushScoreQueue(); } catch (e) {} });
+  window.addEventListener("beforeunload", () => { try { flushScoreQueue(); } catch (e) {} });
+  // idle periodik
+  setInterval(() => {
+    if (document.visibilityState === "visible") flushScoreQueue();
+  }, 20000);
 }
 
 function init() {
@@ -2860,15 +3152,21 @@ function init() {
     updateToggleUI();
   });
   $("toggleTimer") && ($("toggleTimer").onclick = () => {
-    timerMode = !timerMode;
-    localStorage.setItem("pp_timer", timerMode ? "1" : "0");
+    quizSpeedMode = (quizSpeedMode === "timer") ? "" : "timer";
+    localStorage.setItem("pp_speed_mode", quizSpeedMode);
+    localStorage.setItem("pp_timer", quizSpeedMode === "timer" ? "1" : "0");
     updateToggleUI();
-    // Jika sedang di kuis, terapkan segera
-    if ($("quiz") && $("quiz").classList.contains("active") && set && set.length) {
-      if (timerMode && !qAnswered) startQTimer(set[pos]);
-      else clearQTimer();
-    }
+    applySpeedModeToActiveQuiz();
   });
+  $("toggleNonstop") && ($("toggleNonstop").onclick = () => {
+    quizSpeedMode = (quizSpeedMode === "nonstop") ? "" : "nonstop";
+    localStorage.setItem("pp_speed_mode", quizSpeedMode);
+    localStorage.setItem("pp_timer", quizSpeedMode ? "1" : "0");
+    updateToggleUI();
+    applySpeedModeToActiveQuiz();
+  });
+  bindScoreFlushHooks();
+  setTimeout(() => flushScoreQueue(), 1200);
 
   // Keyboard: A–D jawab, Spasi next/skip (aktif di layar kuis)
   if (!window.__quizKeysBound) {
@@ -2891,12 +3189,13 @@ function init() {
       }
       if (k === " " || k === "Spacebar" || e.code === "Space") {
         e.preventDefault();
-        if (timerMode) {
+        if (isTimerLike()) {
           // Skip / next
           if (!qAnswered) {
             // tandai belum jawab lalu lanjut
             const q = set[pos];
             if (q) {
+              recordQuestionTime();
               qAnswered = true;
               clearQTimer();
               last.push({ q, choice: -1, ok: false });

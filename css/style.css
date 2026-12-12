@@ -2508,3 +2508,64 @@ footer {
 .q-timer-bar:has(.urgent) .q-timer-label {
   color: #c2410c;
 }
+
+
+/* ===== Result mode badge & time ===== */
+.result-mode-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px auto 4px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  border: 2px solid transparent;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.1);
+}
+.result-mode-badge[hidden] { display: none !important; }
+.result-mode-badge.mode-timer {
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
+  border-color: #fdba74;
+  color: #9a3412;
+}
+.result-mode-badge.mode-nonstop {
+  background: linear-gradient(135deg, #1e1b4b, #312e81);
+  border-color: #a78bfa;
+  color: #f5f3ff;
+  box-shadow: 0 8px 24px rgba(79, 70, 229, 0.35);
+}
+.result-mode-badge .mode-badge-ico { font-size: 18px; line-height: 1; }
+.result-time-spent {
+  margin: 6px 0 0;
+  font-size: 13px;
+  font-weight: 800;
+  color: #0f766e;
+}
+.result-time-spent[hidden] { display: none !important; }
+
+#toggleNonstop.on {
+  background: #eef2ff;
+  border-color: #a5b4fc;
+  color: #3730a3;
+}
+
+/* Admin sortable headers */
+#scoresTable th.sortable {
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+#scoresTable th.sortable:hover { background: #ecfdf5; }
+#scoresTable th.sortable .sort-ind {
+  display: inline-block;
+  min-width: 1em;
+  color: #94a3b8;
+  font-size: 11px;
+}
+#scoresTable th.sortable.asc .sort-ind::after { content: " ▲"; color: #0f766e; }
+#scoresTable th.sortable.desc .sort-ind::after { content: " ▼"; color: #0f766e; }
+#scoresTable td.mode-cell { font-weight: 800; font-size: 12px; }
+#scoresTable td.mode-cell.mode-timer { color: #c2410c; }
+#scoresTable td.mode-cell.mode-nonstop { color: #4f46e5; }

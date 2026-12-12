@@ -197,6 +197,8 @@
         <div class="result-meta" id="resultMetaLine">—</div>
         <div class="result-desc" id="resultSubjectDesc"></div>
         <p id="resultAchievedAt" class="result-achieved" hidden></p>
+        <div id="resultModeBadge" class="result-mode-badge" hidden></div>
+        <p id="resultTimeSpent" class="result-time-spent" hidden></p>
       </div>
       <div class="summary">
         <div class="summary-item si-ok"><b id="right">0</b><span>Benar</span></div>
@@ -425,7 +427,14 @@
             <thead>
               <tr>
                 <th class="th-check"><input type="checkbox" id="checkAllScores" title="Pilih semua"></th>
-                <th>Nama</th><th>Mapel</th><th>Skor</th><th>Benar/Total</th><th>Waktu</th><th>Aksi</th>
+                <th class="sortable" data-sort="name">Nama <span class="sort-ind"></span></th>
+                <th class="sortable" data-sort="subject">Mapel <span class="sort-ind"></span></th>
+                <th class="sortable" data-sort="score">Skor <span class="sort-ind"></span></th>
+                <th class="sortable" data-sort="ratio">Benar/Total <span class="sort-ind"></span></th>
+                <th class="sortable" data-sort="mode">Mode <span class="sort-ind"></span></th>
+                <th class="sortable" data-sort="time_sec">Durasi <span class="sort-ind"></span></th>
+                <th class="sortable" data-sort="created_at">Waktu <span class="sort-ind"></span></th>
+                <th>Aksi</th>
               </tr>
             </thead>
             <tbody></tbody>
@@ -616,7 +625,11 @@
       <span class="tg-icon">⏱️</span>
       <span class="tg-label">Timer OFF</span>
     </button>
-    <p class="mode-hint">Timer: A–D jawab · Spasi skip/lanjut</p>
+    <button id="toggleNonstop" class="tg-btn" type="button" aria-pressed="false">
+      <span class="tg-icon">⚡</span>
+      <span class="tg-label">Non-stop OFF</span>
+    </button>
+    <p class="mode-hint">Timer / Non-stop: A–D jawab · Spasi skip<br>Non-stop auto lanjut setelah jawab</p>
   </div>
 </div>
 
