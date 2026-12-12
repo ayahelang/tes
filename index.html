@@ -43,6 +43,7 @@
 <header class="top">
   <div class="brand">🌙 Petualangan Pintar <button type="button" class="brand-name-btn" id="brandNameBtn" title="Ubah nama &amp; password"><b id="brandName">Siswa</b></button></div>
   <div class="top-actions">
+    <button id="btnHeaderHome" class="light" title="Beranda" aria-label="Beranda" hidden>🏡</button>
     <button id="sound" class="light" aria-label="Suara">🔊</button>
     <button id="btnShare" class="light" title="Bagikan ke WhatsApp">📲</button>
     <button id="btnGuide" class="light" title="Panduan">❓</button>
@@ -192,16 +193,17 @@
       <p id="resultAchievedAt" class="fine result-achieved" hidden></p>
       <div class="score"><b id="score">100</b><small>NILAI</small></div>
       <div class="summary">
-        <div><b id="right">0</b><span>✅ Benar</span></div>
-        <div><b id="wrong">0</b><span>💪 Latihan</span></div>
-        <div><b id="earned">0</b><span>⭐ Bintang</span></div>
+        <div class="summary-item"><b id="right">0</b><span>✅ Benar</span></div>
+        <button type="button" class="summary-item summary-wrong" id="wrongSummary" title="Kerjakan ulang soal yang masih salah">
+          <b id="wrong">0</b><span>💪 Perlu latihan</span>
+        </button>
+        <div class="summary-item"><b id="earned">0</b><span>⭐ Bintang</span></div>
       </div>
       <div class="actions">
         <button class="primary" id="btnShareResult">📲 Bagikan hasil ke WhatsApp</button>
         <button class="light" id="review">🔎 Lihat pembahasan</button>
         <button class="light" id="retry">💪 Coba soal yang salah</button>
         <button class="outline" id="again">🔁 Main lagi</button>
-        <button class="light" id="btnResultHome">🏡 Beranda</button>
       </div>
     </article>
   </section>

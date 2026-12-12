@@ -2106,3 +2106,45 @@ footer {
   .result .summary div b { font-size: 14px; }
   .result .actions button { padding: 9px 10px; font-size: 13px; }
 }
+
+
+/* Summary items on result — wrong is clickable */
+.result .summary-item {
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  color: #374151;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 6px 10px;
+  min-width: 72px;
+  line-height: 1.2;
+  text-align: center;
+}
+.result .summary-item b {
+  display: block;
+  font-size: 16px;
+  color: #0f766e;
+  margin-bottom: 1px;
+}
+.result .summary-wrong {
+  cursor: pointer;
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
+  border-color: #fdba74;
+  color: #9a3412;
+}
+.result .summary-wrong b { color: #c2410c; }
+.result .summary-wrong:hover:not(:disabled) {
+  filter: brightness(1.03);
+  outline: 2px solid rgba(249, 115, 22, 0.35);
+}
+.result .summary-wrong:disabled {
+  opacity: 0.55;
+  cursor: default;
+  filter: none;
+}
+#btnHeaderHome {
+  font-size: 16px;
+  min-width: 40px;
+}

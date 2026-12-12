@@ -41,6 +41,12 @@ function page(id) {
   document.querySelectorAll(".screen").forEach(x => x.classList.remove("active"));
   $(id).classList.add("active");
   window.scrollTo({ top: 0, behavior: "smooth" });
+  // Tombol beranda di header (dekat speaker) — sembunyikan di auth/home
+  const hh = $("btnHeaderHome");
+  if (hh) {
+    const hide = (id === "auth" || id === "home" || !currentUser);
+    hh.hidden = hide;
+  }
 }
 
 
@@ -1743,11 +1749,48 @@ function next() {
   } else finish();
 }
 
+
+/** Mulai ujian khusus soal yang masih salah; skor nanti digabung dengan yang sudah benar */
+function beginRetryWrong() {
+  if (window.__resultFromHistory) {
+    alert("Buka mapel dan kerjakan dulu, lalu dari hasil itu kamu bisa melatih soal yang masih salah.");
+    return;
+  }
+  const wrongItems = last.filter(x => !x.ok);
+  const okItems = last.filter(x => x.ok);
+  if (!wrongItems.length) {
+    alert("Semua benar! Tidak ada soal yang perlu diulang.");
+    return;
+  }
+  window.__scoreMerge = {
+    baseCorrect: okItems.length,
+    baseTotal: last.length,
+    baseLastOk: okItems.map(a => ({ q: a.q, choice: a.choice, ok: true })),
+    subjectId: currentSubject && currentSubject.id
+  };
+  start(wrongItems.map(a => a.q), "Latihan soal yang masih salah", { forceNew: true });
+}
+
 async function finish() {
   clearProgress(currentSubject && currentSubject.id);
-  const good = last.filter(x => x.ok).length;
-  const bad = last.length - good;
-  const score = Math.round(good / last.length * 100);
+
+  let sessionLast = last.slice();
+  let good = sessionLast.filter(x => x.ok).length;
+  let total = sessionLast.length || 1;
+  let mergedNote = "";
+
+  // Gabung dengan soal yang sudah benar sebelumnya (mode "perlu latihan")
+  if (window.__scoreMerge && window.__scoreMerge.baseTotal > 0) {
+    const m = window.__scoreMerge;
+    good = (Number(m.baseCorrect) || 0) + good;
+    total = Number(m.baseTotal) || total;
+    last = [...(m.baseLastOk || []), ...sessionLast];
+    mergedNote = " Nilai digabung: " + good + " benar dari " + total + " soal (termasuk yang sudah benar sebelumnya).";
+    window.__scoreMerge = null;
+  }
+
+  const bad = Math.max(0, total - good);
+  const score = Math.round(good / total * 100);
   const star = score === 100 ? 5 : score >= 80 ? 4 : score >= 60 ? 3 : score >= 40 ? 2 : 1;
 
   fillResultIdentity(currentSubject);
@@ -1759,45 +1802,55 @@ async function finish() {
     : score >= 80 ? `Hebat sekali, ${currentUser.name}!`
     : score >= 60 ? `Bagus, ${currentUser.name}!`
     : `Kamu hebat karena sudah mencoba, ${currentUser.name}!`;
-  $("message").textContent = score === 100 ? "Semua jawaban benar! Terus pertahankan semangat belajarmu!"
+  $("message").textContent = (score === 100 ? "Semua jawaban benar! Terus pertahankan semangat belajarmu!"
     : score >= 80 ? "Hasil yang membanggakan! Sedikit lagi menuju nilai sempurna."
     : score >= 60 ? "Kamu sudah belajar banyak. Yuk, perbaiki beberapa soal."
-    : "Tidak apa-apa. Kita belajar pelan-pelan bersama. Kamu pasti bisa!";
+    : "Tidak apa-apa. Kita belajar pelan-pelan bersama. Kamu pasti bisa!") + mergedNote;
 
-  $("retry").textContent = bad ? `💪 Coba ${bad} soal yang salah` : "🌟 Semua benar! Main lagi";
-  $("retry").disabled = !bad;
+  if ($("retry")) {
+    $("retry").textContent = bad ? `💪 Coba ${bad} soal yang salah` : "🌟 Semua benar! Main lagi";
+    $("retry").disabled = !bad;
+  }
+  const ws = $("wrongSummary");
+  if (ws) {
+    ws.disabled = !bad;
+    ws.title = bad ? "Ketuk untuk mengerjakan ulang " + bad + " soal yang masih salah" : "Tidak ada soal yang perlu dilatih";
+  }
 
-  // Simpan riwayat percobaan lokal (untuk badge di card mapel)
+  // Riwayat lokal + badge card = skor tertinggi yang menang
   if (currentSubject && currentSubject.id) {
     saveAttempt(currentSubject.id, {
       score,
       correct: good,
-      total: last.length,
+      total: total,
       at: new Date().toISOString()
     });
   }
 
-  // Tampilkan loading supaya tidak terasa lag
   showLoading("Sedang menghitung & menyimpan hasilmu...");
-  // Beri sedikit jeda visual agar anak melihat animasi
-  await new Promise(r => setTimeout(r, 400));
+  await new Promise(r => setTimeout(r, 350));
   try {
     await api("submitScore", {
       userId: currentUser.id, name: currentUser.name, subject: currentSubject.id,
-      score, correct: good, total: last.length
+      score, correct: good, total: total
     });
   } catch (e) {}
   hideLoading();
 
   window.__resultFromHistory = false;
   window.__resultSubjectId = currentSubject && currentSubject.id;
-  if ($("review")) { $("review").disabled = false; $("review").title = ""; }
+  if ($("review")) {
+    $("review").disabled = !last.length;
+    $("review").title = last.length ? "Lihat pembahasan tiap soal" : "";
+  }
   if ($("again")) { $("again").disabled = false; $("again").textContent = "🔁 Main lagi"; }
   setResultAchievedNow();
   page("result");
   if (score >= 80) { confetti(); tone("win"); } else tone("finish");
+  try { renderSubjects(); } catch (e) {}
   loadHall();
 }
+
 
 function review() {
   $("reviews").innerHTML = last.map((a, i) => `
@@ -2616,21 +2669,26 @@ function init() {
     review();
   };
   $("retry").onclick = async () => {
-    // Dari riwayat skor di beranda
     if (window.__resultFromHistory) {
       const sid = window.__resultSubjectId || (currentSubject && currentSubject.id);
       if (sid) await selectSubject(sid);
       else page("home");
       return;
     }
-    // Setelah selesai kuis: ulangi yang salah
-    const wrongQs = last.filter(x => !x.ok).map(x => x.q);
-    if (!wrongQs.length) {
-      alert("Semua benar! Tidak ada soal yang perlu diulang.");
-      return;
-    }
-    start(wrongQs, "Ulangi Soal yang Salah", { forceNew: true });
+    beginRetryWrong();
   };
+  $("wrongSummary") && ($("wrongSummary").onclick = () => {
+    if (window.__resultFromHistory) return;
+    beginRetryWrong();
+  });
+  $("btnHeaderHome") && ($("btnHeaderHome").onclick = () => {
+    if (document.getElementById("quiz") && $("quiz").classList.contains("active")) {
+      if (!confirm("Simpan progres & kembali ke beranda?")) return;
+      try { saveProgress({ immediate: true }); } catch (e) {}
+    }
+    try { renderSubjects(); } catch (e) {}
+    page("home");
+  });
   $("again").onclick = async () => {
     // Main lagi = langsung mengerjakan ulang semua soal mapel ini
     if (window.__resultFromHistory) {
@@ -2649,7 +2707,6 @@ function init() {
       page("home");
     }
   };
-  $("btnResultHome") && ($("btnResultHome").onclick = () => { try { renderSubjects(); } catch (e) {} page("home"); });
   $("back").onclick = () => page("result");
   $("return").onclick = () => { try { renderSubjects(); } catch (e) {} page("home"); };
 
