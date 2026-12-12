@@ -876,13 +876,17 @@ function renderSubjects(resetPage) {
       att ? "has-score" : ""
     ].filter(Boolean).join(" ");
     return `<button type="button" class="${classes}" data-id="${s.id}">
-      <span class="emoji">${s.emoji || "📘"}</span>
+      <span class="card-top">
+        <span class="emoji">${s.emoji || "📘"}</span>
+        <span class="card-top-right">
+          ${scoreBadge}
+          ${restBadge}
+          ${locked ? '<span class="lock-badge">🔒 Berbayar</span>' : ''}
+        </span>
+      </span>
       <strong>${s.name}</strong>
       <small>${s.desc || ""}</small>
       <span class="level-badge">${m.label}</span>
-      ${restBadge}
-      ${scoreBadge}
-      ${locked ? '<span class="lock-badge">🔒 Berbayar</span>' : ''}
     </button>`;
   }).join("") + (remain > 0
     ? `<div class="subjects-more-wrap">
@@ -965,14 +969,26 @@ function openScoreResultFromCard(subjectId) {
     }
   }
 
-  if ($("retry")) {
-    $("retry").disabled = true;
-    $("retry").textContent = "Buka mapel untuk latihan lagi";
-  }
-  if ($("review")) $("review").disabled = true;
+  // Mode "lihat hasil tersimpan" — bukan sesi kuis aktif
+  window.__resultFromHistory = true;
+  window.__resultSubjectId = subjectId;
   last = [];
   set = [];
   bank = [];
+
+  if ($("review")) {
+    $("review").disabled = true;
+    $("review").title = "Pembahasan hanya tersedia setelah baru saja menyelesaikan soal";
+  }
+  if ($("retry")) {
+    $("retry").disabled = false;
+    $("retry").textContent = "📚 Buka mapel untuk latihan lagi";
+  }
+  if ($("again")) {
+    $("again").disabled = false;
+    $("again").textContent = "🔁 Main lagi";
+  }
+
   page("result");
   confetti();
   if (score >= 80) tone("win");
@@ -1726,7 +1742,10 @@ async function finish() {
   } catch (e) {}
   hideLoading();
 
-  if ($("review")) $("review").disabled = false;
+  window.__resultFromHistory = false;
+  window.__resultSubjectId = currentSubject && currentSubject.id;
+  if ($("review")) { $("review").disabled = false; $("review").title = ""; }
+  if ($("again")) { $("again").disabled = false; $("again").textContent = "🔁 Main lagi"; }
   setResultAchievedNow();
   page("result");
   if (score >= 80) { confetti(); tone("win"); } else tone("finish");
@@ -2515,11 +2534,50 @@ function init() {
   };
 
   $("next").onclick = next;
-  $("review").onclick = review;
-  $("retry").onclick = () => start(last.filter(x => !x.ok).map(x => x.q), "Ulangi Soal yang Salah");
-  $("again").onclick = () => {
-    if (bank && bank.length) start(bank, "Semua Materi");
-    else page("home");
+  $("review").onclick = () => {
+    if (window.__resultFromHistory) {
+      alert("Pembahasan detail hanya muncul setelah kamu baru saja menyelesaikan paket soal (bukan dari riwayat skor di beranda).");
+      return;
+    }
+    if (!last.length) {
+      alert("Belum ada jawaban untuk dibahas.");
+      return;
+    }
+    review();
+  };
+  $("retry").onclick = async () => {
+    // Dari riwayat skor di beranda
+    if (window.__resultFromHistory) {
+      const sid = window.__resultSubjectId || (currentSubject && currentSubject.id);
+      if (sid) await selectSubject(sid);
+      else page("home");
+      return;
+    }
+    // Setelah selesai kuis: ulangi yang salah
+    const wrongQs = last.filter(x => !x.ok).map(x => x.q);
+    if (!wrongQs.length) {
+      alert("Semua benar! Tidak ada soal yang perlu diulang.");
+      return;
+    }
+    start(wrongQs, "Ulangi Soal yang Salah", { forceNew: true });
+  };
+  $("again").onclick = async () => {
+    // Main lagi = langsung mengerjakan ulang semua soal mapel ini
+    if (window.__resultFromHistory) {
+      const sid = window.__resultSubjectId || (currentSubject && currentSubject.id);
+      if (!sid) { page("home"); return; }
+      await selectSubject(sid);
+      if (bank && bank.length) start(bank, "Semua Materi " + (currentSubject && currentSubject.name || ""), { forceNew: true });
+      return;
+    }
+    if (bank && bank.length) {
+      start(bank, "Semua Materi " + (currentSubject && currentSubject.name || ""), { forceNew: true });
+    } else if (currentSubject && currentSubject.id) {
+      await selectSubject(currentSubject.id);
+      if (bank && bank.length) start(bank, "Semua Materi " + currentSubject.name, { forceNew: true });
+    } else {
+      page("home");
+    }
   };
   $("btnResultHome") && ($("btnResultHome").onclick = () => { try { renderSubjects(); } catch (e) {} page("home"); });
   $("back").onclick = () => page("result");

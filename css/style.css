@@ -1916,3 +1916,37 @@ footer {
   gap: 8px;
   margin-bottom: 10px;
 }
+
+
+/* Baris atas card: icon kiri, badge skor/istirahat kanan */
+.subject-card .card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 2px;
+}
+.subject-card .card-top .emoji {
+  flex: 0 0 auto;
+  line-height: 1;
+}
+.subject-card .card-top-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  max-width: 68%;
+  min-width: 0;
+}
+.subject-card .card-top-right .score-badge,
+.subject-card .card-top-right .rest-badge,
+.subject-card .card-top-right .lock-badge {
+  position: static;
+  top: auto;
+  right: auto;
+  max-width: 100%;
+}
+.subject-card .card-top-right .lock-badge {
+  position: static;
+}
