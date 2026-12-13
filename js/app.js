@@ -124,16 +124,23 @@ function fmtDateTimeFull(iso) {
 let visitStats = { today: 0, yesterday: 0, total: 0 };
 async function recordVisitOnce() {
   try {
-    if (sessionStorage.getItem("pp_visit_recorded") === "1") return;
-    sessionStorage.setItem("pp_visit_recorded", "1");
+    if (sessionStorage.getItem("pp_visit_recorded") === "1") {
+      await refreshVisitStats();
+      return;
+    }
     const res = await api("recordVisit", { page: "home", app: "sd" });
     if (res && res.ok) {
+      sessionStorage.setItem("pp_visit_recorded", "1");
       visitStats.today = Number(res.today) || 0;
       visitStats.yesterday = Number(res.yesterday) || 0;
       visitStats.total = Number(res.total) || 0;
       updateVisitsLabel();
+    } else {
+      await refreshVisitStats();
     }
-  } catch (e) {}
+  } catch (e) {
+    try { await refreshVisitStats(); } catch (e2) {}
+  }
 }
 async function refreshVisitStats() {
   try {
@@ -149,14 +156,11 @@ async function refreshVisitStats() {
 function updateVisitsLabel() {
   const lab = $("visitsLabel");
   if (!lab) return;
-  const t = Number(visitStats.total) || 0;
+  const tot = Number(visitStats.total) || 0;
   const d = Number(visitStats.today) || 0;
   const y = Number(visitStats.yesterday) || 0;
-  if (!t && !d && !y) {
-    lab.textContent = "Kunjungan …";
-    return;
-  }
-  lab.textContent = "Total " + t + " · Hari ini " + d + " · Kemarin " + y;
+  lab.textContent = "Total " + tot + " · Hari ini " + d + " · Kemarin " + y;
+  lab.title = "Klik untuk refresh statistik kunjungan";
 }
 
 
@@ -3549,6 +3553,9 @@ function init() {
   // Floating Mode panel
   updateToggleUI();
   makeDraggable($("floatMode"));
+  recordVisitOnce();
+  refreshVisitStats();
+  $("btnVisits") && ($("btnVisits").onclick = (e) => { e.preventDefault(); refreshVisitStats(); });
   $("btnModeMenu") && ($("btnModeMenu").onclick = (e) => {
     if ($("floatMode") && $("floatMode").dataset.wasDragged) return;
     const panel = $("modePanel");
@@ -3557,6 +3564,7 @@ function init() {
     const open = panel.hidden;
     panel.hidden = !open;
     if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open) refreshVisitStats();
   });
   $("toggleCareful") && ($("toggleCareful").onclick = () => {
     carefulMode = !carefulMode;

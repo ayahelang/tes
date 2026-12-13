@@ -1363,14 +1363,34 @@ th { background: var(--m); font-weight: 800; white-space: nowrap; }
 /* Admin field inputs completeness */
 .admin-field input[type="url"],
 .admin-field input[type="file"],
-.admin-field textarea {
+.admin-field input[type="text"],
+.admin-field input[type="tel"],
+.admin-field input[type="search"],
+.admin-field input[type="password"],
+.admin-field textarea,
+#notifyMsg,
+textarea#notifyMsg {
   width: 100%;
   padding: 11px 14px;
-  border: 1.5px solid var(--surface-2);
+  border: 1.5px solid #cbd5e1;
   border-radius: 10px;
-  background: #0f172a;
-  color: var(--text);
+  background: #ffffff !important;
+  color: #0f172a !important;
   font: inherit;
+  caret-color: #0f172a;
+}
+.admin-field textarea::placeholder,
+#notifyMsg::placeholder {
+  color: #94a3b8;
+  opacity: 1;
+}
+.admin-field textarea:focus,
+#notifyMsg:focus {
+  outline: none;
+  border-color: #176b55;
+  box-shadow: 0 0 0 3px rgba(23, 107, 85, 0.18);
+  background: #ffffff !important;
+  color: #0f172a !important;
 }
 
 /* Mobile polish for admin + collapsible */
@@ -2664,3 +2684,18 @@ footer {
 }
 .mode-panel a.tg-btn { color: inherit; }
 .mode-panel .tg-btn.tg-info:hover { background: #e2e8f0; }
+
+
+/* Tab Request Soal: force readable light form */
+#tab-requests textarea,
+#tab-requests input[type="text"],
+#tab-requests input[type="tel"],
+#tab-requests select {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 1.5px solid #cbd5e1 !important;
+}
+#tab-requests textarea::placeholder,
+#tab-requests input::placeholder {
+  color: #94a3b8 !important;
+}

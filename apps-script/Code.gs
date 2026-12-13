@@ -1175,12 +1175,12 @@ function markQuestionRequestDone_(body) {
 
 /* ========== Visit counter (near real-time) ========== */
 function visitTodayKey_() {
-  return Utilities.formatDate(new Date(), Session.getScriptTimeZone() || 'Asia/Jakarta', 'yyyy-MM-dd');
+  return Utilities.formatDate(new Date(), 'Asia/Jakarta', 'yyyy-MM-dd');
 }
 function visitYesterdayKey_() {
   const d = new Date();
   d.setDate(d.getDate() - 1);
-  return Utilities.formatDate(d, Session.getScriptTimeZone() || 'Asia/Jakarta', 'yyyy-MM-dd');
+  return Utilities.formatDate(d, 'Asia/Jakarta', 'yyyy-MM-dd');
 }
 function summarizeVisits_(sh) {
   const data = sh.getDataRange().getValues();
@@ -1188,11 +1188,14 @@ function summarizeVisits_(sh) {
   const yday = visitYesterdayKey_();
   let todayCount = 0, yesterday = 0, total = 0;
   for (let i = 1; i < data.length; i++) {
-    const d = String(data[i][0] || '').trim();
-    // normalize possible Date objects from Sheets
-    let key = d;
-    if (data[i][0] instanceof Date) {
-      key = Utilities.formatDate(data[i][0], Session.getScriptTimeZone() || 'Asia/Jakarta', 'yyyy-MM-dd');
+    let key = '';
+    const cell = data[i][0];
+    if (cell instanceof Date) {
+      key = Utilities.formatDate(cell, 'Asia/Jakarta', 'yyyy-MM-dd');
+    } else {
+      key = String(cell || '').trim();
+      const m = key.match(/(\d{4}-\d{2}-\d{2})/);
+      if (m) key = m[1];
     }
     const c = Number(data[i][1]) || 0;
     total += c;
@@ -1201,6 +1204,7 @@ function summarizeVisits_(sh) {
   }
   return { today: todayCount, yesterday: yesterday, total: total, date: today };
 }
+
 function recordVisit_(body) {
   const lock = LockService.getScriptLock();
   try { lock.waitLock(5000); } catch (e) {}
