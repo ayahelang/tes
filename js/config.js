@@ -144,7 +144,22 @@ const CONFIG = {
     {"id": "ppkn-smp9s2", "name": "Pend. Pancasila SMP 9 S2", "emoji": "🇮🇩", "file": "data/questions-ppkn-smp9s2.json", "desc": "Pendidikan Pancasila SMP Kelas 9 Semester 2", "jenjang": "SMP", "kelas": 9, "semester": 2, "semesterLabel": "Genap"},
     {"id": "pjok-smp9s2", "name": "PJOK SMP 9 S2", "emoji": "⚽", "file": "data/questions-pjok-smp9s2.json", "desc": "PJOK SMP Kelas 9 Semester 2", "jenjang": "SMP", "kelas": 9, "semester": 2, "semesterLabel": "Genap"},
     {"id": "info-smp9s2", "name": "Informatika SMP 9 S2", "emoji": "💻", "file": "data/questions-info-smp9s2.json", "desc": "Informatika SMP Kelas 9 Semester 2", "jenjang": "SMP", "kelas": 9, "semester": 2, "semesterLabel": "Genap"},
-    {"id": "agama-smp9s2", "name": "Agama & BP SMP 9 S2", "emoji": "📖", "file": "data/questions-agama-smp9s2.json", "desc": "Agama dan Budi Pekerti SMP Kelas 9 Semester 2", "jenjang": "SMP", "kelas": 9, "semester": 2, "semesterLabel": "Genap"}
+    {"id": "agama-smp9s2", "name": "Agama & BP SMP 9 S2", "emoji": "📖", "file": "data/questions-agama-smp9s2.json", "desc": "Agama dan Budi Pekerti SMP Kelas 9 Semester 2", "jenjang": "SMP", "kelas": 9, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "aqidah", "name": "Aqidah", "emoji": "📖", "file": "data/questions-aqidah.json", "desc": "Aqidah (umum) (35 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "barab", "name": "B. Arab", "emoji": "🕌", "file": "data/questions-barab.json", "desc": "Bahasa Arab (umum) (35 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "bindo-umum", "name": "B. Indonesia Umum", "emoji": "📘", "file": "data/questions-bindo.json", "desc": "Bahasa Indonesia umum (30 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "english-umum", "name": "English Umum", "emoji": "🔤", "file": "data/questions-english.json", "desc": "English general (40 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "fiqih", "name": "Fiqih", "emoji": "📿", "file": "data/questions-fiqih.json", "desc": "Fiqih (umum) (30 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "informatika", "name": "Informatika", "emoji": "💻", "file": "data/questions-informatika.json", "desc": "Informatika (30 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "mtk-umum", "name": "Matematika Umum", "emoji": "🔢", "file": "data/questions-matematika.json", "desc": "Matematika umum (22 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "pai", "name": "PAI", "emoji": "🕌", "file": "data/questions-pai.json", "desc": "Pendidikan Agama Islam (50 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "pancasila-umum", "name": "Pancasila Umum", "emoji": "🇮🇩", "file": "data/questions-pancasila.json", "desc": "Pendidikan Pancasila umum (20 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "pjok-k45", "name": "PJOK Kelas 4-5", "emoji": "⚽", "file": "data/questions-pjok-k45.json", "desc": "PJOK kelas 4-5 (89 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "pjok-umum", "name": "PJOK Umum", "emoji": "⚽", "file": "data/questions-pjok.json", "desc": "PJOK umum (25 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "quranhadis", "name": "Quran Hadis", "emoji": "📗", "file": "data/questions-quranhadis.json", "desc": "Al-Qur'an Hadis (25 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "senirupa-umum", "name": "Seni Rupa Umum", "emoji": "🎨", "file": "data/questions-senirupa.json", "desc": "Seni Rupa umum (20 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "sunda", "name": "B. Sunda", "emoji": "🏞️", "file": "data/questions-sunda.json", "desc": "Bahasa Sunda (20 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"},
+    {"id": "umum-dasar", "name": "Soal Umum", "emoji": "📝", "file": "data/questions.json", "desc": "Paket soal umum (50 soal)", "jenjang": "SD", "kelas": 0, "semester": 0, "semesterLabel": "Umum"}
   ],
 
   QUESTION_SOURCE: "github"
