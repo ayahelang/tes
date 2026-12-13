@@ -1,7 +1,7 @@
 [
   {
     "topic": "Gagasan",
-    "q": "[Kls2-Sem2] Kalimat 'Rani menabung agar bisa membeli kamus.' Gagasan utamanya …",
+    "q": "Kalimat 'Rani menabung agar bisa membeli kamus.' Gagasan utamanya …",
     "options": [
       "Rani tidak suka kamus",
       "Rani menabung untuk membeli kamus",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Sinonim",
-    "q": "[Kls2-Sem2] Sinonim kata 'cerdas' yang paling tepat …",
+    "q": "Sinonim kata 'cerdas' yang paling tepat …",
     "options": [
       "Lambat memahami",
       "Pandai menangkap pelajaran",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Antonim",
-    "q": "[Kls2-Sem2] Lawan kata 'hemat' …",
+    "q": "Lawan kata 'hemat' …",
     "options": [
       "Teliti",
       "Boros",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Tanda baca",
-    "q": "[Kls2-Sem2] Kalimat tanya yang benar …",
+    "q": "Kalimat tanya yang benar …",
     "options": [
       "Kamu sudah mengumpulkan tugas.",
       "Kamu sudah mengumpulkan tugas?",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "Kapital",
-    "q": "[Kls2-Sem2] Penulisan nama kota yang benar …",
+    "q": "Penulisan nama kota yang benar …",
     "options": [
       "bandung",
       "Bandung",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "Moral",
-    "q": "[Kls2-Sem2] Tokoh mengembalikan dompet yang ditemukan. Nilai yang diajarkan …",
+    "q": "Tokoh mengembalikan dompet yang ditemukan. Nilai yang diajarkan …",
     "options": [
       "Mengambil milik orang",
       "Kejujuran",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Efektif",
-    "q": "[Kls2-Sem2] Kalimat paling efektif …",
+    "q": "Kalimat paling efektif …",
     "options": [
       "Dia pergi ke pasar untuk ke pasar",
       "Dia pergi ke pasar membeli sayur",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Jenis teks",
-    "q": "[Kls2-Sem2] Teks berisi langkah membuat kompos disebut …",
+    "q": "Teks berisi langkah membuat kompos disebut …",
     "options": [
       "Narasi petualangan",
       "Prosedur",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Fakta",
-    "q": "[Kls2-Sem2] Pernyataan fakta …",
+    "q": "Pernyataan fakta …",
     "options": [
       "Menurut saya film itu jelek",
       "Air membeku sekitar 0°C pada tekanan standar",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Simpulan",
-    "q": "[Kls2-Sem2] Banyak siswa membaca di perpustakaan tiap sore. Simpulan masuk akal …",
+    "q": "Banyak siswa membaca di perpustakaan tiap sore. Simpulan masuk akal …",
     "options": [
       "Perpustakaan tidak berguna",
       "Perpustakaan dimanfaatkan siswa",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Inferensi",
-    "q": "[Kls2-Sem2] 'Angin kencang, awan gelap, pedagang menutup payung.' Kemungkinan besar …",
+    "q": "'Angin kencang, awan gelap, pedagang menutup payung.' Kemungkinan besar …",
     "options": [
       "Cuaca cerah",
       "Hujan akan turun",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "Kosakata",
-    "q": "[Kls2-Sem2] 'Hasil panen melimpah ruah' berarti hasil panen …",
+    "q": "'Hasil panen melimpah ruah' berarti hasil panen …",
     "options": [
       "Sangat sedikit",
       "Sangat banyak",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Argumen",
-    "q": "[Kls2-Sem2] Pendapat 'Perlu menambah buku nonfiksi' paling kuat didukung …",
+    "q": "Pendapat 'Perlu menambah buku nonfiksi' paling kuat didukung …",
     "options": [
       "Karena saya suka",
       "Karena sampulnya warna-warni",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "Paragraf",
-    "q": "[Kls2-Sem2] Kalimat penjelas berfungsi untuk …",
+    "q": "Kalimat penjelas berfungsi untuk …",
     "options": [
       "Mengganti judul",
       "Mendukung ide pokok",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Ejaan",
-    "q": "[Kls2-Sem2] Penulisan kata baku yang benar …",
+    "q": "Penulisan kata baku yang benar …",
     "options": [
       "Aktifitas",
       "Aktivitas",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Surat",
-    "q": "[Kls2-Sem2] Bagian surat resmi yang menyatakan tujuan singkat disebut …",
+    "q": "Bagian surat resmi yang menyatakan tujuan singkat disebut …",
     "options": [
       "Tembusan",
       "Perihal",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Puisi",
-    "q": "[Kls2-Sem2] Pengulangan bunyi pada akhir baris puisi disebut …",
+    "q": "Pengulangan bunyi pada akhir baris puisi disebut …",
     "options": [
       "Latar",
       "Rima",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Drama",
-    "q": "[Kls2-Sem2] Percakapan antar tokoh dalam naskah disebut …",
+    "q": "Percakapan antar tokoh dalam naskah disebut …",
     "options": [
       "Narasi panjang",
       "Dialog",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "Laporan",
-    "q": "[Kls2-Sem2] Laporan percobaan paling penting memuat …",
+    "q": "Laporan percobaan paling penting memuat …",
     "options": [
       "Hanya opini tanpa data",
       "Tujuan, cara, hasil, simpulan",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Iklan",
-    "q": "[Kls2-Sem2] Kalimat iklan yang etis dan jelas …",
+    "q": "Kalimat iklan yang etis dan jelas …",
     "options": [
       "Dijamin kaya semalam",
       "Les matematika: jadwal fleksibel, uji coba gratis 1x",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Ringkas",
-    "q": "[Kls2-Sem2] Meringkas teks berarti …",
+    "q": "Meringkas teks berarti …",
     "options": [
       "Menyalin semua kalimat",
       "Mengambil ide penting dengan bahasa sendiri",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Pendapat",
-    "q": "[Kls2-Sem2] Menanggapi pendapat teman yang baik …",
+    "q": "Menanggapi pendapat teman yang baik …",
     "options": [
       "Memotong pembicaraan",
       "Mendengar, lalu memberi alasan sopan",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "Konjungsi",
-    "q": "[Kls2-Sem2] Kata hubung sebab yang tepat …",
+    "q": "Kata hubung sebab yang tepat …",
     "options": [
       "Meskipun",
       "Karena",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Majas",
-    "q": "[Kls2-Sem2] 'Rambutnya ibarat mayang mekar' termasuk …",
+    "q": "'Rambutnya ibarat mayang mekar' termasuk …",
     "options": [
       "Hiperbola wajib",
       "Perumpamaan/simile",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Sumber",
-    "q": "[Kls2-Sem2] Saat menulis ulang ide dari buku, kita harus …",
+    "q": "Saat menulis ulang ide dari buku, kita harus …",
     "options": [
       "Menganggap ide sendiri tanpa menyebut sumber",
       "Menyebut sumber/penulis bila perlu",

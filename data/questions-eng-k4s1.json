@@ -1,7 +1,7 @@
 [
   {
     "topic": "Greetings",
-    "q": "[EN-4-1] Best reply to 'Good morning'?",
+    "q": "Best reply to 'Good morning'?",
     "options": [
       "Good night",
       "Good morning",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Numbers",
-    "q": "[EN-4-1] Number 12 in words is …",
+    "q": "Number 12 in words is …",
     "options": [
       "Twenty",
       "Twelve",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Colors",
-    "q": "[EN-4-1] A clear sky on a sunny day is usually …",
+    "q": "A clear sky on a sunny day is usually …",
     "options": [
       "Blue",
       "Black",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Family",
-    "q": "[EN-4-1] Your mother's daughter is your …",
+    "q": "Your mother's daughter is your …",
     "options": [
       "Uncle",
       "Sister or yourself",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "Animals",
-    "q": "[EN-4-1] Which animal can fly?",
+    "q": "Which animal can fly?",
     "options": [
       "Cat",
       "Bird",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "School",
-    "q": "[EN-4-1] We write on the board with a …",
+    "q": "We write on the board with a …",
     "options": [
       "Spoon",
       "Marker or chalk",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Food",
-    "q": "[EN-4-1] An apple is a kind of …",
+    "q": "An apple is a kind of …",
     "options": [
       "Fruit",
       "Furniture",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Time",
-    "q": "[EN-4-1] We usually go to bed at …",
+    "q": "We usually go to bed at …",
     "options": [
       "Night",
       "Noon only",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Verbs",
-    "q": "[EN-4-1] Correct sentence:",
+    "q": "Correct sentence:",
     "options": [
       "She go to school",
       "She goes to school",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Polite",
-    "q": "[EN-4-1] What do you say when someone helps you?",
+    "q": "What do you say when someone helps you?",
     "options": [
       "Thank you",
       "Go away",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Reading",
-    "q": "[EN-4-1] 'Doni waters the plants every afternoon.' What does Doni do?",
+    "q": "'Doni waters the plants every afternoon.' What does Doni do?",
     "options": [
       "Sleeps all day",
       "Waters plants in the afternoon",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "Plural",
-    "q": "[EN-4-1] Plural of 'child' is …",
+    "q": "Plural of 'child' is …",
     "options": [
       "Childs",
       "Children",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Opposite",
-    "q": "[EN-4-1] Opposite of 'big' is …",
+    "q": "Opposite of 'big' is …",
     "options": [
       "Large",
       "Small",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "Days",
-    "q": "[EN-4-1] The day after Monday is …",
+    "q": "The day after Monday is …",
     "options": [
       "Sunday",
       "Tuesday",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Pronoun",
-    "q": "[EN-4-1] 'Rina is my friend. ___ is kind.'",
+    "q": "'Rina is my friend. ___ is kind.'",
     "options": [
       "He",
       "She",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Preposition",
-    "q": "[EN-4-1] The book is ___ the table.",
+    "q": "The book is ___ the table.",
     "options": [
       "on",
       "jump",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Question",
-    "q": "[EN-4-1] To ask a name, we say …",
+    "q": "To ask a name, we say …",
     "options": [
       "How old are you?",
       "What is your name?",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Present",
-    "q": "[EN-4-1] They ___ football every Sunday.",
+    "q": "They ___ football every Sunday.",
     "options": [
       "plays",
       "play",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "Classroom",
-    "q": "[EN-4-1] Students sit on a …",
+    "q": "Students sit on a …",
     "options": [
       "Board",
       "Chair",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Weather",
-    "q": "[EN-4-1] When it rains, the weather is …",
+    "q": "When it rains, the weather is …",
     "options": [
       "Sunny",
       "Rainy",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Ability",
-    "q": "[EN-4-1] 'I can swim' means …",
+    "q": "'I can swim' means …",
     "options": [
       "I am unable to swim",
       "I am able to swim",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Instruction",
-    "q": "[EN-4-1] The teacher says 'Open your book.' You should …",
+    "q": "The teacher says 'Open your book.' You should …",
     "options": [
       "Close the book",
       "Open the book",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "Adjective",
-    "q": "[EN-4-1] A lemon usually tastes …",
+    "q": "A lemon usually tastes …",
     "options": [
       "Sweet like sugar only",
       "Sour",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Dialogue",
-    "q": "[EN-4-1] A: 'How are you?' B: '___'",
+    "q": "A: 'How are you?' B: '___'",
     "options": [
       "I am fine, thank you",
       "I am book",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Vocabulary",
-    "q": "[EN-4-1] We use an umbrella when it is …",
+    "q": "We use an umbrella when it is …",
     "options": [
       "Sunny and dry only",
       "Raining",

@@ -1,7 +1,7 @@
 [
   {
     "topic": "Tenses",
-    "q": "[EN-SMP7-S2] She ___ to school every day.",
+    "q": "She ___ to school every day.",
     "options": [
       "go",
       "goes",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Past",
-    "q": "[EN-SMP7-S2] They ___ a movie yesterday.",
+    "q": "They ___ a movie yesterday.",
     "options": [
       "watch",
       "watched",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Future",
-    "q": "[EN-SMP7-S2] I ___ help you tomorrow.",
+    "q": "I ___ help you tomorrow.",
     "options": [
       "will",
       "was",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Comparative",
-    "q": "[EN-SMP7-S2] This book is ___ than that one.",
+    "q": "This book is ___ than that one.",
     "options": [
       "interesting",
       "more interesting",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "Passive",
-    "q": "[EN-SMP7-S2] The letter ___ by Ani.",
+    "q": "The letter ___ by Ani.",
     "options": [
       "writes",
       "was written",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "Modal",
-    "q": "[EN-SMP7-S2] You ___ wear a helmet when riding.",
+    "q": "You ___ wear a helmet when riding.",
     "options": [
       "must",
       "must not never always",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Pronoun",
-    "q": "[EN-SMP7-S2] This is ___ book.",
+    "q": "This is ___ book.",
     "options": [
       "I",
       "my",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Preposition",
-    "q": "[EN-SMP7-S2] He lives ___ Jakarta.",
+    "q": "He lives ___ Jakarta.",
     "options": [
       "at",
       "in",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Question",
-    "q": "[EN-SMP7-S2] ___ do you go to school? By bus.",
+    "q": "___ do you go to school? By bus.",
     "options": [
       "What",
       "How",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Reading",
-    "q": "[EN-SMP7-S2] Text: 'Rina joined the science club to learn experiments.' Purpose of Rina …",
+    "q": "Text: 'Rina joined the science club to learn experiments.' Purpose of Rina …",
     "options": [
       "Avoid science",
       "Learn experiments",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Conjunction",
-    "q": "[EN-SMP7-S2] I stayed home ___ it rained.",
+    "q": "I stayed home ___ it rained.",
     "options": [
       "and",
       "because",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "Adjective",
-    "q": "[EN-SMP7-S2] The ___ student finished early.",
+    "q": "The ___ student finished early.",
     "options": [
       "quickly",
       "quick",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Countable",
-    "q": "[EN-SMP7-S2] There are ___ apples on the table.",
+    "q": "There are ___ apples on the table.",
     "options": [
       "much",
       "many",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "Advice",
-    "q": "[EN-SMP7-S2] You should sleep earlier. This sentence expresses …",
+    "q": "You should sleep earlier. This sentence expresses …",
     "options": [
       "Order military",
       "Advice",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Narrative",
-    "q": "[EN-SMP7-S2] Narrative text usually has …",
+    "q": "Narrative text usually has …",
     "options": [
       "Orientation-complication-resolution",
       "Only list of prices",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Procedure",
-    "q": "[EN-SMP7-S2] Procedure text aims to …",
+    "q": "Procedure text aims to …",
     "options": [
       "Entertain with conflict",
       "Explain steps to do something",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Report",
-    "q": "[EN-SMP7-S2] A report text about elephants likely includes …",
+    "q": "A report text about elephants likely includes …",
     "options": [
       "Fantasy dialogue",
       "General facts about elephants",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Agreement",
-    "q": "[EN-SMP7-S2] A: 'Let's study together.' B: '___'",
+    "q": "A: 'Let's study together.' B: '___'",
     "options": [
       "I disagree never study",
       "That's a good idea",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "Vocab",
-    "q": "[EN-SMP7-S2] 'Generous' means someone who …",
+    "q": "'Generous' means someone who …",
     "options": [
       "Never shares",
       "Willing to give/share",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Conditional",
-    "q": "[EN-SMP7-S2] If it rains, we ___ cancel the picnic.",
+    "q": "If it rains, we ___ cancel the picnic.",
     "options": [
       "will",
       "was",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Gerund",
-    "q": "[EN-SMP7-S2] She enjoys ___ novels.",
+    "q": "She enjoys ___ novels.",
     "options": [
       "read",
       "reading",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Announcement",
-    "q": "[EN-SMP7-S2] An announcement at school is mainly to …",
+    "q": "An announcement at school is mainly to …",
     "options": [
       "Hide information",
       "Inform people about something",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "Invitation",
-    "q": "[EN-SMP7-S2] 'Would you like to come to my birthday party?' is an …",
+    "q": "'Would you like to come to my birthday party?' is an …",
     "options": [
       "Apology",
       "Invitation",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Opinion",
-    "q": "[EN-SMP7-S2] 'In my opinion, libraries need more seats.' shows …",
+    "q": "'In my opinion, libraries need more seats.' shows …",
     "options": [
       "Pure fact lab",
       "Opinion",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Cohesion",
-    "q": "[EN-SMP7-S2] 'However' is used to show …",
+    "q": "'However' is used to show …",
     "options": [
       "Addition same idea",
       "Contrast",

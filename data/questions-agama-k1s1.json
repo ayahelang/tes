@@ -1,7 +1,7 @@
 [
   {
     "topic": "Akhlak",
-    "q": "[AgamaBP-1-1] Berbicara jujur meski sulit termasuk …",
+    "q": "Berbicara jujur meski sulit termasuk …",
     "options": [
       "Akhlak tercela",
       "Akhlak terpuji",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Ibadah",
-    "q": "[AgamaBP-1-1] Melaksanakan ibadah sesuai keyakinan dengan khusyuk menunjukkan …",
+    "q": "Melaksanakan ibadah sesuai keyakinan dengan khusyuk menunjukkan …",
     "options": [
       "Ketaatan",
       "Pembangkangan",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Toleransi",
-    "q": "[AgamaBP-1-1] Menghormati teman berbeda agama adalah …",
+    "q": "Menghormati teman berbeda agama adalah …",
     "options": [
       "Toleransi",
       "Perpecahan",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Kebersihan",
-    "q": "[AgamaBP-1-1] Menjaga kebersihan diri dan lingkungan termasuk bagian dari …",
+    "q": "Menjaga kebersihan diri dan lingkungan termasuk bagian dari …",
     "options": [
       "Iman yang diwujudkan",
       "Meninggalkan ajaran",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "Orang tua",
-    "q": "[AgamaBP-1-1] Berbakti kepada orang tua dengan cara …",
+    "q": "Berbakti kepada orang tua dengan cara …",
     "options": [
       "Membantah kasar",
       "Berkata sopan dan membantu",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "Jujur",
-    "q": "[AgamaBP-1-1] Mengakui kesalahan saat berbuat salah adalah bentuk …",
+    "q": "Mengakui kesalahan saat berbuat salah adalah bentuk …",
     "options": [
       "Keberanian moral/kejujuran",
       "Menutupi dosa dengan dusta",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Bersyukur",
-    "q": "[AgamaBP-1-1] Mengucap syukur saat menerima nikmat termasuk …",
+    "q": "Mengucap syukur saat menerima nikmat termasuk …",
     "options": [
       "Kikir",
       "Bersyukur",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Tolong-menolong",
-    "q": "[AgamaBP-1-1] Membantu teman yang jatuh di halaman sekolah …",
+    "q": "Membantu teman yang jatuh di halaman sekolah …",
     "options": [
       "Tidak perlu",
       "Perbuatan baik",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Menjaga lisan",
-    "q": "[AgamaBP-1-1] Menghindari ghibah dan kata kasar termasuk …",
+    "q": "Menghindari ghibah dan kata kasar termasuk …",
     "options": [
       "Menjaga lisan",
       "Kebebasan tanpa batas",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Janji",
-    "q": "[AgamaBP-1-1] Menepati janji yang sudah diucapkan menunjukkan …",
+    "q": "Menepati janji yang sudah diucapkan menunjukkan …",
     "options": [
       "Amanah",
       "Khianat",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Belajar",
-    "q": "[AgamaBP-1-1] Menuntut ilmu dengan sungguh-sungguh termasuk …",
+    "q": "Menuntut ilmu dengan sungguh-sungguh termasuk …",
     "options": [
       "Perbuatan terpuji",
       "Membuang waktu",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "Rendah hati",
-    "q": "[AgamaBP-1-1] Tidak menyombongkan nilai ujian di depan teman yang kesulitan …",
+    "q": "Tidak menyombongkan nilai ujian di depan teman yang kesulitan …",
     "options": [
       "Sombong",
       "Rendah hati dan empati",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Berbagi",
-    "q": "[AgamaBP-1-1] Berbagi bekal kepada teman yang tidak membawa termasuk …",
+    "q": "Berbagi bekal kepada teman yang tidak membawa termasuk …",
     "options": [
       "Kikir",
       "Dermawan/kepedulian",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "Sabar",
-    "q": "[AgamaBP-1-1] Tetap tenang saat antre panjang di UKS menunjukkan …",
+    "q": "Tetap tenang saat antre panjang di UKS menunjukkan …",
     "options": [
       "Sabar",
       "Marah",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Doa",
-    "q": "[AgamaBP-1-1] Berdoa sesuai keyakinan sebelum berusaha termasuk …",
+    "q": "Berdoa sesuai keyakinan sebelum berusaha termasuk …",
     "options": [
       "Pasrah tanpa usaha",
       "Ikhtiar spiritual",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Lingkungan",
-    "q": "[AgamaBP-1-1] Tidak merusak tanaman di halaman sekolah termasuk …",
+    "q": "Tidak merusak tanaman di halaman sekolah termasuk …",
     "options": [
       "Menjaga ciptaan/amanah lingkungan",
       "Hak merusak",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Memaafkan",
-    "q": "[AgamaBP-1-1] Memaafkan teman yang meminta maaf tulus …",
+    "q": "Memaafkan teman yang meminta maaf tulus …",
     "options": [
       "Dendam",
       "Pemaaf",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Waktu",
-    "q": "[AgamaBP-1-1] Menggunakan waktu luang untuk hal bermanfaat …",
+    "q": "Menggunakan waktu luang untuk hal bermanfaat …",
     "options": [
       "Menunda terus",
       "Disiplin waktu",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "Adab",
-    "q": "[AgamaBP-1-1] Mengucapkan salam/sapaan sopan saat masuk ruangan …",
+    "q": "Mengucapkan salam/sapaan sopan saat masuk ruangan …",
     "options": [
       "Adab",
       "Tidak sopan",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Kebohongan",
-    "q": "[AgamaBP-1-1] Berbohong agar tidak dimarahi cenderung …",
+    "q": "Berbohong agar tidak dimarahi cenderung …",
     "options": [
       "Menyelesaikan masalah",
       "Menambah masalah kepercayaan",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Kebersamaan",
-    "q": "[AgamaBP-1-1] Bermain tanpa membedakan status ekonomi teman …",
+    "q": "Bermain tanpa membedakan status ekonomi teman …",
     "options": [
       "Diskriminasi",
       "Persaudaraan",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Tanggung jawab",
-    "q": "[AgamaBP-1-1] Menyelesaikan piket kelas sesuai jadwal …",
+    "q": "Menyelesaikan piket kelas sesuai jadwal …",
     "options": [
       "Menghindari tugas",
       "Tanggung jawab",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "Contoh baik",
-    "q": "[AgamaBP-1-1] Memberi contoh antri rapi kepada adik kelas …",
+    "q": "Memberi contoh antri rapi kepada adik kelas …",
     "options": [
       "Tidak berguna",
       "Keteladanan",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Niat",
-    "q": "[AgamaBP-1-1] Berbuat baik karena ingin tulus, bukan hanya dipuji, menekankan …",
+    "q": "Berbuat baik karena ingin tulus, bukan hanya dipuji, menekankan …",
     "options": [
       "Riya",
       "Keikhlasan",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Kedamaian",
-    "q": "[AgamaBP-1-1] Menyelesaikan salah paham dengan bicara baik …",
+    "q": "Menyelesaikan salah paham dengan bicara baik …",
     "options": [
       "Konflik berlanjut",
       "Perdamaian",

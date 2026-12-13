@@ -1,7 +1,7 @@
 [
   {
     "topic": "Sel",
-    "q": "[IPA-SMP8-S2] Unit struktural terkecil makhluk hidup …",
+    "q": "Unit struktural terkecil makhluk hidup …",
     "options": [
       "Jaringan",
       "Sel",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Fotosintesis",
-    "q": "[IPA-SMP8-S2] Gas yang dihasilkan fotosintesis …",
+    "q": "Gas yang dihasilkan fotosintesis …",
     "options": [
       "CO₂",
       "O₂",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Zat",
-    "q": "[IPA-SMP8-S2] Perubahan kimia ditandai …",
+    "q": "Perubahan kimia ditandai …",
     "options": [
       "Hanya berubah bentuk",
       "Dihasilkan zat baru",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Gaya",
-    "q": "[IPA-SMP8-S2] Satuan gaya dalam SI …",
+    "q": "Satuan gaya dalam SI …",
     "options": [
       "Joule",
       "Newton",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "Energi",
-    "q": "[IPA-SMP8-S2] Energi tidak dapat diciptakan/dimusnahkan, hanya diubah. Ini …",
+    "q": "Energi tidak dapat diciptakan/dimusnahkan, hanya diubah. Ini …",
     "options": [
       "Hukum Ohm",
       "Kekekalan energi",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "Listrik",
-    "q": "[IPA-SMP8-S2] Pada rangkaian seri, arus …",
+    "q": "Pada rangkaian seri, arus …",
     "options": [
       "Berbeda di tiap hambatan",
       "Sama di setiap titik rangkaian ideal",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Getaran",
-    "q": "[IPA-SMP8-S2] Frekuensi adalah …",
+    "q": "Frekuensi adalah …",
     "options": [
       "Waktu satu getaran",
       "Jumlah getaran per detik",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Cahaya",
-    "q": "[IPA-SMP8-S2] Cahaya merambat …",
+    "q": "Cahaya merambat …",
     "options": [
       "Hanya dalam air",
       "Lurus dalam medium homogen",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Sistem organ",
-    "q": "[IPA-SMP8-S2] Organ utama sistem pernapasan manusia …",
+    "q": "Organ utama sistem pernapasan manusia …",
     "options": [
       "Jantung",
       "Paru-paru",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Ekologi",
-    "q": "[IPA-SMP8-S2] Produsen dalam ekosistem …",
+    "q": "Produsen dalam ekosistem …",
     "options": [
       "Karnivora",
       "Tumbuhan berfotosintesis",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Kalor",
-    "q": "[IPA-SMP8-S2] Kalor jenis berkaitan dengan …",
+    "q": "Kalor jenis berkaitan dengan …",
     "options": [
       "Warna benda saja",
       "Energi untuk ubah suhu tiap satuan massa",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "Asam basa",
-    "q": "[IPA-SMP8-S2] Larutan dengan pH 3 bersifat …",
+    "q": "Larutan dengan pH 3 bersifat …",
     "options": [
       "Netral",
       "Asam",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Gerak",
-    "q": "[IPA-SMP8-S2] Benda diam relatif terhadap acuan berarti …",
+    "q": "Benda diam relatif terhadap acuan berarti …",
     "options": [
       "Mutlak tanpa acuan",
       "Kedudukan tetap terhadap acuan",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "Magnet",
-    "q": "[IPA-SMP8-S2] Medan magnet paling kuat di …",
+    "q": "Medan magnet paling kuat di …",
     "options": [
       "Tengah batang homogen ideal",
       "Kutub-kutub magnet",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Biotech",
-    "q": "[IPA-SMP8-S2] Contoh bioteknologi konvensional …",
+    "q": "Contoh bioteknologi konvensional …",
     "options": [
       "Sunting gen CRISPR saja",
       "Pembuatan yogurt/tempe",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Pencemaran",
-    "q": "[IPA-SMP8-S2] Efek rumah kaca berlebih terkait …",
+    "q": "Efek rumah kaca berlebih terkait …",
     "options": [
       "O₂ berlebih",
       "Gas rumah kaca menahan panas",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Genetika",
-    "q": "[IPA-SMP8-S2] Pembawa sifat keturunan …",
+    "q": "Pembawa sifat keturunan …",
     "options": [
       "Enzim pencernaan saja",
       "Gen/DNA",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Tekanan",
-    "q": "[IPA-SMP8-S2] Tekanan zat cair bertambah jika …",
+    "q": "Tekanan zat cair bertambah jika …",
     "options": [
       "Kedalaman bertambah",
       "Kedalaman berkurang",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "Optik",
-    "q": "[IPA-SMP8-S2] Lensa cembung pada mata digunakan untuk …",
+    "q": "Lensa cembung pada mata digunakan untuk …",
     "options": [
       "Rabun jauh koreksi umum",
       "Rabun dekat (hipermetropi) koreksi umum",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Metabolisme",
-    "q": "[IPA-SMP8-S2] Proses penguraian zat makanan untuk energi …",
+    "q": "Proses penguraian zat makanan untuk energi …",
     "options": [
       "Anabolisme murni",
       "Katabolisme",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Unsur",
-    "q": "[IPA-SMP8-S2] Lambang unsur oksigen …",
+    "q": "Lambang unsur oksigen …",
     "options": [
       "Ox",
       "O",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Hukum Newton",
-    "q": "[IPA-SMP8-S2] Benda cenderung mempertahankan keadaan geraknya terkait …",
+    "q": "Benda cenderung mempertahankan keadaan geraknya terkait …",
     "options": [
       "Newton I",
       "Newton gravitasi saja",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "Ekosistem",
-    "q": "[IPA-SMP8-S2] Hubungan saling menguntungkan dua spesies …",
+    "q": "Hubungan saling menguntungkan dua spesies …",
     "options": [
       "Parasitisme",
       "Mutualisme",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Getaran gelombang",
-    "q": "[IPA-SMP8-S2] Amplitudo adalah …",
+    "q": "Amplitudo adalah …",
     "options": [
       "Jarak antar puncak",
       "Simpangan maksimum",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Kesehatan",
-    "q": "[IPA-SMP8-S2] Vektor demam berdarah …",
+    "q": "Vektor demam berdarah …",
     "options": [
       "Lalat rumah",
       "Nyamuk Aedes",

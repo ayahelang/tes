@@ -1,7 +1,7 @@
 [
   {
     "topic": "Komputer",
-    "q": "[Tik-SMP8-S1] CPU berfungsi sebagai …",
+    "q": "CPU berfungsi sebagai …",
     "options": [
       "Penyimpan abadi saja",
       "Otak pemroses data",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Input",
-    "q": "[Tik-SMP8-S1] Contoh perangkat input …",
+    "q": "Contoh perangkat input …",
     "options": [
       "Monitor",
       "Keyboard",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Output",
-    "q": "[Tik-SMP8-S1] Printer termasuk perangkat …",
+    "q": "Printer termasuk perangkat …",
     "options": [
       "Input murni",
       "Output",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Storage",
-    "q": "[Tik-SMP8-S1] Menyimpan file secara permanen relatif memakai …",
+    "q": "Menyimpan file secara permanen relatif memakai …",
     "options": [
       "RAM saja",
       "SSD/HDD",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "OS",
-    "q": "[Tik-SMP8-S1] Windows dan Linux adalah contoh …",
+    "q": "Windows dan Linux adalah contoh …",
     "options": [
       "Aplikasi gambar saja",
       "Sistem operasi",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "File",
-    "q": "[Tik-SMP8-S1] Ekstensi .jpg biasanya untuk …",
+    "q": "Ekstensi .jpg biasanya untuk …",
     "options": [
       "Dokumen teks murni",
       "Gambar",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Internet",
-    "q": "[Tik-SMP8-S1] Browser digunakan untuk …",
+    "q": "Browser digunakan untuk …",
     "options": [
       "Memasak",
       "Mengakses halaman web",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Keamanan",
-    "q": "[Tik-SMP8-S1] Password yang kuat biasanya …",
+    "q": "Password yang kuat biasanya …",
     "options": [
       "Nama sendiri saja",
       "Kombinasi huruf angka simbol relatif panjang",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Algoritma",
-    "q": "[Tik-SMP8-S1] Algoritma adalah …",
+    "q": "Algoritma adalah …",
     "options": [
       "Virus",
       "Langkah sistematis menyelesaikan masalah",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Flowchart",
-    "q": "[Tik-SMP8-S1] Lambang jajaran genjang pada flowchart sering untuk …",
+    "q": "Lambang jajaran genjang pada flowchart sering untuk …",
     "options": [
       "Keputusan",
       "Input/output",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Jaringan",
-    "q": "[Tik-SMP8-S1] LAN mencakup area …",
+    "q": "LAN mencakup area …",
     "options": [
       "Global seluruh dunia wajib",
       "Lokal terbatas",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "Data",
-    "q": "[Tik-SMP8-S1] Bit adalah …",
+    "q": "Bit adalah …",
     "options": [
       "8 byte",
       "Satuan data biner terkecil",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Byte",
-    "q": "[Tik-SMP8-S1] 1 byte = … bit",
+    "q": "1 byte = … bit",
     "options": [
       "2",
       "4",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "Etika",
-    "q": "[Tik-SMP8-S1] Menyalin karya orang tanpa izin di internet termasuk …",
+    "q": "Menyalin karya orang tanpa izin di internet termasuk …",
     "options": [
       "Fair use selalu",
       "Pelanggaran hak cipta/plagiarisme",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Backup",
-    "q": "[Tik-SMP8-S1] Menyalin data penting ke lokasi lain disebut …",
+    "q": "Menyalin data penting ke lokasi lain disebut …",
     "options": [
       "Delete",
       "Backup",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Search",
-    "q": "[Tik-SMP8-S1] Kata kunci spesifik membantu …",
+    "q": "Kata kunci spesifik membantu …",
     "options": [
       "Hasil lebih relevan",
       "Hasil lebih acak",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Spreadsheet",
-    "q": "[Tik-SMP8-S1] Rumus penjumlahan di spreadsheet biasanya dimulai …",
+    "q": "Rumus penjumlahan di spreadsheet biasanya dimulai …",
     "options": [
       "#",
       "=",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Presentasi",
-    "q": "[Tik-SMP8-S1] Slide yang baik sebaiknya …",
+    "q": "Slide yang baik sebaiknya …",
     "options": [
       "Teks sangat padat tanpa hierarki",
       "Ringkas, terbaca, fokus pesan",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "AI",
-    "q": "[Tik-SMP8-S1] AI sebaiknya digunakan sebagai …",
+    "q": "AI sebaiknya digunakan sebagai …",
     "options": [
       "Pengganti total berpikir kritis",
       "Alat bantu yang tetap diverifikasi manusia",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Coding",
-    "q": "[Tik-SMP8-S1] Bug dalam program berarti …",
+    "q": "Bug dalam program berarti …",
     "options": [
       "Fitur rahasia",
       "Kesalahan yang perlu diperbaiki",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Cloud",
-    "q": "[Tik-SMP8-S1] Menyimpan file di cloud berarti …",
+    "q": "Menyimpan file di cloud berarti …",
     "options": [
       "Hanya di RAM laptop",
       "Di server daring yang dapat diakses internet",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Privasi",
-    "q": "[Tik-SMP8-S1] Membagikan data pribadi ke sembarang formulir berisiko …",
+    "q": "Membagikan data pribadi ke sembarang formulir berisiko …",
     "options": [
       "Tidak ada",
       "Penyalahgunaan data",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "URL",
-    "q": "[Tik-SMP8-S1] https pada URL menandakan …",
+    "q": "https pada URL menandakan …",
     "options": [
       "Tidak aman",
       "Koneksi terenkripsi relatif lebih aman",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Pseudocode",
-    "q": "[Tik-SMP8-S1] Pseudocode digunakan untuk …",
+    "q": "Pseudocode digunakan untuk …",
     "options": [
       "Mengganti listrik",
       "Merancang logika program sebelum coding",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Kolaborasi",
-    "q": "[Tik-SMP8-S1] Dokumen bersama daring memudahkan …",
+    "q": "Dokumen bersama daring memudahkan …",
     "options": [
       "Isolasi",
       "Kolaborasi real-time",

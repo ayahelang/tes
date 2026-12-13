@@ -1,7 +1,7 @@
 [
   {
     "topic": "Makhluk hidup",
-    "q": "[IPAS-5-1] Ciri makhluk hidup yang tepat …",
+    "q": "Ciri makhluk hidup yang tepat …",
     "options": [
       "Tak perlu makanan",
       "Berkembang biak",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Tumbuhan",
-    "q": "[IPAS-5-1] Organ tumbuhan yang menyerap air dari tanah …",
+    "q": "Organ tumbuhan yang menyerap air dari tanah …",
     "options": [
       "Daun",
       "Akar",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Hewan",
-    "q": "[IPAS-5-1] Hewan bertelur disebut …",
+    "q": "Hewan bertelur disebut …",
     "options": [
       "Vivipar",
       "Ovipar",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Lingkungan",
-    "q": "[IPAS-5-1] Menjaga kebersihan sekolah yang benar …",
+    "q": "Menjaga kebersihan sekolah yang benar …",
     "options": [
       "Buang sampah ke selokan",
       "Buang sampah pada tempatnya",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "Cuaca",
-    "q": "[IPAS-5-1] Alat ukur suhu udara …",
+    "q": "Alat ukur suhu udara …",
     "options": [
       "Penggaris",
       "Termometer",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "Gaya",
-    "q": "[IPAS-5-1] Bola di rumput berhenti karena …",
+    "q": "Bola di rumput berhenti karena …",
     "options": [
       "Magnet bumi saja",
       "Gaya gesek",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Energi",
-    "q": "[IPAS-5-1] Sumber energi utama bumi …",
+    "q": "Sumber energi utama bumi …",
     "options": [
       "Angin malam",
       "Matahari",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Air",
-    "q": "[IPAS-5-1] Air menjadi uap disebut …",
+    "q": "Air menjadi uap disebut …",
     "options": [
       "Membeku",
       "Mengembun",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Kesehatan",
-    "q": "[IPAS-5-1] Menjaga kesehatan yang tepat …",
+    "q": "Menjaga kesehatan yang tepat …",
     "options": [
       "Begadang terus",
       "Makan bergizi dan olahraga",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Daur hidup",
-    "q": "[IPAS-5-1] Urutan daur kupu-kupu yang benar …",
+    "q": "Urutan daur kupu-kupu yang benar …",
     "options": [
       "Telur-kepompong-larva-dewasa",
       "Telur-larva-kepompong-dewasa",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Fotosintesis",
-    "q": "[IPAS-5-1] Tumbuhan membuat makanan berbantuan cahaya melalui …",
+    "q": "Tumbuhan membuat makanan berbantuan cahaya melalui …",
     "options": [
       "Respirasi hewan",
       "Fotosintesis",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "Rantai makanan",
-    "q": "[IPAS-5-1] Rumput→belalang→burung. Peran burung …",
+    "q": "Rumput→belalang→burung. Peran burung …",
     "options": [
       "Produsen",
       "Konsumen 1",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Gaya gerak",
-    "q": "[IPAS-5-1] Permukaan kasar membuat gaya gesek …",
+    "q": "Permukaan kasar membuat gaya gesek …",
     "options": [
       "Lebih kecil",
       "Lebih besar",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "SDA",
-    "q": "[IPAS-5-1] Contoh SDA yang dapat diperbarui …",
+    "q": "Contoh SDA yang dapat diperbarui …",
     "options": [
       "Minyak bumi",
       "Batubara",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Tata surya",
-    "q": "[IPAS-5-1] Planet terdekat matahari …",
+    "q": "Planet terdekat matahari …",
     "options": [
       "Bumi",
       "Mars",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Listrik",
-    "q": "[IPAS-5-1] Bahan mudah menghantarkan listrik …",
+    "q": "Bahan mudah menghantarkan listrik …",
     "options": [
       "Isolator",
       "Konduktor",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Campuran",
-    "q": "[IPAS-5-1] Memisahkan serbuk besi dari pasir memakai …",
+    "q": "Memisahkan serbuk besi dari pasir memakai …",
     "options": [
       "Kertas saring saja",
       "Magnet",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Gravitasi",
-    "q": "[IPAS-5-1] Benda jatuh ke bumi terutama karena …",
+    "q": "Benda jatuh ke bumi terutama karena …",
     "options": [
       "Gesek udara saja",
       "Gravitasi",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "Siklus air",
-    "q": "[IPAS-5-1] Uap air dingin menjadi titik-titik air disebut …",
+    "q": "Uap air dingin menjadi titik-titik air disebut …",
     "options": [
       "Menguap",
       "Mengembun",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Panca indra",
-    "q": "[IPAS-5-1] Indra untuk membedakan bunyi …",
+    "q": "Indra untuk membedakan bunyi …",
     "options": [
       "Mata",
       "Telinga",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Kebersihan",
-    "q": "[IPAS-5-1] Mencuci tangan sebelum makan bertujuan …",
+    "q": "Mencuci tangan sebelum makan bertujuan …",
     "options": [
       "Membuang waktu",
       "Mengurangi kuman masuk tubuh",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Magnet",
-    "q": "[IPAS-5-1] Kutub magnet yang saling tarik …",
+    "q": "Kutub magnet yang saling tarik …",
     "options": [
       "Utara-utara",
       "Selatan-selatan",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "Wujud zat",
-    "q": "[IPAS-5-1] Es meleleh menjadi air. Perubahan wujud …",
+    "q": "Es meleleh menjadi air. Perubahan wujud …",
     "options": [
       "Membeku",
       "Mencair",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Lingkungan",
-    "q": "[IPAS-5-1] Akibat membuang plastik ke sungai …",
+    "q": "Akibat membuang plastik ke sungai …",
     "options": [
       "Air lebih jernih",
       "Ekosistem terganggu & aliran tersumbat",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Percobaan",
-    "q": "[IPAS-5-1] Variabel yang diubah sengaja dalam percobaan disebut …",
+    "q": "Variabel yang diubah sengaja dalam percobaan disebut …",
     "options": [
       "Variabel kontrol",
       "Variabel bebas",
