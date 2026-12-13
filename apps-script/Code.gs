@@ -125,6 +125,7 @@ function normalizeAction_(raw) {
     submitscore: 'submitScore',
     recordvisit: 'recordVisit',
     getvisitstats: 'getVisitStats',
+    getsubjectstats: 'getSubjectStats',
     submitquestionrequest: 'submitQuestionRequest',
     listquestionrequests: 'listQuestionRequests',
     markquestionrequestdone: 'markQuestionRequestDone',
@@ -190,6 +191,7 @@ function handle_(e, method) {
       case 'submitScore':        return submitScore_(body);
       case 'recordVisit':         return recordVisit_(body);
       case 'getVisitStats':       return getVisitStats_(body);
+      case 'getSubjectStats':     return getSubjectStats_(body);
       case 'submitQuestionRequest': return submitQuestionRequest_(body);
       case 'listQuestionRequests': return listQuestionRequests_(body);
       case 'markQuestionRequestDone': return markQuestionRequestDone_(body);
@@ -1248,3 +1250,17 @@ function getVisitStats_(body) {
   return jsonOut({ ok: true, today: todayCount, total: total, cached: false });
 }
 
+
+function getSubjectStats_(body) {
+  const ss = getSS();
+  const sh = ss.getSheetByName('Scores');
+  if (!sh) return jsonOut({ ok: true, plays: {} });
+  const data = sh.getDataRange().getValues();
+  const plays = {};
+  for (let i = 1; i < data.length; i++) {
+    const sub = String(data[i][3] || '');
+    if (!sub) continue;
+    plays[sub] = (plays[sub] || 0) + 1;
+  }
+  return jsonOut({ ok: true, plays: plays });
+}

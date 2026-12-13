@@ -38,6 +38,73 @@ let sessionModeUsed = "";      // mode kecepatan yang dipakai di sesi ini
 
 const $ = id => document.getElementById(id);
 
+function sortRowsGeneric(rows, key, dir) {
+  const d = dir === "asc" ? 1 : -1;
+  return (rows || []).slice().sort((a, b) => {
+    let va, vb;
+    if (key === "score") { va = Number(a.score)||0; vb = Number(b.score)||0; }
+    else if (key === "created_at" || key === "last_login") {
+      va = a[key] ? new Date(a[key]).getTime() : 0;
+      vb = b[key] ? new Date(b[key]).getTime() : 0;
+    } else if (key === "unlocked") {
+      va = (a.unlocked_paid && a.unlocked_paid.length) || 0;
+      vb = (b.unlocked_paid && b.unlocked_paid.length) || 0;
+    } else {
+      va = String(a[key]||"").toLowerCase();
+      vb = String(b[key]||"").toLowerCase();
+    }
+    if (va < vb) return -1*d; if (va > vb) return 1*d; return 0;
+  });
+}
+function bindSimpleTableSort(tableId, cacheKey, rerender) {
+  const table = $(tableId);
+  if (!table || table._sortBound) return;
+  table._sortBound = true;
+  table.querySelectorAll("th.sortable").forEach(th => {
+    th.addEventListener("click", () => {
+      const key = th.dataset.sort;
+      if (!key) return;
+      const st = table._st || { key: "", dir: "asc" };
+      if (st.key === key) st.dir = st.dir === "asc" ? "desc" : "asc";
+      else { st.key = key; st.dir = key === "name" ? "asc" : "desc"; }
+      table._st = st;
+      table.querySelectorAll("th.sortable").forEach(h => h.classList.remove("asc","desc"));
+      th.classList.add(st.dir);
+      window[cacheKey] = sortRowsGeneric(window[cacheKey] || [], st.key, st.dir);
+      rerender(window[cacheKey]);
+    });
+  });
+}
+
+
+function bindShiftCheckboxes(tableId) {
+  const tbody = document.querySelector("#" + tableId + " tbody");
+  if (!tbody || tbody._shiftBound) return;
+  tbody._shiftBound = true;
+  let lastIdx = null;
+  tbody.addEventListener("click", (e) => {
+    const cb = e.target.closest(".row-check");
+    if (!cb) return;
+    const boxes = [...tbody.querySelectorAll(".row-check")];
+    const idx = boxes.indexOf(cb);
+    if (idx < 0) return;
+    if (e.shiftKey && lastIdx != null) {
+      const [a, b] = idx > lastIdx ? [lastIdx, idx] : [idx, lastIdx];
+      const state = cb.checked;
+      for (let i = a; i <= b; i++) boxes[i].checked = state;
+      boxes[a].dispatchEvent(new Event("change", { bubbles: true }));
+    }
+    lastIdx = idx;
+  });
+}
+function fmtDateTimeFull(iso) {
+  if (!iso) return "—";
+  const d = new Date(iso);
+  if (isNaN(d.getTime())) return "—";
+  return d.toLocaleString("id-ID", { day:"2-digit", month:"numeric", year:"numeric", hour:"2-digit", minute:"2-digit", second:"2-digit" });
+}
+
+
 /* ========== Statistik kunjungan ========== */
 let visitStats = { today: 0, total: 0 };
 async function recordVisitOnce() {
@@ -47,6 +114,7 @@ async function recordVisitOnce() {
     const res = await api("recordVisit", { page: "home", app: "sd" });
     if (res && res.ok) {
       visitStats.today = Number(res.today) || 0;
+      visitStats.yesterday = Number(res.yesterday) || 0;
       visitStats.total = Number(res.total) || 0;
       updateVisitsLabel();
     }
@@ -57,6 +125,7 @@ async function refreshVisitStats() {
     const res = await api("getVisitStats", {});
     if (res && res.ok) {
       visitStats.today = Number(res.today) || 0;
+      visitStats.yesterday = Number(res.yesterday) || 0;
       visitStats.total = Number(res.total) || 0;
       updateVisitsLabel();
     }
@@ -65,11 +134,11 @@ async function refreshVisitStats() {
 function updateVisitsLabel() {
   const lab = $("visitsLabel");
   if (!lab) return;
-  if (!visitStats.total && !visitStats.today) {
+  if (!visitStats.total && !visitStats.today && !visitStats.yesterday) {
     lab.textContent = "Kunjungan …";
     return;
   }
-  lab.textContent = "Hari ini " + visitStats.today + " · Total " + visitStats.total;
+  lab.textContent = "Total " + (visitStats.total||0) + " · Hari ini " + (visitStats.today||0) + " · Kemarin " + (visitStats.yesterday||0);
 }
 
 
@@ -914,7 +983,7 @@ async function syncAttemptsFromServer() {
         }
       }
     });
-    try { renderSubjects(); } catch (e) {}
+    try { loadSubjectPlays().finally(() => renderSubjects()); } catch (e) { try { renderSubjects(); } catch (e2) {} }
   } catch (e) {}
 }
 
@@ -934,6 +1003,13 @@ function getSubjectFilters() {
 const SUBJECTS_PAGE_SIZE = 8;
 let subjectsShownCount = SUBJECTS_PAGE_SIZE;
 let subjectsFilteredCache = [];
+
+async function loadSubjectPlays() {
+  try {
+    const res = await api("getSubjectStats", {});
+    if (res && res.ok && res.plays) window.__subjectPlays = res.plays;
+  } catch (e) {}
+}
 
 function renderSubjects(resetPage) {
   const box = $("subjects");
@@ -994,6 +1070,7 @@ function renderSubjects(resetPage) {
       <strong>${s.name}</strong>
       <small>${s.desc || ""}</small>
       <span class="level-badge">${m.label}</span>
+      <span class="subj-plays">🔥 ${((window.__subjectPlays||{})[s.id]||0)}x dimainkan</span>
     </button>`;
   }).join("") + (remain > 0
     ? `<div class="subjects-more-wrap">
@@ -2962,7 +3039,7 @@ async function loadAdminUsers() {
   const users = (res.users || []).filter(u => !q || (u.name || "").toLowerCase().includes(q));
   tbody.innerHTML = users.map(u => {
     const created = u.created_at ? new Date(u.created_at).toLocaleDateString("id-ID") : "-";
-    const last = u.last_login ? new Date(u.last_login).toLocaleDateString("id-ID") : "-";
+    const last = u.last_login ? fmtDateTimeFull(u.last_login) : "-";
     return `<tr data-uid="${esc(u.id)}">
       <td class="td-check"><input type="checkbox" class="row-check" value="${esc(u.id)}"></td>
       <td><b>${esc(u.name)}</b><br><small class="mono">${esc((u.id || "").slice(0, 8))}…</small></td>
