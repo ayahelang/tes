@@ -5,6 +5,19 @@ Aplikasi latihan soal multi mata pelajaran untuk siswa.
 **Domain:** https://tes.silverhawk.web.id  
 **Powered by:** [Silverhawk Network](https://silverhawk.web.id)
 
+## Paket Soal (Kurikulum Merdeka)
+
+**SD kelas 1–6** (tiap semester ganjil/genap):
+- Matematika, Bahasa Indonesia, Pendidikan Pancasila, PJOK, Seni Budaya, Agama & Budi Pekerti
+- IPAS & English mulai kelas 3
+
+**SMP kelas 7–9** (tiap semester):
+- Matematika, Bahasa Indonesia, IPA, IPS, English, Pendidikan Pancasila, PJOK, Informatika, Agama & Budi Pekerti
+
+Setiap paket **25 soal pilihan ganda** dengan `time_sec` menyesuaikan panjang bacaan.
+Filter di beranda: jenjang / kelas / semester.
+
+
 ## Mata Pelajaran
 
 Paket per **kelas 1–6** dan **semester ganjil/genap**: Matematika, Bahasa Indonesia, IPAS, Pendidikan Pancasila, serta English (kelas 3–6). Masing-masing 25 soal pilihan ganda (penekanan analitik).
