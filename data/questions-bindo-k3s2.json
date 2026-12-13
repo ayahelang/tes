@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Gagasan utama",
+    "q": "Bacaan singkat: 'Rani rajin menabung agar bisa membeli buku.' Gagasan utama kalimat tersebut adalah …",
+    "options": [
+      "Rani membeli buku setiap hari",
+      "Rani menabung untuk membeli buku",
+      "Buku lebih penting dari menabung",
+      "Rani tidak suka membaca"
+    ],
+    "answer": 1,
+    "explain": "Inti: menabung bertujuan membeli buku.",
+    "time_sec": 48,
+    "id": 1
+  },
+  {
+    "topic": "Sinonim",
+    "q": "Sinonim kata 'cerdas' yang paling tepat adalah …",
+    "options": [
+      "Lambat berpikir",
+      "Pandai dan cepat mengerti",
+      "Malas belajar",
+      "Suka bermain saja"
+    ],
+    "answer": 1,
+    "explain": "Cerdas ≈ pandai.",
+    "time_sec": 31,
+    "id": 2
+  },
+  {
+    "topic": "Antonim",
+    "q": "Lawan kata 'hemat' adalah …",
+    "options": [
+      "Teliti",
+      "Boros",
+      "Rapi",
+      "Sabar"
+    ],
+    "answer": 1,
+    "explain": "Hemat × boros.",
+    "time_sec": 19,
+    "id": 3
+  },
+  {
+    "topic": "Tanda baca",
+    "q": "Kalimat tanya yang benar penulisannya …",
+    "options": [
+      "Kamu sudah makan.",
+      "Kamu sudah makan?",
+      "Kamu sudah makan!",
+      "Kamu sudah makan,"
+    ],
+    "answer": 1,
+    "explain": "Kalimat tanya diakhiri tanda tanya.",
+    "time_sec": 30,
+    "id": 4
+  },
+  {
+    "topic": "Huruf kapital",
+    "q": "Penulisan nama kota yang benar …",
+    "options": [
+      "jakarta",
+      "JAKARTA hanya di judul",
+      "Jakarta",
+      "jaKarta"
+    ],
+    "answer": 2,
+    "explain": "Nama kota diawali huruf kapital.",
+    "time_sec": 25,
+    "id": 5
+  },
+  {
+    "topic": "Pesan moral",
+    "q": "Cerita tentang anak yang mengembalikan dompet menemukan ke orangnya mengajarkan …",
+    "options": [
+      "Boleh mengambil barang orang",
+      "Kejujuran itu penting",
+      "Uang lebih penting dari jujur",
+      "Tidak perlu peduli"
+    ],
+    "answer": 1,
+    "explain": "Pesan: kejujuran.",
+    "time_sec": 43,
+    "id": 6
+  },
+  {
+    "topic": "Kalimat efektif",
+    "q": "Kalimat yang paling efektif …",
+    "options": [
+      "Dia pergi ke pasar untuk ke pasar",
+      "Dia pergi ke pasar membeli sayur",
+      "Ke pasar dia pergi sayur",
+      "Dia sayur ke pasar pergi"
+    ],
+    "answer": 1,
+    "explain": "Jelas, tidak berulang, runtut.",
+    "time_sec": 35,
+    "id": 7
+  },
+  {
+    "topic": "Jenis teks",
+    "q": "Teks yang berisi langkah-langkah membuat sesuatu disebut …",
+    "options": [
+      "Narasi petualangan",
+      "Prosedur",
+      "Puisi bebas",
+      "Dialog drama"
+    ],
+    "answer": 1,
+    "explain": "Teks prosedur = langkah-langkah.",
+    "time_sec": 29,
+    "id": 8
+  },
+  {
+    "topic": "Fakta/opini",
+    "q": "Pernyataan yang berupa fakta …",
+    "options": [
+      "Menurut saya film itu membosankan",
+      "Air mendidih pada 100°C di tekanan standar",
+      "Masakan ini paling enak sedunia",
+      "Saya rasa besok hujan"
+    ],
+    "answer": 1,
+    "explain": "Fakta dapat dibuktikan.",
+    "time_sec": 39,
+    "id": 9
+  },
+  {
+    "topic": "Kesimpulan",
+    "q": "Dari data: banyak siswa suka membaca di perpustakaan tiap sore. Kesimpulan yang masuk akal …",
+    "options": [
+      "Perpustakaan tidak berguna",
+      "Perpustakaan dimanfaatkan siswa",
+      "Semua siswa benci olahraga",
+      "Sekolah harus tutup sore"
+    ],
+    "answer": 1,
+    "explain": "Data menunjukkan pemanfaatan perpustakaan.",
+    "time_sec": 47,
+    "id": 10
+  },
+  {
+    "topic": "Gagasan utama",
+    "q": "Bacaan singkat: 'Rani rajin menabung agar bisa membeli buku.' Gagasan utama kalimat tersebut adalah …",
+    "options": [
+      "Rani membeli buku setiap hari",
+      "Rani menabung untuk membeli buku",
+      "Buku lebih penting dari menabung",
+      "Rani tidak suka membaca"
+    ],
+    "answer": 1,
+    "explain": "Inti: menabung bertujuan membeli buku.",
+    "time_sec": 48,
+    "id": 11
+  },
+  {
+    "topic": "Sinonim",
+    "q": "Sinonim kata 'cerdas' yang paling tepat adalah …",
+    "options": [
+      "Lambat berpikir",
+      "Pandai dan cepat mengerti",
+      "Malas belajar",
+      "Suka bermain saja"
+    ],
+    "answer": 1,
+    "explain": "Cerdas ≈ pandai.",
+    "time_sec": 31,
+    "id": 12
+  },
+  {
+    "topic": "Antonim",
+    "q": "Lawan kata 'hemat' adalah …",
+    "options": [
+      "Teliti",
+      "Boros",
+      "Rapi",
+      "Sabar"
+    ],
+    "answer": 1,
+    "explain": "Hemat × boros.",
+    "time_sec": 19,
+    "id": 13
+  },
+  {
+    "topic": "Tanda baca",
+    "q": "Kalimat tanya yang benar penulisannya …",
+    "options": [
+      "Kamu sudah makan.",
+      "Kamu sudah makan?",
+      "Kamu sudah makan!",
+      "Kamu sudah makan,"
+    ],
+    "answer": 1,
+    "explain": "Kalimat tanya diakhiri tanda tanya.",
+    "time_sec": 30,
+    "id": 14
+  },
+  {
+    "topic": "Huruf kapital",
+    "q": "Penulisan nama kota yang benar …",
+    "options": [
+      "jakarta",
+      "JAKARTA hanya di judul",
+      "Jakarta",
+      "jaKarta"
+    ],
+    "answer": 2,
+    "explain": "Nama kota diawali huruf kapital.",
+    "time_sec": 25,
+    "id": 15
+  },
+  {
+    "topic": "Pesan moral",
+    "q": "Cerita tentang anak yang mengembalikan dompet menemukan ke orangnya mengajarkan …",
+    "options": [
+      "Boleh mengambil barang orang",
+      "Kejujuran itu penting",
+      "Uang lebih penting dari jujur",
+      "Tidak perlu peduli"
+    ],
+    "answer": 1,
+    "explain": "Pesan: kejujuran.",
+    "time_sec": 43,
+    "id": 16
+  },
+  {
+    "topic": "Kalimat efektif",
+    "q": "Kalimat yang paling efektif …",
+    "options": [
+      "Dia pergi ke pasar untuk ke pasar",
+      "Dia pergi ke pasar membeli sayur",
+      "Ke pasar dia pergi sayur",
+      "Dia sayur ke pasar pergi"
+    ],
+    "answer": 1,
+    "explain": "Jelas, tidak berulang, runtut.",
+    "time_sec": 35,
+    "id": 17
+  },
+  {
+    "topic": "Jenis teks",
+    "q": "Teks yang berisi langkah-langkah membuat sesuatu disebut …",
+    "options": [
+      "Narasi petualangan",
+      "Prosedur",
+      "Puisi bebas",
+      "Dialog drama"
+    ],
+    "answer": 1,
+    "explain": "Teks prosedur = langkah-langkah.",
+    "time_sec": 29,
+    "id": 18
+  },
+  {
+    "topic": "Fakta/opini",
+    "q": "Pernyataan yang berupa fakta …",
+    "options": [
+      "Menurut saya film itu membosankan",
+      "Air mendidih pada 100°C di tekanan standar",
+      "Masakan ini paling enak sedunia",
+      "Saya rasa besok hujan"
+    ],
+    "answer": 1,
+    "explain": "Fakta dapat dibuktikan.",
+    "time_sec": 39,
+    "id": 19
+  },
+  {
+    "topic": "Kesimpulan",
+    "q": "Dari data: banyak siswa suka membaca di perpustakaan tiap sore. Kesimpulan yang masuk akal …",
+    "options": [
+      "Perpustakaan tidak berguna",
+      "Perpustakaan dimanfaatkan siswa",
+      "Semua siswa benci olahraga",
+      "Sekolah harus tutup sore"
+    ],
+    "answer": 1,
+    "explain": "Data menunjukkan pemanfaatan perpustakaan.",
+    "time_sec": 47,
+    "id": 20
+  },
+  {
+    "topic": "Gagasan utama",
+    "q": "Bacaan singkat: 'Rani rajin menabung agar bisa membeli buku.' Gagasan utama kalimat tersebut adalah …",
+    "options": [
+      "Rani membeli buku setiap hari",
+      "Rani menabung untuk membeli buku",
+      "Buku lebih penting dari menabung",
+      "Rani tidak suka membaca"
+    ],
+    "answer": 1,
+    "explain": "Inti: menabung bertujuan membeli buku.",
+    "time_sec": 48,
+    "id": 21
+  },
+  {
+    "topic": "Sinonim",
+    "q": "Sinonim kata 'cerdas' yang paling tepat adalah …",
+    "options": [
+      "Lambat berpikir",
+      "Pandai dan cepat mengerti",
+      "Malas belajar",
+      "Suka bermain saja"
+    ],
+    "answer": 1,
+    "explain": "Cerdas ≈ pandai.",
+    "time_sec": 31,
+    "id": 22
+  },
+  {
+    "topic": "Antonim",
+    "q": "Lawan kata 'hemat' adalah …",
+    "options": [
+      "Teliti",
+      "Boros",
+      "Rapi",
+      "Sabar"
+    ],
+    "answer": 1,
+    "explain": "Hemat × boros.",
+    "time_sec": 19,
+    "id": 23
+  },
+  {
+    "topic": "Tanda baca",
+    "q": "Kalimat tanya yang benar penulisannya …",
+    "options": [
+      "Kamu sudah makan.",
+      "Kamu sudah makan?",
+      "Kamu sudah makan!",
+      "Kamu sudah makan,"
+    ],
+    "answer": 1,
+    "explain": "Kalimat tanya diakhiri tanda tanya.",
+    "time_sec": 30,
+    "id": 24
+  },
+  {
+    "topic": "Huruf kapital",
+    "q": "Penulisan nama kota yang benar …",
+    "options": [
+      "jakarta",
+      "JAKARTA hanya di judul",
+      "Jakarta",
+      "jaKarta"
+    ],
+    "answer": 2,
+    "explain": "Nama kota diawali huruf kapital.",
+    "time_sec": 25,
+    "id": 25
+  }
+]

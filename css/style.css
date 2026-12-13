@@ -125,6 +125,24 @@ button:disabled { opacity: .55; cursor: not-allowed; transform: none; }
 .auth-card .switch a { color: var(--g); font-weight: 800; }
 .auth-card .primary { width: 100%; margin-top: 8px; }
 
+/* admin login button spacing */
+#adminLoginBox .primary {
+  width: 100%;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+#adminLoginBox .light,
+#adminLoginBox #btnAdminCancel {
+  width: 100%;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+#adminLoginBox .error {
+  min-height: 22px;
+  margin: 8px 0;
+}
+
+
 /* HERO */
 .hero {
   background: linear-gradient(115deg, #176b55, #269a79);

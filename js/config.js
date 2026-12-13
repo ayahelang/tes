@@ -1,220 +1,76 @@
 // ========== KONFIGURASI ==========
 // Ganti GAS_URL dengan URL Web App hasil deploy Apps Script kamu
-// Contoh: https://script.google.com/macros/s/AKfycb.../exec
 
 const CONFIG = {
-  GAS_URL: "https://script.google.com/macros/s/AKfycbxss7RVk8p-0_8aqbacnloIQ5tcdAIeyuS3_d_Di9-yR-eT64ebLsHei4qF6FACqY1A/exec",  // <-- GANTI INI
+  GAS_URL: "https://script.google.com/macros/s/AKfycbxss7RVk8p-0_8aqbacnloIQ5tcdAIeyuS3_d_Di9-yR-eT64ebLsHei4qF6FACqY1A/exec",
 
-  // Subject yang tersedia
+  // Paket soal per kelas & semester (Kurikulum Merdeka-oriented)
   SUBJECTS: [
-    {
-      id: "senirupa",
-      name: "Seni Rupa",
-      emoji: "🎨",
-      file: "data/questions-senirupa.json",
-      desc: "Garis, warna, bangun datar, bentuk, unsur 2D",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "sunda",
-      name: "Bahasa Sunda",
-      emoji: "🏞️",
-      file: "data/questions-sunda.json",
-      desc: "Tata krama, kabersihan, tata tertib, sato, pernyataan bener/salah",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "matematika",
-      name: "Matematika",
-      emoji: "🔢",
-      file: "data/questions-matematika.json",
-      desc: "Bilangan, hitung, bangun, posisi, pola",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "pancasila",
-      name: "Pendidikan Pancasila",
-      emoji: "🇮🇩",
-      file: "data/questions-pancasila.json",
-      desc: "Aturan, nilai Pancasila, pahlawan, hormat orang tua",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-
-    {
-      id: "pai",
-      name: "PAI / ASAS",
-      emoji: "📖",
-      file: "data/questions-pai.json",
-      desc: "Al-Qur'an Hadis & PAI Kelas 2",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "fiqih",
-      name: "Fiqih",
-      emoji: "🕌",
-      file: "data/questions-fiqih.json",
-      desc: "Azan, Ikamah, Salat Fardu",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "bindo",
-      name: "Bahasa Indonesia",
-      emoji: "🇮🇩",
-      file: "data/questions-bindo.json",
-      desc: "Perasaan, Kapital, Kata Kerja, Rambu",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "informatika",
-      name: "Informatika",
-      emoji: "💻",
-      file: "data/questions-informatika.json",
-      desc: "Alat elektronik rumah & perangkat komputer",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "quranhadis",
-      name: "Al-Qur'an Hadis",
-      emoji: "📖",
-      file: "data/questions-quranhadis.json",
-      desc: "Al-Asr, At-Takasur, amal saleh, sikap terpuji",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "english",
-      name: "Bahasa Inggris",
-      emoji: "🇬🇧",
-      file: "data/questions-english.json",
-      desc: "There is/are, classroom objects, numbers 1–20",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "pjok",
-      name: "PJOK",
-      emoji: "⚽",
-      file: "data/questions-pjok.json",
-      desc: "Non lokomotor, manipulatif, gerak dominan",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "pjok-k4-g",
-      name: "PJOK Kelas 4 (Ganjil)",
-      emoji: "🏃",
-      file: "data/questions-pjok-k45.json",
-      desc: "Lokomotor, nonlokomotor, manipulatif + gambar",
-      jenjang: "SD",
-      kelas: 4,
-      semester: 1,
-      semesterLabel: "Ganjil",
-      topicFilter: "K4 Ganjil"
-    },
-    {
-      id: "pjok-k4-e",
-      name: "PJOK Kelas 4 (Genap)",
-      emoji: "🤸",
-      file: "data/questions-pjok-k45.json",
-      desc: "Kebugaran & kelenturan + gambar",
-      jenjang: "SD",
-      kelas: 4,
-      semester: 2,
-      semesterLabel: "Genap",
-      topicFilter: "K4 Genap"
-    },
-    {
-      id: "pjok-k5-g",
-      name: "PJOK Kelas 5 (Ganjil)",
-      emoji: "🏅",
-      file: "data/questions-pjok-k45.json",
-      desc: "Lompat jauh & bola kecil + gambar",
-      jenjang: "SD",
-      kelas: 5,
-      semester: 1,
-      semesterLabel: "Ganjil",
-      topicFilter: "K5 Ganjil"
-    },
-    {
-      id: "pjok-k5-e",
-      name: "PJOK Kelas 5 (Genap)",
-      emoji: "🥗",
-      file: "data/questions-pjok-k45.json",
-      desc: "Pola hidup sehat + gambar",
-      jenjang: "SD",
-      kelas: 5,
-      semester: 2,
-      semesterLabel: "Genap",
-      topicFilter: "K5 Genap"
-    },
-    {
-      id: "barab",
-      name: "Bahasa Arab",
-      emoji: "🌙",
-      file: "data/questions-barab.json",
-      desc: "Kosakata buah-buahan & warna (semester ganjil)",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    },
-    {
-      id: "aqidah",
-      name: "Aqidah Akhlak",
-      emoji: "🌸",
-      file: "data/questions-aqidah.json",
-      desc: "Taawuz, Asmaul Husna, adab bersin/menguap, jujur & rendah hati",
-      jenjang: "SD",
-      kelas: 2,
-      semester: 1,
-      semesterLabel: "Ganjil"
-    }
+    {"id": "mtk-k1s1", "name": "Matematika K1 S1", "emoji": "🔢", "file": "data/questions-mtk-k1s1.json", "desc": "Matematika Kelas 1 Semester 1 — penalaran & cerita", "jenjang": "SD", "kelas": 1, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "bindo-k1s1", "name": "B. Indonesia K1 S1", "emoji": "📘", "file": "data/questions-bindo-k1s1.json", "desc": "Bahasa Indonesia Kelas 1 Semester 1 — literasi kritis", "jenjang": "SD", "kelas": 1, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ipas-k1s1", "name": "IPAS K1 S1", "emoji": "🔬", "file": "data/questions-ipas-k1s1.json", "desc": "IPAS Kelas 1 Semester 1 — sains & lingkungan", "jenjang": "SD", "kelas": 1, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ppkn-k1s1", "name": "Pend. Pancasila K1 S1", "emoji": "🇮🇩", "file": "data/questions-ppkn-k1s1.json", "desc": "Pendidikan Pancasila Kelas 1 Semester 1", "jenjang": "SD", "kelas": 1, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "mtk-k1s2", "name": "Matematika K1 S2", "emoji": "🔢", "file": "data/questions-mtk-k1s2.json", "desc": "Matematika Kelas 1 Semester 2 — penalaran & cerita", "jenjang": "SD", "kelas": 1, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "bindo-k1s2", "name": "B. Indonesia K1 S2", "emoji": "📘", "file": "data/questions-bindo-k1s2.json", "desc": "Bahasa Indonesia Kelas 1 Semester 2 — literasi kritis", "jenjang": "SD", "kelas": 1, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ipas-k1s2", "name": "IPAS K1 S2", "emoji": "🔬", "file": "data/questions-ipas-k1s2.json", "desc": "IPAS Kelas 1 Semester 2 — sains & lingkungan", "jenjang": "SD", "kelas": 1, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ppkn-k1s2", "name": "Pend. Pancasila K1 S2", "emoji": "🇮🇩", "file": "data/questions-ppkn-k1s2.json", "desc": "Pendidikan Pancasila Kelas 1 Semester 2", "jenjang": "SD", "kelas": 1, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "mtk-k2s1", "name": "Matematika K2 S1", "emoji": "🔢", "file": "data/questions-mtk-k2s1.json", "desc": "Matematika Kelas 2 Semester 1 — penalaran & cerita", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "bindo-k2s1", "name": "B. Indonesia K2 S1", "emoji": "📘", "file": "data/questions-bindo-k2s1.json", "desc": "Bahasa Indonesia Kelas 2 Semester 1 — literasi kritis", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ipas-k2s1", "name": "IPAS K2 S1", "emoji": "🔬", "file": "data/questions-ipas-k2s1.json", "desc": "IPAS Kelas 2 Semester 1 — sains & lingkungan", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ppkn-k2s1", "name": "Pend. Pancasila K2 S1", "emoji": "🇮🇩", "file": "data/questions-ppkn-k2s1.json", "desc": "Pendidikan Pancasila Kelas 2 Semester 1", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "mtk-k2s2", "name": "Matematika K2 S2", "emoji": "🔢", "file": "data/questions-mtk-k2s2.json", "desc": "Matematika Kelas 2 Semester 2 — penalaran & cerita", "jenjang": "SD", "kelas": 2, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "bindo-k2s2", "name": "B. Indonesia K2 S2", "emoji": "📘", "file": "data/questions-bindo-k2s2.json", "desc": "Bahasa Indonesia Kelas 2 Semester 2 — literasi kritis", "jenjang": "SD", "kelas": 2, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ipas-k2s2", "name": "IPAS K2 S2", "emoji": "🔬", "file": "data/questions-ipas-k2s2.json", "desc": "IPAS Kelas 2 Semester 2 — sains & lingkungan", "jenjang": "SD", "kelas": 2, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ppkn-k2s2", "name": "Pend. Pancasila K2 S2", "emoji": "🇮🇩", "file": "data/questions-ppkn-k2s2.json", "desc": "Pendidikan Pancasila Kelas 2 Semester 2", "jenjang": "SD", "kelas": 2, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "mtk-k3s1", "name": "Matematika K3 S1", "emoji": "🔢", "file": "data/questions-mtk-k3s1.json", "desc": "Matematika Kelas 3 Semester 1 — penalaran & cerita", "jenjang": "SD", "kelas": 3, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "bindo-k3s1", "name": "B. Indonesia K3 S1", "emoji": "📘", "file": "data/questions-bindo-k3s1.json", "desc": "Bahasa Indonesia Kelas 3 Semester 1 — literasi kritis", "jenjang": "SD", "kelas": 3, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ipas-k3s1", "name": "IPAS K3 S1", "emoji": "🔬", "file": "data/questions-ipas-k3s1.json", "desc": "IPAS Kelas 3 Semester 1 — sains & lingkungan", "jenjang": "SD", "kelas": 3, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ppkn-k3s1", "name": "Pend. Pancasila K3 S1", "emoji": "🇮🇩", "file": "data/questions-ppkn-k3s1.json", "desc": "Pendidikan Pancasila Kelas 3 Semester 1", "jenjang": "SD", "kelas": 3, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "eng-k3s1", "name": "English K3 S1", "emoji": "🔤", "file": "data/questions-eng-k3s1.json", "desc": "Bahasa Inggris Kelas 3 Semester 1", "jenjang": "SD", "kelas": 3, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "mtk-k3s2", "name": "Matematika K3 S2", "emoji": "🔢", "file": "data/questions-mtk-k3s2.json", "desc": "Matematika Kelas 3 Semester 2 — penalaran & cerita", "jenjang": "SD", "kelas": 3, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "bindo-k3s2", "name": "B. Indonesia K3 S2", "emoji": "📘", "file": "data/questions-bindo-k3s2.json", "desc": "Bahasa Indonesia Kelas 3 Semester 2 — literasi kritis", "jenjang": "SD", "kelas": 3, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ipas-k3s2", "name": "IPAS K3 S2", "emoji": "🔬", "file": "data/questions-ipas-k3s2.json", "desc": "IPAS Kelas 3 Semester 2 — sains & lingkungan", "jenjang": "SD", "kelas": 3, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ppkn-k3s2", "name": "Pend. Pancasila K3 S2", "emoji": "🇮🇩", "file": "data/questions-ppkn-k3s2.json", "desc": "Pendidikan Pancasila Kelas 3 Semester 2", "jenjang": "SD", "kelas": 3, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "eng-k3s2", "name": "English K3 S2", "emoji": "🔤", "file": "data/questions-eng-k3s2.json", "desc": "Bahasa Inggris Kelas 3 Semester 2", "jenjang": "SD", "kelas": 3, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "mtk-k4s1", "name": "Matematika K4 S1", "emoji": "🔢", "file": "data/questions-mtk-k4s1.json", "desc": "Matematika Kelas 4 Semester 1 — penalaran & cerita", "jenjang": "SD", "kelas": 4, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "bindo-k4s1", "name": "B. Indonesia K4 S1", "emoji": "📘", "file": "data/questions-bindo-k4s1.json", "desc": "Bahasa Indonesia Kelas 4 Semester 1 — literasi kritis", "jenjang": "SD", "kelas": 4, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ipas-k4s1", "name": "IPAS K4 S1", "emoji": "🔬", "file": "data/questions-ipas-k4s1.json", "desc": "IPAS Kelas 4 Semester 1 — sains & lingkungan", "jenjang": "SD", "kelas": 4, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ppkn-k4s1", "name": "Pend. Pancasila K4 S1", "emoji": "🇮🇩", "file": "data/questions-ppkn-k4s1.json", "desc": "Pendidikan Pancasila Kelas 4 Semester 1", "jenjang": "SD", "kelas": 4, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "eng-k4s1", "name": "English K4 S1", "emoji": "🔤", "file": "data/questions-eng-k4s1.json", "desc": "Bahasa Inggris Kelas 4 Semester 1", "jenjang": "SD", "kelas": 4, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "mtk-k4s2", "name": "Matematika K4 S2", "emoji": "🔢", "file": "data/questions-mtk-k4s2.json", "desc": "Matematika Kelas 4 Semester 2 — penalaran & cerita", "jenjang": "SD", "kelas": 4, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "bindo-k4s2", "name": "B. Indonesia K4 S2", "emoji": "📘", "file": "data/questions-bindo-k4s2.json", "desc": "Bahasa Indonesia Kelas 4 Semester 2 — literasi kritis", "jenjang": "SD", "kelas": 4, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ipas-k4s2", "name": "IPAS K4 S2", "emoji": "🔬", "file": "data/questions-ipas-k4s2.json", "desc": "IPAS Kelas 4 Semester 2 — sains & lingkungan", "jenjang": "SD", "kelas": 4, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ppkn-k4s2", "name": "Pend. Pancasila K4 S2", "emoji": "🇮🇩", "file": "data/questions-ppkn-k4s2.json", "desc": "Pendidikan Pancasila Kelas 4 Semester 2", "jenjang": "SD", "kelas": 4, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "eng-k4s2", "name": "English K4 S2", "emoji": "🔤", "file": "data/questions-eng-k4s2.json", "desc": "Bahasa Inggris Kelas 4 Semester 2", "jenjang": "SD", "kelas": 4, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "mtk-k5s1", "name": "Matematika K5 S1", "emoji": "🔢", "file": "data/questions-mtk-k5s1.json", "desc": "Matematika Kelas 5 Semester 1 — penalaran & cerita", "jenjang": "SD", "kelas": 5, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "bindo-k5s1", "name": "B. Indonesia K5 S1", "emoji": "📘", "file": "data/questions-bindo-k5s1.json", "desc": "Bahasa Indonesia Kelas 5 Semester 1 — literasi kritis", "jenjang": "SD", "kelas": 5, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ipas-k5s1", "name": "IPAS K5 S1", "emoji": "🔬", "file": "data/questions-ipas-k5s1.json", "desc": "IPAS Kelas 5 Semester 1 — sains & lingkungan", "jenjang": "SD", "kelas": 5, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ppkn-k5s1", "name": "Pend. Pancasila K5 S1", "emoji": "🇮🇩", "file": "data/questions-ppkn-k5s1.json", "desc": "Pendidikan Pancasila Kelas 5 Semester 1", "jenjang": "SD", "kelas": 5, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "eng-k5s1", "name": "English K5 S1", "emoji": "🔤", "file": "data/questions-eng-k5s1.json", "desc": "Bahasa Inggris Kelas 5 Semester 1", "jenjang": "SD", "kelas": 5, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "mtk-k5s2", "name": "Matematika K5 S2", "emoji": "🔢", "file": "data/questions-mtk-k5s2.json", "desc": "Matematika Kelas 5 Semester 2 — penalaran & cerita", "jenjang": "SD", "kelas": 5, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "bindo-k5s2", "name": "B. Indonesia K5 S2", "emoji": "📘", "file": "data/questions-bindo-k5s2.json", "desc": "Bahasa Indonesia Kelas 5 Semester 2 — literasi kritis", "jenjang": "SD", "kelas": 5, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ipas-k5s2", "name": "IPAS K5 S2", "emoji": "🔬", "file": "data/questions-ipas-k5s2.json", "desc": "IPAS Kelas 5 Semester 2 — sains & lingkungan", "jenjang": "SD", "kelas": 5, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ppkn-k5s2", "name": "Pend. Pancasila K5 S2", "emoji": "🇮🇩", "file": "data/questions-ppkn-k5s2.json", "desc": "Pendidikan Pancasila Kelas 5 Semester 2", "jenjang": "SD", "kelas": 5, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "eng-k5s2", "name": "English K5 S2", "emoji": "🔤", "file": "data/questions-eng-k5s2.json", "desc": "Bahasa Inggris Kelas 5 Semester 2", "jenjang": "SD", "kelas": 5, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "mtk-k6s1", "name": "Matematika K6 S1", "emoji": "🔢", "file": "data/questions-mtk-k6s1.json", "desc": "Matematika Kelas 6 Semester 1 — penalaran & cerita", "jenjang": "SD", "kelas": 6, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "bindo-k6s1", "name": "B. Indonesia K6 S1", "emoji": "📘", "file": "data/questions-bindo-k6s1.json", "desc": "Bahasa Indonesia Kelas 6 Semester 1 — literasi kritis", "jenjang": "SD", "kelas": 6, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ipas-k6s1", "name": "IPAS K6 S1", "emoji": "🔬", "file": "data/questions-ipas-k6s1.json", "desc": "IPAS Kelas 6 Semester 1 — sains & lingkungan", "jenjang": "SD", "kelas": 6, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "ppkn-k6s1", "name": "Pend. Pancasila K6 S1", "emoji": "🇮🇩", "file": "data/questions-ppkn-k6s1.json", "desc": "Pendidikan Pancasila Kelas 6 Semester 1", "jenjang": "SD", "kelas": 6, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "eng-k6s1", "name": "English K6 S1", "emoji": "🔤", "file": "data/questions-eng-k6s1.json", "desc": "Bahasa Inggris Kelas 6 Semester 1", "jenjang": "SD", "kelas": 6, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "mtk-k6s2", "name": "Matematika K6 S2", "emoji": "🔢", "file": "data/questions-mtk-k6s2.json", "desc": "Matematika Kelas 6 Semester 2 — penalaran & cerita", "jenjang": "SD", "kelas": 6, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "bindo-k6s2", "name": "B. Indonesia K6 S2", "emoji": "📘", "file": "data/questions-bindo-k6s2.json", "desc": "Bahasa Indonesia Kelas 6 Semester 2 — literasi kritis", "jenjang": "SD", "kelas": 6, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ipas-k6s2", "name": "IPAS K6 S2", "emoji": "🔬", "file": "data/questions-ipas-k6s2.json", "desc": "IPAS Kelas 6 Semester 2 — sains & lingkungan", "jenjang": "SD", "kelas": 6, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "ppkn-k6s2", "name": "Pend. Pancasila K6 S2", "emoji": "🇮🇩", "file": "data/questions-ppkn-k6s2.json", "desc": "Pendidikan Pancasila Kelas 6 Semester 2", "jenjang": "SD", "kelas": 6, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "eng-k6s2", "name": "English K6 S2", "emoji": "🔤", "file": "data/questions-eng-k6s2.json", "desc": "Bahasa Inggris Kelas 6 Semester 2", "jenjang": "SD", "kelas": 6, "semester": 2, "semesterLabel": "Genap"},
+    {"id": "pai", "name": "PAI / ASAS", "emoji": "📖", "file": "data/questions-pai.json", "desc": "Al-Qur'an Hadis & PAI", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "fiqih", "name": "Fiqih", "emoji": "🕌", "file": "data/questions-fiqih.json", "desc": "Azan, Ikamah, Salat", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "quranhadis", "name": "Qur'an Hadis", "emoji": "📿", "file": "data/questions-quranhadis.json", "desc": "Qur'an & Hadis", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "aqidah", "name": "Aqidah Akhlak", "emoji": "⭐", "file": "data/questions-aqidah.json", "desc": "Aqidah & Akhlak", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "senirupa", "name": "Seni Rupa", "emoji": "🎨", "file": "data/questions-senirupa.json", "desc": "Seni rupa dasar", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "sunda", "name": "Bahasa Sunda", "emoji": "🏞️", "file": "data/questions-sunda.json", "desc": "Bahasa Sunda", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"},
+    {"id": "pjok", "name": "PJOK", "emoji": "⚽", "file": "data/questions-pjok.json", "desc": "Pendidikan jasmani", "jenjang": "SD", "kelas": 2, "semester": 1, "semesterLabel": "Ganjil"}
   ],
 
-  // Info pembayaran (fallback jika GAS belum siap)
-  PAYMENT_INFO_FALLBACK: "Transfer ke Teddy Mulyana (Silverhawk Network). Hubungi admin setelah transfer untuk dibuka aksesnya.",
-
-  // Versi
-  VERSION: "2.2.0",
-
-  // WhatsApp admin (format internasional tanpa +)
-  ADMIN_WA: "6285158822803"
-,
-
-  // Metode penyimpanan/penyajian soal (bisa diubah admin lewat panel → tersimpan di Sheet Config)
-  // client_json  = file JSON di GitHub Pages (paling cepat, kunci di client)
-  // sheet_full   = Google Sheet, kunci ikut ke browser, nilai di client
-  // sheet_secure = Google Sheet, tanpa kunci di browser, nilai di server
-  // hybrid       = Latihan cepat (json/sheet+kunci); tombol Ujian pakai sheet_secure
-  QUESTION_MODE_DEFAULT: "client_json",
+  // Mode soal: "github" | "sheet" | "hybrid"
+  QUESTION_SOURCE: "github"
 };

@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Bilangan",
+    "q": "Bilangan yang 3 lebih besar dari 13 adalah …",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "10"
+    ],
+    "answer": 2,
+    "explain": "13+3=16.",
+    "time_sec": 19,
+    "id": 1
+  },
+  {
+    "topic": "Penjumlahan",
+    "q": "Hasil dari 2 + 10 adalah …",
+    "options": [
+      "14",
+      "13",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explain": "2+10=12.",
+    "time_sec": 16,
+    "id": 2
+  },
+  {
+    "topic": "Pengurangan",
+    "q": "Hasil dari 25 − 5 adalah …",
+    "options": [
+      "21",
+      "19",
+      "20",
+      "30"
+    ],
+    "answer": 2,
+    "explain": "25−5=20.",
+    "time_sec": 16,
+    "id": 3
+  },
+  {
+    "topic": "Pola",
+    "q": "Pola: 4, 9, 14, … Angka berikutnya …",
+    "options": [
+      "24",
+      "19",
+      "14",
+      "20"
+    ],
+    "answer": 1,
+    "explain": "Pola +5, berikutnya 19.",
+    "time_sec": 16,
+    "id": 4
+  },
+  {
+    "topic": "Bangun",
+    "q": "Bangun datar yang semua sisinya sama panjang dan memiliki 4 sudut siku-siku adalah …",
+    "options": [
+      "Segitiga sama sisi",
+      "Persegi",
+      "Lingkaran",
+      "Trapesium sembarang"
+    ],
+    "answer": 1,
+    "explain": "Persegi: 4 sisi sama + sudut siku-siku.",
+    "time_sec": 36,
+    "id": 5
+  },
+  {
+    "topic": "Cerita",
+    "q": "Di toko ada 15 buku. Terjual 7. Sisa buku di toko …",
+    "options": [
+      "8",
+      "22",
+      "7",
+      "9"
+    ],
+    "answer": 0,
+    "explain": "15−7=8.",
+    "time_sec": 21,
+    "id": 6
+  },
+  {
+    "topic": "Bilangan",
+    "q": "Bilangan yang 3 lebih besar dari 39 adalah …",
+    "options": [
+      "40",
+      "41",
+      "42",
+      "36"
+    ],
+    "answer": 2,
+    "explain": "39+3=42.",
+    "time_sec": 19,
+    "id": 7
+  },
+  {
+    "topic": "Penjumlahan",
+    "q": "Hasil dari 6 + 10 adalah …",
+    "options": [
+      "16",
+      "17",
+      "15",
+      "18"
+    ],
+    "answer": 0,
+    "explain": "6+10=16.",
+    "time_sec": 16,
+    "id": 8
+  },
+  {
+    "topic": "Pengurangan",
+    "q": "Hasil dari 27 − 26 adalah …",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "53"
+    ],
+    "answer": 0,
+    "explain": "27−26=1.",
+    "time_sec": 16,
+    "id": 9
+  },
+  {
+    "topic": "Pola",
+    "q": "Pola: 2, 5, 8, … Angka berikutnya …",
+    "options": [
+      "14",
+      "11",
+      "8",
+      "12"
+    ],
+    "answer": 1,
+    "explain": "Pola +3, berikutnya 11.",
+    "time_sec": 16,
+    "id": 10
+  },
+  {
+    "topic": "Bangun",
+    "q": "Bangun datar yang semua sisinya sama panjang dan memiliki 4 sudut siku-siku adalah …",
+    "options": [
+      "Segitiga sama sisi",
+      "Persegi",
+      "Lingkaran",
+      "Trapesium sembarang"
+    ],
+    "answer": 1,
+    "explain": "Persegi: 4 sisi sama + sudut siku-siku.",
+    "time_sec": 36,
+    "id": 11
+  },
+  {
+    "topic": "Cerita",
+    "q": "Di toko ada 12 buku. Terjual 2. Sisa buku di toko …",
+    "options": [
+      "10",
+      "14",
+      "2",
+      "11"
+    ],
+    "answer": 0,
+    "explain": "12−2=10.",
+    "time_sec": 21,
+    "id": 12
+  },
+  {
+    "topic": "Bilangan",
+    "q": "Bilangan yang 3 lebih besar dari 7 adalah …",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "4"
+    ],
+    "answer": 2,
+    "explain": "7+3=10.",
+    "time_sec": 19,
+    "id": 13
+  },
+  {
+    "topic": "Penjumlahan",
+    "q": "Hasil dari 4 + 12 adalah …",
+    "options": [
+      "16",
+      "17",
+      "15",
+      "18"
+    ],
+    "answer": 0,
+    "explain": "4+12=16.",
+    "time_sec": 16,
+    "id": 14
+  },
+  {
+    "topic": "Pengurangan",
+    "q": "Hasil dari 21 − 7 adalah …",
+    "options": [
+      "14",
+      "15",
+      "28",
+      "13"
+    ],
+    "answer": 0,
+    "explain": "21−7=14.",
+    "time_sec": 16,
+    "id": 15
+  },
+  {
+    "topic": "Pola",
+    "q": "Pola: 4, 9, 14, … Angka berikutnya …",
+    "options": [
+      "24",
+      "19",
+      "14",
+      "20"
+    ],
+    "answer": 1,
+    "explain": "Pola +5, berikutnya 19.",
+    "time_sec": 16,
+    "id": 16
+  },
+  {
+    "topic": "Bangun",
+    "q": "Bangun datar yang semua sisinya sama panjang dan memiliki 4 sudut siku-siku adalah …",
+    "options": [
+      "Segitiga sama sisi",
+      "Persegi",
+      "Lingkaran",
+      "Trapesium sembarang"
+    ],
+    "answer": 1,
+    "explain": "Persegi: 4 sisi sama + sudut siku-siku.",
+    "time_sec": 36,
+    "id": 17
+  },
+  {
+    "topic": "Cerita",
+    "q": "Di toko ada 20 buku. Terjual 5. Sisa buku di toko …",
+    "options": [
+      "15",
+      "25",
+      "5",
+      "16"
+    ],
+    "answer": 0,
+    "explain": "20−5=15.",
+    "time_sec": 21,
+    "id": 18
+  },
+  {
+    "topic": "Bilangan",
+    "q": "Bilangan yang 3 lebih besar dari 32 adalah …",
+    "options": [
+      "33",
+      "34",
+      "35",
+      "29"
+    ],
+    "answer": 2,
+    "explain": "32+3=35.",
+    "time_sec": 19,
+    "id": 19
+  },
+  {
+    "topic": "Penjumlahan",
+    "q": "Hasil dari 10 + 12 adalah …",
+    "options": [
+      "24",
+      "21",
+      "23",
+      "22"
+    ],
+    "answer": 3,
+    "explain": "10+12=22.",
+    "time_sec": 16,
+    "id": 20
+  },
+  {
+    "topic": "Pengurangan",
+    "q": "Hasil dari 24 − 4 adalah …",
+    "options": [
+      "20",
+      "21",
+      "19",
+      "28"
+    ],
+    "answer": 0,
+    "explain": "24−4=20.",
+    "time_sec": 16,
+    "id": 21
+  },
+  {
+    "topic": "Pola",
+    "q": "Pola: 4, 6, 8, … Angka berikutnya …",
+    "options": [
+      "12",
+      "10",
+      "8",
+      "11"
+    ],
+    "answer": 1,
+    "explain": "Pola +2, berikutnya 10.",
+    "time_sec": 16,
+    "id": 22
+  },
+  {
+    "topic": "Bangun",
+    "q": "Bangun datar yang semua sisinya sama panjang dan memiliki 4 sudut siku-siku adalah …",
+    "options": [
+      "Segitiga sama sisi",
+      "Persegi",
+      "Lingkaran",
+      "Trapesium sembarang"
+    ],
+    "answer": 1,
+    "explain": "Persegi: 4 sisi sama + sudut siku-siku.",
+    "time_sec": 36,
+    "id": 23
+  },
+  {
+    "topic": "Cerita",
+    "q": "Di toko ada 14 buku. Terjual 7. Sisa buku di toko …",
+    "options": [
+      "7",
+      "21",
+      "7",
+      "8"
+    ],
+    "answer": 0,
+    "explain": "14−7=7.",
+    "time_sec": 21,
+    "id": 24
+  },
+  {
+    "topic": "Bilangan",
+    "q": "Bilangan yang 3 lebih besar dari 35 adalah …",
+    "options": [
+      "36",
+      "37",
+      "38",
+      "32"
+    ],
+    "answer": 2,
+    "explain": "35+3=38.",
+    "time_sec": 19,
+    "id": 25
+  }
+]

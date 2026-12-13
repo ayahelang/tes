@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Bilangan",
+    "q": "Rina punya 7 kelereng. Dika punya 2 lebih banyak. Berapa kelereng Dika?",
+    "options": [
+      "7 kelereng",
+      "8 kelereng",
+      "9 kelereng",
+      "5 kelereng"
+    ],
+    "answer": 2,
+    "explain": "2 lebih banyak dari 7 adalah 9.",
+    "time_sec": 29,
+    "id": 1
+  },
+  {
+    "topic": "Bilangan",
+    "q": "Urutan bilangan yang benar dari yang terkecil adalah …",
+    "options": [
+      "5, 3, 7, 2",
+      "2, 3, 5, 7",
+      "7, 5, 3, 2",
+      "3, 2, 7, 5"
+    ],
+    "answer": 1,
+    "explain": "Urutan naik: 2, 3, 5, 7.",
+    "time_sec": 22,
+    "id": 2
+  },
+  {
+    "topic": "Penjumlahan",
+    "q": "Ibu membeli 6 apel lalu 5 apel lagi. Jumlah apel Ibu sekarang …",
+    "options": [
+      "10 apel",
+      "11 apel",
+      "12 apel",
+      "9 apel"
+    ],
+    "answer": 1,
+    "explain": "6 + 5 = 11.",
+    "time_sec": 26,
+    "id": 3
+  },
+  {
+    "topic": "Pengurangan",
+    "q": "Ada 10 kue, 4 dimakan. Sisa kue adalah …",
+    "options": [
+      "5 kue",
+      "6 kue",
+      "7 kue",
+      "4 kue"
+    ],
+    "answer": 1,
+    "explain": "10 − 4 = 6.",
+    "time_sec": 18,
+    "id": 4
+  },
+  {
+    "topic": "Pola",
+    "q": "Pola angka: 2, 4, 6, … Angka berikutnya adalah …",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 1,
+    "explain": "Pola bertambah 2, jadi 8.",
+    "time_sec": 19,
+    "id": 5
+  },
+  {
+    "topic": "Bangun",
+    "q": "Bangun yang punya 3 sisi disebut …",
+    "options": [
+      "Persegi",
+      "Segitiga",
+      "Lingkaran",
+      "Persegi panjang"
+    ],
+    "answer": 1,
+    "explain": "Segitiga memiliki 3 sisi.",
+    "time_sec": 23,
+    "id": 6
+  },
+  {
+    "topic": "Membandingkan",
+    "q": "Manakah yang lebih banyak: 8 pensil atau 5 pensil?",
+    "options": [
+      "Sama banyak",
+      "5 pensil lebih banyak",
+      "8 pensil lebih banyak",
+      "Tidak bisa dibandingkan"
+    ],
+    "answer": 2,
+    "explain": "8 lebih besar dari 5.",
+    "time_sec": 30,
+    "id": 7
+  },
+  {
+    "topic": "Penjumlahan",
+    "q": "Hasil dari 9 + 0 adalah …",
+    "options": [
+      "0",
+      "9",
+      "10",
+      "1"
+    ],
+    "answer": 1,
+    "explain": "Menjumlah 0 tidak mengubah nilai.",
+    "time_sec": 16,
+    "id": 8
+  },
+  {
+    "topic": "Posisi",
+    "q": "Buku berada di atas meja. Lawan kata 'atas' dalam posisi ini paling dekat dengan …",
+    "options": [
+      "Kanan meja",
+      "Bawah meja",
+      "Depan meja",
+      "Samping meja"
+    ],
+    "answer": 1,
+    "explain": "Lawan atas adalah bawah.",
+    "time_sec": 34,
+    "id": 9
+  },
+  {
+    "topic": "Cerita",
+    "q": "Ani punya 12 stiker, memberi 5 ke Budi. Sisa stiker Ani …",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "answer": 1,
+    "explain": "12 − 5 = 7.",
+    "time_sec": 22,
+    "id": 10
+  },
+  {
+    "topic": "Bilangan",
+    "q": "Lambang bilangan untuk 'sepuluh' adalah …",
+    "options": [
+      "01",
+      "10",
+      "11",
+      "100"
+    ],
+    "answer": 1,
+    "explain": "Sepuluh ditulis 10.",
+    "time_sec": 19,
+    "id": 11
+  },
+  {
+    "topic": "Pengurangan",
+    "q": "Hasil 15 − 6 adalah …",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "7"
+    ],
+    "answer": 1,
+    "explain": "15 − 6 = 9.",
+    "time_sec": 14,
+    "id": 12
+  },
+  {
+    "topic": "Bangun",
+    "q": "Benda di rumah yang berbentuk lingkaran paling tepat contohnya …",
+    "options": [
+      "Buku tulis bergaris",
+      "Roda sepeda",
+      "Papan tulis",
+      "Penggaris lurus"
+    ],
+    "answer": 1,
+    "explain": "Roda berbentuk lingkaran.",
+    "time_sec": 32,
+    "id": 13
+  },
+  {
+    "topic": "Penjumlahan",
+    "q": "4 + 7 sama hasilnya dengan …",
+    "options": [
+      "7 + 3",
+      "10 − 1",
+      "7 + 4",
+      "12 − 2"
+    ],
+    "answer": 2,
+    "explain": "Sifat komutatif: 4+7 = 7+4.",
+    "time_sec": 16,
+    "id": 14
+  },
+  {
+    "topic": "Pola",
+    "q": "Pola: merah, biru, merah, biru, … Warna berikutnya …",
+    "options": [
+      "Hijau",
+      "Merah",
+      "Kuning",
+      "Ungu"
+    ],
+    "answer": 1,
+    "explain": "Bergantian, setelah biru kembali merah.",
+    "time_sec": 23,
+    "id": 15
+  },
+  {
+    "topic": "Membandingkan",
+    "q": "Tanda yang benar untuk 6 □ 9 adalah …",
+    "options": [
+      "6 > 9",
+      "6 = 9",
+      "6 < 9",
+      "6 + 9"
+    ],
+    "answer": 2,
+    "explain": "6 lebih kecil dari 9.",
+    "time_sec": 17,
+    "id": 16
+  },
+  {
+    "topic": "Cerita",
+    "q": "Di keranjang ada 8 mangga. Ditambah 3 mangga. Jumlah mangga …",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "9"
+    ],
+    "answer": 1,
+    "explain": "8 + 3 = 11.",
+    "time_sec": 21,
+    "id": 17
+  },
+  {
+    "topic": "Bilangan",
+    "q": "Bilangan genap di antara berikut adalah …",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "9"
+    ],
+    "answer": 2,
+    "explain": "8 habis dibagi 2.",
+    "time_sec": 20,
+    "id": 18
+  },
+  {
+    "topic": "Pengukuran",
+    "q": "Alat yang paling tepat untuk mengukur panjang pensil adalah …",
+    "options": [
+      "Timbangan dapur",
+      "Penggaris",
+      "Termometer",
+      "Jam dinding"
+    ],
+    "answer": 1,
+    "explain": "Panjang diukur dengan penggaris.",
+    "time_sec": 28,
+    "id": 19
+  },
+  {
+    "topic": "Penjumlahan",
+    "q": "Hasil 5 + 5 + 5 adalah …",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "answer": 1,
+    "explain": "Tiga kali 5 = 15.",
+    "time_sec": 14,
+    "id": 20
+  },
+  {
+    "topic": "Bangun",
+    "q": "Persegi memiliki jumlah sisi …",
+    "options": [
+      "3 sisi",
+      "4 sisi sama panjang",
+      "5 sisi",
+      "1 sisi lengkung"
+    ],
+    "answer": 1,
+    "explain": "Persegi: 4 sisi sama panjang.",
+    "time_sec": 23,
+    "id": 21
+  },
+  {
+    "topic": "Cerita",
+    "q": "Bus membawa 20 siswa, turun 6 di halte. Sisa siswa di bus …",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "16"
+    ],
+    "answer": 2,
+    "explain": "20 − 6 = 14.",
+    "time_sec": 21,
+    "id": 22
+  },
+  {
+    "topic": "Pola",
+    "q": "Pola: 10, 9, 8, 7, … Angka berikutnya …",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "explain": "Pola berkurang 1, jadi 6.",
+    "time_sec": 16,
+    "id": 23
+  },
+  {
+    "topic": "Bilangan",
+    "q": "Angka yang terletak di antara 4 dan 6 adalah …",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "2"
+    ],
+    "answer": 1,
+    "explain": "Urutan 4, 5, 6.",
+    "time_sec": 19,
+    "id": 24
+  },
+  {
+    "topic": "Pemecahan masalah",
+    "q": "Kakak punya 14 kukis, ingin dibagi rata ke 2 adik. Tiap adik mendapat …",
+    "options": [
+      "5 kukis",
+      "6 kukis",
+      "7 kukis",
+      "8 kukis"
+    ],
+    "answer": 2,
+    "explain": "14 ÷ 2 = 7.",
+    "time_sec": 26,
+    "id": 25
+  }
+]

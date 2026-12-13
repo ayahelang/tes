@@ -1177,6 +1177,30 @@ function markQuestionRequestDone_(body) {
 function visitTodayKey_() {
   return Utilities.formatDate(new Date(), Session.getScriptTimeZone() || 'Asia/Jakarta', 'yyyy-MM-dd');
 }
+function visitYesterdayKey_() {
+  const d = new Date();
+  d.setDate(d.getDate() - 1);
+  return Utilities.formatDate(d, Session.getScriptTimeZone() || 'Asia/Jakarta', 'yyyy-MM-dd');
+}
+function summarizeVisits_(sh) {
+  const data = sh.getDataRange().getValues();
+  const today = visitTodayKey_();
+  const yday = visitYesterdayKey_();
+  let todayCount = 0, yesterday = 0, total = 0;
+  for (let i = 1; i < data.length; i++) {
+    const d = String(data[i][0] || '').trim();
+    // normalize possible Date objects from Sheets
+    let key = d;
+    if (data[i][0] instanceof Date) {
+      key = Utilities.formatDate(data[i][0], Session.getScriptTimeZone() || 'Asia/Jakarta', 'yyyy-MM-dd');
+    }
+    const c = Number(data[i][1]) || 0;
+    total += c;
+    if (key === today) todayCount = c;
+    if (key === yday) yesterday = c;
+  }
+  return { today: todayCount, yesterday: yesterday, total: total, date: today };
+}
 function recordVisit_(body) {
   const lock = LockService.getScriptLock();
   try { lock.waitLock(5000); } catch (e) {}
@@ -1186,41 +1210,26 @@ function recordVisit_(body) {
     const sh = ss.getSheetByName('Visits');
     const today = visitTodayKey_();
     const data = sh.getDataRange().getValues();
-    let todayCount = 1;
-    let total = 1;
-    let found = false;
+    let foundRow = -1;
     for (let i = 1; i < data.length; i++) {
-      const d = String(data[i][0]);
-      const c = Number(data[i][1]) || 0;
-      if (d === today) {
-        todayCount = c + 1;
-        sh.getRange(i + 1, 2).setValue(todayCount);
-        sh.getRange(i + 1, 3).setValue(nowISO());
-        found = true;
-        total += c; // will recount below
-      } else {
-        total += c;
+      let key = String(data[i][0] || '').trim();
+      if (data[i][0] instanceof Date) {
+        key = Utilities.formatDate(data[i][0], Session.getScriptTimeZone() || 'Asia/Jakarta', 'yyyy-MM-dd');
       }
+      if (key === today) { foundRow = i + 1; break; }
     }
-    if (!found) {
-      sh.appendRow([today, 1, nowISO()]);
-      // recount total
-      total = 1;
-      for (let i = 1; i < data.length; i++) total += Number(data[i][1]) || 0;
+    if (foundRow > 0) {
+      const prev = Number(sh.getRange(foundRow, 2).getValue()) || 0;
+      sh.getRange(foundRow, 2).setValue(prev + 1);
+      sh.getRange(foundRow, 3).setValue(nowISO());
     } else {
-      total = 0;
-      const data2 = sh.getDataRange().getValues();
-      for (let i = 1; i < data2.length; i++) total += Number(data2[i][1]) || 0;
-      todayCount = 0;
-      for (let i = 1; i < data2.length; i++) {
-        if (String(data2[i][0]) === today) todayCount = Number(data2[i][1]) || 0;
-      }
+      sh.appendRow([today, 1, nowISO()]);
     }
-    // cache for fast reads
+    const summary = summarizeVisits_(sh);
     try {
-      CacheService.getScriptCache().put('visit_stats', JSON.stringify({ today: todayCount, total: total, date: today }), 30);
+      CacheService.getScriptCache().put('visit_stats', JSON.stringify(summary), 60);
     } catch (e) {}
-    return jsonOut({ ok: true, today: todayCount, total: total, date: today });
+    return jsonOut({ ok: true, today: summary.today, yesterday: summary.yesterday, total: summary.total, date: summary.date });
   } finally {
     try { lock.releaseLock(); } catch (e) {}
   }
@@ -1230,24 +1239,19 @@ function getVisitStats_(body) {
     const cached = CacheService.getScriptCache().get('visit_stats');
     if (cached) {
       const o = JSON.parse(cached);
-      if (o && o.date === visitTodayKey_()) return jsonOut({ ok: true, today: o.today, total: o.total, cached: true });
+      if (o && o.date === visitTodayKey_()) {
+        return jsonOut({ ok: true, today: o.today || 0, yesterday: o.yesterday || 0, total: o.total || 0, cached: true });
+      }
     }
   } catch (e) {}
   const ss = getSS();
   ensureSheetHeaders_(ss, 'Visits', ['date', 'count', 'updated_at']);
   const sh = ss.getSheetByName('Visits');
-  const data = sh.getDataRange().getValues();
-  const today = visitTodayKey_();
-  let todayCount = 0, total = 0;
-  for (let i = 1; i < data.length; i++) {
-    const c = Number(data[i][1]) || 0;
-    total += c;
-    if (String(data[i][0]) === today) todayCount = c;
-  }
+  const summary = summarizeVisits_(sh);
   try {
-    CacheService.getScriptCache().put('visit_stats', JSON.stringify({ today: todayCount, total: total, date: today }), 30);
+    CacheService.getScriptCache().put('visit_stats', JSON.stringify(summary), 60);
   } catch (e) {}
-  return jsonOut({ ok: true, today: todayCount, total: total, cached: false });
+  return jsonOut({ ok: true, today: summary.today, yesterday: summary.yesterday, total: summary.total, cached: false });
 }
 
 

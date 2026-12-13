@@ -89,19 +89,27 @@ function bindShiftCheckboxes(tableId) {
   if (tbody._shiftBound) return;
   tbody._shiftBound = true;
   tbody._lastCheckIdx = null;
+  // mousedown: remember anchor before browser toggles checkbox on click
+  tbody.addEventListener("mousedown", (e) => {
+    const cb = e.target.closest("input.row-check");
+    if (!cb) return;
+    tbody._shiftKeyDown = !!e.shiftKey;
+  });
   tbody.addEventListener("click", (e) => {
     const cb = e.target.closest("input.row-check");
     if (!cb) return;
     const boxes = [...tbody.querySelectorAll("input.row-check")];
     const idx = boxes.indexOf(cb);
     if (idx < 0) return;
-    if (e.shiftKey && tbody._lastCheckIdx != null) {
+    const shift = e.shiftKey || tbody._shiftKeyDown;
+    if (shift && tbody._lastCheckIdx != null && tbody._lastCheckIdx !== idx) {
       const [a, b] = idx > tbody._lastCheckIdx ? [tbody._lastCheckIdx, idx] : [idx, tbody._lastCheckIdx];
       const state = cb.checked;
       for (let i = a; i <= b; i++) boxes[i].checked = state;
-      boxes[Math.min(a, b)].dispatchEvent(new Event("change", { bubbles: true }));
+      boxes[a].dispatchEvent(new Event("change", { bubbles: true }));
     }
     tbody._lastCheckIdx = idx;
+    tbody._shiftKeyDown = false;
   });
 }
 function fmtDateTimeFull(iso) {
@@ -113,7 +121,7 @@ function fmtDateTimeFull(iso) {
 
 
 /* ========== Statistik kunjungan ========== */
-let visitStats = { today: 0, total: 0 };
+let visitStats = { today: 0, yesterday: 0, total: 0 };
 async function recordVisitOnce() {
   try {
     if (sessionStorage.getItem("pp_visit_recorded") === "1") return;
@@ -141,11 +149,14 @@ async function refreshVisitStats() {
 function updateVisitsLabel() {
   const lab = $("visitsLabel");
   if (!lab) return;
-  if (!visitStats.total && !visitStats.today && !visitStats.yesterday) {
+  const t = Number(visitStats.total) || 0;
+  const d = Number(visitStats.today) || 0;
+  const y = Number(visitStats.yesterday) || 0;
+  if (!t && !d && !y) {
     lab.textContent = "Kunjungan …";
     return;
   }
-  lab.textContent = "Total " + (visitStats.total||0) + " · Hari ini " + (visitStats.today||0) + " · Kemarin " + (visitStats.yesterday||0);
+  lab.textContent = "Total " + t + " · Hari ini " + d + " · Kemarin " + y;
 }
 
 

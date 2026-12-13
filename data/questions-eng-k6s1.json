@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Greetings",
+    "q": "What is the best response to 'Good morning'?",
+    "options": [
+      "Good night",
+      "Good morning",
+      "Goodbye only",
+      "Sleep well"
+    ],
+    "answer": 1,
+    "explain": "Reply with the same daytime greeting.",
+    "time_sec": 21,
+    "id": 1
+  },
+  {
+    "topic": "Numbers",
+    "q": "How do you write the number 12 in English?",
+    "options": [
+      "Twenty",
+      "Twelve",
+      "Eleven",
+      "Thirty"
+    ],
+    "answer": 1,
+    "explain": "12 = twelve.",
+    "time_sec": 19,
+    "id": 2
+  },
+  {
+    "topic": "Colors",
+    "q": "What color is a clear sky on a sunny day?",
+    "options": [
+      "Blue",
+      "Black",
+      "Green",
+      "Brown"
+    ],
+    "answer": 0,
+    "explain": "Clear sky is blue.",
+    "time_sec": 17,
+    "id": 3
+  },
+  {
+    "topic": "Family",
+    "q": "Your mother's daughter is your …",
+    "options": [
+      "Uncle",
+      "Sister or yourself",
+      "Grandfather",
+      "Teacher"
+    ],
+    "answer": 1,
+    "explain": "Mother's daughter = sister/you.",
+    "time_sec": 20,
+    "id": 4
+  },
+  {
+    "topic": "Animals",
+    "q": "Which animal can fly?",
+    "options": [
+      "Cat",
+      "Bird",
+      "Fish",
+      "Cow"
+    ],
+    "answer": 1,
+    "explain": "Birds can fly.",
+    "time_sec": 14,
+    "id": 5
+  },
+  {
+    "topic": "School",
+    "q": "We write on the board with a …",
+    "options": [
+      "Spoon",
+      "Marker or chalk",
+      "Pillow",
+      "Shoe"
+    ],
+    "answer": 1,
+    "explain": "Board writing tool.",
+    "time_sec": 18,
+    "id": 6
+  },
+  {
+    "topic": "Food",
+    "q": "An apple is a kind of …",
+    "options": [
+      "Fruit",
+      "Furniture",
+      "Vehicle",
+      "Sport"
+    ],
+    "answer": 0,
+    "explain": "Apple = fruit.",
+    "time_sec": 18,
+    "id": 7
+  },
+  {
+    "topic": "Time",
+    "q": "We go to bed at …",
+    "options": [
+      "Night",
+      "Noon only always",
+      "Never",
+      "Breakfast"
+    ],
+    "answer": 0,
+    "explain": "Sleep is typically at night.",
+    "time_sec": 17,
+    "id": 8
+  },
+  {
+    "topic": "Verbs",
+    "q": "Choose the correct sentence.",
+    "options": [
+      "She go to school",
+      "She goes to school",
+      "She going school",
+      "She to go school"
+    ],
+    "answer": 1,
+    "explain": "He/she/it + goes.",
+    "time_sec": 22,
+    "id": 9
+  },
+  {
+    "topic": "Polite",
+    "q": "What do you say when someone helps you?",
+    "options": [
+      "Thank you",
+      "Go away",
+      "I don't care",
+      "Silence always"
+    ],
+    "answer": 0,
+    "explain": "Thank you is polite.",
+    "time_sec": 23,
+    "id": 10
+  },
+  {
+    "topic": "Reading",
+    "q": "Text: 'Doni waters the plants every afternoon.' What does Doni do?",
+    "options": [
+      "He sleeps all day",
+      "He waters the plants in the afternoon",
+      "He cooks dinner only",
+      "He never helps"
+    ],
+    "answer": 1,
+    "explain": "He waters plants every afternoon.",
+    "time_sec": 32,
+    "id": 11
+  },
+  {
+    "topic": "Grammar",
+    "q": "Pick the plural form of 'child'.",
+    "options": [
+      "Childs",
+      "Children",
+      "Childes",
+      "Childrens"
+    ],
+    "answer": 1,
+    "explain": "child → children.",
+    "time_sec": 17,
+    "id": 12
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 13
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 14
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 15
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 16
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 17
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 18
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 19
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 20
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 21
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 22
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 23
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 24
+  },
+  {
+    "topic": "Vocabulary",
+    "q": "The opposite of 'big' is …",
+    "options": [
+      "Large",
+      "Small",
+      "Huge",
+      "Tall always"
+    ],
+    "answer": 1,
+    "explain": "Opposite of big is small.",
+    "time_sec": 18,
+    "id": 25
+  }
+]

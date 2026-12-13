@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Sila",
+    "q": "Bunyi sila pertama Pancasila adalah …",
+    "options": [
+      "Kemanusiaan yang adil dan beradab",
+      "Ketuhanan Yang Maha Esa",
+      "Persatuan Indonesia",
+      "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan"
+    ],
+    "answer": 1,
+    "explain": "Sila 1: Ketuhanan Yang Maha Esa.",
+    "time_sec": 41,
+    "id": 1
+  },
+  {
+    "topic": "Sila",
+    "q": "Membantu teman yang kesulitan tanpa memandang suku adalah contoh pengamalan sila …",
+    "options": [
+      "Pertama",
+      "Kedua",
+      "Kelima saja",
+      "Tidak terkait Pancasila"
+    ],
+    "answer": 1,
+    "explain": "Sila ke-2: kemanusiaan.",
+    "time_sec": 35,
+    "id": 2
+  },
+  {
+    "topic": "Aturan",
+    "q": "Alasan kelas perlu tata tertib adalah …",
+    "options": [
+      "Agar siswa saling bertengkar",
+      "Agar kegiatan tertib dan nyaman bersama",
+      "Agar tidak perlu belajar",
+      "Agar guru tidak masuk kelas"
+    ],
+    "answer": 1,
+    "explain": "Tata tertib menjaga ketertiban bersama.",
+    "time_sec": 40,
+    "id": 3
+  },
+  {
+    "topic": "Hak kewajiban",
+    "q": "Contoh kewajiban siswa di sekolah …",
+    "options": [
+      "Membolos jika bosan",
+      "Belajar dengan sungguh-sungguh",
+      "Merusak fasilitas",
+      "Mengganggu teman saat ujian"
+    ],
+    "answer": 1,
+    "explain": "Belajar adalah kewajiban siswa.",
+    "time_sec": 33,
+    "id": 4
+  },
+  {
+    "topic": "Bhineka",
+    "q": "Makna 'Bhinneka Tunggal Ika' secara sederhana …",
+    "options": [
+      "Berbeda-beda tetapi tetap satu",
+      "Semua orang harus sama total",
+      "Tidak boleh berbeda pendapat",
+      "Hanya satu budaya yang benar"
+    ],
+    "answer": 0,
+    "explain": "Berbeda-beda tetap satu.",
+    "time_sec": 41,
+    "id": 5
+  },
+  {
+    "topic": "Norma",
+    "q": "Mengucapkan salam dan meminta maaf saat bersalah termasuk norma …",
+    "options": [
+      "Norma yang merugikan",
+      "Kesopanan/kesusilaan dalam pergaulan",
+      "Norma yang boleh diabaikan",
+      "Hukum pidana semata"
+    ],
+    "answer": 1,
+    "explain": "Kesopanan dalam interaksi sosial.",
+    "time_sec": 40,
+    "id": 6
+  },
+  {
+    "topic": "Keputusan",
+    "q": "Cara musyawarah yang baik di kelas adalah …",
+    "options": [
+      "Memaksa pendapat sendiri",
+      "Mendengarkan semua, mencari kesepakatan adil",
+      "Mengundi tanpa usul",
+      "Membiarkan ribut tanpa solusi"
+    ],
+    "answer": 1,
+    "explain": "Musyawarah = dengar & sepakat.",
+    "time_sec": 40,
+    "id": 7
+  },
+  {
+    "topic": "Simbol",
+    "q": "Garuda Pancasila merupakan …",
+    "options": [
+      "Lagu wajib nasional",
+      "Lambang negara Indonesia",
+      "Ibu kota negara",
+      "Mata uang logam"
+    ],
+    "answer": 1,
+    "explain": "Garuda = lambang negara.",
+    "time_sec": 31,
+    "id": 8
+  },
+  {
+    "topic": "Tokoh",
+    "q": "Sikap menghormati jasa pahlawan dapat ditunjukkan dengan …",
+    "options": [
+      "Melupakan sejarah",
+      "Belajar tekun dan menjaga persatuan",
+      "Mencoret-coret monumen",
+      "Membuang buku sejarah"
+    ],
+    "answer": 1,
+    "explain": "Mengisi kemerdekaan dengan prestasi & persatuan.",
+    "time_sec": 39,
+    "id": 9
+  },
+  {
+    "topic": "Keberagaman",
+    "q": "Di kelas ada teman beda agama. Sikap yang sesuai Pancasila …",
+    "options": [
+      "Mengolok keyakinannya",
+      "Menghormati dan tetap berteman baik",
+      "Memaksa ikut ibadah kita",
+      "Menghindari sepenuhnya"
+    ],
+    "answer": 1,
+    "explain": "Toleransi = sila 1 & 2.",
+    "time_sec": 41,
+    "id": 10
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 11
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 12
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 13
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 14
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 15
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 16
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 17
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 18
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 19
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 20
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 21
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 22
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 23
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 24
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "options": [
+      "Ketidakpedulian",
+      "Tanggung jawab terhadap lingkungan bersama",
+      "Hak untuk mencemari",
+      "Kebebasan tanpa batas"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab menjaga lingkungan bersama.",
+    "time_sec": 39,
+    "id": 25
+  }
+]

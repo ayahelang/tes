@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Makhluk hidup",
+    "q": "Ciri makhluk hidup yang tepat adalah …",
+    "options": [
+      "Tidak membutuhkan makanan",
+      "Dapat berkembang biak",
+      "Tidak pernah bergerak",
+      "Tidak membutuhkan air"
+    ],
+    "answer": 1,
+    "explain": "Makhluk hidup berkembang biak.",
+    "time_sec": 32,
+    "id": 1
+  },
+  {
+    "topic": "Tumbuhan",
+    "q": "Bagian tumbuhan yang berfungsi menyerap air dan mineral dari tanah adalah …",
+    "options": [
+      "Daun",
+      "Akar",
+      "Bunga",
+      "Buah"
+    ],
+    "answer": 1,
+    "explain": "Akar menyerap air & mineral.",
+    "time_sec": 26,
+    "id": 2
+  },
+  {
+    "topic": "Hewan",
+    "q": "Hewan yang berkembang biak dengan bertelur disebut …",
+    "options": [
+      "Vivipar",
+      "Ovipar",
+      "Mamalia saja",
+      "Stevifar"
+    ],
+    "answer": 1,
+    "explain": "Ovipar = bertelur.",
+    "time_sec": 25,
+    "id": 3
+  },
+  {
+    "topic": "Lingkungan",
+    "q": "Contoh menjaga kebersihan lingkungan sekolah yang tepat …",
+    "options": [
+      "Membuang sampah ke selokan",
+      "Membuang sampah pada tempatnya",
+      "Menebang pohon sembarangan",
+      "Membiarkan kelas berdebu"
+    ],
+    "answer": 1,
+    "explain": "Buang sampah pada tempatnya.",
+    "time_sec": 38,
+    "id": 4
+  },
+  {
+    "topic": "Cuaca",
+    "q": "Alat untuk mengukur suhu udara adalah …",
+    "options": [
+      "Penggaris",
+      "Termometer",
+      "Neraca",
+      "Kompas"
+    ],
+    "answer": 1,
+    "explain": "Termometer mengukur suhu.",
+    "time_sec": 24,
+    "id": 5
+  },
+  {
+    "topic": "Gaya",
+    "q": "Bola yang digulingkan di rumput akhirnya berhenti karena …",
+    "options": [
+      "Gaya magnet bumi saja",
+      "Gaya gesek",
+      "Tidak ada gaya",
+      "Gaya listrik statis"
+    ],
+    "answer": 1,
+    "explain": "Gesekan menghambat gerak.",
+    "time_sec": 33,
+    "id": 6
+  },
+  {
+    "topic": "Energi",
+    "q": "Sumber energi utama bagi bumi adalah …",
+    "options": [
+      "Angin malam",
+      "Matahari",
+      "Baterai HP",
+      "Kompor gas"
+    ],
+    "answer": 1,
+    "explain": "Matahari sumber energi utama.",
+    "time_sec": 25,
+    "id": 7
+  },
+  {
+    "topic": "Air",
+    "q": "Perubahan air menjadi uap disebut …",
+    "options": [
+      "Membeku",
+      "Mengembun",
+      "Menguap",
+      "Mencair"
+    ],
+    "answer": 2,
+    "explain": "Menguap: cair → gas.",
+    "time_sec": 22,
+    "id": 8
+  },
+  {
+    "topic": "Kesehatan",
+    "q": "Cara menjaga kesehatan tubuh yang tepat …",
+    "options": [
+      "Begadang setiap malam",
+      "Makan bergizi dan berolahraga",
+      "Minum air sangat sedikit",
+      "Tidak pernah mencuci tangan"
+    ],
+    "answer": 1,
+    "explain": "Pola hidup sehat.",
+    "time_sec": 36,
+    "id": 9
+  },
+  {
+    "topic": "Daur hidup",
+    "q": "Urutan daur hidup kupu-kupu yang benar …",
+    "options": [
+      "Telur – kepompong – larva – dewasa",
+      "Telur – larva – kepompong – dewasa",
+      "Dewasa – telur – kepompong – larva",
+      "Larva – telur – dewasa – kepompong"
+    ],
+    "answer": 1,
+    "explain": "Telur→larva→pupa→dewasa.",
+    "time_sec": 39,
+    "id": 10
+  },
+  {
+    "topic": "Fotosintesis",
+    "q": "Tumbuhan membuat makanan dengan bantuan cahaya matahari melalui proses …",
+    "options": [
+      "Respirasi hewan",
+      "Fotosintesis",
+      "Fermentasi",
+      "Sublimasi"
+    ],
+    "answer": 1,
+    "explain": "Fotosintesis menghasilkan makanan tumbuhan.",
+    "time_sec": 33,
+    "id": 11
+  },
+  {
+    "topic": "Rantai makanan",
+    "q": "Dalam rantai makanan rumput → belalang → burung, peranan burung adalah …",
+    "options": [
+      "Produsen",
+      "Konsumen tingkat 1",
+      "Konsumen tingkat 2",
+      "Pengurai saja"
+    ],
+    "answer": 2,
+    "explain": "Burung memakan belalang = konsumen 2.",
+    "time_sec": 32,
+    "id": 12
+  },
+  {
+    "topic": "Gaya & gerak",
+    "q": "Semakin kasar permukaan, gaya gesek cenderung …",
+    "options": [
+      "Bertambah kecil",
+      "Bertambah besar",
+      "Tidak berpengaruh",
+      "Menjadi nol"
+    ],
+    "answer": 1,
+    "explain": "Permukaan kasar → gesek lebih besar.",
+    "time_sec": 29,
+    "id": 13
+  },
+  {
+    "topic": "Sumber daya",
+    "q": "Contoh sumber daya alam yang dapat diperbarui …",
+    "options": [
+      "Minyak bumi",
+      "Batubara",
+      "Tumbuhan hutan (jika dikelola)",
+      "Emas tambang"
+    ],
+    "answer": 2,
+    "explain": "Hayati dapat diperbarui dengan pengelolaan.",
+    "time_sec": 30,
+    "id": 14
+  },
+  {
+    "topic": "Tata surya",
+    "q": "Planet yang paling dekat dengan matahari adalah …",
+    "options": [
+      "Bumi",
+      "Mars",
+      "Merkurius",
+      "Neptunus"
+    ],
+    "answer": 2,
+    "explain": "Merkurius terdekat dengan matahari.",
+    "time_sec": 23,
+    "id": 15
+  },
+  {
+    "topic": "Listrik",
+    "q": "Bahan yang mudah menghantarkan listrik disebut …",
+    "options": [
+      "Isolator",
+      "Konduktor",
+      "Isolasi panas",
+      "Magnet permanen"
+    ],
+    "answer": 1,
+    "explain": "Konduktor menghantarkan listrik.",
+    "time_sec": 27,
+    "id": 16
+  },
+  {
+    "topic": "Campuran",
+    "q": "Cara memisahkan campuran serbuk besi dan pasir yang tepat …",
+    "options": [
+      "Menyaring dengan kertas",
+      "Menggunakan magnet",
+      "Mendidihkan",
+      "Menjemur di panas"
+    ],
+    "answer": 1,
+    "explain": "Besi tertarik magnet.",
+    "time_sec": 33,
+    "id": 17
+  },
+  {
+    "topic": "Hukum alam",
+    "q": "Benda yang dilempar ke atas akhirnya jatuh ke bumi karena …",
+    "options": [
+      "Gaya gesek udara saja",
+      "Gaya gravitasi",
+      "Gaya magnet kulkas",
+      "Tekanan udara saja"
+    ],
+    "answer": 1,
+    "explain": "Gravitasi menarik benda ke bumi.",
+    "time_sec": 36,
+    "id": 18
+  },
+  {
+    "topic": "Lingkungan",
+    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "options": [
+      "Air semakin jernih",
+      "Ekosistem air terganggu dan banjir tersumbat sampah",
+      "Ikan menjadi lebih sehat",
+      "Sungai menjadi sumber listrik"
+    ],
+    "answer": 1,
+    "explain": "Sampah plastik mencemari & menyumbat aliran.",
+    "time_sec": 43,
+    "id": 19
+  },
+  {
+    "topic": "Lingkungan",
+    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "options": [
+      "Air semakin jernih",
+      "Ekosistem air terganggu dan banjir tersumbat sampah",
+      "Ikan menjadi lebih sehat",
+      "Sungai menjadi sumber listrik"
+    ],
+    "answer": 1,
+    "explain": "Sampah plastik mencemari & menyumbat aliran.",
+    "time_sec": 43,
+    "id": 20
+  },
+  {
+    "topic": "Lingkungan",
+    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "options": [
+      "Air semakin jernih",
+      "Ekosistem air terganggu dan banjir tersumbat sampah",
+      "Ikan menjadi lebih sehat",
+      "Sungai menjadi sumber listrik"
+    ],
+    "answer": 1,
+    "explain": "Sampah plastik mencemari & menyumbat aliran.",
+    "time_sec": 43,
+    "id": 21
+  },
+  {
+    "topic": "Lingkungan",
+    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "options": [
+      "Air semakin jernih",
+      "Ekosistem air terganggu dan banjir tersumbat sampah",
+      "Ikan menjadi lebih sehat",
+      "Sungai menjadi sumber listrik"
+    ],
+    "answer": 1,
+    "explain": "Sampah plastik mencemari & menyumbat aliran.",
+    "time_sec": 43,
+    "id": 22
+  },
+  {
+    "topic": "Lingkungan",
+    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "options": [
+      "Air semakin jernih",
+      "Ekosistem air terganggu dan banjir tersumbat sampah",
+      "Ikan menjadi lebih sehat",
+      "Sungai menjadi sumber listrik"
+    ],
+    "answer": 1,
+    "explain": "Sampah plastik mencemari & menyumbat aliran.",
+    "time_sec": 43,
+    "id": 23
+  },
+  {
+    "topic": "Lingkungan",
+    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "options": [
+      "Air semakin jernih",
+      "Ekosistem air terganggu dan banjir tersumbat sampah",
+      "Ikan menjadi lebih sehat",
+      "Sungai menjadi sumber listrik"
+    ],
+    "answer": 1,
+    "explain": "Sampah plastik mencemari & menyumbat aliran.",
+    "time_sec": 43,
+    "id": 24
+  },
+  {
+    "topic": "Lingkungan",
+    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "options": [
+      "Air semakin jernih",
+      "Ekosistem air terganggu dan banjir tersumbat sampah",
+      "Ikan menjadi lebih sehat",
+      "Sungai menjadi sumber listrik"
+    ],
+    "answer": 1,
+    "explain": "Sampah plastik mencemari & menyumbat aliran.",
+    "time_sec": 43,
+    "id": 25
+  }
+]

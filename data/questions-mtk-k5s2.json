@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "FPB-KPK",
+    "q": "KPK dari 4 dan 6 adalah …",
+    "options": [
+      "12",
+      "24",
+      "8",
+      "10"
+    ],
+    "answer": 0,
+    "explain": "Kelipatan persekutuan terkecil 4 & 6 = 12.",
+    "time_sec": 15,
+    "id": 1
+  },
+  {
+    "topic": "Pecahan",
+    "q": "Hasil dari 1/2 + 1/4 adalah …",
+    "options": [
+      "1/6",
+      "2/4",
+      "3/4",
+      "1/8"
+    ],
+    "answer": 2,
+    "explain": "1/2=2/4; 2/4+1/4=3/4.",
+    "time_sec": 16,
+    "id": 2
+  },
+  {
+    "topic": "Desimal",
+    "q": "0,5 sama dengan pecahan …",
+    "options": [
+      "1/5",
+      "1/2",
+      "5/10 yang disederhanakan jadi 1/5",
+      "2/5"
+    ],
+    "answer": 1,
+    "explain": "0,5 = 1/2.",
+    "time_sec": 20,
+    "id": 3
+  },
+  {
+    "topic": "Persentase",
+    "q": "25% dari 80 adalah …",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "40"
+    ],
+    "answer": 1,
+    "explain": "25/100 × 80 = 20.",
+    "time_sec": 14,
+    "id": 4
+  },
+  {
+    "topic": "Luas",
+    "q": "Luas persegi panjang panjang 8 cm dan lebar 5 cm adalah …",
+    "options": [
+      "13 cm²",
+      "40 cm²",
+      "26 cm²",
+      "35 cm²"
+    ],
+    "answer": 1,
+    "explain": "L = p×l = 40 cm².",
+    "time_sec": 19,
+    "id": 5
+  },
+  {
+    "topic": "Volume",
+    "q": "Volume kubus rusuk 3 cm adalah …",
+    "options": [
+      "9 cm³",
+      "18 cm³",
+      "27 cm³",
+      "12 cm³"
+    ],
+    "answer": 2,
+    "explain": "V = s³ = 27.",
+    "time_sec": 17,
+    "id": 6
+  },
+  {
+    "topic": "Data",
+    "q": "Nilai ulangan: 7, 8, 8, 9, 8. Modus data tersebut …",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "8,5"
+    ],
+    "answer": 1,
+    "explain": "Modus = nilai paling sering = 8.",
+    "time_sec": 18,
+    "id": 7
+  },
+  {
+    "topic": "Cerita",
+    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "options": [
+      "42 liter",
+      "78 liter",
+      "85 liter",
+      "70 liter"
+    ],
+    "answer": 1,
+    "explain": "35%×120=42; sisa 120−42=78.",
+    "time_sec": 25,
+    "id": 8
+  },
+  {
+    "topic": "FPB-KPK",
+    "q": "KPK dari 4 dan 6 adalah …",
+    "options": [
+      "12",
+      "24",
+      "8",
+      "10"
+    ],
+    "answer": 0,
+    "explain": "Kelipatan persekutuan terkecil 4 & 6 = 12.",
+    "time_sec": 15,
+    "id": 9
+  },
+  {
+    "topic": "Pecahan",
+    "q": "Hasil dari 1/2 + 1/4 adalah …",
+    "options": [
+      "1/6",
+      "2/4",
+      "3/4",
+      "1/8"
+    ],
+    "answer": 2,
+    "explain": "1/2=2/4; 2/4+1/4=3/4.",
+    "time_sec": 16,
+    "id": 10
+  },
+  {
+    "topic": "Desimal",
+    "q": "0,5 sama dengan pecahan …",
+    "options": [
+      "1/5",
+      "1/2",
+      "5/10 yang disederhanakan jadi 1/5",
+      "2/5"
+    ],
+    "answer": 1,
+    "explain": "0,5 = 1/2.",
+    "time_sec": 20,
+    "id": 11
+  },
+  {
+    "topic": "Persentase",
+    "q": "25% dari 80 adalah …",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "40"
+    ],
+    "answer": 1,
+    "explain": "25/100 × 80 = 20.",
+    "time_sec": 14,
+    "id": 12
+  },
+  {
+    "topic": "Luas",
+    "q": "Luas persegi panjang panjang 8 cm dan lebar 5 cm adalah …",
+    "options": [
+      "13 cm²",
+      "40 cm²",
+      "26 cm²",
+      "35 cm²"
+    ],
+    "answer": 1,
+    "explain": "L = p×l = 40 cm².",
+    "time_sec": 19,
+    "id": 13
+  },
+  {
+    "topic": "Volume",
+    "q": "Volume kubus rusuk 3 cm adalah …",
+    "options": [
+      "9 cm³",
+      "18 cm³",
+      "27 cm³",
+      "12 cm³"
+    ],
+    "answer": 2,
+    "explain": "V = s³ = 27.",
+    "time_sec": 17,
+    "id": 14
+  },
+  {
+    "topic": "Data",
+    "q": "Nilai ulangan: 7, 8, 8, 9, 8. Modus data tersebut …",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "8,5"
+    ],
+    "answer": 1,
+    "explain": "Modus = nilai paling sering = 8.",
+    "time_sec": 18,
+    "id": 15
+  },
+  {
+    "topic": "Cerita",
+    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "options": [
+      "42 liter",
+      "78 liter",
+      "85 liter",
+      "70 liter"
+    ],
+    "answer": 1,
+    "explain": "35%×120=42; sisa 120−42=78.",
+    "time_sec": 25,
+    "id": 16
+  },
+  {
+    "topic": "FPB-KPK",
+    "q": "KPK dari 4 dan 6 adalah …",
+    "options": [
+      "12",
+      "24",
+      "8",
+      "10"
+    ],
+    "answer": 0,
+    "explain": "Kelipatan persekutuan terkecil 4 & 6 = 12.",
+    "time_sec": 15,
+    "id": 17
+  },
+  {
+    "topic": "Pecahan",
+    "q": "Hasil dari 1/2 + 1/4 adalah …",
+    "options": [
+      "1/6",
+      "2/4",
+      "3/4",
+      "1/8"
+    ],
+    "answer": 2,
+    "explain": "1/2=2/4; 2/4+1/4=3/4.",
+    "time_sec": 16,
+    "id": 18
+  },
+  {
+    "topic": "Desimal",
+    "q": "0,5 sama dengan pecahan …",
+    "options": [
+      "1/5",
+      "1/2",
+      "5/10 yang disederhanakan jadi 1/5",
+      "2/5"
+    ],
+    "answer": 1,
+    "explain": "0,5 = 1/2.",
+    "time_sec": 20,
+    "id": 19
+  },
+  {
+    "topic": "Persentase",
+    "q": "25% dari 80 adalah …",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "40"
+    ],
+    "answer": 1,
+    "explain": "25/100 × 80 = 20.",
+    "time_sec": 14,
+    "id": 20
+  },
+  {
+    "topic": "Luas",
+    "q": "Luas persegi panjang panjang 8 cm dan lebar 5 cm adalah …",
+    "options": [
+      "13 cm²",
+      "40 cm²",
+      "26 cm²",
+      "35 cm²"
+    ],
+    "answer": 1,
+    "explain": "L = p×l = 40 cm².",
+    "time_sec": 19,
+    "id": 21
+  },
+  {
+    "topic": "Volume",
+    "q": "Volume kubus rusuk 3 cm adalah …",
+    "options": [
+      "9 cm³",
+      "18 cm³",
+      "27 cm³",
+      "12 cm³"
+    ],
+    "answer": 2,
+    "explain": "V = s³ = 27.",
+    "time_sec": 17,
+    "id": 22
+  },
+  {
+    "topic": "Data",
+    "q": "Nilai ulangan: 7, 8, 8, 9, 8. Modus data tersebut …",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "8,5"
+    ],
+    "answer": 1,
+    "explain": "Modus = nilai paling sering = 8.",
+    "time_sec": 18,
+    "id": 23
+  },
+  {
+    "topic": "Cerita",
+    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "options": [
+      "42 liter",
+      "78 liter",
+      "85 liter",
+      "70 liter"
+    ],
+    "answer": 1,
+    "explain": "35%×120=42; sisa 120−42=78.",
+    "time_sec": 25,
+    "id": 24
+  },
+  {
+    "topic": "FPB-KPK",
+    "q": "KPK dari 4 dan 6 adalah …",
+    "options": [
+      "12",
+      "24",
+      "8",
+      "10"
+    ],
+    "answer": 0,
+    "explain": "Kelipatan persekutuan terkecil 4 & 6 = 12.",
+    "time_sec": 15,
+    "id": 25
+  }
+]

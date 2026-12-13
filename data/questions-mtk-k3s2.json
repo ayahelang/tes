@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Perkalian",
+    "q": "Hasil dari 4 × 7 adalah …",
+    "options": [
+      "28",
+      "21",
+      "11",
+      "32"
+    ],
+    "answer": 0,
+    "explain": "4×7=28.",
+    "time_sec": 16,
+    "id": 1
+  },
+  {
+    "topic": "Pembagian",
+    "q": "Hasil dari 72 ÷ 9 adalah …",
+    "options": [
+      "63",
+      "8",
+      "9",
+      "7"
+    ],
+    "answer": 1,
+    "explain": "72÷9=8.",
+    "time_sec": 16,
+    "id": 2
+  },
+  {
+    "topic": "Pecahan",
+    "q": "Bagian pizza dimakan 2 dari 8 potong sama besar. Pecahan yang dimakan …",
+    "options": [
+      "1/2",
+      "1/4",
+      "2/4",
+      "3/8"
+    ],
+    "answer": 1,
+    "explain": "2/8 = 1/4.",
+    "time_sec": 24,
+    "id": 3
+  },
+  {
+    "topic": "Pengukuran",
+    "q": "1 meter sama dengan …",
+    "options": [
+      "10 cm",
+      "100 cm",
+      "1000 cm",
+      "50 cm"
+    ],
+    "answer": 1,
+    "explain": "1 m = 100 cm.",
+    "time_sec": 15,
+    "id": 4
+  },
+  {
+    "topic": "Cerita",
+    "q": "Harga 1 pensil Rp2.000. Harga 5 pensil yang sama …",
+    "options": [
+      "Rp8.000",
+      "Rp10.000",
+      "Rp12.000",
+      "Rp6.000"
+    ],
+    "answer": 1,
+    "explain": "5×2.000=10.000.",
+    "time_sec": 18,
+    "id": 5
+  },
+  {
+    "topic": "Sudut",
+    "q": "Sudut yang membentuk siku-siku besarnya …",
+    "options": [
+      "45°",
+      "90°",
+      "180°",
+      "60°"
+    ],
+    "answer": 1,
+    "explain": "Siku-siku = 90°.",
+    "time_sec": 19,
+    "id": 6
+  },
+  {
+    "topic": "Perkalian",
+    "q": "Hasil dari 7 × 9 adalah …",
+    "options": [
+      "54",
+      "70",
+      "63",
+      "16"
+    ],
+    "answer": 2,
+    "explain": "7×9=63.",
+    "time_sec": 16,
+    "id": 7
+  },
+  {
+    "topic": "Pembagian",
+    "q": "Hasil dari 15 ÷ 3 adalah …",
+    "options": [
+      "12",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explain": "15÷3=5.",
+    "time_sec": 16,
+    "id": 8
+  },
+  {
+    "topic": "Pecahan",
+    "q": "Bagian pizza dimakan 2 dari 8 potong sama besar. Pecahan yang dimakan …",
+    "options": [
+      "1/2",
+      "1/4",
+      "2/4",
+      "3/8"
+    ],
+    "answer": 1,
+    "explain": "2/8 = 1/4.",
+    "time_sec": 24,
+    "id": 9
+  },
+  {
+    "topic": "Pengukuran",
+    "q": "1 meter sama dengan …",
+    "options": [
+      "10 cm",
+      "100 cm",
+      "1000 cm",
+      "50 cm"
+    ],
+    "answer": 1,
+    "explain": "1 m = 100 cm.",
+    "time_sec": 15,
+    "id": 10
+  },
+  {
+    "topic": "Cerita",
+    "q": "Harga 1 pensil Rp2.000. Harga 5 pensil yang sama …",
+    "options": [
+      "Rp8.000",
+      "Rp10.000",
+      "Rp12.000",
+      "Rp6.000"
+    ],
+    "answer": 1,
+    "explain": "5×2.000=10.000.",
+    "time_sec": 18,
+    "id": 11
+  },
+  {
+    "topic": "Sudut",
+    "q": "Sudut yang membentuk siku-siku besarnya …",
+    "options": [
+      "45°",
+      "90°",
+      "180°",
+      "60°"
+    ],
+    "answer": 1,
+    "explain": "Siku-siku = 90°.",
+    "time_sec": 19,
+    "id": 12
+  },
+  {
+    "topic": "Perkalian",
+    "q": "Hasil dari 9 × 7 adalah …",
+    "options": [
+      "72",
+      "63",
+      "56",
+      "16"
+    ],
+    "answer": 1,
+    "explain": "9×7=63.",
+    "time_sec": 16,
+    "id": 13
+  },
+  {
+    "topic": "Pembagian",
+    "q": "Hasil dari 14 ÷ 2 adalah …",
+    "options": [
+      "6",
+      "7",
+      "12",
+      "8"
+    ],
+    "answer": 1,
+    "explain": "14÷2=7.",
+    "time_sec": 16,
+    "id": 14
+  },
+  {
+    "topic": "Pecahan",
+    "q": "Bagian pizza dimakan 2 dari 8 potong sama besar. Pecahan yang dimakan …",
+    "options": [
+      "1/2",
+      "1/4",
+      "2/4",
+      "3/8"
+    ],
+    "answer": 1,
+    "explain": "2/8 = 1/4.",
+    "time_sec": 24,
+    "id": 15
+  },
+  {
+    "topic": "Pengukuran",
+    "q": "1 meter sama dengan …",
+    "options": [
+      "10 cm",
+      "100 cm",
+      "1000 cm",
+      "50 cm"
+    ],
+    "answer": 1,
+    "explain": "1 m = 100 cm.",
+    "time_sec": 15,
+    "id": 16
+  },
+  {
+    "topic": "Cerita",
+    "q": "Harga 1 pensil Rp2.000. Harga 5 pensil yang sama …",
+    "options": [
+      "Rp8.000",
+      "Rp10.000",
+      "Rp12.000",
+      "Rp6.000"
+    ],
+    "answer": 1,
+    "explain": "5×2.000=10.000.",
+    "time_sec": 18,
+    "id": 17
+  },
+  {
+    "topic": "Sudut",
+    "q": "Sudut yang membentuk siku-siku besarnya …",
+    "options": [
+      "45°",
+      "90°",
+      "180°",
+      "60°"
+    ],
+    "answer": 1,
+    "explain": "Siku-siku = 90°.",
+    "time_sec": 19,
+    "id": 18
+  },
+  {
+    "topic": "Perkalian",
+    "q": "Hasil dari 3 × 6 adalah …",
+    "options": [
+      "18",
+      "9",
+      "12",
+      "21"
+    ],
+    "answer": 0,
+    "explain": "3×6=18.",
+    "time_sec": 16,
+    "id": 19
+  },
+  {
+    "topic": "Pembagian",
+    "q": "Hasil dari 24 ÷ 6 adalah …",
+    "options": [
+      "3",
+      "18",
+      "5",
+      "4"
+    ],
+    "answer": 3,
+    "explain": "24÷6=4.",
+    "time_sec": 16,
+    "id": 20
+  },
+  {
+    "topic": "Pecahan",
+    "q": "Bagian pizza dimakan 2 dari 8 potong sama besar. Pecahan yang dimakan …",
+    "options": [
+      "1/2",
+      "1/4",
+      "2/4",
+      "3/8"
+    ],
+    "answer": 1,
+    "explain": "2/8 = 1/4.",
+    "time_sec": 24,
+    "id": 21
+  },
+  {
+    "topic": "Pengukuran",
+    "q": "1 meter sama dengan …",
+    "options": [
+      "10 cm",
+      "100 cm",
+      "1000 cm",
+      "50 cm"
+    ],
+    "answer": 1,
+    "explain": "1 m = 100 cm.",
+    "time_sec": 15,
+    "id": 22
+  },
+  {
+    "topic": "Cerita",
+    "q": "Harga 1 pensil Rp2.000. Harga 5 pensil yang sama …",
+    "options": [
+      "Rp8.000",
+      "Rp10.000",
+      "Rp12.000",
+      "Rp6.000"
+    ],
+    "answer": 1,
+    "explain": "5×2.000=10.000.",
+    "time_sec": 18,
+    "id": 23
+  },
+  {
+    "topic": "Sudut",
+    "q": "Sudut yang membentuk siku-siku besarnya …",
+    "options": [
+      "45°",
+      "90°",
+      "180°",
+      "60°"
+    ],
+    "answer": 1,
+    "explain": "Siku-siku = 90°.",
+    "time_sec": 19,
+    "id": 24
+  },
+  {
+    "topic": "Perkalian",
+    "q": "Hasil dari 8 × 4 adalah …",
+    "options": [
+      "40",
+      "12",
+      "28",
+      "32"
+    ],
+    "answer": 3,
+    "explain": "8×4=32.",
+    "time_sec": 16,
+    "id": 25
+  }
+]

@@ -7,6 +7,9 @@ Aplikasi latihan soal multi mata pelajaran untuk siswa.
 
 ## Mata Pelajaran
 
+Paket per **kelas 1–6** dan **semester ganjil/genap**: Matematika, Bahasa Indonesia, IPAS, Pendidikan Pancasila, serta English (kelas 3–6). Masing-masing 25 soal pilihan ganda (penekanan analitik).
+
+
 Multi mapel (PAI, Fiqih, Bahasa Indonesia, Matematika, PJOK, dll.) sesuai `js/config.js` + file di `data/`.
 
 **PJOK Kelas 4–5** (paket terpisah ganjil/genap): masing-masing **20+ soal**, sebagian bergambar (soal & opsi), mengacu kisi-kisi Kurikulum Merdeka.
