@@ -1,352 +1,352 @@
 [
   {
-    "topic": "Bilangan",
-    "q": "Bilangan yang 3 lebih besar dari 9 adalah …",
+    "topic": "Cerita",
+    "q": "[K2S2] Kantin menjual 24 roti, terjual 15. Sisa roti di etalase …",
     "options": [
+      "8",
+      "9",
       "10",
-      "11",
-      "12",
-      "6"
+      "7"
     ],
-    "answer": 2,
-    "explain": "9+3=12.",
-    "time_sec": 19,
+    "answer": 1,
+    "explain": "24−15=9.",
+    "time_sec": 21,
     "id": 1
   },
   {
-    "topic": "Penjumlahan",
-    "q": "Hasil dari 12 + 6 adalah …",
+    "topic": "Bilangan",
+    "q": "[K2S2] Dari 8 potong pizza sama besar, dimakan 2. Bagian yang dimakan …",
     "options": [
-      "17",
-      "18",
-      "19",
-      "20"
+      "1/2",
+      "1/4",
+      "2/4",
+      "3/8"
     ],
     "answer": 1,
-    "explain": "12+6=18.",
-    "time_sec": 16,
+    "explain": "2/8=1/4.",
+    "time_sec": 22,
     "id": 2
   },
   {
-    "topic": "Pengurangan",
-    "q": "Hasil dari 16 − 12 adalah …",
+    "topic": "Pengukuran",
+    "q": "[K2S2] Panjang meja 1 meter. Dalam centimeter sama dengan …",
     "options": [
-      "3",
-      "5",
-      "4",
-      "28"
+      "10 cm",
+      "100 cm",
+      "1000 cm",
+      "50 cm"
     ],
-    "answer": 2,
-    "explain": "16−12=4.",
-    "time_sec": 16,
+    "answer": 1,
+    "explain": "1 m=100 cm.",
+    "time_sec": 21,
     "id": 3
   },
   {
-    "topic": "Pola",
-    "q": "Pola: 1, 3, 5, … Angka berikutnya …",
+    "topic": "Bangun",
+    "q": "[K2S2] Kubus memiliki jumlah sisi datar …",
     "options": [
-      "9",
-      "7",
-      "5",
-      "8"
+      "4",
+      "6",
+      "8",
+      "12"
     ],
     "answer": 1,
-    "explain": "Pola +2, berikutnya 7.",
-    "time_sec": 16,
+    "explain": "Kubus punya 6 muka.",
+    "time_sec": 18,
     "id": 4
   },
   {
-    "topic": "Bangun",
-    "q": "Bangun datar yang semua sisinya sama panjang dan memiliki 4 sudut siku-siku adalah …",
+    "topic": "Data",
+    "q": "[K2S2] Nilai kuis: 7,8,8,9,8. Nilai yang paling sering muncul …",
     "options": [
-      "Segitiga sama sisi",
-      "Persegi",
-      "Lingkaran",
-      "Trapesium sembarang"
+      "7",
+      "8",
+      "9",
+      "6"
     ],
     "answer": 1,
-    "explain": "Persegi: 4 sisi sama + sudut siku-siku.",
-    "time_sec": 36,
+    "explain": "Modus=8.",
+    "time_sec": 18,
     "id": 5
   },
   {
     "topic": "Cerita",
-    "q": "Di toko ada 8 buku. Terjual 5. Sisa buku di toko …",
+    "q": "[K2S2] Harga pensil Rp2.000. Uang Rp10.000 dapat … pensil.",
     "options": [
-      "3",
-      "13",
+      "4",
       "5",
-      "4"
+      "6",
+      "3"
     ],
-    "answer": 0,
-    "explain": "8−5=3.",
-    "time_sec": 21,
+    "answer": 1,
+    "explain": "10000/2000=5.",
+    "time_sec": 17,
     "id": 6
   },
   {
-    "topic": "Bilangan",
-    "q": "Bilangan yang 3 lebih besar dari 42 adalah …",
+    "topic": "Membandingkan",
+    "q": "[K2S2] Rasio merah:biru = 2:3. Jika merah 6, biru …",
     "options": [
-      "43",
-      "44",
-      "45",
-      "39"
+      "6",
+      "9",
+      "8",
+      "12"
     ],
-    "answer": 2,
-    "explain": "42+3=45.",
-    "time_sec": 19,
+    "answer": 1,
+    "explain": "2:3 = 6:9.",
+    "time_sec": 18,
     "id": 7
   },
   {
-    "topic": "Penjumlahan",
-    "q": "Hasil dari 10 + 3 adalah …",
+    "topic": "Bangun",
+    "q": "[K2S2] Persegi panjang 8 cm × 5 cm. Luasnya …",
     "options": [
-      "15",
-      "12",
-      "13",
-      "14"
+      "13 cm²",
+      "40 cm²",
+      "26 cm²",
+      "35 cm²"
     ],
-    "answer": 2,
-    "explain": "10+3=13.",
+    "answer": 1,
+    "explain": "8×5=40.",
     "time_sec": 16,
     "id": 8
   },
   {
-    "topic": "Pengurangan",
-    "q": "Hasil dari 29 − 2 adalah …",
+    "topic": "Bilangan",
+    "q": "[K2S2] Kubus rusuk 3 cm. Volumenya …",
     "options": [
+      "9",
+      "18",
       "27",
-      "28",
-      "31",
-      "26"
+      "12"
     ],
-    "answer": 0,
-    "explain": "29−2=27.",
+    "answer": 2,
+    "explain": "3³=27.",
     "time_sec": 16,
     "id": 9
   },
   {
-    "topic": "Pola",
-    "q": "Pola: 2, 4, 6, … Angka berikutnya …",
+    "topic": "Cerita",
+    "q": "[K2S2] 25% dari 80 siswa ikut lomba. Jumlah peserta …",
     "options": [
-      "10",
-      "8",
-      "6",
-      "9"
+      "15",
+      "20",
+      "25",
+      "40"
     ],
     "answer": 1,
-    "explain": "Pola +2, berikutnya 8.",
-    "time_sec": 16,
+    "explain": "0,25×80=20.",
+    "time_sec": 19,
     "id": 10
   },
   {
-    "topic": "Bangun",
-    "q": "Bangun datar yang semua sisinya sama panjang dan memiliki 4 sudut siku-siku adalah …",
+    "topic": "Pola",
+    "q": "[K2S2] FPB 12 dan 18 adalah …",
     "options": [
-      "Segitiga sama sisi",
-      "Persegi",
-      "Lingkaran",
-      "Trapesium sembarang"
+      "3",
+      "6",
+      "9",
+      "12"
     ],
     "answer": 1,
-    "explain": "Persegi: 4 sisi sama + sudut siku-siku.",
-    "time_sec": 36,
+    "explain": "FPB=6.",
+    "time_sec": 14,
     "id": 11
   },
   {
-    "topic": "Cerita",
-    "q": "Di toko ada 13 buku. Terjual 7. Sisa buku di toko …",
+    "topic": "Pola",
+    "q": "[K2S2] KPK 4 dan 6 adalah …",
     "options": [
-      "6",
-      "20",
-      "7",
-      "7"
+      "12",
+      "24",
+      "8",
+      "10"
     ],
     "answer": 0,
-    "explain": "13−7=6.",
-    "time_sec": 21,
+    "explain": "KPK=12.",
+    "time_sec": 14,
     "id": 12
   },
   {
     "topic": "Bilangan",
-    "q": "Bilangan yang 3 lebih besar dari 42 adalah …",
+    "q": "[K2S2] 0,5 sama dengan …",
     "options": [
-      "43",
-      "44",
-      "45",
-      "39"
+      "1/5",
+      "1/2",
+      "2/5",
+      "1/4"
     ],
-    "answer": 2,
-    "explain": "42+3=45.",
-    "time_sec": 19,
+    "answer": 1,
+    "explain": "0,5=1/2.",
+    "time_sec": 14,
     "id": 13
   },
   {
-    "topic": "Penjumlahan",
-    "q": "Hasil dari 11 + 9 adalah …",
+    "topic": "Bangun",
+    "q": "[K2S2] Sudut siku-siku besarnya …",
     "options": [
-      "22",
-      "20",
-      "19",
-      "21"
+      "45°",
+      "90°",
+      "180°",
+      "60°"
     ],
     "answer": 1,
-    "explain": "11+9=20.",
-    "time_sec": 16,
+    "explain": "90°.",
+    "time_sec": 17,
     "id": 14
   },
   {
-    "topic": "Pengurangan",
-    "q": "Hasil dari 25 − 19 adalah …",
+    "topic": "Cerita",
+    "q": "[K2S2] Bus 40 kursi, terisi 28. Kursi kosong …",
     "options": [
-      "6",
-      "44",
-      "5",
-      "7"
+      "10",
+      "12",
+      "14",
+      "8"
     ],
-    "answer": 0,
-    "explain": "25−19=6.",
-    "time_sec": 16,
+    "answer": 1,
+    "explain": "40−28=12.",
+    "time_sec": 17,
     "id": 15
   },
   {
-    "topic": "Pola",
-    "q": "Pola: 1, 4, 7, … Angka berikutnya …",
+    "topic": "Data",
+    "q": "[K2S2] Rata-rata 6,8,10 adalah …",
     "options": [
-      "13",
-      "10",
       "7",
-      "11"
+      "8",
+      "9",
+      "6"
     ],
     "answer": 1,
-    "explain": "Pola +3, berikutnya 10.",
+    "explain": "(6+8+10)/3=8.",
     "time_sec": 16,
     "id": 16
   },
   {
-    "topic": "Bangun",
-    "q": "Bangun datar yang semua sisinya sama panjang dan memiliki 4 sudut siku-siku adalah …",
+    "topic": "Penjumlahan",
+    "q": "[K2S2] 1/2 + 1/4 = …",
     "options": [
-      "Segitiga sama sisi",
-      "Persegi",
-      "Lingkaran",
-      "Trapesium sembarang"
+      "1/6",
+      "2/6",
+      "3/4",
+      "1/8"
     ],
-    "answer": 1,
-    "explain": "Persegi: 4 sisi sama + sudut siku-siku.",
-    "time_sec": 36,
+    "answer": 2,
+    "explain": "2/4+1/4=3/4.",
+    "time_sec": 12,
     "id": 17
   },
   {
     "topic": "Cerita",
-    "q": "Di toko ada 18 buku. Terjual 3. Sisa buku di toko …",
+    "q": "[K2S2] Tangki 120 L, terpakai 35%. Sisa air …",
     "options": [
-      "15",
-      "21",
-      "3",
-      "16"
+      "42 L",
+      "78 L",
+      "85 L",
+      "70 L"
     ],
-    "answer": 0,
-    "explain": "18−3=15.",
-    "time_sec": 21,
+    "answer": 1,
+    "explain": "120−42=78.",
+    "time_sec": 16,
     "id": 18
   },
   {
-    "topic": "Bilangan",
-    "q": "Bilangan yang 3 lebih besar dari 13 adalah …",
+    "topic": "Posisi",
+    "q": "[K2S2] Titik di kanan atas peta menunjukkan arah …",
     "options": [
-      "14",
-      "15",
-      "16",
-      "10"
+      "Barat daya",
+      "Timur laut",
+      "Tenggara murni tanpa utara",
+      "Barat laut"
     ],
-    "answer": 2,
-    "explain": "13+3=16.",
-    "time_sec": 19,
+    "answer": 1,
+    "explain": "Kanan atas ≈ timur laut.",
+    "time_sec": 29,
     "id": 19
   },
   {
-    "topic": "Penjumlahan",
-    "q": "Hasil dari 11 + 6 adalah …",
+    "topic": "Pola",
+    "q": "[K2S2] Pola 5,10,15,20,… suku ke-5 …",
     "options": [
-      "16",
-      "17",
-      "18",
-      "19"
+      "20",
+      "25",
+      "30",
+      "15"
     ],
     "answer": 1,
-    "explain": "11+6=17.",
-    "time_sec": 16,
+    "explain": "25.",
+    "time_sec": 14,
     "id": 20
   },
   {
-    "topic": "Pengurangan",
-    "q": "Hasil dari 26 − 7 adalah …",
+    "topic": "Cerita",
+    "q": "[K2S2] Diskon 10% untuk barang Rp50.000. Harga bayar …",
     "options": [
-      "20",
-      "18",
-      "19",
-      "33"
+      "Rp5.000",
+      "Rp45.000",
+      "Rp40.000",
+      "Rp55.000"
     ],
-    "answer": 2,
-    "explain": "26−7=19.",
-    "time_sec": 16,
+    "answer": 1,
+    "explain": "50k−5k=45k.",
+    "time_sec": 17,
     "id": 21
   },
   {
-    "topic": "Pola",
-    "q": "Pola: 4, 6, 8, … Angka berikutnya …",
+    "topic": "Bangun",
+    "q": "[K2S2] Segitiga memiliki jumlah sudut dalam …",
     "options": [
-      "12",
-      "10",
-      "8",
-      "11"
+      "90°",
+      "180°",
+      "360°",
+      "270°"
     ],
     "answer": 1,
-    "explain": "Pola +2, berikutnya 10.",
-    "time_sec": 16,
+    "explain": "180°.",
+    "time_sec": 19,
     "id": 22
   },
   {
-    "topic": "Bangun",
-    "q": "Bangun datar yang semua sisinya sama panjang dan memiliki 4 sudut siku-siku adalah …",
+    "topic": "Pengukuran",
+    "q": "[K2S2] 2 jam sama dengan … menit.",
     "options": [
-      "Segitiga sama sisi",
-      "Persegi",
-      "Lingkaran",
-      "Trapesium sembarang"
+      "60",
+      "90",
+      "120",
+      "100"
     ],
-    "answer": 1,
-    "explain": "Persegi: 4 sisi sama + sudut siku-siku.",
-    "time_sec": 36,
+    "answer": 2,
+    "explain": "2×60=120.",
+    "time_sec": 16,
     "id": 23
   },
   {
     "topic": "Cerita",
-    "q": "Di toko ada 8 buku. Terjual 4. Sisa buku di toko …",
+    "q": "[K2S2] 3 kotak berisi 12 pensil sama rata. Isi tiap kotak …",
     "options": [
+      "3",
       "4",
-      "12",
-      "4",
-      "5"
+      "5",
+      "6"
     ],
-    "answer": 0,
-    "explain": "8−4=4.",
+    "answer": 1,
+    "explain": "12÷3=4.",
     "time_sec": 21,
     "id": 24
   },
   {
-    "topic": "Bilangan",
-    "q": "Bilangan yang 3 lebih besar dari 46 adalah …",
+    "topic": "Pemecahan",
+    "q": "[K2S2] Agar 17 menjadi bilangan genap terdekat lebih besar, ditambah …",
     "options": [
-      "47",
-      "48",
-      "49",
-      "43"
+      "1",
+      "2",
+      "0",
+      "3"
     ],
-    "answer": 2,
-    "explain": "46+3=49.",
-    "time_sec": 19,
+    "answer": 0,
+    "explain": "17+1=18.",
+    "time_sec": 23,
     "id": 25
   }
 ]

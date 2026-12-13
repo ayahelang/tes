@@ -1,7 +1,7 @@
 [
   {
     "topic": "Greetings",
-    "q": "What is the best response to 'Good morning'?",
+    "q": "[EN-5-2] Best reply to 'Good morning'?",
     "options": [
       "Good night",
       "Good morning",
@@ -9,13 +9,13 @@
       "Sleep well"
     ],
     "answer": 1,
-    "explain": "Reply with the same daytime greeting.",
-    "time_sec": 21,
+    "explain": "Same greeting.",
+    "time_sec": 19,
     "id": 1
   },
   {
     "topic": "Numbers",
-    "q": "How do you write the number 12 in English?",
+    "q": "[EN-5-2] Number 12 in words is …",
     "options": [
       "Twenty",
       "Twelve",
@@ -23,13 +23,13 @@
       "Thirty"
     ],
     "answer": 1,
-    "explain": "12 = twelve.",
-    "time_sec": 19,
+    "explain": "Twelve.",
+    "time_sec": 17,
     "id": 2
   },
   {
     "topic": "Colors",
-    "q": "What color is a clear sky on a sunny day?",
+    "q": "[EN-5-2] A clear sky on a sunny day is usually …",
     "options": [
       "Blue",
       "Black",
@@ -37,13 +37,13 @@
       "Brown"
     ],
     "answer": 0,
-    "explain": "Clear sky is blue.",
+    "explain": "Blue.",
     "time_sec": 17,
     "id": 3
   },
   {
     "topic": "Family",
-    "q": "Your mother's daughter is your …",
+    "q": "[EN-5-2] Your mother's daughter is your …",
     "options": [
       "Uncle",
       "Sister or yourself",
@@ -51,13 +51,13 @@
       "Teacher"
     ],
     "answer": 1,
-    "explain": "Mother's daughter = sister/you.",
-    "time_sec": 20,
+    "explain": "Sister/you.",
+    "time_sec": 21,
     "id": 4
   },
   {
     "topic": "Animals",
-    "q": "Which animal can fly?",
+    "q": "[EN-5-2] Which animal can fly?",
     "options": [
       "Cat",
       "Bird",
@@ -65,13 +65,13 @@
       "Cow"
     ],
     "answer": 1,
-    "explain": "Birds can fly.",
-    "time_sec": 14,
+    "explain": "Bird.",
+    "time_sec": 15,
     "id": 5
   },
   {
     "topic": "School",
-    "q": "We write on the board with a …",
+    "q": "[EN-5-2] We write on the board with a …",
     "options": [
       "Spoon",
       "Marker or chalk",
@@ -79,13 +79,13 @@
       "Shoe"
     ],
     "answer": 1,
-    "explain": "Board writing tool.",
-    "time_sec": 18,
+    "explain": "Marker/chalk.",
+    "time_sec": 19,
     "id": 6
   },
   {
     "topic": "Food",
-    "q": "An apple is a kind of …",
+    "q": "[EN-5-2] An apple is a kind of …",
     "options": [
       "Fruit",
       "Furniture",
@@ -93,27 +93,27 @@
       "Sport"
     ],
     "answer": 0,
-    "explain": "Apple = fruit.",
-    "time_sec": 18,
+    "explain": "Fruit.",
+    "time_sec": 19,
     "id": 7
   },
   {
     "topic": "Time",
-    "q": "We go to bed at …",
+    "q": "[EN-5-2] We usually go to bed at …",
     "options": [
       "Night",
-      "Noon only always",
+      "Noon only",
       "Never",
-      "Breakfast"
+      "Breakfast time"
     ],
     "answer": 0,
-    "explain": "Sleep is typically at night.",
-    "time_sec": 17,
+    "explain": "Night.",
+    "time_sec": 19,
     "id": 8
   },
   {
     "topic": "Verbs",
-    "q": "Choose the correct sentence.",
+    "q": "[EN-5-2] Correct sentence:",
     "options": [
       "She go to school",
       "She goes to school",
@@ -121,41 +121,41 @@
       "She to go school"
     ],
     "answer": 1,
-    "explain": "He/she/it + goes.",
-    "time_sec": 22,
+    "explain": "She goes.",
+    "time_sec": 21,
     "id": 9
   },
   {
     "topic": "Polite",
-    "q": "What do you say when someone helps you?",
+    "q": "[EN-5-2] What do you say when someone helps you?",
     "options": [
       "Thank you",
       "Go away",
       "I don't care",
-      "Silence always"
+      "Nothing"
     ],
     "answer": 0,
-    "explain": "Thank you is polite.",
-    "time_sec": 23,
+    "explain": "Thank you.",
+    "time_sec": 22,
     "id": 10
   },
   {
     "topic": "Reading",
-    "q": "Text: 'Doni waters the plants every afternoon.' What does Doni do?",
+    "q": "[EN-5-2] 'Doni waters the plants every afternoon.' What does Doni do?",
     "options": [
-      "He sleeps all day",
-      "He waters the plants in the afternoon",
-      "He cooks dinner only",
-      "He never helps"
+      "Sleeps all day",
+      "Waters plants in the afternoon",
+      "Cooks only",
+      "Never helps"
     ],
     "answer": 1,
-    "explain": "He waters plants every afternoon.",
-    "time_sec": 32,
+    "explain": "Waters plants.",
+    "time_sec": 28,
     "id": 11
   },
   {
-    "topic": "Grammar",
-    "q": "Pick the plural form of 'child'.",
+    "topic": "Plural",
+    "q": "[EN-5-2] Plural of 'child' is …",
     "options": [
       "Childs",
       "Children",
@@ -163,190 +163,190 @@
       "Childrens"
     ],
     "answer": 1,
-    "explain": "child → children.",
+    "explain": "Children.",
     "time_sec": 17,
     "id": 12
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Opposite",
+    "q": "[EN-5-2] Opposite of 'big' is …",
     "options": [
       "Large",
       "Small",
       "Huge",
-      "Tall always"
+      "Tall"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "Small.",
+    "time_sec": 17,
     "id": 13
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Days",
+    "q": "[EN-5-2] The day after Monday is …",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "Sunday",
+      "Tuesday",
+      "Friday",
+      "Saturday"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "Tuesday.",
+    "time_sec": 19,
     "id": 14
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Pronoun",
+    "q": "[EN-5-2] 'Rina is my friend. ___ is kind.'",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "He",
+      "She",
+      "It",
+      "They"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "She.",
+    "time_sec": 16,
     "id": 15
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Preposition",
+    "q": "[EN-5-2] The book is ___ the table.",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "on",
+      "jump",
+      "quickly",
+      "sing"
     ],
-    "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "answer": 0,
+    "explain": "on.",
+    "time_sec": 16,
     "id": 16
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Question",
+    "q": "[EN-5-2] To ask a name, we say …",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "How old are you?",
+      "What is your name?",
+      "Where is the pen?",
+      "What time is it?"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "What is your name?",
+    "time_sec": 25,
     "id": 17
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Present",
+    "q": "[EN-5-2] They ___ football every Sunday.",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "plays",
+      "play",
+      "playing",
+      "played always only"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "play.",
+    "time_sec": 19,
     "id": 18
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Classroom",
+    "q": "[EN-5-2] Students sit on a …",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "Board",
+      "Chair",
+      "Chalk",
+      "Bag"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "Chair.",
+    "time_sec": 15,
     "id": 19
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Weather",
+    "q": "[EN-5-2] When it rains, the weather is …",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "Sunny",
+      "Rainy",
+      "Windy only never wet",
+      "Snowy in tropical beach always"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "Rainy.",
+    "time_sec": 22,
     "id": 20
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Ability",
+    "q": "[EN-5-2] 'I can swim' means …",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "I am unable to swim",
+      "I am able to swim",
+      "I hate water",
+      "I never try"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "Ability.",
+    "time_sec": 24,
     "id": 21
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Instruction",
+    "q": "[EN-5-2] The teacher says 'Open your book.' You should …",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "Close the book",
+      "Open the book",
+      "Throw the book",
+      "Hide the book"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "Open.",
+    "time_sec": 24,
     "id": 22
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Adjective",
+    "q": "[EN-5-2] A lemon usually tastes …",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "Sweet like sugar only",
+      "Sour",
+      "Salty like ocean",
+      "Bitter like dark chocolate only"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "Sour.",
+    "time_sec": 26,
     "id": 23
   },
   {
-    "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "topic": "Dialogue",
+    "q": "[EN-5-2] A: 'How are you?' B: '___'",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "I am fine, thank you",
+      "I am book",
+      "I am blue color only",
+      "I am run"
     ],
-    "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "answer": 0,
+    "explain": "I am fine.",
+    "time_sec": 23,
     "id": 24
   },
   {
     "topic": "Vocabulary",
-    "q": "The opposite of 'big' is …",
+    "q": "[EN-5-2] We use an umbrella when it is …",
     "options": [
-      "Large",
-      "Small",
-      "Huge",
-      "Tall always"
+      "Sunny and dry only",
+      "Raining",
+      "Snowing in desert always",
+      "Windy without rain only"
     ],
     "answer": 1,
-    "explain": "Opposite of big is small.",
-    "time_sec": 18,
+    "explain": "Raining.",
+    "time_sec": 25,
     "id": 25
   }
 ]

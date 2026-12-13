@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Tenses",
+    "q": "[EN-SMP8-S1] She ___ to school every day.",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+    ],
+    "answer": 1,
+    "explain": "Present simple.",
+    "time_sec": 16,
+    "id": 1
+  },
+  {
+    "topic": "Past",
+    "q": "[EN-SMP8-S1] They ___ a movie yesterday.",
+    "options": [
+      "watch",
+      "watched",
+      "watching",
+      "watches"
+    ],
+    "answer": 1,
+    "explain": "Past simple.",
+    "time_sec": 18,
+    "id": 2
+  },
+  {
+    "topic": "Future",
+    "q": "[EN-SMP8-S1] I ___ help you tomorrow.",
+    "options": [
+      "will",
+      "was",
+      "am",
+      "did"
+    ],
+    "answer": 0,
+    "explain": "will.",
+    "time_sec": 16,
+    "id": 3
+  },
+  {
+    "topic": "Comparative",
+    "q": "[EN-SMP8-S1] This book is ___ than that one.",
+    "options": [
+      "interesting",
+      "more interesting",
+      "most interesting",
+      "interest"
+    ],
+    "answer": 1,
+    "explain": "Comparative.",
+    "time_sec": 24,
+    "id": 4
+  },
+  {
+    "topic": "Passive",
+    "q": "[EN-SMP8-S1] The letter ___ by Ani.",
+    "options": [
+      "writes",
+      "was written",
+      "writing",
+      "write"
+    ],
+    "answer": 1,
+    "explain": "Passive.",
+    "time_sec": 18,
+    "id": 5
+  },
+  {
+    "topic": "Modal",
+    "q": "[EN-SMP8-S1] You ___ wear a helmet when riding.",
+    "options": [
+      "must",
+      "must not never always",
+      "maybe ignore",
+      "cannot safety"
+    ],
+    "answer": 0,
+    "explain": "must.",
+    "time_sec": 23,
+    "id": 6
+  },
+  {
+    "topic": "Pronoun",
+    "q": "[EN-SMP8-S1] This is ___ book.",
+    "options": [
+      "I",
+      "my",
+      "me",
+      "mine book"
+    ],
+    "answer": 1,
+    "explain": "my.",
+    "time_sec": 15,
+    "id": 7
+  },
+  {
+    "topic": "Preposition",
+    "q": "[EN-SMP8-S1] He lives ___ Jakarta.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "by"
+    ],
+    "answer": 1,
+    "explain": "in.",
+    "time_sec": 16,
+    "id": 8
+  },
+  {
+    "topic": "Question",
+    "q": "[EN-SMP8-S1] ___ do you go to school? By bus.",
+    "options": [
+      "What",
+      "How",
+      "Where color",
+      "Who"
+    ],
+    "answer": 1,
+    "explain": "How.",
+    "time_sec": 17,
+    "id": 9
+  },
+  {
+    "topic": "Reading",
+    "q": "[EN-SMP8-S1] Text: 'Rina joined the science club to learn experiments.' Purpose of Rina …",
+    "options": [
+      "Avoid science",
+      "Learn experiments",
+      "Hate clubs",
+      "Sleep"
+    ],
+    "answer": 1,
+    "explain": "Learn experiments.",
+    "time_sec": 29,
+    "id": 10
+  },
+  {
+    "topic": "Conjunction",
+    "q": "[EN-SMP8-S1] I stayed home ___ it rained.",
+    "options": [
+      "and",
+      "because",
+      "but never",
+      "or"
+    ],
+    "answer": 1,
+    "explain": "because.",
+    "time_sec": 19,
+    "id": 11
+  },
+  {
+    "topic": "Adjective",
+    "q": "[EN-SMP8-S1] The ___ student finished early.",
+    "options": [
+      "quickly",
+      "quick",
+      "quickness",
+      "quicker verb"
+    ],
+    "answer": 1,
+    "explain": "quick.",
+    "time_sec": 18,
+    "id": 12
+  },
+  {
+    "topic": "Countable",
+    "q": "[EN-SMP8-S1] There are ___ apples on the table.",
+    "options": [
+      "much",
+      "many",
+      "a little uncount only",
+      "any sugar"
+    ],
+    "answer": 1,
+    "explain": "many.",
+    "time_sec": 22,
+    "id": 13
+  },
+  {
+    "topic": "Advice",
+    "q": "[EN-SMP8-S1] You should sleep earlier. This sentence expresses …",
+    "options": [
+      "Order military",
+      "Advice",
+      "Past fact only",
+      "Prohibition absolute"
+    ],
+    "answer": 1,
+    "explain": "Advice.",
+    "time_sec": 27,
+    "id": 14
+  },
+  {
+    "topic": "Narrative",
+    "q": "[EN-SMP8-S1] Narrative text usually has …",
+    "options": [
+      "Orientation-complication-resolution",
+      "Only list of prices",
+      "Lab report only",
+      "Dictionary entries"
+    ],
+    "answer": 0,
+    "explain": "Story structure.",
+    "time_sec": 29,
+    "id": 15
+  },
+  {
+    "topic": "Procedure",
+    "q": "[EN-SMP8-S1] Procedure text aims to …",
+    "options": [
+      "Entertain with conflict",
+      "Explain steps to do something",
+      "Argue politics",
+      "Describe personality only"
+    ],
+    "answer": 1,
+    "explain": "Steps.",
+    "time_sec": 29,
+    "id": 16
+  },
+  {
+    "topic": "Report",
+    "q": "[EN-SMP8-S1] A report text about elephants likely includes …",
+    "options": [
+      "Fantasy dialogue",
+      "General facts about elephants",
+      "Personal diary only",
+      "Advertisement slogan only"
+    ],
+    "answer": 1,
+    "explain": "Facts.",
+    "time_sec": 33,
+    "id": 17
+  },
+  {
+    "topic": "Agreement",
+    "q": "[EN-SMP8-S1] A: 'Let's study together.' B: '___'",
+    "options": [
+      "I disagree never study",
+      "That's a good idea",
+      "I am book",
+      "No weather"
+    ],
+    "answer": 1,
+    "explain": "Agree.",
+    "time_sec": 23,
+    "id": 18
+  },
+  {
+    "topic": "Vocab",
+    "q": "[EN-SMP8-S1] 'Generous' means someone who …",
+    "options": [
+      "Never shares",
+      "Willing to give/share",
+      "Always angry",
+      "Always late"
+    ],
+    "answer": 1,
+    "explain": "Gives/shares.",
+    "time_sec": 24,
+    "id": 19
+  },
+  {
+    "topic": "Conditional",
+    "q": "[EN-SMP8-S1] If it rains, we ___ cancel the picnic.",
+    "options": [
+      "will",
+      "was",
+      "are yesterday",
+      "did last week"
+    ],
+    "answer": 0,
+    "explain": "will.",
+    "time_sec": 21,
+    "id": 20
+  },
+  {
+    "topic": "Gerund",
+    "q": "[EN-SMP8-S1] She enjoys ___ novels.",
+    "options": [
+      "read",
+      "reading",
+      "reads",
+      "to reading wrong"
+    ],
+    "answer": 1,
+    "explain": "reading.",
+    "time_sec": 17,
+    "id": 21
+  },
+  {
+    "topic": "Announcement",
+    "q": "[EN-SMP8-S1] An announcement at school is mainly to …",
+    "options": [
+      "Hide information",
+      "Inform people about something",
+      "Write a novel",
+      "Argue a thesis"
+    ],
+    "answer": 1,
+    "explain": "Inform.",
+    "time_sec": 29,
+    "id": 22
+  },
+  {
+    "topic": "Invitation",
+    "q": "[EN-SMP8-S1] 'Would you like to come to my birthday party?' is an …",
+    "options": [
+      "Apology",
+      "Invitation",
+      "Complaint",
+      "Warning danger"
+    ],
+    "answer": 1,
+    "explain": "Invitation.",
+    "time_sec": 24,
+    "id": 23
+  },
+  {
+    "topic": "Opinion",
+    "q": "[EN-SMP8-S1] 'In my opinion, libraries need more seats.' shows …",
+    "options": [
+      "Pure fact lab",
+      "Opinion",
+      "Procedure",
+      "Myth"
+    ],
+    "answer": 1,
+    "explain": "Opinion.",
+    "time_sec": 23,
+    "id": 24
+  },
+  {
+    "topic": "Cohesion",
+    "q": "[EN-SMP8-S1] 'However' is used to show …",
+    "options": [
+      "Addition same idea",
+      "Contrast",
+      "Time sequence only",
+      "Example only"
+    ],
+    "answer": 1,
+    "explain": "Contrast.",
+    "time_sec": 25,
+    "id": 25
+  }
+]

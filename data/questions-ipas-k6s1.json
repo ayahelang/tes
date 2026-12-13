@@ -1,21 +1,21 @@
 [
   {
     "topic": "Makhluk hidup",
-    "q": "Ciri makhluk hidup yang tepat adalah …",
+    "q": "[IPAS-6-1] Ciri makhluk hidup yang tepat …",
     "options": [
-      "Tidak membutuhkan makanan",
-      "Dapat berkembang biak",
-      "Tidak pernah bergerak",
-      "Tidak membutuhkan air"
+      "Tak perlu makanan",
+      "Berkembang biak",
+      "Tak pernah bergerak",
+      "Tak butuh air"
     ],
     "answer": 1,
-    "explain": "Makhluk hidup berkembang biak.",
-    "time_sec": 32,
+    "explain": "Berkembang biak.",
+    "time_sec": 27,
     "id": 1
   },
   {
     "topic": "Tumbuhan",
-    "q": "Bagian tumbuhan yang berfungsi menyerap air dan mineral dari tanah adalah …",
+    "q": "[IPAS-6-1] Organ tumbuhan yang menyerap air dari tanah …",
     "options": [
       "Daun",
       "Akar",
@@ -23,41 +23,41 @@
       "Buah"
     ],
     "answer": 1,
-    "explain": "Akar menyerap air & mineral.",
-    "time_sec": 26,
+    "explain": "Akar.",
+    "time_sec": 22,
     "id": 2
   },
   {
     "topic": "Hewan",
-    "q": "Hewan yang berkembang biak dengan bertelur disebut …",
+    "q": "[IPAS-6-1] Hewan bertelur disebut …",
     "options": [
       "Vivipar",
       "Ovipar",
-      "Mamalia saja",
+      "Mamalia wajib",
       "Stevifar"
     ],
     "answer": 1,
-    "explain": "Ovipar = bertelur.",
-    "time_sec": 25,
+    "explain": "Ovipar.",
+    "time_sec": 23,
     "id": 3
   },
   {
     "topic": "Lingkungan",
-    "q": "Contoh menjaga kebersihan lingkungan sekolah yang tepat …",
+    "q": "[IPAS-6-1] Menjaga kebersihan sekolah yang benar …",
     "options": [
-      "Membuang sampah ke selokan",
-      "Membuang sampah pada tempatnya",
-      "Menebang pohon sembarangan",
-      "Membiarkan kelas berdebu"
+      "Buang sampah ke selokan",
+      "Buang sampah pada tempatnya",
+      "Tebang pohon sembarangan",
+      "Biarkan kelas berdebu"
     ],
     "answer": 1,
-    "explain": "Buang sampah pada tempatnya.",
-    "time_sec": 38,
+    "explain": "Pada tempatnya.",
+    "time_sec": 34,
     "id": 4
   },
   {
     "topic": "Cuaca",
-    "q": "Alat untuk mengukur suhu udara adalah …",
+    "q": "[IPAS-6-1] Alat ukur suhu udara …",
     "options": [
       "Penggaris",
       "Termometer",
@@ -65,41 +65,41 @@
       "Kompas"
     ],
     "answer": 1,
-    "explain": "Termometer mengukur suhu.",
-    "time_sec": 24,
+    "explain": "Termometer.",
+    "time_sec": 22,
     "id": 5
   },
   {
     "topic": "Gaya",
-    "q": "Bola yang digulingkan di rumput akhirnya berhenti karena …",
+    "q": "[IPAS-6-1] Bola di rumput berhenti karena …",
     "options": [
-      "Gaya magnet bumi saja",
+      "Magnet bumi saja",
       "Gaya gesek",
-      "Tidak ada gaya",
-      "Gaya listrik statis"
+      "Tanpa gaya",
+      "Listrik statis"
     ],
     "answer": 1,
-    "explain": "Gesekan menghambat gerak.",
-    "time_sec": 33,
+    "explain": "Gesekan.",
+    "time_sec": 27,
     "id": 6
   },
   {
     "topic": "Energi",
-    "q": "Sumber energi utama bagi bumi adalah …",
+    "q": "[IPAS-6-1] Sumber energi utama bumi …",
     "options": [
       "Angin malam",
       "Matahari",
-      "Baterai HP",
-      "Kompor gas"
+      "Baterai",
+      "Kompor"
     ],
     "answer": 1,
-    "explain": "Matahari sumber energi utama.",
-    "time_sec": 25,
+    "explain": "Matahari.",
+    "time_sec": 23,
     "id": 7
   },
   {
     "topic": "Air",
-    "q": "Perubahan air menjadi uap disebut …",
+    "q": "[IPAS-6-1] Air menjadi uap disebut …",
     "options": [
       "Membeku",
       "Mengembun",
@@ -107,32 +107,32 @@
       "Mencair"
     ],
     "answer": 2,
-    "explain": "Menguap: cair → gas.",
-    "time_sec": 22,
+    "explain": "Menguap.",
+    "time_sec": 21,
     "id": 8
   },
   {
     "topic": "Kesehatan",
-    "q": "Cara menjaga kesehatan tubuh yang tepat …",
+    "q": "[IPAS-6-1] Menjaga kesehatan yang tepat …",
     "options": [
-      "Begadang setiap malam",
-      "Makan bergizi dan berolahraga",
-      "Minum air sangat sedikit",
-      "Tidak pernah mencuci tangan"
+      "Begadang terus",
+      "Makan bergizi dan olahraga",
+      "Minum sangat sedikit",
+      "Tak cuci tangan"
     ],
     "answer": 1,
     "explain": "Pola hidup sehat.",
-    "time_sec": 36,
+    "time_sec": 31,
     "id": 9
   },
   {
     "topic": "Daur hidup",
-    "q": "Urutan daur hidup kupu-kupu yang benar …",
+    "q": "[IPAS-6-1] Urutan daur kupu-kupu yang benar …",
     "options": [
-      "Telur – kepompong – larva – dewasa",
-      "Telur – larva – kepompong – dewasa",
-      "Dewasa – telur – kepompong – larva",
-      "Larva – telur – dewasa – kepompong"
+      "Telur-kepompong-larva-dewasa",
+      "Telur-larva-kepompong-dewasa",
+      "Dewasa-telur-kepompong-larva",
+      "Larva-telur-dewasa-kepompong"
     ],
     "answer": 1,
     "explain": "Telur→larva→pupa→dewasa.",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Fotosintesis",
-    "q": "Tumbuhan membuat makanan dengan bantuan cahaya matahari melalui proses …",
+    "q": "[IPAS-6-1] Tumbuhan membuat makanan berbantuan cahaya melalui …",
     "options": [
       "Respirasi hewan",
       "Fotosintesis",
@@ -149,55 +149,55 @@
       "Sublimasi"
     ],
     "answer": 1,
-    "explain": "Fotosintesis menghasilkan makanan tumbuhan.",
-    "time_sec": 33,
+    "explain": "Fotosintesis.",
+    "time_sec": 30,
     "id": 11
   },
   {
     "topic": "Rantai makanan",
-    "q": "Dalam rantai makanan rumput → belalang → burung, peranan burung adalah …",
+    "q": "[IPAS-6-1] Rumput→belalang→burung. Peran burung …",
     "options": [
       "Produsen",
-      "Konsumen tingkat 1",
-      "Konsumen tingkat 2",
+      "Konsumen 1",
+      "Konsumen 2",
       "Pengurai saja"
     ],
     "answer": 2,
-    "explain": "Burung memakan belalang = konsumen 2.",
-    "time_sec": 32,
+    "explain": "Konsumen tingkat 2.",
+    "time_sec": 24,
     "id": 12
   },
   {
-    "topic": "Gaya & gerak",
-    "q": "Semakin kasar permukaan, gaya gesek cenderung …",
+    "topic": "Gaya gerak",
+    "q": "[IPAS-6-1] Permukaan kasar membuat gaya gesek …",
     "options": [
-      "Bertambah kecil",
-      "Bertambah besar",
-      "Tidak berpengaruh",
-      "Menjadi nol"
+      "Lebih kecil",
+      "Lebih besar",
+      "Nol",
+      "Tidak berpengaruh"
     ],
     "answer": 1,
-    "explain": "Permukaan kasar → gesek lebih besar.",
-    "time_sec": 29,
+    "explain": "Lebih besar.",
+    "time_sec": 25,
     "id": 13
   },
   {
-    "topic": "Sumber daya",
-    "q": "Contoh sumber daya alam yang dapat diperbarui …",
+    "topic": "SDA",
+    "q": "[IPAS-6-1] Contoh SDA yang dapat diperbarui …",
     "options": [
       "Minyak bumi",
       "Batubara",
-      "Tumbuhan hutan (jika dikelola)",
+      "Hutan dikelola lestari",
       "Emas tambang"
     ],
     "answer": 2,
-    "explain": "Hayati dapat diperbarui dengan pengelolaan.",
-    "time_sec": 30,
+    "explain": "Hayati lestari.",
+    "time_sec": 28,
     "id": 14
   },
   {
     "topic": "Tata surya",
-    "q": "Planet yang paling dekat dengan matahari adalah …",
+    "q": "[IPAS-6-1] Planet terdekat matahari …",
     "options": [
       "Bumi",
       "Mars",
@@ -205,148 +205,148 @@
       "Neptunus"
     ],
     "answer": 2,
-    "explain": "Merkurius terdekat dengan matahari.",
-    "time_sec": 23,
+    "explain": "Merkurius.",
+    "time_sec": 21,
     "id": 15
   },
   {
     "topic": "Listrik",
-    "q": "Bahan yang mudah menghantarkan listrik disebut …",
+    "q": "[IPAS-6-1] Bahan mudah menghantarkan listrik …",
     "options": [
       "Isolator",
       "Konduktor",
-      "Isolasi panas",
-      "Magnet permanen"
+      "Kayu kering",
+      "Karet murni"
     ],
     "answer": 1,
-    "explain": "Konduktor menghantarkan listrik.",
-    "time_sec": 27,
+    "explain": "Konduktor.",
+    "time_sec": 24,
     "id": 16
   },
   {
     "topic": "Campuran",
-    "q": "Cara memisahkan campuran serbuk besi dan pasir yang tepat …",
+    "q": "[IPAS-6-1] Memisahkan serbuk besi dari pasir memakai …",
     "options": [
-      "Menyaring dengan kertas",
-      "Menggunakan magnet",
-      "Mendidihkan",
-      "Menjemur di panas"
+      "Kertas saring saja",
+      "Magnet",
+      "Mendidih",
+      "Menjemur"
     ],
     "answer": 1,
-    "explain": "Besi tertarik magnet.",
-    "time_sec": 33,
+    "explain": "Magnet.",
+    "time_sec": 27,
     "id": 17
   },
   {
-    "topic": "Hukum alam",
-    "q": "Benda yang dilempar ke atas akhirnya jatuh ke bumi karena …",
+    "topic": "Gravitasi",
+    "q": "[IPAS-6-1] Benda jatuh ke bumi terutama karena …",
     "options": [
-      "Gaya gesek udara saja",
-      "Gaya gravitasi",
-      "Gaya magnet kulkas",
+      "Gesek udara saja",
+      "Gravitasi",
+      "Magnet kulkas",
       "Tekanan udara saja"
     ],
     "answer": 1,
-    "explain": "Gravitasi menarik benda ke bumi.",
-    "time_sec": 36,
+    "explain": "Gravitasi.",
+    "time_sec": 31,
     "id": 18
   },
   {
-    "topic": "Lingkungan",
-    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "topic": "Siklus air",
+    "q": "[IPAS-6-1] Uap air dingin menjadi titik-titik air disebut …",
     "options": [
-      "Air semakin jernih",
-      "Ekosistem air terganggu dan banjir tersumbat sampah",
-      "Ikan menjadi lebih sehat",
-      "Sungai menjadi sumber listrik"
+      "Menguap",
+      "Mengembun",
+      "Menyublim wajib",
+      "Membeku padat"
     ],
     "answer": 1,
-    "explain": "Sampah plastik mencemari & menyumbat aliran.",
-    "time_sec": 43,
+    "explain": "Mengembun.",
+    "time_sec": 27,
     "id": 19
   },
   {
-    "topic": "Lingkungan",
-    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "topic": "Panca indra",
+    "q": "[IPAS-6-1] Indra untuk membedakan bunyi …",
     "options": [
-      "Air semakin jernih",
-      "Ekosistem air terganggu dan banjir tersumbat sampah",
-      "Ikan menjadi lebih sehat",
-      "Sungai menjadi sumber listrik"
+      "Mata",
+      "Telinga",
+      "Hidung",
+      "Kulit saja"
     ],
     "answer": 1,
-    "explain": "Sampah plastik mencemari & menyumbat aliran.",
-    "time_sec": 43,
+    "explain": "Telinga.",
+    "time_sec": 22,
     "id": 20
   },
   {
-    "topic": "Lingkungan",
-    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "topic": "Kebersihan",
+    "q": "[IPAS-6-1] Mencuci tangan sebelum makan bertujuan …",
     "options": [
-      "Air semakin jernih",
-      "Ekosistem air terganggu dan banjir tersumbat sampah",
-      "Ikan menjadi lebih sehat",
-      "Sungai menjadi sumber listrik"
+      "Membuang waktu",
+      "Mengurangi kuman masuk tubuh",
+      "Menghilangkan lapar",
+      "Mengganti sikat gigi"
     ],
     "answer": 1,
-    "explain": "Sampah plastik mencemari & menyumbat aliran.",
-    "time_sec": 43,
+    "explain": "Cegah kuman.",
+    "time_sec": 33,
     "id": 21
   },
   {
-    "topic": "Lingkungan",
-    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "topic": "Magnet",
+    "q": "[IPAS-6-1] Kutub magnet yang saling tarik …",
     "options": [
-      "Air semakin jernih",
-      "Ekosistem air terganggu dan banjir tersumbat sampah",
-      "Ikan menjadi lebih sehat",
-      "Sungai menjadi sumber listrik"
+      "Utara-utara",
+      "Selatan-selatan",
+      "Utara-selatan",
+      "Tidak pernah tarik"
     ],
-    "answer": 1,
-    "explain": "Sampah plastik mencemari & menyumbat aliran.",
-    "time_sec": 43,
+    "answer": 2,
+    "explain": "Berbeda kutub tarik-menarik.",
+    "time_sec": 29,
     "id": 22
   },
   {
-    "topic": "Lingkungan",
-    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "topic": "Wujud zat",
+    "q": "[IPAS-6-1] Es meleleh menjadi air. Perubahan wujud …",
     "options": [
-      "Air semakin jernih",
-      "Ekosistem air terganggu dan banjir tersumbat sampah",
-      "Ikan menjadi lebih sehat",
-      "Sungai menjadi sumber listrik"
+      "Membeku",
+      "Mencair",
+      "Menguap",
+      "Menyublim"
     ],
     "answer": 1,
-    "explain": "Sampah plastik mencemari & menyumbat aliran.",
-    "time_sec": 43,
+    "explain": "Mencair.",
+    "time_sec": 24,
     "id": 23
   },
   {
     "topic": "Lingkungan",
-    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "q": "[IPAS-6-1] Akibat membuang plastik ke sungai …",
     "options": [
-      "Air semakin jernih",
-      "Ekosistem air terganggu dan banjir tersumbat sampah",
-      "Ikan menjadi lebih sehat",
-      "Sungai menjadi sumber listrik"
+      "Air lebih jernih",
+      "Ekosistem terganggu & aliran tersumbat",
+      "Ikan lebih sehat",
+      "Sungai jadi listrik"
     ],
     "answer": 1,
-    "explain": "Sampah plastik mencemari & menyumbat aliran.",
-    "time_sec": 43,
+    "explain": "Pencemaran & sumbatan.",
+    "time_sec": 33,
     "id": 24
   },
   {
-    "topic": "Lingkungan",
-    "q": "Jika semua sampah plastik dibuang ke sungai, dampak yang paling mungkin …",
+    "topic": "Percobaan",
+    "q": "[IPAS-6-1] Variabel yang diubah sengaja dalam percobaan disebut …",
     "options": [
-      "Air semakin jernih",
-      "Ekosistem air terganggu dan banjir tersumbat sampah",
-      "Ikan menjadi lebih sehat",
-      "Sungai menjadi sumber listrik"
+      "Variabel kontrol",
+      "Variabel bebas",
+      "Kesimpulan",
+      "Alat tulis"
     ],
     "answer": 1,
-    "explain": "Sampah plastik mencemari & menyumbat aliran.",
-    "time_sec": 43,
+    "explain": "Variabel bebas.",
+    "time_sec": 30,
     "id": 25
   }
 ]

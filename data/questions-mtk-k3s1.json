@@ -1,35 +1,21 @@
 [
   {
-    "topic": "Perkalian",
-    "q": "Hasil dari 7 × 2 adalah …",
+    "topic": "Cerita",
+    "q": "[K3S1] Kantin menjual 24 roti, terjual 15. Sisa roti di etalase …",
     "options": [
+      "8",
       "9",
-      "21",
-      "12",
-      "14"
+      "10",
+      "7"
     ],
-    "answer": 3,
-    "explain": "7×2=14.",
-    "time_sec": 16,
+    "answer": 1,
+    "explain": "24−15=9.",
+    "time_sec": 21,
     "id": 1
   },
   {
-    "topic": "Pembagian",
-    "q": "Hasil dari 42 ÷ 7 adalah …",
-    "options": [
-      "5",
-      "6",
-      "7",
-      "35"
-    ],
-    "answer": 1,
-    "explain": "42÷7=6.",
-    "time_sec": 16,
-    "id": 2
-  },
-  {
     "topic": "Pecahan",
-    "q": "Bagian pizza dimakan 2 dari 8 potong sama besar. Pecahan yang dimakan …",
+    "q": "[K3S1] Dari 8 potong pizza sama besar, dimakan 2. Bagian yang dimakan …",
     "options": [
       "1/2",
       "1/4",
@@ -37,13 +23,13 @@
       "3/8"
     ],
     "answer": 1,
-    "explain": "2/8 = 1/4.",
-    "time_sec": 24,
-    "id": 3
+    "explain": "2/8=1/4.",
+    "time_sec": 22,
+    "id": 2
   },
   {
     "topic": "Pengukuran",
-    "q": "1 meter sama dengan …",
+    "q": "[K3S1] Panjang meja 1 meter. Dalam centimeter sama dengan …",
     "options": [
       "10 cm",
       "100 cm",
@@ -51,302 +37,316 @@
       "50 cm"
     ],
     "answer": 1,
-    "explain": "1 m = 100 cm.",
-    "time_sec": 15,
+    "explain": "1 m=100 cm.",
+    "time_sec": 21,
+    "id": 3
+  },
+  {
+    "topic": "Bangun",
+    "q": "[K3S1] Kubus memiliki jumlah sisi datar …",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 1,
+    "explain": "Kubus punya 6 muka.",
+    "time_sec": 18,
     "id": 4
   },
   {
-    "topic": "Cerita",
-    "q": "Harga 1 pensil Rp2.000. Harga 5 pensil yang sama …",
+    "topic": "Data",
+    "q": "[K3S1] Nilai kuis: 7,8,8,9,8. Nilai yang paling sering muncul …",
     "options": [
-      "Rp8.000",
-      "Rp10.000",
-      "Rp12.000",
-      "Rp6.000"
+      "7",
+      "8",
+      "9",
+      "6"
     ],
     "answer": 1,
-    "explain": "5×2.000=10.000.",
+    "explain": "Modus=8.",
     "time_sec": 18,
     "id": 5
   },
   {
-    "topic": "Sudut",
-    "q": "Sudut yang membentuk siku-siku besarnya …",
+    "topic": "Cerita",
+    "q": "[K3S1] Harga pensil Rp2.000. Uang Rp10.000 dapat … pensil.",
     "options": [
-      "45°",
-      "90°",
-      "180°",
-      "60°"
+      "4",
+      "5",
+      "6",
+      "3"
     ],
     "answer": 1,
-    "explain": "Siku-siku = 90°.",
-    "time_sec": 19,
+    "explain": "10000/2000=5.",
+    "time_sec": 17,
     "id": 6
   },
   {
-    "topic": "Perkalian",
-    "q": "Hasil dari 9 × 9 adalah …",
+    "topic": "Membandingkan",
+    "q": "[K3S1] Rasio merah:biru = 2:3. Jika merah 6, biru …",
     "options": [
-      "18",
-      "72",
-      "81",
-      "90"
+      "6",
+      "9",
+      "8",
+      "12"
     ],
-    "answer": 2,
-    "explain": "9×9=81.",
-    "time_sec": 16,
+    "answer": 1,
+    "explain": "2:3 = 6:9.",
+    "time_sec": 18,
     "id": 7
   },
   {
-    "topic": "Pembagian",
-    "q": "Hasil dari 56 ÷ 8 adalah …",
+    "topic": "Bangun",
+    "q": "[K3S1] Persegi panjang 8 cm × 5 cm. Luasnya …",
     "options": [
-      "8",
-      "7",
-      "6",
-      "48"
+      "13 cm²",
+      "40 cm²",
+      "26 cm²",
+      "35 cm²"
     ],
     "answer": 1,
-    "explain": "56÷8=7.",
+    "explain": "8×5=40.",
     "time_sec": 16,
     "id": 8
   },
   {
-    "topic": "Pecahan",
-    "q": "Bagian pizza dimakan 2 dari 8 potong sama besar. Pecahan yang dimakan …",
+    "topic": "Bilangan",
+    "q": "[K3S1] Kubus rusuk 3 cm. Volumenya …",
     "options": [
-      "1/2",
-      "1/4",
-      "2/4",
-      "3/8"
+      "9",
+      "18",
+      "27",
+      "12"
     ],
-    "answer": 1,
-    "explain": "2/8 = 1/4.",
-    "time_sec": 24,
+    "answer": 2,
+    "explain": "3³=27.",
+    "time_sec": 16,
     "id": 9
   },
   {
-    "topic": "Pengukuran",
-    "q": "1 meter sama dengan …",
+    "topic": "Cerita",
+    "q": "[K3S1] 25% dari 80 siswa ikut lomba. Jumlah peserta …",
     "options": [
-      "10 cm",
-      "100 cm",
-      "1000 cm",
-      "50 cm"
+      "15",
+      "20",
+      "25",
+      "40"
     ],
     "answer": 1,
-    "explain": "1 m = 100 cm.",
-    "time_sec": 15,
+    "explain": "0,25×80=20.",
+    "time_sec": 19,
     "id": 10
   },
   {
-    "topic": "Cerita",
-    "q": "Harga 1 pensil Rp2.000. Harga 5 pensil yang sama …",
+    "topic": "Pola",
+    "q": "[K3S1] FPB 12 dan 18 adalah …",
     "options": [
-      "Rp8.000",
-      "Rp10.000",
-      "Rp12.000",
-      "Rp6.000"
+      "3",
+      "6",
+      "9",
+      "12"
     ],
     "answer": 1,
-    "explain": "5×2.000=10.000.",
-    "time_sec": 18,
+    "explain": "FPB=6.",
+    "time_sec": 14,
     "id": 11
   },
   {
-    "topic": "Sudut",
-    "q": "Sudut yang membentuk siku-siku besarnya …",
+    "topic": "Pola",
+    "q": "[K3S1] KPK 4 dan 6 adalah …",
     "options": [
-      "45°",
-      "90°",
-      "180°",
-      "60°"
+      "12",
+      "24",
+      "8",
+      "10"
     ],
-    "answer": 1,
-    "explain": "Siku-siku = 90°.",
-    "time_sec": 19,
+    "answer": 0,
+    "explain": "KPK=12.",
+    "time_sec": 14,
     "id": 12
   },
   {
-    "topic": "Perkalian",
-    "q": "Hasil dari 3 × 8 adalah …",
+    "topic": "Bilangan",
+    "q": "[K3S1] 0,5 sama dengan …",
     "options": [
-      "27",
-      "16",
-      "11",
-      "24"
+      "1/5",
+      "1/2",
+      "2/5",
+      "1/4"
     ],
-    "answer": 3,
-    "explain": "3×8=24.",
-    "time_sec": 16,
+    "answer": 1,
+    "explain": "0,5=1/2.",
+    "time_sec": 14,
     "id": 13
   },
   {
-    "topic": "Pembagian",
-    "q": "Hasil dari 4 ÷ 2 adalah …",
+    "topic": "Sudut",
+    "q": "[K3S1] Sudut siku-siku besarnya …",
     "options": [
-      "3",
-      "2",
-      "1",
-      "7"
+      "45°",
+      "90°",
+      "180°",
+      "60°"
     ],
     "answer": 1,
-    "explain": "4÷2=2.",
-    "time_sec": 16,
+    "explain": "90°.",
+    "time_sec": 17,
     "id": 14
   },
   {
-    "topic": "Pecahan",
-    "q": "Bagian pizza dimakan 2 dari 8 potong sama besar. Pecahan yang dimakan …",
+    "topic": "Cerita",
+    "q": "[K3S1] Bus 40 kursi, terisi 28. Kursi kosong …",
     "options": [
-      "1/2",
-      "1/4",
-      "2/4",
-      "3/8"
+      "10",
+      "12",
+      "14",
+      "8"
     ],
     "answer": 1,
-    "explain": "2/8 = 1/4.",
-    "time_sec": 24,
+    "explain": "40−28=12.",
+    "time_sec": 17,
     "id": 15
   },
   {
-    "topic": "Pengukuran",
-    "q": "1 meter sama dengan …",
+    "topic": "Data",
+    "q": "[K3S1] Rata-rata 6,8,10 adalah …",
     "options": [
-      "10 cm",
-      "100 cm",
-      "1000 cm",
-      "50 cm"
+      "7",
+      "8",
+      "9",
+      "6"
     ],
     "answer": 1,
-    "explain": "1 m = 100 cm.",
-    "time_sec": 15,
+    "explain": "(6+8+10)/3=8.",
+    "time_sec": 16,
     "id": 16
   },
   {
-    "topic": "Cerita",
-    "q": "Harga 1 pensil Rp2.000. Harga 5 pensil yang sama …",
+    "topic": "Pecahan",
+    "q": "[K3S1] 1/2 + 1/4 = …",
     "options": [
-      "Rp8.000",
-      "Rp10.000",
-      "Rp12.000",
-      "Rp6.000"
+      "1/6",
+      "2/6",
+      "3/4",
+      "1/8"
     ],
-    "answer": 1,
-    "explain": "5×2.000=10.000.",
-    "time_sec": 18,
+    "answer": 2,
+    "explain": "2/4+1/4=3/4.",
+    "time_sec": 12,
     "id": 17
   },
   {
-    "topic": "Sudut",
-    "q": "Sudut yang membentuk siku-siku besarnya …",
+    "topic": "Cerita",
+    "q": "[K3S1] Tangki 120 L, terpakai 35%. Sisa air …",
     "options": [
-      "45°",
-      "90°",
-      "180°",
-      "60°"
+      "42 L",
+      "78 L",
+      "85 L",
+      "70 L"
     ],
     "answer": 1,
-    "explain": "Siku-siku = 90°.",
-    "time_sec": 19,
+    "explain": "120−42=78.",
+    "time_sec": 16,
     "id": 18
   },
   {
-    "topic": "Perkalian",
-    "q": "Hasil dari 9 × 2 adalah …",
+    "topic": "Posisi",
+    "q": "[K3S1] Titik di kanan atas peta menunjukkan arah …",
     "options": [
-      "11",
-      "18",
-      "16",
-      "27"
+      "Barat daya",
+      "Timur laut",
+      "Tenggara murni tanpa utara",
+      "Barat laut"
     ],
     "answer": 1,
-    "explain": "9×2=18.",
-    "time_sec": 16,
+    "explain": "Kanan atas ≈ timur laut.",
+    "time_sec": 29,
     "id": 19
   },
   {
-    "topic": "Pembagian",
-    "q": "Hasil dari 16 ÷ 4 adalah …",
+    "topic": "Pola",
+    "q": "[K3S1] Pola 5,10,15,20,… suku ke-5 …",
     "options": [
-      "4",
-      "3",
-      "12",
-      "5"
+      "20",
+      "25",
+      "30",
+      "15"
     ],
-    "answer": 0,
-    "explain": "16÷4=4.",
-    "time_sec": 16,
+    "answer": 1,
+    "explain": "25.",
+    "time_sec": 14,
     "id": 20
   },
   {
-    "topic": "Pecahan",
-    "q": "Bagian pizza dimakan 2 dari 8 potong sama besar. Pecahan yang dimakan …",
+    "topic": "Cerita",
+    "q": "[K3S1] Diskon 10% untuk barang Rp50.000. Harga bayar …",
     "options": [
-      "1/2",
-      "1/4",
-      "2/4",
-      "3/8"
+      "Rp5.000",
+      "Rp45.000",
+      "Rp40.000",
+      "Rp55.000"
     ],
     "answer": 1,
-    "explain": "2/8 = 1/4.",
-    "time_sec": 24,
+    "explain": "50k−5k=45k.",
+    "time_sec": 17,
     "id": 21
   },
   {
-    "topic": "Pengukuran",
-    "q": "1 meter sama dengan …",
+    "topic": "Bangun",
+    "q": "[K3S1] Segitiga memiliki jumlah sudut dalam …",
     "options": [
-      "10 cm",
-      "100 cm",
-      "1000 cm",
-      "50 cm"
+      "90°",
+      "180°",
+      "360°",
+      "270°"
     ],
     "answer": 1,
-    "explain": "1 m = 100 cm.",
-    "time_sec": 15,
+    "explain": "180°.",
+    "time_sec": 19,
     "id": 22
   },
   {
-    "topic": "Cerita",
-    "q": "Harga 1 pensil Rp2.000. Harga 5 pensil yang sama …",
+    "topic": "Pengukuran",
+    "q": "[K3S1] 2 jam sama dengan … menit.",
     "options": [
-      "Rp8.000",
-      "Rp10.000",
-      "Rp12.000",
-      "Rp6.000"
+      "60",
+      "90",
+      "120",
+      "100"
     ],
-    "answer": 1,
-    "explain": "5×2.000=10.000.",
-    "time_sec": 18,
+    "answer": 2,
+    "explain": "2×60=120.",
+    "time_sec": 16,
     "id": 23
   },
   {
-    "topic": "Sudut",
-    "q": "Sudut yang membentuk siku-siku besarnya …",
+    "topic": "Cerita",
+    "q": "[K3S1] 3 kotak berisi 12 pensil sama rata. Isi tiap kotak …",
     "options": [
-      "45°",
-      "90°",
-      "180°",
-      "60°"
+      "3",
+      "4",
+      "5",
+      "6"
     ],
     "answer": 1,
-    "explain": "Siku-siku = 90°.",
-    "time_sec": 19,
+    "explain": "12÷3=4.",
+    "time_sec": 21,
     "id": 24
   },
   {
-    "topic": "Perkalian",
-    "q": "Hasil dari 8 × 8 adalah …",
+    "topic": "Pemecahan",
+    "q": "[K3S1] Agar 17 menjadi bilangan genap terdekat lebih besar, ditambah …",
     "options": [
-      "16",
-      "56",
-      "72",
-      "64"
+      "1",
+      "2",
+      "0",
+      "3"
     ],
-    "answer": 3,
-    "explain": "8×8=64.",
-    "time_sec": 16,
+    "answer": 0,
+    "explain": "17+1=18.",
+    "time_sec": 23,
     "id": 25
   }
 ]

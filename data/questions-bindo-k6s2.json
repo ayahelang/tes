@@ -1,21 +1,161 @@
 [
   {
-    "topic": "Inferensi",
-    "q": "Dalam surat pembaca, penulis mengeluhkan sampah di sungai dan meminta pemerintah bertindak. Maksud utama penulis adalah …",
+    "topic": "Gagasan",
+    "q": "[Kls6-Sem2] Kalimat 'Rani menabung agar bisa membeli kamus.' Gagasan utamanya …",
     "options": [
-      "Memuji keindahan sungai",
-      "Mendesak penanganan sampah agar sungai bersih",
-      "Mengajak membuang sampah ke sungai",
-      "Menjual jasa angkut sampah"
+      "Rani tidak suka kamus",
+      "Rani menabung untuk membeli kamus",
+      "Kamus wajib gratis",
+      "Menabung itu sia-sia"
     ],
     "answer": 1,
-    "explain": "Surat berisi keluhan + permintaan tindakan.",
-    "time_sec": 48,
+    "explain": "Tujuan menabung: beli kamus.",
+    "time_sec": 41,
     "id": 1
   },
   {
+    "topic": "Sinonim",
+    "q": "[Kls6-Sem2] Sinonim kata 'cerdas' yang paling tepat …",
+    "options": [
+      "Lambat memahami",
+      "Pandai menangkap pelajaran",
+      "Malas mencoba",
+      "Suka menunda"
+    ],
+    "answer": 1,
+    "explain": "Cerdas≈pandai.",
+    "time_sec": 30,
+    "id": 2
+  },
+  {
+    "topic": "Antonim",
+    "q": "[Kls6-Sem2] Lawan kata 'hemat' …",
+    "options": [
+      "Teliti",
+      "Boros",
+      "Rapi",
+      "Sabar"
+    ],
+    "answer": 1,
+    "explain": "Hemat×boros.",
+    "time_sec": 18,
+    "id": 3
+  },
+  {
+    "topic": "Tanda baca",
+    "q": "[Kls6-Sem2] Kalimat tanya yang benar …",
+    "options": [
+      "Kamu sudah mengumpulkan tugas.",
+      "Kamu sudah mengumpulkan tugas?",
+      "Kamu sudah mengumpulkan tugas!",
+      "Kamu sudah mengumpulkan tugas,"
+    ],
+    "answer": 1,
+    "explain": "Pakai tanda tanya.",
+    "time_sec": 36,
+    "id": 4
+  },
+  {
+    "topic": "Kapital",
+    "q": "[Kls6-Sem2] Penulisan nama kota yang benar …",
+    "options": [
+      "bandung",
+      "Bandung",
+      "BANDUNG di tengah kalimat biasa",
+      "banDung"
+    ],
+    "answer": 1,
+    "explain": "Nama kota kapital di awal.",
+    "time_sec": 25,
+    "id": 5
+  },
+  {
+    "topic": "Moral",
+    "q": "[Kls6-Sem2] Tokoh mengembalikan dompet yang ditemukan. Nilai yang diajarkan …",
+    "options": [
+      "Mengambil milik orang",
+      "Kejujuran",
+      "Acuh tak acuh",
+      "Bertarung"
+    ],
+    "answer": 1,
+    "explain": "Jujur.",
+    "time_sec": 32,
+    "id": 6
+  },
+  {
+    "topic": "Efektif",
+    "q": "[Kls6-Sem2] Kalimat paling efektif …",
+    "options": [
+      "Dia pergi ke pasar untuk ke pasar",
+      "Dia pergi ke pasar membeli sayur",
+      "Ke pasar dia sayur",
+      "Dia sayur pergi pasar"
+    ],
+    "answer": 1,
+    "explain": "Jelas dan tidak berulang.",
+    "time_sec": 34,
+    "id": 7
+  },
+  {
+    "topic": "Jenis teks",
+    "q": "[Kls6-Sem2] Teks berisi langkah membuat kompos disebut …",
+    "options": [
+      "Narasi petualangan",
+      "Prosedur",
+      "Puisi",
+      "Dialog"
+    ],
+    "answer": 1,
+    "explain": "Prosedur=langkah.",
+    "time_sec": 25,
+    "id": 8
+  },
+  {
+    "topic": "Fakta",
+    "q": "[Kls6-Sem2] Pernyataan fakta …",
+    "options": [
+      "Menurut saya film itu jelek",
+      "Air membeku sekitar 0°C pada tekanan standar",
+      "Masakan ini paling enak sedunia",
+      "Saya rasa besok libur"
+    ],
+    "answer": 1,
+    "explain": "Dapat diuji.",
+    "time_sec": 37,
+    "id": 9
+  },
+  {
+    "topic": "Simpulan",
+    "q": "[Kls6-Sem2] Banyak siswa membaca di perpustakaan tiap sore. Simpulan masuk akal …",
+    "options": [
+      "Perpustakaan tidak berguna",
+      "Perpustakaan dimanfaatkan siswa",
+      "Semua siswa benci olahraga",
+      "Sekolah harus tutup"
+    ],
+    "answer": 1,
+    "explain": "Dimanfaatkan.",
+    "time_sec": 42,
+    "id": 10
+  },
+  {
+    "topic": "Inferensi",
+    "q": "[Kls6-Sem2] 'Angin kencang, awan gelap, pedagang menutup payung.' Kemungkinan besar …",
+    "options": [
+      "Cuaca cerah",
+      "Hujan akan turun",
+      "Musim kemarau puncak",
+      "Gelap gulita malam"
+    ],
+    "answer": 1,
+    "explain": "Ciri pra-hujan.",
+    "time_sec": 35,
+    "id": 11
+  },
+  {
     "topic": "Kosakata",
-    "q": "Dalam kalimat 'hasil panen melimpah ruah', makna 'melimpah ruah' adalah …",
+    "q": "[Kls6-Sem2] 'Hasil panen melimpah ruah' berarti hasil panen …",
     "options": [
       "Sangat sedikit",
       "Sangat banyak",
@@ -23,330 +163,190 @@
       "Tidak tentu"
     ],
     "answer": 1,
-    "explain": "Melimpah ruah = sangat banyak.",
-    "time_sec": 31,
-    "id": 2
-  },
-  {
-    "topic": "Argumentasi",
-    "q": "Pendapat 'Sekolah perlu menambah buku nonfiksi' paling kuat didukung alasan …",
-    "options": [
-      "Karena saya suka",
-      "Karena warna bukunya bagus",
-      "Karena data menunjukkan minat baca nonfiksi naik dan mendukung literasi",
-      "Karena toko buku sedang diskon"
-    ],
-    "answer": 2,
-    "explain": "Argumen kuat memakai data/manfaat jelas.",
-    "time_sec": 48,
-    "id": 3
-  },
-  {
-    "topic": "Tanda baca",
-    "q": "Kalimat tanya yang benar penulisannya …",
-    "options": [
-      "Kamu sudah makan.",
-      "Kamu sudah makan?",
-      "Kamu sudah makan!",
-      "Kamu sudah makan,"
-    ],
-    "answer": 1,
-    "explain": "Kalimat tanya diakhiri tanda tanya.",
-    "time_sec": 30,
-    "id": 4
-  },
-  {
-    "topic": "Huruf kapital",
-    "q": "Penulisan nama kota yang benar …",
-    "options": [
-      "jakarta",
-      "JAKARTA hanya di judul",
-      "Jakarta",
-      "jaKarta"
-    ],
-    "answer": 2,
-    "explain": "Nama kota diawali huruf kapital.",
-    "time_sec": 25,
-    "id": 5
-  },
-  {
-    "topic": "Pesan moral",
-    "q": "Cerita tentang anak yang mengembalikan dompet menemukan ke orangnya mengajarkan …",
-    "options": [
-      "Boleh mengambil barang orang",
-      "Kejujuran itu penting",
-      "Uang lebih penting dari jujur",
-      "Tidak perlu peduli"
-    ],
-    "answer": 1,
-    "explain": "Pesan: kejujuran.",
-    "time_sec": 43,
-    "id": 6
-  },
-  {
-    "topic": "Kalimat efektif",
-    "q": "Kalimat yang paling efektif …",
-    "options": [
-      "Dia pergi ke pasar untuk ke pasar",
-      "Dia pergi ke pasar membeli sayur",
-      "Ke pasar dia pergi sayur",
-      "Dia sayur ke pasar pergi"
-    ],
-    "answer": 1,
-    "explain": "Jelas, tidak berulang, runtut.",
-    "time_sec": 35,
-    "id": 7
-  },
-  {
-    "topic": "Jenis teks",
-    "q": "Teks yang berisi langkah-langkah membuat sesuatu disebut …",
-    "options": [
-      "Narasi petualangan",
-      "Prosedur",
-      "Puisi bebas",
-      "Dialog drama"
-    ],
-    "answer": 1,
-    "explain": "Teks prosedur = langkah-langkah.",
-    "time_sec": 29,
-    "id": 8
-  },
-  {
-    "topic": "Fakta/opini",
-    "q": "Pernyataan yang berupa fakta …",
-    "options": [
-      "Menurut saya film itu membosankan",
-      "Air mendidih pada 100°C di tekanan standar",
-      "Masakan ini paling enak sedunia",
-      "Saya rasa besok hujan"
-    ],
-    "answer": 1,
-    "explain": "Fakta dapat dibuktikan.",
-    "time_sec": 39,
-    "id": 9
-  },
-  {
-    "topic": "Kesimpulan",
-    "q": "Dari data: banyak siswa suka membaca di perpustakaan tiap sore. Kesimpulan yang masuk akal …",
-    "options": [
-      "Perpustakaan tidak berguna",
-      "Perpustakaan dimanfaatkan siswa",
-      "Semua siswa benci olahraga",
-      "Sekolah harus tutup sore"
-    ],
-    "answer": 1,
-    "explain": "Data menunjukkan pemanfaatan perpustakaan.",
-    "time_sec": 47,
-    "id": 10
-  },
-  {
-    "topic": "Gagasan utama",
-    "q": "Bacaan singkat: 'Rani rajin menabung agar bisa membeli buku.' Gagasan utama kalimat tersebut adalah …",
-    "options": [
-      "Rani membeli buku setiap hari",
-      "Rani menabung untuk membeli buku",
-      "Buku lebih penting dari menabung",
-      "Rani tidak suka membaca"
-    ],
-    "answer": 1,
-    "explain": "Inti: menabung bertujuan membeli buku.",
-    "time_sec": 48,
-    "id": 11
-  },
-  {
-    "topic": "Sinonim",
-    "q": "Sinonim kata 'cerdas' yang paling tepat adalah …",
-    "options": [
-      "Lambat berpikir",
-      "Pandai dan cepat mengerti",
-      "Malas belajar",
-      "Suka bermain saja"
-    ],
-    "answer": 1,
-    "explain": "Cerdas ≈ pandai.",
-    "time_sec": 31,
+    "explain": "Melimpah=banyak.",
+    "time_sec": 28,
     "id": 12
   },
   {
-    "topic": "Antonim",
-    "q": "Lawan kata 'hemat' adalah …",
+    "topic": "Argumen",
+    "q": "[Kls6-Sem2] Pendapat 'Perlu menambah buku nonfiksi' paling kuat didukung …",
     "options": [
-      "Teliti",
-      "Boros",
-      "Rapi",
-      "Sabar"
+      "Karena saya suka",
+      "Karena sampulnya warna-warni",
+      "Karena data minat baca nonfiksi naik dan menunjang literasi",
+      "Karena toko diskon"
     ],
-    "answer": 1,
-    "explain": "Hemat × boros.",
-    "time_sec": 19,
+    "answer": 2,
+    "explain": "Alasan berbasis data.",
+    "time_sec": 45,
     "id": 13
   },
   {
-    "topic": "Tanda baca",
-    "q": "Kalimat tanya yang benar penulisannya …",
+    "topic": "Paragraf",
+    "q": "[Kls6-Sem2] Kalimat penjelas berfungsi untuk …",
     "options": [
-      "Kamu sudah makan.",
-      "Kamu sudah makan?",
-      "Kamu sudah makan!",
-      "Kamu sudah makan,"
+      "Mengganti judul",
+      "Mendukung ide pokok",
+      "Menghapus ide pokok",
+      "Menutup buku"
     ],
     "answer": 1,
-    "explain": "Kalimat tanya diakhiri tanda tanya.",
-    "time_sec": 30,
+    "explain": "Menjelaskan ide pokok.",
+    "time_sec": 29,
     "id": 14
   },
   {
-    "topic": "Huruf kapital",
-    "q": "Penulisan nama kota yang benar …",
+    "topic": "Ejaan",
+    "q": "[Kls6-Sem2] Penulisan kata baku yang benar …",
     "options": [
-      "jakarta",
-      "JAKARTA hanya di judul",
-      "Jakarta",
-      "jaKarta"
+      "Aktifitas",
+      "Aktivitas",
+      "Aktifites",
+      "Actifitas"
     ],
-    "answer": 2,
-    "explain": "Nama kota diawali huruf kapital.",
+    "answer": 1,
+    "explain": "Aktivitas.",
     "time_sec": 25,
     "id": 15
   },
   {
-    "topic": "Pesan moral",
-    "q": "Cerita tentang anak yang mengembalikan dompet menemukan ke orangnya mengajarkan …",
+    "topic": "Surat",
+    "q": "[Kls6-Sem2] Bagian surat resmi yang menyatakan tujuan singkat disebut …",
     "options": [
-      "Boleh mengambil barang orang",
-      "Kejujuran itu penting",
-      "Uang lebih penting dari jujur",
-      "Tidak perlu peduli"
+      "Tembusan",
+      "Perihal",
+      "Lampiran wajib gambar",
+      "Cap jempol"
     ],
     "answer": 1,
-    "explain": "Pesan: kejujuran.",
-    "time_sec": 43,
+    "explain": "Perihal.",
+    "time_sec": 29,
     "id": 16
   },
   {
-    "topic": "Kalimat efektif",
-    "q": "Kalimat yang paling efektif …",
+    "topic": "Puisi",
+    "q": "[Kls6-Sem2] Pengulangan bunyi pada akhir baris puisi disebut …",
     "options": [
-      "Dia pergi ke pasar untuk ke pasar",
-      "Dia pergi ke pasar membeli sayur",
-      "Ke pasar dia pergi sayur",
-      "Dia sayur ke pasar pergi"
+      "Latar",
+      "Rima",
+      "Tokoh",
+      "Plot"
     ],
     "answer": 1,
-    "explain": "Jelas, tidak berulang, runtut.",
-    "time_sec": 35,
+    "explain": "Rima.",
+    "time_sec": 23,
     "id": 17
   },
   {
-    "topic": "Jenis teks",
-    "q": "Teks yang berisi langkah-langkah membuat sesuatu disebut …",
+    "topic": "Drama",
+    "q": "[Kls6-Sem2] Percakapan antar tokoh dalam naskah disebut …",
     "options": [
-      "Narasi petualangan",
-      "Prosedur",
-      "Puisi bebas",
-      "Dialog drama"
+      "Narasi panjang",
+      "Dialog",
+      "Sinopsis hanya",
+      "Bibliografi"
     ],
     "answer": 1,
-    "explain": "Teks prosedur = langkah-langkah.",
-    "time_sec": 29,
+    "explain": "Dialog.",
+    "time_sec": 27,
     "id": 18
   },
   {
-    "topic": "Fakta/opini",
-    "q": "Pernyataan yang berupa fakta …",
+    "topic": "Laporan",
+    "q": "[Kls6-Sem2] Laporan percobaan paling penting memuat …",
     "options": [
-      "Menurut saya film itu membosankan",
-      "Air mendidih pada 100°C di tekanan standar",
-      "Masakan ini paling enak sedunia",
-      "Saya rasa besok hujan"
+      "Hanya opini tanpa data",
+      "Tujuan, cara, hasil, simpulan",
+      "Gossip kelas",
+      "Daftar lagu"
     ],
     "answer": 1,
-    "explain": "Fakta dapat dibuktikan.",
-    "time_sec": 39,
+    "explain": "Struktur ilmiah sederhana.",
+    "time_sec": 31,
     "id": 19
   },
   {
-    "topic": "Kesimpulan",
-    "q": "Dari data: banyak siswa suka membaca di perpustakaan tiap sore. Kesimpulan yang masuk akal …",
+    "topic": "Iklan",
+    "q": "[Kls6-Sem2] Kalimat iklan yang etis dan jelas …",
     "options": [
-      "Perpustakaan tidak berguna",
-      "Perpustakaan dimanfaatkan siswa",
-      "Semua siswa benci olahraga",
-      "Sekolah harus tutup sore"
+      "Dijamin kaya semalam",
+      "Les matematika: jadwal fleksibel, uji coba gratis 1x",
+      "Obat sakti segala penyakit",
+      "Klik atau menyesal seumur hidup"
     ],
     "answer": 1,
-    "explain": "Data menunjukkan pemanfaatan perpustakaan.",
-    "time_sec": 47,
+    "explain": "Jelas & tidak menyesatkan.",
+    "time_sec": 41,
     "id": 20
   },
   {
-    "topic": "Gagasan utama",
-    "q": "Bacaan singkat: 'Rani rajin menabung agar bisa membeli buku.' Gagasan utama kalimat tersebut adalah …",
+    "topic": "Ringkas",
+    "q": "[Kls6-Sem2] Meringkas teks berarti …",
     "options": [
-      "Rani membeli buku setiap hari",
-      "Rani menabung untuk membeli buku",
-      "Buku lebih penting dari menabung",
-      "Rani tidak suka membaca"
+      "Menyalin semua kalimat",
+      "Mengambil ide penting dengan bahasa sendiri",
+      "Menghapus seluruh teks",
+      "Mengganti semua nama"
     ],
     "answer": 1,
-    "explain": "Inti: menabung bertujuan membeli buku.",
-    "time_sec": 48,
+    "explain": "Ide pokok ringkas.",
+    "time_sec": 34,
     "id": 21
   },
   {
-    "topic": "Sinonim",
-    "q": "Sinonim kata 'cerdas' yang paling tepat adalah …",
+    "topic": "Pendapat",
+    "q": "[Kls6-Sem2] Menanggapi pendapat teman yang baik …",
     "options": [
-      "Lambat berpikir",
-      "Pandai dan cepat mengerti",
-      "Malas belajar",
-      "Suka bermain saja"
+      "Memotong pembicaraan",
+      "Mendengar, lalu memberi alasan sopan",
+      "Mengolok",
+      "Diam membenci"
     ],
     "answer": 1,
-    "explain": "Cerdas ≈ pandai.",
+    "explain": "Sopan & beralasan.",
     "time_sec": 31,
     "id": 22
   },
   {
-    "topic": "Antonim",
-    "q": "Lawan kata 'hemat' adalah …",
+    "topic": "Konjungsi",
+    "q": "[Kls6-Sem2] Kata hubung sebab yang tepat …",
     "options": [
-      "Teliti",
-      "Boros",
-      "Rapi",
-      "Sabar"
+      "Meskipun",
+      "Karena",
+      "Agar supaya selalu",
+      "Tetapi saja"
     ],
     "answer": 1,
-    "explain": "Hemat × boros.",
-    "time_sec": 19,
+    "explain": "Karena.",
+    "time_sec": 25,
     "id": 23
   },
   {
-    "topic": "Tanda baca",
-    "q": "Kalimat tanya yang benar penulisannya …",
+    "topic": "Majas",
+    "q": "[Kls6-Sem2] 'Rambutnya ibarat mayang mekar' termasuk …",
     "options": [
-      "Kamu sudah makan.",
-      "Kamu sudah makan?",
-      "Kamu sudah makan!",
-      "Kamu sudah makan,"
+      "Hiperbola wajib",
+      "Perumpamaan/simile",
+      "Sarkasme murni",
+      "Eufemisme medis"
     ],
     "answer": 1,
-    "explain": "Kalimat tanya diakhiri tanda tanya.",
+    "explain": "Seperti/ibarat=simile.",
     "time_sec": 30,
     "id": 24
   },
   {
-    "topic": "Huruf kapital",
-    "q": "Penulisan nama kota yang benar …",
+    "topic": "Sumber",
+    "q": "[Kls6-Sem2] Saat menulis ulang ide dari buku, kita harus …",
     "options": [
-      "jakarta",
-      "JAKARTA hanya di judul",
-      "Jakarta",
-      "jaKarta"
+      "Menganggap ide sendiri tanpa menyebut sumber",
+      "Menyebut sumber/penulis bila perlu",
+      "Mengubah judul saja",
+      "Menghapus nama penulis"
     ],
-    "answer": 2,
-    "explain": "Nama kota diawali huruf kapital.",
-    "time_sec": 25,
+    "answer": 1,
+    "explain": "Hindari plagiarisme.",
+    "time_sec": 42,
     "id": 25
   }
 ]

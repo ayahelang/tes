@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Gagasan",
+    "q": "[Kls8-Sem2] Kalimat 'Rani menabung agar bisa membeli kamus.' Gagasan utamanya …",
+    "options": [
+      "Rani tidak suka kamus",
+      "Rani menabung untuk membeli kamus",
+      "Kamus wajib gratis",
+      "Menabung itu sia-sia"
+    ],
+    "answer": 1,
+    "explain": "Tujuan menabung: beli kamus.",
+    "time_sec": 41,
+    "id": 1
+  },
+  {
+    "topic": "Sinonim",
+    "q": "[Kls8-Sem2] Sinonim kata 'cerdas' yang paling tepat …",
+    "options": [
+      "Lambat memahami",
+      "Pandai menangkap pelajaran",
+      "Malas mencoba",
+      "Suka menunda"
+    ],
+    "answer": 1,
+    "explain": "Cerdas≈pandai.",
+    "time_sec": 30,
+    "id": 2
+  },
+  {
+    "topic": "Antonim",
+    "q": "[Kls8-Sem2] Lawan kata 'hemat' …",
+    "options": [
+      "Teliti",
+      "Boros",
+      "Rapi",
+      "Sabar"
+    ],
+    "answer": 1,
+    "explain": "Hemat×boros.",
+    "time_sec": 18,
+    "id": 3
+  },
+  {
+    "topic": "Tanda baca",
+    "q": "[Kls8-Sem2] Kalimat tanya yang benar …",
+    "options": [
+      "Kamu sudah mengumpulkan tugas.",
+      "Kamu sudah mengumpulkan tugas?",
+      "Kamu sudah mengumpulkan tugas!",
+      "Kamu sudah mengumpulkan tugas,"
+    ],
+    "answer": 1,
+    "explain": "Pakai tanda tanya.",
+    "time_sec": 36,
+    "id": 4
+  },
+  {
+    "topic": "Kapital",
+    "q": "[Kls8-Sem2] Penulisan nama kota yang benar …",
+    "options": [
+      "bandung",
+      "Bandung",
+      "BANDUNG di tengah kalimat biasa",
+      "banDung"
+    ],
+    "answer": 1,
+    "explain": "Nama kota kapital di awal.",
+    "time_sec": 25,
+    "id": 5
+  },
+  {
+    "topic": "Moral",
+    "q": "[Kls8-Sem2] Tokoh mengembalikan dompet yang ditemukan. Nilai yang diajarkan …",
+    "options": [
+      "Mengambil milik orang",
+      "Kejujuran",
+      "Acuh tak acuh",
+      "Bertarung"
+    ],
+    "answer": 1,
+    "explain": "Jujur.",
+    "time_sec": 32,
+    "id": 6
+  },
+  {
+    "topic": "Efektif",
+    "q": "[Kls8-Sem2] Kalimat paling efektif …",
+    "options": [
+      "Dia pergi ke pasar untuk ke pasar",
+      "Dia pergi ke pasar membeli sayur",
+      "Ke pasar dia sayur",
+      "Dia sayur pergi pasar"
+    ],
+    "answer": 1,
+    "explain": "Jelas dan tidak berulang.",
+    "time_sec": 34,
+    "id": 7
+  },
+  {
+    "topic": "Jenis teks",
+    "q": "[Kls8-Sem2] Teks berisi langkah membuat kompos disebut …",
+    "options": [
+      "Narasi petualangan",
+      "Prosedur",
+      "Puisi",
+      "Dialog"
+    ],
+    "answer": 1,
+    "explain": "Prosedur=langkah.",
+    "time_sec": 25,
+    "id": 8
+  },
+  {
+    "topic": "Fakta",
+    "q": "[Kls8-Sem2] Pernyataan fakta …",
+    "options": [
+      "Menurut saya film itu jelek",
+      "Air membeku sekitar 0°C pada tekanan standar",
+      "Masakan ini paling enak sedunia",
+      "Saya rasa besok libur"
+    ],
+    "answer": 1,
+    "explain": "Dapat diuji.",
+    "time_sec": 37,
+    "id": 9
+  },
+  {
+    "topic": "Simpulan",
+    "q": "[Kls8-Sem2] Banyak siswa membaca di perpustakaan tiap sore. Simpulan masuk akal …",
+    "options": [
+      "Perpustakaan tidak berguna",
+      "Perpustakaan dimanfaatkan siswa",
+      "Semua siswa benci olahraga",
+      "Sekolah harus tutup"
+    ],
+    "answer": 1,
+    "explain": "Dimanfaatkan.",
+    "time_sec": 42,
+    "id": 10
+  },
+  {
+    "topic": "Inferensi",
+    "q": "[Kls8-Sem2] 'Angin kencang, awan gelap, pedagang menutup payung.' Kemungkinan besar …",
+    "options": [
+      "Cuaca cerah",
+      "Hujan akan turun",
+      "Musim kemarau puncak",
+      "Gelap gulita malam"
+    ],
+    "answer": 1,
+    "explain": "Ciri pra-hujan.",
+    "time_sec": 35,
+    "id": 11
+  },
+  {
+    "topic": "Kosakata",
+    "q": "[Kls8-Sem2] 'Hasil panen melimpah ruah' berarti hasil panen …",
+    "options": [
+      "Sangat sedikit",
+      "Sangat banyak",
+      "Agak kurang",
+      "Tidak tentu"
+    ],
+    "answer": 1,
+    "explain": "Melimpah=banyak.",
+    "time_sec": 28,
+    "id": 12
+  },
+  {
+    "topic": "Argumen",
+    "q": "[Kls8-Sem2] Pendapat 'Perlu menambah buku nonfiksi' paling kuat didukung …",
+    "options": [
+      "Karena saya suka",
+      "Karena sampulnya warna-warni",
+      "Karena data minat baca nonfiksi naik dan menunjang literasi",
+      "Karena toko diskon"
+    ],
+    "answer": 2,
+    "explain": "Alasan berbasis data.",
+    "time_sec": 45,
+    "id": 13
+  },
+  {
+    "topic": "Paragraf",
+    "q": "[Kls8-Sem2] Kalimat penjelas berfungsi untuk …",
+    "options": [
+      "Mengganti judul",
+      "Mendukung ide pokok",
+      "Menghapus ide pokok",
+      "Menutup buku"
+    ],
+    "answer": 1,
+    "explain": "Menjelaskan ide pokok.",
+    "time_sec": 29,
+    "id": 14
+  },
+  {
+    "topic": "Ejaan",
+    "q": "[Kls8-Sem2] Penulisan kata baku yang benar …",
+    "options": [
+      "Aktifitas",
+      "Aktivitas",
+      "Aktifites",
+      "Actifitas"
+    ],
+    "answer": 1,
+    "explain": "Aktivitas.",
+    "time_sec": 25,
+    "id": 15
+  },
+  {
+    "topic": "Surat",
+    "q": "[Kls8-Sem2] Bagian surat resmi yang menyatakan tujuan singkat disebut …",
+    "options": [
+      "Tembusan",
+      "Perihal",
+      "Lampiran wajib gambar",
+      "Cap jempol"
+    ],
+    "answer": 1,
+    "explain": "Perihal.",
+    "time_sec": 29,
+    "id": 16
+  },
+  {
+    "topic": "Puisi",
+    "q": "[Kls8-Sem2] Pengulangan bunyi pada akhir baris puisi disebut …",
+    "options": [
+      "Latar",
+      "Rima",
+      "Tokoh",
+      "Plot"
+    ],
+    "answer": 1,
+    "explain": "Rima.",
+    "time_sec": 23,
+    "id": 17
+  },
+  {
+    "topic": "Drama",
+    "q": "[Kls8-Sem2] Percakapan antar tokoh dalam naskah disebut …",
+    "options": [
+      "Narasi panjang",
+      "Dialog",
+      "Sinopsis hanya",
+      "Bibliografi"
+    ],
+    "answer": 1,
+    "explain": "Dialog.",
+    "time_sec": 27,
+    "id": 18
+  },
+  {
+    "topic": "Laporan",
+    "q": "[Kls8-Sem2] Laporan percobaan paling penting memuat …",
+    "options": [
+      "Hanya opini tanpa data",
+      "Tujuan, cara, hasil, simpulan",
+      "Gossip kelas",
+      "Daftar lagu"
+    ],
+    "answer": 1,
+    "explain": "Struktur ilmiah sederhana.",
+    "time_sec": 31,
+    "id": 19
+  },
+  {
+    "topic": "Iklan",
+    "q": "[Kls8-Sem2] Kalimat iklan yang etis dan jelas …",
+    "options": [
+      "Dijamin kaya semalam",
+      "Les matematika: jadwal fleksibel, uji coba gratis 1x",
+      "Obat sakti segala penyakit",
+      "Klik atau menyesal seumur hidup"
+    ],
+    "answer": 1,
+    "explain": "Jelas & tidak menyesatkan.",
+    "time_sec": 41,
+    "id": 20
+  },
+  {
+    "topic": "Ringkas",
+    "q": "[Kls8-Sem2] Meringkas teks berarti …",
+    "options": [
+      "Menyalin semua kalimat",
+      "Mengambil ide penting dengan bahasa sendiri",
+      "Menghapus seluruh teks",
+      "Mengganti semua nama"
+    ],
+    "answer": 1,
+    "explain": "Ide pokok ringkas.",
+    "time_sec": 34,
+    "id": 21
+  },
+  {
+    "topic": "Pendapat",
+    "q": "[Kls8-Sem2] Menanggapi pendapat teman yang baik …",
+    "options": [
+      "Memotong pembicaraan",
+      "Mendengar, lalu memberi alasan sopan",
+      "Mengolok",
+      "Diam membenci"
+    ],
+    "answer": 1,
+    "explain": "Sopan & beralasan.",
+    "time_sec": 31,
+    "id": 22
+  },
+  {
+    "topic": "Konjungsi",
+    "q": "[Kls8-Sem2] Kata hubung sebab yang tepat …",
+    "options": [
+      "Meskipun",
+      "Karena",
+      "Agar supaya selalu",
+      "Tetapi saja"
+    ],
+    "answer": 1,
+    "explain": "Karena.",
+    "time_sec": 25,
+    "id": 23
+  },
+  {
+    "topic": "Majas",
+    "q": "[Kls8-Sem2] 'Rambutnya ibarat mayang mekar' termasuk …",
+    "options": [
+      "Hiperbola wajib",
+      "Perumpamaan/simile",
+      "Sarkasme murni",
+      "Eufemisme medis"
+    ],
+    "answer": 1,
+    "explain": "Seperti/ibarat=simile.",
+    "time_sec": 30,
+    "id": 24
+  },
+  {
+    "topic": "Sumber",
+    "q": "[Kls8-Sem2] Saat menulis ulang ide dari buku, kita harus …",
+    "options": [
+      "Menganggap ide sendiri tanpa menyebut sumber",
+      "Menyebut sumber/penulis bila perlu",
+      "Mengubah judul saja",
+      "Menghapus nama penulis"
+    ],
+    "answer": 1,
+    "explain": "Hindari plagiarisme.",
+    "time_sec": 42,
+    "id": 25
+  }
+]

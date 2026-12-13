@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Sel",
+    "q": "[IPA-SMP7-S1] Unit struktural terkecil makhluk hidup …",
+    "options": [
+      "Jaringan",
+      "Sel",
+      "Organ",
+      "Organisme"
+    ],
+    "answer": 1,
+    "explain": "Sel.",
+    "time_sec": 23,
+    "id": 1
+  },
+  {
+    "topic": "Fotosintesis",
+    "q": "[IPA-SMP7-S1] Gas yang dihasilkan fotosintesis …",
+    "options": [
+      "CO₂",
+      "O₂",
+      "N₂ saja",
+      "CO"
+    ],
+    "answer": 1,
+    "explain": "Oksigen.",
+    "time_sec": 19,
+    "id": 2
+  },
+  {
+    "topic": "Zat",
+    "q": "[IPA-SMP7-S1] Perubahan kimia ditandai …",
+    "options": [
+      "Hanya berubah bentuk",
+      "Dihasilkan zat baru",
+      "Hanya berubah suhu tanpa zat baru",
+      "Hanya dipotong"
+    ],
+    "answer": 1,
+    "explain": "Zat baru.",
+    "time_sec": 33,
+    "id": 3
+  },
+  {
+    "topic": "Gaya",
+    "q": "[IPA-SMP7-S1] Satuan gaya dalam SI …",
+    "options": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Pascal"
+    ],
+    "answer": 1,
+    "explain": "Newton.",
+    "time_sec": 18,
+    "id": 4
+  },
+  {
+    "topic": "Energi",
+    "q": "[IPA-SMP7-S1] Energi tidak dapat diciptakan/dimusnahkan, hanya diubah. Ini …",
+    "options": [
+      "Hukum Ohm",
+      "Kekekalan energi",
+      "Hukum Bernoulli saja",
+      "Hukum Coulomb saja"
+    ],
+    "answer": 1,
+    "explain": "Kekekalan energi.",
+    "time_sec": 35,
+    "id": 5
+  },
+  {
+    "topic": "Listrik",
+    "q": "[IPA-SMP7-S1] Pada rangkaian seri, arus …",
+    "options": [
+      "Berbeda di tiap hambatan",
+      "Sama di setiap titik rangkaian ideal",
+      "Nol",
+      "Tak terukur"
+    ],
+    "answer": 1,
+    "explain": "Arus sama.",
+    "time_sec": 28,
+    "id": 6
+  },
+  {
+    "topic": "Getaran",
+    "q": "[IPA-SMP7-S1] Frekuensi adalah …",
+    "options": [
+      "Waktu satu getaran",
+      "Jumlah getaran per detik",
+      "Panjang gelombang saja",
+      "Amplitudo saja"
+    ],
+    "answer": 1,
+    "explain": "Getaran/detik.",
+    "time_sec": 29,
+    "id": 7
+  },
+  {
+    "topic": "Cahaya",
+    "q": "[IPA-SMP7-S1] Cahaya merambat …",
+    "options": [
+      "Hanya dalam air",
+      "Lurus dalam medium homogen",
+      "Selalu membelok tanpa sebab",
+      "Hanya di gelap"
+    ],
+    "answer": 1,
+    "explain": "Lurus.",
+    "time_sec": 30,
+    "id": 8
+  },
+  {
+    "topic": "Sistem organ",
+    "q": "[IPA-SMP7-S1] Organ utama sistem pernapasan manusia …",
+    "options": [
+      "Jantung",
+      "Paru-paru",
+      "Ginjal",
+      "Hati"
+    ],
+    "answer": 1,
+    "explain": "Paru-paru.",
+    "time_sec": 24,
+    "id": 9
+  },
+  {
+    "topic": "Ekologi",
+    "q": "[IPA-SMP7-S1] Produsen dalam ekosistem …",
+    "options": [
+      "Karnivora",
+      "Tumbuhan berfotosintesis",
+      "Consumer puncak",
+      "Detritivor saja"
+    ],
+    "answer": 1,
+    "explain": "Produsen.",
+    "time_sec": 29,
+    "id": 10
+  },
+  {
+    "topic": "Kalor",
+    "q": "[IPA-SMP7-S1] Kalor jenis berkaitan dengan …",
+    "options": [
+      "Warna benda saja",
+      "Energi untuk ubah suhu tiap satuan massa",
+      "Hanya titik didih",
+      "Hanya massa jenis"
+    ],
+    "answer": 1,
+    "explain": "Kalor jenis.",
+    "time_sec": 33,
+    "id": 11
+  },
+  {
+    "topic": "Asam basa",
+    "q": "[IPA-SMP7-S1] Larutan dengan pH 3 bersifat …",
+    "options": [
+      "Netral",
+      "Asam",
+      "Basa",
+      "Garam murni wajib"
+    ],
+    "answer": 1,
+    "explain": "Asam.",
+    "time_sec": 22,
+    "id": 12
+  },
+  {
+    "topic": "Gerak",
+    "q": "[IPA-SMP7-S1] Benda diam relatif terhadap acuan berarti …",
+    "options": [
+      "Mutlak tanpa acuan",
+      "Kedudukan tetap terhadap acuan",
+      "Selalu bergerak",
+      "Tak berenergi"
+    ],
+    "answer": 1,
+    "explain": "Relatif acuan.",
+    "time_sec": 34,
+    "id": 13
+  },
+  {
+    "topic": "Magnet",
+    "q": "[IPA-SMP7-S1] Medan magnet paling kuat di …",
+    "options": [
+      "Tengah batang homogen ideal",
+      "Kutub-kutub magnet",
+      "Di luar jauh tak berhingga",
+      "Di udara saja"
+    ],
+    "answer": 1,
+    "explain": "Kutub.",
+    "time_sec": 30,
+    "id": 14
+  },
+  {
+    "topic": "Biotech",
+    "q": "[IPA-SMP7-S1] Contoh bioteknologi konvensional …",
+    "options": [
+      "Sunting gen CRISPR saja",
+      "Pembuatan yogurt/tempe",
+      "Reaktor fusi",
+      "Chip AI"
+    ],
+    "answer": 1,
+    "explain": "Fermentasi.",
+    "time_sec": 27,
+    "id": 15
+  },
+  {
+    "topic": "Pencemaran",
+    "q": "[IPA-SMP7-S1] Efek rumah kaca berlebih terkait …",
+    "options": [
+      "O₂ berlebih",
+      "Gas rumah kaca menahan panas",
+      "Hanya hujan asam lokal",
+      "Hanya sampah organik"
+    ],
+    "answer": 1,
+    "explain": "GRK.",
+    "time_sec": 33,
+    "id": 16
+  },
+  {
+    "topic": "Genetika",
+    "q": "[IPA-SMP7-S1] Pembawa sifat keturunan …",
+    "options": [
+      "Enzim pencernaan saja",
+      "Gen/DNA",
+      "Hormon pertumbuhan saja",
+      "Vitamin"
+    ],
+    "answer": 1,
+    "explain": "Gen.",
+    "time_sec": 27,
+    "id": 17
+  },
+  {
+    "topic": "Tekanan",
+    "q": "[IPA-SMP7-S1] Tekanan zat cair bertambah jika …",
+    "options": [
+      "Kedalaman bertambah",
+      "Kedalaman berkurang",
+      "Massa jenis nol",
+      "Gaya absolut nol"
+    ],
+    "answer": 0,
+    "explain": "ρgh.",
+    "time_sec": 30,
+    "id": 18
+  },
+  {
+    "topic": "Optik",
+    "q": "[IPA-SMP7-S1] Lensa cembung pada mata digunakan untuk …",
+    "options": [
+      "Rabun jauh koreksi umum",
+      "Rabun dekat (hipermetropi) koreksi umum",
+      "Buta warna",
+      "Radang"
+    ],
+    "answer": 1,
+    "explain": "Hipermetropi+cembung.",
+    "time_sec": 34,
+    "id": 19
+  },
+  {
+    "topic": "Metabolisme",
+    "q": "[IPA-SMP7-S1] Proses penguraian zat makanan untuk energi …",
+    "options": [
+      "Anabolisme murni",
+      "Katabolisme",
+      "Fotosintesis tumbuhan saja",
+      "Transpirasi"
+    ],
+    "answer": 1,
+    "explain": "Katabolisme.",
+    "time_sec": 33,
+    "id": 20
+  },
+  {
+    "topic": "Unsur",
+    "q": "[IPA-SMP7-S1] Lambang unsur oksigen …",
+    "options": [
+      "Ox",
+      "O",
+      "Og",
+      "Om"
+    ],
+    "answer": 1,
+    "explain": "O.",
+    "time_sec": 17,
+    "id": 21
+  },
+  {
+    "topic": "Hukum Newton",
+    "q": "[IPA-SMP7-S1] Benda cenderung mempertahankan keadaan geraknya terkait …",
+    "options": [
+      "Newton I",
+      "Newton gravitasi saja",
+      "Ohm",
+      "Archimedes saja"
+    ],
+    "answer": 0,
+    "explain": "Inersia.",
+    "time_sec": 30,
+    "id": 22
+  },
+  {
+    "topic": "Ekosistem",
+    "q": "[IPA-SMP7-S1] Hubungan saling menguntungkan dua spesies …",
+    "options": [
+      "Parasitisme",
+      "Mutualisme",
+      "Komensalisme satu pihak",
+      "Predasi"
+    ],
+    "answer": 1,
+    "explain": "Mutualisme.",
+    "time_sec": 29,
+    "id": 23
+  },
+  {
+    "topic": "Getaran gelombang",
+    "q": "[IPA-SMP7-S1] Amplitudo adalah …",
+    "options": [
+      "Jarak antar puncak",
+      "Simpangan maksimum",
+      "Frekuensi",
+      "Periode saja"
+    ],
+    "answer": 1,
+    "explain": "Simpangan max.",
+    "time_sec": 25,
+    "id": 24
+  },
+  {
+    "topic": "Kesehatan",
+    "q": "[IPA-SMP7-S1] Vektor demam berdarah …",
+    "options": [
+      "Lalat rumah",
+      "Nyamuk Aedes",
+      "Kecoa",
+      "Tungau debu saja"
+    ],
+    "answer": 1,
+    "explain": "Aedes.",
+    "time_sec": 23,
+    "id": 25
+  }
+]

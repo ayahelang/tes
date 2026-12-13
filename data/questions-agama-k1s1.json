@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Akhlak",
+    "q": "[AgamaBP-1-1] Berbicara jujur meski sulit termasuk …",
+    "options": [
+      "Akhlak tercela",
+      "Akhlak terpuji",
+      "Tidak penting",
+      "Tipu muslihat"
+    ],
+    "answer": 1,
+    "explain": "Terpuji.",
+    "time_sec": 29,
+    "id": 1
+  },
+  {
+    "topic": "Ibadah",
+    "q": "[AgamaBP-1-1] Melaksanakan ibadah sesuai keyakinan dengan khusyuk menunjukkan …",
+    "options": [
+      "Ketaatan",
+      "Pembangkangan",
+      "Acuh",
+      "Riya wajib"
+    ],
+    "answer": 0,
+    "explain": "Taat.",
+    "time_sec": 30,
+    "id": 2
+  },
+  {
+    "topic": "Toleransi",
+    "q": "[AgamaBP-1-1] Menghormati teman berbeda agama adalah …",
+    "options": [
+      "Toleransi",
+      "Perpecahan",
+      "Paksaan",
+      "Olokan"
+    ],
+    "answer": 0,
+    "explain": "Toleransi.",
+    "time_sec": 27,
+    "id": 3
+  },
+  {
+    "topic": "Kebersihan",
+    "q": "[AgamaBP-1-1] Menjaga kebersihan diri dan lingkungan termasuk bagian dari …",
+    "options": [
+      "Iman yang diwujudkan",
+      "Meninggalkan ajaran",
+      "Hal sepele tanpa nilai",
+      "Menghindari ibadah"
+    ],
+    "answer": 0,
+    "explain": "Nilai kebersihan.",
+    "time_sec": 38,
+    "id": 4
+  },
+  {
+    "topic": "Orang tua",
+    "q": "[AgamaBP-1-1] Berbakti kepada orang tua dengan cara …",
+    "options": [
+      "Membantah kasar",
+      "Berkata sopan dan membantu",
+      "Mengabaikan",
+      "Meminta terus tanpa usaha"
+    ],
+    "answer": 1,
+    "explain": "Sopan & membantu.",
+    "time_sec": 34,
+    "id": 5
+  },
+  {
+    "topic": "Jujur",
+    "q": "[AgamaBP-1-1] Mengakui kesalahan saat berbuat salah adalah bentuk …",
+    "options": [
+      "Keberanian moral/kejujuran",
+      "Menutupi dosa dengan dusta",
+      "Menyalahkan teman",
+      "Kabur"
+    ],
+    "answer": 0,
+    "explain": "Jujur.",
+    "time_sec": 36,
+    "id": 6
+  },
+  {
+    "topic": "Bersyukur",
+    "q": "[AgamaBP-1-1] Mengucap syukur saat menerima nikmat termasuk …",
+    "options": [
+      "Kikir",
+      "Bersyukur",
+      "Hasad",
+      "Takabur"
+    ],
+    "answer": 1,
+    "explain": "Syukur.",
+    "time_sec": 25,
+    "id": 7
+  },
+  {
+    "topic": "Tolong-menolong",
+    "q": "[AgamaBP-1-1] Membantu teman yang jatuh di halaman sekolah …",
+    "options": [
+      "Tidak perlu",
+      "Perbuatan baik",
+      "Mengolok dulu",
+      "Merekam untuk konten saja"
+    ],
+    "answer": 1,
+    "explain": "Tolong-menolong.",
+    "time_sec": 32,
+    "id": 8
+  },
+  {
+    "topic": "Menjaga lisan",
+    "q": "[AgamaBP-1-1] Menghindari ghibah dan kata kasar termasuk …",
+    "options": [
+      "Menjaga lisan",
+      "Kebebasan tanpa batas",
+      "Prestasi akademik saja",
+      "Olahraga"
+    ],
+    "answer": 0,
+    "explain": "Adab bicara.",
+    "time_sec": 33,
+    "id": 9
+  },
+  {
+    "topic": "Janji",
+    "q": "[AgamaBP-1-1] Menepati janji yang sudah diucapkan menunjukkan …",
+    "options": [
+      "Amanah",
+      "Khianat",
+      "Lupa sengaja",
+      "Bercanda terus"
+    ],
+    "answer": 0,
+    "explain": "Amanah.",
+    "time_sec": 28,
+    "id": 10
+  },
+  {
+    "topic": "Belajar",
+    "q": "[AgamaBP-1-1] Menuntut ilmu dengan sungguh-sungguh termasuk …",
+    "options": [
+      "Perbuatan terpuji",
+      "Membuang waktu",
+      "Riya saja",
+      "Menghindari ibadah"
+    ],
+    "answer": 0,
+    "explain": "Terpuji.",
+    "time_sec": 30,
+    "id": 11
+  },
+  {
+    "topic": "Rendah hati",
+    "q": "[AgamaBP-1-1] Tidak menyombongkan nilai ujian di depan teman yang kesulitan …",
+    "options": [
+      "Sombong",
+      "Rendah hati dan empati",
+      "Hasad",
+      "Pamer"
+    ],
+    "answer": 1,
+    "explain": "Tawadhu/empati.",
+    "time_sec": 30,
+    "id": 12
+  },
+  {
+    "topic": "Berbagi",
+    "q": "[AgamaBP-1-1] Berbagi bekal kepada teman yang tidak membawa termasuk …",
+    "options": [
+      "Kikir",
+      "Dermawan/kepedulian",
+      "Pamer wajib",
+      "Transaksi"
+    ],
+    "answer": 1,
+    "explain": "Berbagi.",
+    "time_sec": 30,
+    "id": 13
+  },
+  {
+    "topic": "Sabar",
+    "q": "[AgamaBP-1-1] Tetap tenang saat antre panjang di UKS menunjukkan …",
+    "options": [
+      "Sabar",
+      "Marah",
+      "Menyerah total",
+      "Menyalip"
+    ],
+    "answer": 0,
+    "explain": "Sabar.",
+    "time_sec": 26,
+    "id": 14
+  },
+  {
+    "topic": "Doa",
+    "q": "[AgamaBP-1-1] Berdoa sesuai keyakinan sebelum berusaha termasuk …",
+    "options": [
+      "Pasrah tanpa usaha",
+      "Ikhtiar spiritual",
+      "Menghindari belajar",
+      "Takhayul wajib"
+    ],
+    "answer": 1,
+    "explain": "Doa + usaha.",
+    "time_sec": 34,
+    "id": 15
+  },
+  {
+    "topic": "Lingkungan",
+    "q": "[AgamaBP-1-1] Tidak merusak tanaman di halaman sekolah termasuk …",
+    "options": [
+      "Menjaga ciptaan/amanah lingkungan",
+      "Hak merusak",
+      "Prestasi otomatis",
+      "Tidak terkait nilai"
+    ],
+    "answer": 0,
+    "explain": "Jaga lingkungan.",
+    "time_sec": 36,
+    "id": 16
+  },
+  {
+    "topic": "Memaafkan",
+    "q": "[AgamaBP-1-1] Memaafkan teman yang meminta maaf tulus …",
+    "options": [
+      "Dendam",
+      "Pemaaf",
+      "Membalas lebih kasar",
+      "Mengancam"
+    ],
+    "answer": 1,
+    "explain": "Pemaaf.",
+    "time_sec": 25,
+    "id": 17
+  },
+  {
+    "topic": "Waktu",
+    "q": "[AgamaBP-1-1] Menggunakan waktu luang untuk hal bermanfaat …",
+    "options": [
+      "Menunda terus",
+      "Disiplin waktu",
+      "Membuang waktu",
+      "Mengganggu orang"
+    ],
+    "answer": 1,
+    "explain": "Disiplin.",
+    "time_sec": 29,
+    "id": 18
+  },
+  {
+    "topic": "Adab",
+    "q": "[AgamaBP-1-1] Mengucapkan salam/sapaan sopan saat masuk ruangan …",
+    "options": [
+      "Adab",
+      "Tidak sopan",
+      "Pemborosan kata",
+      "Larangan"
+    ],
+    "answer": 0,
+    "explain": "Adab.",
+    "time_sec": 28,
+    "id": 19
+  },
+  {
+    "topic": "Kebohongan",
+    "q": "[AgamaBP-1-1] Berbohong agar tidak dimarahi cenderung …",
+    "options": [
+      "Menyelesaikan masalah",
+      "Menambah masalah kepercayaan",
+      "Wajib dilakukan",
+      "Tidak berpengaruh"
+    ],
+    "answer": 1,
+    "explain": "Rusak percaya.",
+    "time_sec": 35,
+    "id": 20
+  },
+  {
+    "topic": "Kebersamaan",
+    "q": "[AgamaBP-1-1] Bermain tanpa membedakan status ekonomi teman …",
+    "options": [
+      "Diskriminasi",
+      "Persaudaraan",
+      "Ripisah",
+      "Eksklusif"
+    ],
+    "answer": 1,
+    "explain": "Persaudaraan.",
+    "time_sec": 28,
+    "id": 21
+  },
+  {
+    "topic": "Tanggung jawab",
+    "q": "[AgamaBP-1-1] Menyelesaikan piket kelas sesuai jadwal …",
+    "options": [
+      "Menghindari tugas",
+      "Tanggung jawab",
+      "Menyalahkan jadwal",
+      "Minta diganti terus tanpa alasan"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab.",
+    "time_sec": 34,
+    "id": 22
+  },
+  {
+    "topic": "Contoh baik",
+    "q": "[AgamaBP-1-1] Memberi contoh antri rapi kepada adik kelas …",
+    "options": [
+      "Tidak berguna",
+      "Keteladanan",
+      "Pamer",
+      "Mengatur orang"
+    ],
+    "answer": 1,
+    "explain": "Teladan.",
+    "time_sec": 29,
+    "id": 23
+  },
+  {
+    "topic": "Niat",
+    "q": "[AgamaBP-1-1] Berbuat baik karena ingin tulus, bukan hanya dipuji, menekankan …",
+    "options": [
+      "Riya",
+      "Keikhlasan",
+      "Pamer",
+      "Transaksi sosial saja"
+    ],
+    "answer": 1,
+    "explain": "Ikhlas.",
+    "time_sec": 30,
+    "id": 24
+  },
+  {
+    "topic": "Kedamaian",
+    "q": "[AgamaBP-1-1] Menyelesaikan salah paham dengan bicara baik …",
+    "options": [
+      "Konflik berlanjut",
+      "Perdamaian",
+      "Fitnah",
+      "Boikot"
+    ],
+    "answer": 1,
+    "explain": "Damai.",
+    "time_sec": 26,
+    "id": 25
+  }
+]

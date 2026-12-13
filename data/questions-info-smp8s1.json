@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Komputer",
+    "q": "[Tik-SMP8-S1] CPU berfungsi sebagai …",
+    "options": [
+      "Penyimpan abadi saja",
+      "Otak pemroses data",
+      "Layar tampilan",
+      "Kabel jaringan saja"
+    ],
+    "answer": 1,
+    "explain": "Pemroses.",
+    "time_sec": 29,
+    "id": 1
+  },
+  {
+    "topic": "Input",
+    "q": "[Tik-SMP8-S1] Contoh perangkat input …",
+    "options": [
+      "Monitor",
+      "Keyboard",
+      "Speaker",
+      "Proyektor saja"
+    ],
+    "answer": 1,
+    "explain": "Keyboard.",
+    "time_sec": 21,
+    "id": 2
+  },
+  {
+    "topic": "Output",
+    "q": "[Tik-SMP8-S1] Printer termasuk perangkat …",
+    "options": [
+      "Input murni",
+      "Output",
+      "Prosesor",
+      "Storage primer CPU"
+    ],
+    "answer": 1,
+    "explain": "Output.",
+    "time_sec": 23,
+    "id": 3
+  },
+  {
+    "topic": "Storage",
+    "q": "[Tik-SMP8-S1] Menyimpan file secara permanen relatif memakai …",
+    "options": [
+      "RAM saja",
+      "SSD/HDD",
+      "Cache CPU hanya",
+      "Register saja"
+    ],
+    "answer": 1,
+    "explain": "Storage sekunder.",
+    "time_sec": 27,
+    "id": 4
+  },
+  {
+    "topic": "OS",
+    "q": "[Tik-SMP8-S1] Windows dan Linux adalah contoh …",
+    "options": [
+      "Aplikasi gambar saja",
+      "Sistem operasi",
+      "Perangkat keras",
+      "Virus"
+    ],
+    "answer": 1,
+    "explain": "OS.",
+    "time_sec": 27,
+    "id": 5
+  },
+  {
+    "topic": "File",
+    "q": "[Tik-SMP8-S1] Ekstensi .jpg biasanya untuk …",
+    "options": [
+      "Dokumen teks murni",
+      "Gambar",
+      "Audio wajib",
+      "Program exe"
+    ],
+    "answer": 1,
+    "explain": "Gambar.",
+    "time_sec": 23,
+    "id": 6
+  },
+  {
+    "topic": "Internet",
+    "q": "[Tik-SMP8-S1] Browser digunakan untuk …",
+    "options": [
+      "Memasak",
+      "Mengakses halaman web",
+      "Mencetak hanya offline",
+      "Mengganti CPU"
+    ],
+    "answer": 1,
+    "explain": "Web.",
+    "time_sec": 27,
+    "id": 7
+  },
+  {
+    "topic": "Keamanan",
+    "q": "[Tik-SMP8-S1] Password yang kuat biasanya …",
+    "options": [
+      "Nama sendiri saja",
+      "Kombinasi huruf angka simbol relatif panjang",
+      "123456",
+      "Tanggal lahir saja"
+    ],
+    "answer": 1,
+    "explain": "Kompleks.",
+    "time_sec": 30,
+    "id": 8
+  },
+  {
+    "topic": "Algoritma",
+    "q": "[Tik-SMP8-S1] Algoritma adalah …",
+    "options": [
+      "Virus",
+      "Langkah sistematis menyelesaikan masalah",
+      "Hardware",
+      "Kabel"
+    ],
+    "answer": 1,
+    "explain": "Langkah sistematis.",
+    "time_sec": 25,
+    "id": 9
+  },
+  {
+    "topic": "Flowchart",
+    "q": "[Tik-SMP8-S1] Lambang jajaran genjang pada flowchart sering untuk …",
+    "options": [
+      "Keputusan",
+      "Input/output",
+      "Terminal saja",
+      "Proses aritmetika saja"
+    ],
+    "answer": 1,
+    "explain": "I/O.",
+    "time_sec": 30,
+    "id": 10
+  },
+  {
+    "topic": "Jaringan",
+    "q": "[Tik-SMP8-S1] LAN mencakup area …",
+    "options": [
+      "Global seluruh dunia wajib",
+      "Lokal terbatas",
+      "Antarplanet",
+      "Hanya satelit"
+    ],
+    "answer": 1,
+    "explain": "Lokal.",
+    "time_sec": 26,
+    "id": 11
+  },
+  {
+    "topic": "Data",
+    "q": "[Tik-SMP8-S1] Bit adalah …",
+    "options": [
+      "8 byte",
+      "Satuan data biner terkecil",
+      "Folder",
+      "Domain"
+    ],
+    "answer": 1,
+    "explain": "Bit.",
+    "time_sec": 20,
+    "id": 12
+  },
+  {
+    "topic": "Byte",
+    "q": "[Tik-SMP8-S1] 1 byte = … bit",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "answer": 2,
+    "explain": "8.",
+    "time_sec": 13,
+    "id": 13
+  },
+  {
+    "topic": "Etika",
+    "q": "[Tik-SMP8-S1] Menyalin karya orang tanpa izin di internet termasuk …",
+    "options": [
+      "Fair use selalu",
+      "Pelanggaran hak cipta/plagiarisme",
+      "Wajib belajar",
+      "Bukan masalah"
+    ],
+    "answer": 1,
+    "explain": "Plagiarisme.",
+    "time_sec": 35,
+    "id": 14
+  },
+  {
+    "topic": "Backup",
+    "q": "[Tik-SMP8-S1] Menyalin data penting ke lokasi lain disebut …",
+    "options": [
+      "Delete",
+      "Backup",
+      "Format disk wajib",
+      "Defrag saja"
+    ],
+    "answer": 1,
+    "explain": "Backup.",
+    "time_sec": 26,
+    "id": 15
+  },
+  {
+    "topic": "Search",
+    "q": "[Tik-SMP8-S1] Kata kunci spesifik membantu …",
+    "options": [
+      "Hasil lebih relevan",
+      "Hasil lebih acak",
+      "Menghapus internet",
+      "Mematikan WiFi"
+    ],
+    "answer": 0,
+    "explain": "Relevan.",
+    "time_sec": 29,
+    "id": 16
+  },
+  {
+    "topic": "Spreadsheet",
+    "q": "[Tik-SMP8-S1] Rumus penjumlahan di spreadsheet biasanya dimulai …",
+    "options": [
+      "#",
+      "=",
+      "@",
+      "//"
+    ],
+    "answer": 1,
+    "explain": "=.",
+    "time_sec": 21,
+    "id": 17
+  },
+  {
+    "topic": "Presentasi",
+    "q": "[Tik-SMP8-S1] Slide yang baik sebaiknya …",
+    "options": [
+      "Teks sangat padat tanpa hierarki",
+      "Ringkas, terbaca, fokus pesan",
+      "Animasi berlebihan wajib",
+      "Font 6pt"
+    ],
+    "answer": 1,
+    "explain": "Jelas.",
+    "time_sec": 30,
+    "id": 18
+  },
+  {
+    "topic": "AI",
+    "q": "[Tik-SMP8-S1] AI sebaiknya digunakan sebagai …",
+    "options": [
+      "Pengganti total berpikir kritis",
+      "Alat bantu yang tetap diverifikasi manusia",
+      "Sumber rahasia tanpa cek",
+      "Penghapus etika"
+    ],
+    "answer": 1,
+    "explain": "Asisten+verifikasi.",
+    "time_sec": 38,
+    "id": 19
+  },
+  {
+    "topic": "Coding",
+    "q": "[Tik-SMP8-S1] Bug dalam program berarti …",
+    "options": [
+      "Fitur rahasia",
+      "Kesalahan yang perlu diperbaiki",
+      "Hardware baru",
+      "Domain expired"
+    ],
+    "answer": 1,
+    "explain": "Error.",
+    "time_sec": 29,
+    "id": 20
+  },
+  {
+    "topic": "Cloud",
+    "q": "[Tik-SMP8-S1] Menyimpan file di cloud berarti …",
+    "options": [
+      "Hanya di RAM laptop",
+      "Di server daring yang dapat diakses internet",
+      "Di printer",
+      "Di CPU cache saja"
+    ],
+    "answer": 1,
+    "explain": "Cloud.",
+    "time_sec": 31,
+    "id": 21
+  },
+  {
+    "topic": "Privasi",
+    "q": "[Tik-SMP8-S1] Membagikan data pribadi ke sembarang formulir berisiko …",
+    "options": [
+      "Tidak ada",
+      "Penyalahgunaan data",
+      "Mempercepat WiFi",
+      "Membersihkan virus otomatis"
+    ],
+    "answer": 1,
+    "explain": "Risiko privasi.",
+    "time_sec": 36,
+    "id": 22
+  },
+  {
+    "topic": "URL",
+    "q": "[Tik-SMP8-S1] https pada URL menandakan …",
+    "options": [
+      "Tidak aman",
+      "Koneksi terenkripsi relatif lebih aman",
+      "File lokal",
+      "Email saja"
+    ],
+    "answer": 1,
+    "explain": "HTTPS aman.",
+    "time_sec": 28,
+    "id": 23
+  },
+  {
+    "topic": "Pseudocode",
+    "q": "[Tik-SMP8-S1] Pseudocode digunakan untuk …",
+    "options": [
+      "Mengganti listrik",
+      "Merancang logika program sebelum coding",
+      "Mencetak hardware",
+      "Menghapus OS"
+    ],
+    "answer": 1,
+    "explain": "Rancang logika.",
+    "time_sec": 31,
+    "id": 24
+  },
+  {
+    "topic": "Kolaborasi",
+    "q": "[Tik-SMP8-S1] Dokumen bersama daring memudahkan …",
+    "options": [
+      "Isolasi",
+      "Kolaborasi real-time",
+      "Menghindari internet",
+      "Menyalin tanpa jejak selalu legal"
+    ],
+    "answer": 1,
+    "explain": "Kolaborasi.",
+    "time_sec": 34,
+    "id": 25
+  }
+]

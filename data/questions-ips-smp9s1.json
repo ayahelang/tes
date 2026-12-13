@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Lokasi",
+    "q": "[IPS-SMP9-S1] Indonesia dilalui garis khatulistiwa sehingga …",
+    "options": [
+      "Musim salju panjang",
+      "Iklim tropis dominan",
+      "Gurun pasir luas",
+      "Tundra"
+    ],
+    "answer": 1,
+    "explain": "Tropis.",
+    "time_sec": 30,
+    "id": 1
+  },
+  {
+    "topic": "Peta",
+    "q": "[IPS-SMP9-S1] Petunjuk arah pada peta biasanya …",
+    "options": [
+      "Skala numerik saja",
+      "Mata angin",
+      "Legenda warna saja",
+      "Koordinat wajib tanpa arah"
+    ],
+    "answer": 1,
+    "explain": "Mata angin.",
+    "time_sec": 32,
+    "id": 2
+  },
+  {
+    "topic": "Penduduk",
+    "q": "[IPS-SMP9-S1] Urbanisasi adalah …",
+    "options": [
+      "Pindah desa ke kota",
+      "Pindah kota ke desa",
+      "Migrasi internasional saja",
+      "Sensus"
+    ],
+    "answer": 0,
+    "explain": "Desa→kota.",
+    "time_sec": 29,
+    "id": 3
+  },
+  {
+    "topic": "Ekonomi",
+    "q": "[IPS-SMP9-S1] Kegiatan memproduksi barang disebut …",
+    "options": [
+      "Konsumsi",
+      "Produksi",
+      "Distribusi saja",
+      "Spekulasi"
+    ],
+    "answer": 1,
+    "explain": "Produksi.",
+    "time_sec": 25,
+    "id": 4
+  },
+  {
+    "topic": "Sejarah",
+    "q": "[IPS-SMP9-S1] Proklamasi Kemerdekaan Indonesia dibacakan tahun …",
+    "options": [
+      "1944",
+      "1945",
+      "1946",
+      "1950"
+    ],
+    "answer": 1,
+    "explain": "1945.",
+    "time_sec": 22,
+    "id": 5
+  },
+  {
+    "topic": "Budaya",
+    "q": "[IPS-SMP9-S1] Bhineka Tunggal Ika berarti …",
+    "options": [
+      "Seragam total",
+      "Berbeda-beda tetap satu",
+      "Satu suku saja",
+      "Anti perbedaan"
+    ],
+    "answer": 1,
+    "explain": "Berbeda tetap satu.",
+    "time_sec": 29,
+    "id": 6
+  },
+  {
+    "topic": "Interaksi",
+    "q": "[IPS-SMP9-S1] Interaksi sosial dasar yang bersifat positif …",
+    "options": [
+      "Konflik kekerasan",
+      "Kerja sama",
+      "Persaingan curang",
+      "Boikot tanpa sebab"
+    ],
+    "answer": 1,
+    "explain": "Kerja sama.",
+    "time_sec": 30,
+    "id": 7
+  },
+  {
+    "topic": "Sumber daya",
+    "q": "[IPS-SMP9-S1] Minyak bumi tergolong SDA …",
+    "options": [
+      "Terbarukan cepat",
+      "Tidak terbarukan",
+      "Hayati murni",
+      "Tak terbatas"
+    ],
+    "answer": 1,
+    "explain": "Non-renewable.",
+    "time_sec": 26,
+    "id": 8
+  },
+  {
+    "topic": "Demokrasi",
+    "q": "[IPS-SMP9-S1] Pemilu adalah wujud …",
+    "options": [
+      "Otokrasi",
+      "Demokrasi",
+      "Monarki absolut",
+      "Anarki"
+    ],
+    "answer": 1,
+    "explain": "Demokrasi.",
+    "time_sec": 24,
+    "id": 9
+  },
+  {
+    "topic": "Globalisasi",
+    "q": "[IPS-SMP9-S1] Dampak positif globalisasi …",
+    "options": [
+      "Hilangnya semua budaya lokal wajib",
+      "Pertukaran ilmu dan teknologi",
+      "Isolasi total",
+      "Larangan internet"
+    ],
+    "answer": 1,
+    "explain": "Tukar ilmu.",
+    "time_sec": 35,
+    "id": 10
+  },
+  {
+    "topic": "Geografi",
+    "q": "[IPS-SMP9-S1] Gempa bumi di Indonesia sering terkait …",
+    "options": [
+      "Dataran es",
+      "Lempeng tektonik aktif",
+      "Gurun Sahara",
+      "Kutub"
+    ],
+    "answer": 1,
+    "explain": "Lempeng aktif.",
+    "time_sec": 27,
+    "id": 11
+  },
+  {
+    "topic": "Ekonomi rumah",
+    "q": "[IPS-SMP9-S1] Menabung termasuk …",
+    "options": [
+      "Konsumsi berlebih",
+      "Pengelolaan keuangan bijak",
+      "Pemborosan",
+      "Utang konsumtif"
+    ],
+    "answer": 1,
+    "explain": "Bijak.",
+    "time_sec": 26,
+    "id": 12
+  },
+  {
+    "topic": "Kolonial",
+    "q": "[IPS-SMP9-S1] VOC datang ke Nusantara terutama untuk …",
+    "options": [
+      "Olahraga",
+      "Rempah dan perdagangan",
+      "Pariwisata modern",
+      "Film"
+    ],
+    "answer": 1,
+    "explain": "Rempah.",
+    "time_sec": 28,
+    "id": 13
+  },
+  {
+    "topic": "Norma",
+    "q": "[IPS-SMP9-S1] Hukum tertulis resmi negara termasuk …",
+    "options": [
+      "Kebiasaan semata",
+      "Norma hukum",
+      "Fashion",
+      "Gossip"
+    ],
+    "answer": 1,
+    "explain": "Hukum.",
+    "time_sec": 25,
+    "id": 14
+  },
+  {
+    "topic": "Peta konsep",
+    "q": "[IPS-SMP9-S1] Skala 1:50.000 berarti 1 cm pada peta = … di lapangan",
+    "options": [
+      "50 m",
+      "500 m",
+      "5 km",
+      "50 km"
+    ],
+    "answer": 1,
+    "explain": "500 m.",
+    "time_sec": 19,
+    "id": 15
+  },
+  {
+    "topic": "Mobilitas",
+    "q": "[IPS-SMP9-S1] Migrasi permanen antarprovinsi disebut …",
+    "options": [
+      "Komuter harian",
+      "Transmigrasi/migrasi internal",
+      "Turisme singkat",
+      "Mudik sesaat"
+    ],
+    "answer": 1,
+    "explain": "Migrasi.",
+    "time_sec": 31,
+    "id": 16
+  },
+  {
+    "topic": "Pasar",
+    "q": "[IPS-SMP9-S1] Tempat bertemunya permintaan dan penawaran …",
+    "options": [
+      "Pabrik saja",
+      "Pasar",
+      "Gudang saja",
+      "Kantor pajak saja"
+    ],
+    "answer": 1,
+    "explain": "Pasar.",
+    "time_sec": 27,
+    "id": 17
+  },
+  {
+    "topic": "Hak asasi",
+    "q": "[IPS-SMP9-S1] Hak hidup termasuk …",
+    "options": [
+      "Hak yang bisa dihapus sembarangan",
+      "HAM",
+      "Hak istimewa kaya saja",
+      "Bukan hak"
+    ],
+    "answer": 1,
+    "explain": "HAM.",
+    "time_sec": 27,
+    "id": 18
+  },
+  {
+    "topic": "Lingkungan sosial",
+    "q": "[IPS-SMP9-S1] Keluarga termasuk kelompok sosial …",
+    "options": [
+      "Sekunder formal besar",
+      "Primer",
+      "Anonim massal",
+      "Virtual saja wajib"
+    ],
+    "answer": 1,
+    "explain": "Primer.",
+    "time_sec": 27,
+    "id": 19
+  },
+  {
+    "topic": "Perubahan sosial",
+    "q": "[IPS-SMP9-S1] Masuknya internet mengubah pola komunikasi. Ini contoh …",
+    "options": [
+      "Stagnasi",
+      "Perubahan sosial",
+      "Isolasi abadi",
+      "Anti perubahan"
+    ],
+    "answer": 1,
+    "explain": "Perubahan sosial.",
+    "time_sec": 33,
+    "id": 20
+  },
+  {
+    "topic": "Wilayah",
+    "q": "[IPS-SMP9-S1] Negara kepulauan menghadapi tantangan …",
+    "options": [
+      "Tidak ada laut",
+      "Konektivitas antarpulau",
+      "Gurun luas saja",
+      "Salju abadi"
+    ],
+    "answer": 1,
+    "explain": "Konektivitas.",
+    "time_sec": 30,
+    "id": 21
+  },
+  {
+    "topic": "Sejarah lokal",
+    "q": "[IPS-SMP9-S1] Mempelajari sejarah lokal penting agar …",
+    "options": [
+      "Melupakan identitas",
+      "Mengenal akar dan nilai setempat",
+      "Menolak nasional",
+      "Menghapus data"
+    ],
+    "answer": 1,
+    "explain": "Identitas.",
+    "time_sec": 34,
+    "id": 22
+  },
+  {
+    "topic": "Ketenagakerjaan",
+    "q": "[IPS-SMP9-S1] Usia produktif yang bekerja termasuk …",
+    "options": [
+      "Pengangguran terbuka",
+      "Angkatan kerja terserap",
+      "Anak sekolah wajib kerja berat",
+      "Pensiunan saja"
+    ],
+    "answer": 1,
+    "explain": "Bekerja.",
+    "time_sec": 34,
+    "id": 23
+  },
+  {
+    "topic": "Konflik",
+    "q": "[IPS-SMP9-S1] Menyelesaikan konflik dengan mediasi termasuk …",
+    "options": [
+      "Kekerasan",
+      "Penyelesaian damai",
+      "Penghindaran abadi tanpa bicara",
+      "Dominasi sepihak"
+    ],
+    "answer": 1,
+    "explain": "Damai.",
+    "time_sec": 34,
+    "id": 24
+  },
+  {
+    "topic": "Keberlanjutan",
+    "q": "[IPS-SMP9-S1] Pembangunan yang memperhatikan generasi nanti disebut …",
+    "options": [
+      "Eksploitasi habis-habisan",
+      "Berkelanjutan",
+      "Spekulasi jangka pendek",
+      "Abai lingkungan"
+    ],
+    "answer": 1,
+    "explain": "Sustainable.",
+    "time_sec": 35,
+    "id": 25
+  }
+]
