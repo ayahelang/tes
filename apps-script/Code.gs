@@ -48,6 +48,7 @@ function bootstrapNewSpreadsheet_(ss) {
   ensureSheetHeaders_(ss, 'Questions', ['id', 'subject', 'topic', 'q', 'options_json', 'answer', 'explain', 'active', 'updated_at']);
   ensureSheetHeaders_(ss, 'Progress', ['user_id', 'subject_id', 'subject_name', 'label', 'pos', 'answered_count', 'payload_json', 'saved_at']);
   ensureSheetHeaders_(ss, 'QuestionRequests', ['id', 'user_id', 'name', 'kelas', 'semester', 'mapel', 'note', 'wa', 'status', 'created_at']);
+  ensureSheetHeaders_(ss, 'Visits', ['date', 'count', 'updated_at']);
   const cfg = ss.getSheetByName('Config');
   if (cfg.getLastRow() < 2) {
     cfg.appendRow(['paid_subjects', '[]', new Date().toISOString()]);
@@ -87,6 +88,7 @@ function ensureSheets() {
   ensureSheetHeaders_(ss, 'Questions', ['id', 'subject', 'topic', 'q', 'options_json', 'answer', 'explain', 'active', 'updated_at']);
   ensureSheetHeaders_(ss, 'Progress', ['user_id', 'subject_id', 'subject_name', 'label', 'pos', 'answered_count', 'payload_json', 'saved_at']);
   ensureSheetHeaders_(ss, 'QuestionRequests', ['id', 'user_id', 'name', 'kelas', 'semester', 'mapel', 'note', 'wa', 'status', 'created_at']);
+  ensureSheetHeaders_(ss, 'Visits', ['date', 'count', 'updated_at']);
   return ss;
 }
 
@@ -121,6 +123,8 @@ function normalizeAction_(raw) {
     login: 'login',
     updateprofile: 'updateProfile',
     submitscore: 'submitScore',
+    recordvisit: 'recordVisit',
+    getvisitstats: 'getVisitStats',
     submitquestionrequest: 'submitQuestionRequest',
     listquestionrequests: 'listQuestionRequests',
     markquestionrequestdone: 'markQuestionRequestDone',
@@ -184,6 +188,8 @@ function handle_(e, method) {
       case 'login':              return login_(body);
       case 'updateProfile':      return updateProfile_(body);
       case 'submitScore':        return submitScore_(body);
+      case 'recordVisit':         return recordVisit_(body);
+      case 'getVisitStats':       return getVisitStats_(body);
       case 'submitQuestionRequest': return submitQuestionRequest_(body);
       case 'listQuestionRequests': return listQuestionRequests_(body);
       case 'markQuestionRequestDone': return markQuestionRequestDone_(body);
@@ -1106,6 +1112,7 @@ function clearProgressCloud_(body) {
 function submitQuestionRequest_(body) {
   const ss = getSS();
   ensureSheetHeaders_(ss, 'QuestionRequests', ['id', 'user_id', 'name', 'kelas', 'semester', 'mapel', 'note', 'wa', 'status', 'created_at']);
+  ensureSheetHeaders_(ss, 'Visits', ['date', 'count', 'updated_at']);
   const sh = ss.getSheetByName('QuestionRequests');
   const id = Utilities.getUuid();
   const ts = nowISO();
@@ -1126,6 +1133,7 @@ function listQuestionRequests_(body) {
   if (deny) return deny;
   const ss = getSS();
   ensureSheetHeaders_(ss, 'QuestionRequests', ['id', 'user_id', 'name', 'kelas', 'semester', 'mapel', 'note', 'wa', 'status', 'created_at']);
+  ensureSheetHeaders_(ss, 'Visits', ['date', 'count', 'updated_at']);
   const sh = ss.getSheetByName('QuestionRequests');
   const data = sh.getDataRange().getValues();
   const rows = data.slice(1).map(r => ({
@@ -1160,5 +1168,83 @@ function markQuestionRequestDone_(body) {
     }
   }
   return jsonOut({ ok: false, error: 'Permintaan tidak ditemukan' });
+}
+
+
+/* ========== Visit counter (near real-time) ========== */
+function visitTodayKey_() {
+  return Utilities.formatDate(new Date(), Session.getScriptTimeZone() || 'Asia/Jakarta', 'yyyy-MM-dd');
+}
+function recordVisit_(body) {
+  const lock = LockService.getScriptLock();
+  try { lock.waitLock(5000); } catch (e) {}
+  try {
+    const ss = getSS();
+    ensureSheetHeaders_(ss, 'Visits', ['date', 'count', 'updated_at']);
+    const sh = ss.getSheetByName('Visits');
+    const today = visitTodayKey_();
+    const data = sh.getDataRange().getValues();
+    let todayCount = 1;
+    let total = 1;
+    let found = false;
+    for (let i = 1; i < data.length; i++) {
+      const d = String(data[i][0]);
+      const c = Number(data[i][1]) || 0;
+      if (d === today) {
+        todayCount = c + 1;
+        sh.getRange(i + 1, 2).setValue(todayCount);
+        sh.getRange(i + 1, 3).setValue(nowISO());
+        found = true;
+        total += c; // will recount below
+      } else {
+        total += c;
+      }
+    }
+    if (!found) {
+      sh.appendRow([today, 1, nowISO()]);
+      // recount total
+      total = 1;
+      for (let i = 1; i < data.length; i++) total += Number(data[i][1]) || 0;
+    } else {
+      total = 0;
+      const data2 = sh.getDataRange().getValues();
+      for (let i = 1; i < data2.length; i++) total += Number(data2[i][1]) || 0;
+      todayCount = 0;
+      for (let i = 1; i < data2.length; i++) {
+        if (String(data2[i][0]) === today) todayCount = Number(data2[i][1]) || 0;
+      }
+    }
+    // cache for fast reads
+    try {
+      CacheService.getScriptCache().put('visit_stats', JSON.stringify({ today: todayCount, total: total, date: today }), 30);
+    } catch (e) {}
+    return jsonOut({ ok: true, today: todayCount, total: total, date: today });
+  } finally {
+    try { lock.releaseLock(); } catch (e) {}
+  }
+}
+function getVisitStats_(body) {
+  try {
+    const cached = CacheService.getScriptCache().get('visit_stats');
+    if (cached) {
+      const o = JSON.parse(cached);
+      if (o && o.date === visitTodayKey_()) return jsonOut({ ok: true, today: o.today, total: o.total, cached: true });
+    }
+  } catch (e) {}
+  const ss = getSS();
+  ensureSheetHeaders_(ss, 'Visits', ['date', 'count', 'updated_at']);
+  const sh = ss.getSheetByName('Visits');
+  const data = sh.getDataRange().getValues();
+  const today = visitTodayKey_();
+  let todayCount = 0, total = 0;
+  for (let i = 1; i < data.length; i++) {
+    const c = Number(data[i][1]) || 0;
+    total += c;
+    if (String(data[i][0]) === today) todayCount = c;
+  }
+  try {
+    CacheService.getScriptCache().put('visit_stats', JSON.stringify({ today: todayCount, total: total, date: today }), 30);
+  } catch (e) {}
+  return jsonOut({ ok: true, today: todayCount, total: total, cached: false });
 }
 

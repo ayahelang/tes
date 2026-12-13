@@ -38,6 +38,41 @@ let sessionModeUsed = "";      // mode kecepatan yang dipakai di sesi ini
 
 const $ = id => document.getElementById(id);
 
+/* ========== Statistik kunjungan ========== */
+let visitStats = { today: 0, total: 0 };
+async function recordVisitOnce() {
+  try {
+    if (sessionStorage.getItem("pp_visit_recorded") === "1") return;
+    sessionStorage.setItem("pp_visit_recorded", "1");
+    const res = await api("recordVisit", { page: "home", app: "sd" });
+    if (res && res.ok) {
+      visitStats.today = Number(res.today) || 0;
+      visitStats.total = Number(res.total) || 0;
+      updateVisitsLabel();
+    }
+  } catch (e) {}
+}
+async function refreshVisitStats() {
+  try {
+    const res = await api("getVisitStats", {});
+    if (res && res.ok) {
+      visitStats.today = Number(res.today) || 0;
+      visitStats.total = Number(res.total) || 0;
+      updateVisitsLabel();
+    }
+  } catch (e) {}
+}
+function updateVisitsLabel() {
+  const lab = $("visitsLabel");
+  if (!lab) return;
+  if (!visitStats.total && !visitStats.today) {
+    lab.textContent = "Kunjungan …";
+    return;
+  }
+  lab.textContent = "Hari ini " + visitStats.today + " · Total " + visitStats.total;
+}
+
+
 async function api(action, body = {}) {
   if (!CONFIG.GAS_URL || CONFIG.GAS_URL.includes("YOUR_DEPLOYMENT")) {
     return { ok: false, offline: true, error: "Layanan sementara belum siap. Coba lagi nanti." };

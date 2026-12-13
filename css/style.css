@@ -2632,3 +2632,12 @@ footer {
   font-size: 12px;
   font-weight: 800;
 }
+
+.mode-panel .tg-btn.tg-info {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #334155;
+  text-decoration: none;
+}
+.mode-panel a.tg-btn { color: inherit; }
+.mode-panel .tg-btn.tg-info:hover { background: #e2e8f0; }
