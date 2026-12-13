@@ -1,7 +1,7 @@
 [
   {
     "topic": "Bilangan",
-    "q": "[MTK-SMP9-S2] Hasil dari −3 + 8 adalah …",
+    "q": "Hasil dari −3 + 8 adalah …",
     "options": [
       "−11",
       "5",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Pecahan",
-    "q": "[MTK-SMP9-S2] Hasil 2/3 + 1/6 …",
+    "q": "Hasil 2/3 + 1/6 …",
     "options": [
       "3/9",
       "5/6",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Desimal",
-    "q": "[MTK-SMP9-S2] 0,2 + 0,15 = …",
+    "q": "0,2 + 0,15 = …",
     "options": [
       "0,17",
       "0,35",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Persen",
-    "q": "[MTK-SMP9-S2] 20% dari 150 …",
+    "q": "20% dari 150 …",
     "options": [
       "20",
       "30",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "Aljabar",
-    "q": "[MTK-SMP9-S2] Sederhanakan 3x + 5x − 2x …",
+    "q": "Sederhanakan 3x + 5x − 2x …",
     "options": [
       "6x",
       "5x",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "Persamaan",
-    "q": "[MTK-SMP9-S2] Jika 2x = 18 maka x = …",
+    "q": "Jika 2x = 18 maka x = …",
     "options": [
       "7",
       "9",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Perbandingan",
-    "q": "[MTK-SMP9-S2] 4:5 = 8:x , x = …",
+    "q": "4:5 = 8:x , x = …",
     "options": [
       "9",
       "10",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Himpunan",
-    "q": "[MTK-SMP9-S2] Himpunan A={1,2,3}, B={2,3,4}. A∩B = …",
+    "q": "Himpunan A={1,2,3}, B={2,3,4}. A∩B = …",
     "options": [
       "{{1,4}}",
       "{{2,3}}",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Pythagoras",
-    "q": "[MTK-SMP9-S2] Segitiga siku-siku sisi 3 dan 4. Sisi miring …",
+    "q": "Segitiga siku-siku sisi 3 dan 4. Sisi miring …",
     "options": [
       "5",
       "6",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Luas",
-    "q": "[MTK-SMP9-S2] Luas segitiga alas 10 tinggi 6 …",
+    "q": "Luas segitiga alas 10 tinggi 6 …",
     "options": [
       "30",
       "60",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Volume",
-    "q": "[MTK-SMP9-S2] Volume balok 4×3×2 …",
+    "q": "Volume balok 4×3×2 …",
     "options": [
       "12",
       "24",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "Statistika",
-    "q": "[MTK-SMP9-S2] Median data 3,5,7,9,11 …",
+    "q": "Median data 3,5,7,9,11 …",
     "options": [
       "5",
       "7",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Peluang",
-    "q": "[MTK-SMP9-S2] Peluang muncul angka genap pada dadu adil …",
+    "q": "Peluang muncul angka genap pada dadu adil …",
     "options": [
       "1/6",
       "1/2",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "Fungsi",
-    "q": "[MTK-SMP9-S2] f(x)=2x+1. Nilai f(3) …",
+    "q": "f(x)=2x+1. Nilai f(3) …",
     "options": [
       "5",
       "6",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Akar",
-    "q": "[MTK-SMP9-S2] √49 = …",
+    "q": "√49 = …",
     "options": [
       "6",
       "7",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Eksponen",
-    "q": "[MTK-SMP9-S2] 2³ × 2² = …",
+    "q": "2³ × 2² = …",
     "options": [
       "2⁵",
       "2⁶",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Perbandingan senilai",
-    "q": "[MTK-SMP9-S2] 5 pensil Rp10.000. 8 pensil …",
+    "q": "5 pensil Rp10.000. 8 pensil …",
     "options": [
       "Rp14.000",
       "Rp16.000",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Sudut",
-    "q": "[MTK-SMP9-S2] Dua sudut berpenyiku. Salah satunya 40°. Lainnya …",
+    "q": "Dua sudut berpenyiku. Salah satunya 40°. Lainnya …",
     "options": [
       "40°",
       "50°",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "Transformasi",
-    "q": "[MTK-SMP9-S2] Pencerminan titik (2,3) terhadap sumbu X …",
+    "q": "Pencerminan titik (2,3) terhadap sumbu X …",
     "options": [
       "(2,−3)",
       "(−2,3)",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Barisan",
-    "q": "[MTK-SMP9-S2] Barisan 3,6,9,12,… suku ke-6 …",
+    "q": "Barisan 3,6,9,12,… suku ke-6 …",
     "options": [
       "15",
       "18",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Sistem persamaan",
-    "q": "[MTK-SMP9-S2] x+y=5 dan x−y=1. Nilai x …",
+    "q": "x+y=5 dan x−y=1. Nilai x …",
     "options": [
       "2",
       "3",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Lingkaran",
-    "q": "[MTK-SMP9-S2] Keliling lingkaran r=7 (π=22/7) …",
+    "q": "Keliling lingkaran r=7 (π=22/7) …",
     "options": [
       "22",
       "44",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "Skala",
-    "q": "[MTK-SMP9-S2] Skala 1:100.000. Jarak peta 3 cm = jarak sebenarnya …",
+    "q": "Skala 1:100.000. Jarak peta 3 cm = jarak sebenarnya …",
     "options": [
       "3 km",
       "30 km",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Rata-rata",
-    "q": "[MTK-SMP9-S2] Rata-rata 8,10,12 …",
+    "q": "Rata-rata 8,10,12 …",
     "options": [
       "9",
       "10",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Masalah",
-    "q": "[MTK-SMP9-S2] Diskon 15% untuk Rp80.000. Bayar …",
+    "q": "Diskon 15% untuk Rp80.000. Bayar …",
     "options": [
       "Rp12.000",
       "Rp68.000",

@@ -1,7 +1,7 @@
 [
   {
     "topic": "Cerita",
-    "q": "[K5S1] Kantin menjual 24 roti, terjual 15. Sisa roti di etalase …",
+    "q": "Kantin menjual 24 roti, terjual 15. Sisa roti di etalase …",
     "options": [
       "8",
       "9",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Pecahan",
-    "q": "[K5S1] Dari 8 potong pizza sama besar, dimakan 2. Bagian yang dimakan …",
+    "q": "Dari 8 potong pizza sama besar, dimakan 2. Bagian yang dimakan …",
     "options": [
       "1/2",
       "1/4",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Pengukuran",
-    "q": "[K5S1] Panjang meja 1 meter. Dalam centimeter sama dengan …",
+    "q": "Panjang meja 1 meter. Dalam centimeter sama dengan …",
     "options": [
       "10 cm",
       "100 cm",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Bangun",
-    "q": "[K5S1] Kubus memiliki jumlah sisi datar …",
+    "q": "Kubus memiliki jumlah sisi datar …",
     "options": [
       "4",
       "6",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "Data",
-    "q": "[K5S1] Nilai kuis: 7,8,8,9,8. Nilai yang paling sering muncul …",
+    "q": "Nilai kuis: 7,8,8,9,8. Nilai yang paling sering muncul …",
     "options": [
       "7",
       "8",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "Cerita",
-    "q": "[K5S1] Harga pensil Rp2.000. Uang Rp10.000 dapat … pensil.",
+    "q": "Harga pensil Rp2.000. Uang Rp10.000 dapat … pensil.",
     "options": [
       "4",
       "5",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Perbandingan",
-    "q": "[K5S1] Rasio merah:biru = 2:3. Jika merah 6, biru …",
+    "q": "Rasio merah:biru = 2:3. Jika merah 6, biru …",
     "options": [
       "6",
       "9",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Luas",
-    "q": "[K5S1] Persegi panjang 8 cm × 5 cm. Luasnya …",
+    "q": "Persegi panjang 8 cm × 5 cm. Luasnya …",
     "options": [
       "13 cm²",
       "40 cm²",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Volume",
-    "q": "[K5S1] Kubus rusuk 3 cm. Volumenya …",
+    "q": "Kubus rusuk 3 cm. Volumenya …",
     "options": [
       "9",
       "18",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Persen",
-    "q": "[K5S1] 25% dari 80 siswa ikut lomba. Jumlah peserta …",
+    "q": "25% dari 80 siswa ikut lomba. Jumlah peserta …",
     "options": [
       "15",
       "20",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "FPB",
-    "q": "[K5S1] FPB 12 dan 18 adalah …",
+    "q": "FPB 12 dan 18 adalah …",
     "options": [
       "3",
       "6",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "KPK",
-    "q": "[K5S1] KPK 4 dan 6 adalah …",
+    "q": "KPK 4 dan 6 adalah …",
     "options": [
       "12",
       "24",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Desimal",
-    "q": "[K5S1] 0,5 sama dengan …",
+    "q": "0,5 sama dengan …",
     "options": [
       "1/5",
       "1/2",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "Sudut",
-    "q": "[K5S1] Sudut siku-siku besarnya …",
+    "q": "Sudut siku-siku besarnya …",
     "options": [
       "45°",
       "90°",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Cerita",
-    "q": "[K5S1] Bus 40 kursi, terisi 28. Kursi kosong …",
+    "q": "Bus 40 kursi, terisi 28. Kursi kosong …",
     "options": [
       "10",
       "12",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Data",
-    "q": "[K5S1] Rata-rata 6,8,10 adalah …",
+    "q": "Rata-rata 6,8,10 adalah …",
     "options": [
       "7",
       "8",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Pecahan",
-    "q": "[K5S1] 1/2 + 1/4 = …",
+    "q": "1/2 + 1/4 = …",
     "options": [
       "1/6",
       "2/6",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Cerita",
-    "q": "[K5S1] Tangki 120 L, terpakai 35%. Sisa air …",
+    "q": "Tangki 120 L, terpakai 35%. Sisa air …",
     "options": [
       "42 L",
       "78 L",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "Posisi",
-    "q": "[K5S1] Titik di kanan atas peta menunjukkan arah …",
+    "q": "Titik di kanan atas peta menunjukkan arah …",
     "options": [
       "Barat daya",
       "Timur laut",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Pola",
-    "q": "[K5S1] Pola 5,10,15,20,… suku ke-5 …",
+    "q": "Pola 5,10,15,20,… suku ke-5 …",
     "options": [
       "20",
       "25",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Cerita",
-    "q": "[K5S1] Diskon 10% untuk barang Rp50.000. Harga bayar …",
+    "q": "Diskon 10% untuk barang Rp50.000. Harga bayar …",
     "options": [
       "Rp5.000",
       "Rp45.000",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Bangun",
-    "q": "[K5S1] Segitiga memiliki jumlah sudut dalam …",
+    "q": "Segitiga memiliki jumlah sudut dalam …",
     "options": [
       "90°",
       "180°",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "Pengukuran",
-    "q": "[K5S1] 2 jam sama dengan … menit.",
+    "q": "2 jam sama dengan … menit.",
     "options": [
       "60",
       "90",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Cerita",
-    "q": "[K5S1] 3 kotak berisi 12 pensil sama rata. Isi tiap kotak …",
+    "q": "3 kotak berisi 12 pensil sama rata. Isi tiap kotak …",
     "options": [
       "3",
       "4",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Pemecahan",
-    "q": "[K5S1] Agar 17 menjadi bilangan genap terdekat lebih besar, ditambah …",
+    "q": "Agar 17 menjadi bilangan genap terdekat lebih besar, ditambah …",
     "options": [
       "1",
       "2",

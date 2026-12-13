@@ -1,7 +1,7 @@
 [
   {
     "topic": "Sila",
-    "q": "[PP-6-1] Bunyi sila pertama Pancasila …",
+    "q": "Bunyi sila pertama Pancasila …",
     "options": [
       "Kemanusiaan yang adil dan beradab",
       "Ketuhanan Yang Maha Esa",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Pengamalan",
-    "q": "[PP-6-1] Membantu teman tanpa pilih suku termasuk sila …",
+    "q": "Membantu teman tanpa pilih suku termasuk sila …",
     "options": [
       "1",
       "2",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Aturan",
-    "q": "[PP-6-1] Kelas perlu tata tertib agar …",
+    "q": "Kelas perlu tata tertib agar …",
     "options": [
       "Siswa bertengkar",
       "Kegiatan tertib dan nyaman",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Kewajiban",
-    "q": "[PP-6-1] Kewajiban siswa di sekolah …",
+    "q": "Kewajiban siswa di sekolah …",
     "options": [
       "Membolos",
       "Belajar sungguh-sungguh",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "Bhineka",
-    "q": "[PP-6-1] Makna Bhinneka Tunggal Ika …",
+    "q": "Makna Bhinneka Tunggal Ika …",
     "options": [
       "Berbeda-beda tetap satu",
       "Semua harus identik",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "Norma",
-    "q": "[PP-6-1] Mengucap maaf saat bersalah termasuk norma …",
+    "q": "Mengucap maaf saat bersalah termasuk norma …",
     "options": [
       "Merugikan",
       "Kesopanan",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Musyawarah",
-    "q": "[PP-6-1] Musyawarah yang baik …",
+    "q": "Musyawarah yang baik …",
     "options": [
       "Memaksa pendapat",
       "Mendengar semua lalu sepakat adil",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Lambang",
-    "q": "[PP-6-1] Garuda Pancasila adalah …",
+    "q": "Garuda Pancasila adalah …",
     "options": [
       "Lagu wajib",
       "Lambang negara",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Pahlawan",
-    "q": "[PP-6-1] Menghormati pahlawan dengan cara …",
+    "q": "Menghormati pahlawan dengan cara …",
     "options": [
       "Melupakan sejarah",
       "Belajar tekun & jaga persatuan",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Toleransi",
-    "q": "[PP-6-1] Teman beda agama. Sikap Pancasila …",
+    "q": "Teman beda agama. Sikap Pancasila …",
     "options": [
       "Mengolok",
       "Menghormati dan berteman baik",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Hak",
-    "q": "[PP-6-1] Contoh hak anak di sekolah …",
+    "q": "Contoh hak anak di sekolah …",
     "options": [
       "Merusak meja",
       "Mendapatkan pengajaran",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "Tanggung jawab",
-    "q": "[PP-6-1] Membuang sampah pada tempatnya menunjukkan …",
+    "q": "Membuang sampah pada tempatnya menunjukkan …",
     "options": [
       "Tak peduli",
       "Tanggung jawab lingkungan",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Sila 3",
-    "q": "[PP-6-1] Mengikuti upacara dengan khidmat termasuk semangat sila …",
+    "q": "Mengikuti upacara dengan khidmat termasuk semangat sila …",
     "options": [
       "Ke-1 saja",
       "Ke-3 persatuan",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "Sila 4",
-    "q": "[PP-6-1] Memilih ketua kelas lewat voting damai mencerminkan sila …",
+    "q": "Memilih ketua kelas lewat voting damai mencerminkan sila …",
     "options": [
       "Ke-2",
       "Ke-4",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Sila 5",
-    "q": "[PP-6-1] Antre adil di kantin tanpa menyalip termasuk sila …",
+    "q": "Antre adil di kantin tanpa menyalip termasuk sila …",
     "options": [
       "Ke-5 keadilan",
       "Ke-1 saja",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Aturan rumah",
-    "q": "[PP-6-1] Mematuhi jam belajar di rumah termasuk …",
+    "q": "Mematuhi jam belajar di rumah termasuk …",
     "options": [
       "Pembangkangan",
       "Disiplin positif",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Keputusan",
-    "q": "[PP-6-1] Jika usul ditolak musyawarah, sikap baik …",
+    "q": "Jika usul ditolak musyawarah, sikap baik …",
     "options": [
       "Marah dan keluar",
       "Menerima hasil sepakat dengan legawa",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Identitas",
-    "q": "[PP-6-1] Bahasa persatuan Indonesia ditetapkan dalam …",
+    "q": "Bahasa persatuan Indonesia ditetapkan dalam …",
     "options": [
       "Sumpah Pemuda",
       "Proklamasi saja tanpa sumpah",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "Kerja sama",
-    "q": "[PP-6-1] Gotong royong membersihkan kelas adalah contoh …",
+    "q": "Gotong royong membersihkan kelas adalah contoh …",
     "options": [
       "Individualisme",
       "Kerja sama",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Kebebasan",
-    "q": "[PP-6-1] Kebebasan berpendapat di kelas tetap harus …",
+    "q": "Kebebasan berpendapat di kelas tetap harus …",
     "options": [
       "Menyinggung teman",
       "Sopan dan tidak menyerang pribadi",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Aturan lalu lintas",
-    "q": "[PP-6-1] Menyeberang di zebra cross saat lampu mengizinkan termasuk …",
+    "q": "Menyeberang di zebra cross saat lampu mengizinkan termasuk …",
     "options": [
       "Melanggar",
       "Tertib dan selamat",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Keputusan bersama",
-    "q": "[PP-6-1] Hasil musyawarah kelas sebaiknya …",
+    "q": "Hasil musyawarah kelas sebaiknya …",
     "options": [
       "Dilupakan",
       "Dilaksanakan bersama",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "Menghargai",
-    "q": "[PP-6-1] Saat teman presentasi, sikap menghargai …",
+    "q": "Saat teman presentasi, sikap menghargai …",
     "options": [
       "Menertawakan kesalahan",
       "Mendengarkan dan memberi masukan baik",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Keadilan",
-    "q": "[PP-6-1] Guru memberi giliran bicara merata. Nilai yang tampak …",
+    "q": "Guru memberi giliran bicara merata. Nilai yang tampak …",
     "options": [
       "Parasail",
       "Keadilan",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Cinta tanah air",
-    "q": "[PP-6-1] Memakai produk dalam negeri saat memungkinkan menunjukkan …",
+    "q": "Memakai produk dalam negeri saat memungkinkan menunjukkan …",
     "options": [
       "Ketergantungan impor",
       "Cinta tanah air",

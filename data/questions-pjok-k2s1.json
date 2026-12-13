@@ -1,7 +1,7 @@
 [
   {
     "topic": "Gerak",
-    "q": "[PJOK-2-1] Gerakan berpindah tempat contohnya …",
+    "q": "Gerakan berpindah tempat contohnya …",
     "options": [
       "Duduk diam",
       "Berlari",
@@ -15,7 +15,7 @@
   },
   {
     "topic": "Pemanasan",
-    "q": "[PJOK-2-1] Sebelum olahraga sebaiknya …",
+    "q": "Sebelum olahraga sebaiknya …",
     "options": [
       "Langsung sprint",
       "Pemanasan",
@@ -29,7 +29,7 @@
   },
   {
     "topic": "Kesehatan",
-    "q": "[PJOK-2-1] Minum air putih setelah olahraga bertujuan …",
+    "q": "Minum air putih setelah olahraga bertujuan …",
     "options": [
       "Mengganti cairan tubuh",
       "Menghilangkan otot",
@@ -43,7 +43,7 @@
   },
   {
     "topic": "Permainan",
-    "q": "[PJOK-2-1] Dalam permainan beregu, sikap penting …",
+    "q": "Dalam permainan beregu, sikap penting …",
     "options": [
       "Hanya ingin menang sendiri",
       "Kerja sama",
@@ -57,7 +57,7 @@
   },
   {
     "topic": "Keselamatan",
-    "q": "[PJOK-2-1] Di kolam renang, aturan penting …",
+    "q": "Di kolam renang, aturan penting …",
     "options": [
       "Lari di tepi kolam",
       "Tidak berlari di area licin",
@@ -71,7 +71,7 @@
   },
   {
     "topic": "Postur",
-    "q": "[PJOK-2-1] Duduk terlalu membungkuk lama dapat …",
+    "q": "Duduk terlalu membungkuk lama dapat …",
     "options": [
       "Melatih tulang ideal",
       "Mengganggu postur",
@@ -85,7 +85,7 @@
   },
   {
     "topic": "Nutrisi",
-    "q": "[PJOK-2-1] Sarapan sebelum aktivitas membantu …",
+    "q": "Sarapan sebelum aktivitas membantu …",
     "options": [
       "Mengantuk ekstrem",
       "Memberi energi",
@@ -99,7 +99,7 @@
   },
   {
     "topic": "Fair play",
-    "q": "[PJOK-2-1] Mengakui kekalahan dengan sportif termasuk …",
+    "q": "Mengakui kekalahan dengan sportif termasuk …",
     "options": [
       "Menyerah total hidup",
       "Jiwa sportivitas",
@@ -113,7 +113,7 @@
   },
   {
     "topic": "Pernapasan",
-    "q": "[PJOK-2-1] Saat berlari, mengatur napas membantu …",
+    "q": "Saat berlari, mengatur napas membantu …",
     "options": [
       "Cepat lelah",
       "Ketahanan lebih baik",
@@ -127,7 +127,7 @@
   },
   {
     "topic": "Peregangan",
-    "q": "[PJOK-2-1] Pendinginan setelah olahraga bertujuan …",
+    "q": "Pendinginan setelah olahraga bertujuan …",
     "options": [
       "Menaikkan detak ekstrem",
       "Menurunkan intensitas secara bertahap",
@@ -141,7 +141,7 @@
   },
   {
     "topic": "Kebersihan",
-    "q": "[PJOK-2-1] Mengganti pakaian basah keringat mencegah …",
+    "q": "Mengganti pakaian basah keringat mencegah …",
     "options": [
       "Prestasi",
       "Masalah kulit/tidak nyaman",
@@ -155,7 +155,7 @@
   },
   {
     "topic": "Aturan",
-    "q": "[PJOK-2-1] Mematuhi aturan permainan agar …",
+    "q": "Mematuhi aturan permainan agar …",
     "options": [
       "Chaos",
       "Adil dan aman",
@@ -169,7 +169,7 @@
   },
   {
     "topic": "Kelenturan",
-    "q": "[PJOK-2-1] Gerakan meregangkan otot secara perlahan melatih …",
+    "q": "Gerakan meregangkan otot secara perlahan melatih …",
     "options": [
       "Kelenturan",
       "Hanya kecepatan maksimal",
@@ -183,7 +183,7 @@
   },
   {
     "topic": "Jantung",
-    "q": "[PJOK-2-1] Olahraga teratur baik untuk …",
+    "q": "Olahraga teratur baik untuk …",
     "options": [
       "Menurunkan kebugaran",
       "Kesehatan jantung dan paru",
@@ -197,7 +197,7 @@
   },
   {
     "topic": "Cedera",
-    "q": "[PJOK-2-1] Jika pergelangan kaki terkilir ringan, pertolongan awal umum …",
+    "q": "Jika pergelangan kaki terkilir ringan, pertolongan awal umum …",
     "options": [
       "Langsung dipaksa lari",
       "Istirahat dan kompres sesuai panduan",
@@ -211,7 +211,7 @@
   },
   {
     "topic": "Kerja sama",
-    "q": "[PJOK-2-1] Passing bola ke teman yang posisi lebih baik menunjukkan …",
+    "q": "Passing bola ke teman yang posisi lebih baik menunjukkan …",
     "options": [
       "Ego tinggi",
       "Kerja sama tim",
@@ -225,7 +225,7 @@
   },
   {
     "topic": "Disiplin",
-    "q": "[PJOK-2-1] Datang tepat waktu ke pelajaran PJOK termasuk …",
+    "q": "Datang tepat waktu ke pelajaran PJOK termasuk …",
     "options": [
       "Disiplin",
       "Pembiaran",
@@ -239,7 +239,7 @@
   },
   {
     "topic": "Alat",
-    "q": "[PJOK-2-1] Memakai sepatu olahraga yang sesuai membantu …",
+    "q": "Memakai sepatu olahraga yang sesuai membantu …",
     "options": [
       "Cedera meningkat",
       "Kenyamanan dan keamanan",
@@ -253,7 +253,7 @@
   },
   {
     "topic": "Hidrasi",
-    "q": "[PJOK-2-1] Tanda awal dehidrasi bisa berupa …",
+    "q": "Tanda awal dehidrasi bisa berupa …",
     "options": [
       "Haus dan lelah berlebih",
       "Energi melonjak tanpa sebab",
@@ -267,7 +267,7 @@
   },
   {
     "topic": "Permainan tradisional",
-    "q": "[PJOK-2-1] Contoh permainan tradisional Indonesia …",
+    "q": "Contoh permainan tradisional Indonesia …",
     "options": [
       "Basket NBA murni",
       "Congklak/engklek",
@@ -281,7 +281,7 @@
   },
   {
     "topic": "Keseimbangan",
-    "q": "[PJOK-2-1] Berdiri dengan satu kaki melatih …",
+    "q": "Berdiri dengan satu kaki melatih …",
     "options": [
       "Keseimbangan",
       "Hanya kecepatan sprint",
@@ -295,7 +295,7 @@
   },
   {
     "topic": "Sikap tubuh",
-    "q": "[PJOK-2-1] Mengangkat benda berat sebaiknya …",
+    "q": "Mengangkat benda berat sebaiknya …",
     "options": [
       "Membungkuk dengan punggung membulat kasar",
       "Tekuk lutut, punggung relatif netral",
@@ -309,7 +309,7 @@
   },
   {
     "topic": "Rekreasi",
-    "q": "[PJOK-2-1] Olahraga rekreasi bertujuan utama …",
+    "q": "Olahraga rekreasi bertujuan utama …",
     "options": [
       "Stres bertambah",
       "Kebugaran dan kesenangan",
@@ -323,7 +323,7 @@
   },
   {
     "topic": "Wasit",
-    "q": "[PJOK-2-1] Menghargai keputusan wasit meski kecewa termasuk …",
+    "q": "Menghargai keputusan wasit meski kecewa termasuk …",
     "options": [
       "Protes kasar",
       "Sportivitas",
@@ -337,7 +337,7 @@
   },
   {
     "topic": "Aktivitas harian",
-    "q": "[PJOK-2-1] Naik tangga daripada lift sesekali bermanfaat untuk …",
+    "q": "Naik tangga daripada lift sesekali bermanfaat untuk …",
     "options": [
       "Menurunkan gerak",
       "Menambah aktivitas fisik",
