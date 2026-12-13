@@ -2551,20 +2551,25 @@ footer {
   color: #3730a3;
 }
 
-/* Admin sortable headers */
+/* Admin sortable headers (Users + Scores) */
+#usersTable th.sortable,
 #scoresTable th.sortable {
   cursor: pointer;
   user-select: none;
   white-space: nowrap;
 }
+#usersTable th.sortable:hover,
 #scoresTable th.sortable:hover { background: #ecfdf5; }
+#usersTable th.sortable .sort-ind,
 #scoresTable th.sortable .sort-ind {
   display: inline-block;
   min-width: 1em;
   color: #94a3b8;
   font-size: 11px;
 }
+#usersTable th.sortable.asc .sort-ind::after,
 #scoresTable th.sortable.asc .sort-ind::after { content: " ▲"; color: #0f766e; }
+#usersTable th.sortable.desc .sort-ind::after,
 #scoresTable th.sortable.desc .sort-ind::after { content: " ▼"; color: #0f766e; }
 #scoresTable td.mode-cell { font-weight: 800; font-size: 12px; }
 #scoresTable td.mode-cell.mode-timer { color: #c2410c; }

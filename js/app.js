@@ -42,18 +42,24 @@ function sortRowsGeneric(rows, key, dir) {
   const d = dir === "asc" ? 1 : -1;
   return (rows || []).slice().sort((a, b) => {
     let va, vb;
-    if (key === "score") { va = Number(a.score)||0; vb = Number(b.score)||0; }
-    else if (key === "created_at" || key === "last_login") {
+    if (key === "score" || key === "time_sec") {
+      va = Number(a[key]) || 0; vb = Number(b[key]) || 0;
+    } else if (key === "ratio") {
+      va = (Number(a.total)||0) ? (Number(a.correct)||0)/(Number(a.total)||1) : 0;
+      vb = (Number(b.total)||0) ? (Number(b.correct)||0)/(Number(b.total)||1) : 0;
+    } else if (key === "created_at" || key === "last_login") {
       va = a[key] ? new Date(a[key]).getTime() : 0;
       vb = b[key] ? new Date(b[key]).getTime() : 0;
     } else if (key === "unlocked") {
       va = (a.unlocked_paid && a.unlocked_paid.length) || 0;
       vb = (b.unlocked_paid && b.unlocked_paid.length) || 0;
     } else {
-      va = String(a[key]||"").toLowerCase();
-      vb = String(b[key]||"").toLowerCase();
+      va = String(a[key] || "").toLowerCase();
+      vb = String(b[key] || "").toLowerCase();
     }
-    if (va < vb) return -1*d; if (va > vb) return 1*d; return 0;
+    if (va < vb) return -1 * d;
+    if (va > vb) return 1 * d;
+    return 0;
   });
 }
 function bindSimpleTableSort(tableId, cacheKey, rerender) {
@@ -79,22 +85,23 @@ function bindSimpleTableSort(tableId, cacheKey, rerender) {
 
 function bindShiftCheckboxes(tableId) {
   const tbody = document.querySelector("#" + tableId + " tbody");
-  if (!tbody || tbody._shiftBound) return;
+  if (!tbody) return;
+  if (tbody._shiftBound) return;
   tbody._shiftBound = true;
-  let lastIdx = null;
+  tbody._lastCheckIdx = null;
   tbody.addEventListener("click", (e) => {
-    const cb = e.target.closest(".row-check");
+    const cb = e.target.closest("input.row-check");
     if (!cb) return;
-    const boxes = [...tbody.querySelectorAll(".row-check")];
+    const boxes = [...tbody.querySelectorAll("input.row-check")];
     const idx = boxes.indexOf(cb);
     if (idx < 0) return;
-    if (e.shiftKey && lastIdx != null) {
-      const [a, b] = idx > lastIdx ? [lastIdx, idx] : [idx, lastIdx];
+    if (e.shiftKey && tbody._lastCheckIdx != null) {
+      const [a, b] = idx > tbody._lastCheckIdx ? [tbody._lastCheckIdx, idx] : [idx, tbody._lastCheckIdx];
       const state = cb.checked;
       for (let i = a; i <= b; i++) boxes[i].checked = state;
-      boxes[a].dispatchEvent(new Event("change", { bubbles: true }));
+      boxes[Math.min(a, b)].dispatchEvent(new Event("change", { bubbles: true }));
     }
-    lastIdx = idx;
+    tbody._lastCheckIdx = idx;
   });
 }
 function fmtDateTimeFull(iso) {
@@ -3033,10 +3040,21 @@ async function loadAdminUsers() {
     return;
   }
   if (msg) msg.textContent = (res.users || []).length + " user";
-  const q = ($("userSearch").value || "").toLowerCase();
   adminUsersCache = res.users || [];
-  refreshUnlockSelects();
-  const users = (res.users || []).filter(u => !q || (u.name || "").toLowerCase().includes(q));
+  window.__adminUsersCache = adminUsersCache.slice();
+  refreshUnlockSelects && refreshUnlockSelects();
+  renderAdminUsersTable(window.__adminUsersCache);
+  bindSimpleTableSort("usersTable", "__adminUsersCache", (rows) => {
+    adminUsersCache = rows || [];
+    renderAdminUsersTable(rows);
+  });
+}
+
+function renderAdminUsersTable(rows) {
+  const tbody = $("usersTable").querySelector("tbody");
+  if (!tbody) return;
+  const q = (($("userSearch") && $("userSearch").value) || "").toLowerCase();
+  const users = (rows || []).filter(u => !q || (u.name || "").toLowerCase().includes(q));
   tbody.innerHTML = users.map(u => {
     const created = u.created_at ? new Date(u.created_at).toLocaleDateString("id-ID") : "-";
     const last = u.last_login ? fmtDateTimeFull(u.last_login) : "-";
@@ -3054,21 +3072,23 @@ async function loadAdminUsers() {
       </td>
     </tr>`;
   }).join("") || `<tr><td colspan="6">Belum ada user</td></tr>`;
-
   wireRowChecks("usersTable", "btnDeleteUsers", "checkAllUsers");
-
+  bindShiftCheckboxes("usersTable");
   tbody.querySelectorAll("[data-unlock]").forEach(b => {
-    b.onclick = () => {
-      document.querySelector('.tab[data-tab="config"]').click();
-      setTimeout(() => { const us = getCSelect('unlockUserSelect'); if (us) us.setValue(b.dataset.unlock); }, 80);
+    b.onclick = async () => {
+      const sub = prompt("Mapel ID untuk di-unlock (contoh: pai):");
+      if (!sub) return;
+      const r = await api("adminUnlockSubject", { token: adminToken, userId: b.dataset.unlock, subjectId: sub.trim() });
+      alert(r.ok ? "✅ Unlocked" : (r.error || "Gagal"));
+      if (r.ok) loadAdminUsers();
     };
   });
   tbody.querySelectorAll("[data-rename]").forEach(b => {
     b.onclick = async () => {
-      const name = prompt("Nama baru untuk " + b.dataset.name + ":", b.dataset.name);
-      if (!name || name.trim().length < 2) return;
-      const r = await api("adminUpdateUser", { token: adminToken, userId: b.dataset.rename, name: name.trim() });
-      alert(r.ok ? "✅ Nama diperbarui" : (r.error || "Gagal"));
+      const name = prompt("Nama baru:", b.dataset.name);
+      if (!name || !name.trim()) return;
+      const r = await api("adminRenameUser", { token: adminToken, userId: b.dataset.rename, name: name.trim() });
+      alert(r.ok ? "✅ Nama diubah" : (r.error || "Gagal"));
       if (r.ok) loadAdminUsers();
     };
   });
@@ -3143,6 +3163,7 @@ function renderAdminScoresTable(rows) {
   }).join("") || `<tr><td colspan="9">Belum ada data</td></tr>`;
 
   wireRowChecks("scoresTable", "btnDeleteScores", "checkAllScores");
+  bindShiftCheckboxes("scoresTable");
 
   tbody.querySelectorAll("[data-editscore]").forEach(b => {
     b.onclick = async () => {
@@ -3216,6 +3237,7 @@ function bindAdminScoreSorting() {
         adminScoreSort.dir = (key === "name" || key === "subject" || key === "mode") ? "asc" : "desc";
       }
       renderAdminScoresTable(window.__adminScoresCache || []);
+      updateScoreSortIndicators();
     });
   });
 }
@@ -3758,7 +3780,10 @@ function init() {
   $("btnRequestSoal") && ($("btnRequestSoal").onclick = openRequestSoal);
   $("btnRequestBack") && ($("btnRequestBack").onclick = () => page("home"));
   $("btnSendRequestWA") && ($("btnSendRequestWA").onclick = sendRequestWA);
-  $("userSearch") && ($("userSearch").oninput = () => loadAdminUsers());
+  $("userSearch") && ($("userSearch").oninput = () => {
+    if (window.__adminUsersCache) renderAdminUsersTable(window.__adminUsersCache);
+    else loadAdminUsers();
+  });
 
   
   // Toggle mata password

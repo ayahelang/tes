@@ -18,7 +18,7 @@ Multi mapel (PAI, Fiqih, Bahasa Indonesia, Matematika, PJOK, dll.) sesuai `js/co
 - Skor & riwayat di **Google Sheet** via **Apps Script**
 - **Hall of Fame** — nama, skor, benar/total soal, tanggal & jam
 - Badge skor & label istirahat di card mapel
-- **Admin panel** — kelola user, skor, config
+- **Admin panel** (Users/Scores: shift-klik multi-select + sort header) — kelola user, skor, config
 - **Tambah user massal (bulk)** — CSV / JSON / text / Google Sheet + template unduhan
 - Filter mapel (jenjang/kelas/semester) + UI mobile ringkas
 - Share link ke WhatsApp
