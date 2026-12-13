@@ -38,45 +38,88 @@ let sessionModeUsed = "";      // mode kecepatan yang dipakai di sesi ini
 
 const $ = id => document.getElementById(id);
 
-function sortRowsGeneric(rows, key, dir) {
-  const d = dir === "asc" ? 1 : -1;
+function sortValueForKey(row, key) {
+  if (key === "score" || key === "time_sec") return Number(row[key]) || 0;
+  if (key === "ratio") return (Number(row.total) || 0) ? (Number(row.correct) || 0) / (Number(row.total) || 1) : 0;
+  if (key === "created_at" || key === "last_login") return row[key] ? new Date(row[key]).getTime() : 0;
+  if (key === "unlocked") return (row.unlocked_paid && row.unlocked_paid.length) || 0;
+  return String(row[key] || row.class_name || "").toLowerCase();
+}
+
+function sortRowsGeneric(rows, keyOrKeys, dir) {
+  let keys;
+  if (Array.isArray(keyOrKeys)) keys = keyOrKeys.filter(k => k && k.key);
+  else if (keyOrKeys) keys = [{ key: keyOrKeys, dir: dir || "asc" }];
+  else keys = [];
+  if (!keys.length) return (rows || []).slice();
   return (rows || []).slice().sort((a, b) => {
-    let va, vb;
-    if (key === "score" || key === "time_sec") {
-      va = Number(a[key]) || 0; vb = Number(b[key]) || 0;
-    } else if (key === "ratio") {
-      va = (Number(a.total)||0) ? (Number(a.correct)||0)/(Number(a.total)||1) : 0;
-      vb = (Number(b.total)||0) ? (Number(b.correct)||0)/(Number(b.total)||1) : 0;
-    } else if (key === "created_at" || key === "last_login") {
-      va = a[key] ? new Date(a[key]).getTime() : 0;
-      vb = b[key] ? new Date(b[key]).getTime() : 0;
-    } else if (key === "unlocked") {
-      va = (a.unlocked_paid && a.unlocked_paid.length) || 0;
-      vb = (b.unlocked_paid && b.unlocked_paid.length) || 0;
-    } else {
-      va = String(a[key] || "").toLowerCase();
-      vb = String(b[key] || "").toLowerCase();
+    for (const { key, dir: d0 } of keys) {
+      const d = d0 === "asc" ? 1 : -1;
+      const va = sortValueForKey(a, key);
+      const vb = sortValueForKey(b, key);
+      if (va < vb) return -1 * d;
+      if (va > vb) return 1 * d;
     }
-    if (va < vb) return -1 * d;
-    if (va > vb) return 1 * d;
     return 0;
   });
 }
+
+function defaultSortDir(key) {
+  return (key === "name" || key === "subject" || key === "class_name" || key === "mode") ? "asc" : "desc";
+}
+
+function applySortHeaderUI(table, st) {
+  table.querySelectorAll("th.sortable").forEach(h => {
+    h.classList.remove("asc", "desc", "sort-primary", "sort-secondary");
+    const ind = h.querySelector(".sort-ind");
+    if (ind) ind.textContent = "";
+  });
+  if (st.key) {
+    const th1 = table.querySelector('th.sortable[data-sort="' + st.key + '"]');
+    if (th1) {
+      th1.classList.add(st.dir, "sort-primary");
+      const ind = th1.querySelector(".sort-ind");
+      if (ind) ind.textContent = st.dir === "asc" ? " ▲" : " ▼";
+    }
+  }
+  if (st.key2 && st.key2 !== st.key) {
+    const th2 = table.querySelector('th.sortable[data-sort="' + st.key2 + '"]');
+    if (th2) {
+      th2.classList.add(st.dir2 || "asc", "sort-secondary");
+      const ind = th2.querySelector(".sort-ind");
+      if (ind) ind.textContent = (st.dir2 === "asc" ? " ▲" : " ▼") + "₂";
+    }
+  }
+}
+
 function bindSimpleTableSort(tableId, cacheKey, rerender) {
   const table = $(tableId);
   if (!table || table._sortBound) return;
   table._sortBound = true;
   table.querySelectorAll("th.sortable").forEach(th => {
-    th.addEventListener("click", () => {
+    th.title = (th.title || th.textContent.trim()) + " — klik: sort utama · Ctrl+klik: sort kedua";
+    th.addEventListener("click", (e) => {
       const key = th.dataset.sort;
       if (!key) return;
-      const st = table._st || { key: "", dir: "asc" };
-      if (st.key === key) st.dir = st.dir === "asc" ? "desc" : "asc";
-      else { st.key = key; st.dir = key === "name" ? "asc" : "desc"; }
+      const st = table._st || { key: "", dir: "asc", key2: "", dir2: "asc" };
+      const multi = !!(e.ctrlKey || e.metaKey);
+      if (multi && st.key && key !== st.key) {
+        if (st.key2 === key) st.dir2 = st.dir2 === "asc" ? "desc" : "asc";
+        else { st.key2 = key; st.dir2 = defaultSortDir(key); }
+      } else if (multi && key === st.key) {
+        st.dir = st.dir === "asc" ? "desc" : "asc";
+      } else {
+        if (st.key === key) st.dir = st.dir === "asc" ? "desc" : "asc";
+        else { st.key = key; st.dir = defaultSortDir(key); }
+        st.key2 = "";
+        st.dir2 = "asc";
+      }
       table._st = st;
-      table.querySelectorAll("th.sortable").forEach(h => h.classList.remove("asc","desc"));
-      th.classList.add(st.dir);
-      window[cacheKey] = sortRowsGeneric(window[cacheKey] || [], st.key, st.dir);
+      applySortHeaderUI(table, st);
+      const keys = [];
+      if (st.key) keys.push({ key: st.key, dir: st.dir });
+      if (st.key2 && st.key2 !== st.key) keys.push({ key: st.key2, dir: st.dir2 || "asc" });
+      window[cacheKey] = sortRowsGeneric(window[cacheKey] || [], keys);
       rerender(window[cacheKey]);
     });
   });
@@ -3204,52 +3247,45 @@ function renderAdminScoresTable(rows) {
   updateScoreSortIndicators();
 }
 
-let adminScoreSort = { key: "created_at", dir: "desc" };
+let adminScoreSort = { key: "created_at", dir: "desc", key2: "", dir2: "asc" };
 
 function sortAdminScores(rows) {
-  const key = adminScoreSort.key || "created_at";
-  const dir = adminScoreSort.dir === "asc" ? 1 : -1;
-  const arr = (rows || []).slice();
-  arr.sort((a, b) => {
-    let va, vb;
-    if (key === "score") { va = Number(a.score) || 0; vb = Number(b.score) || 0; }
-    else if (key === "time_sec") { va = Number(a.time_sec) || 0; vb = Number(b.time_sec) || 0; }
-    else if (key === "ratio") {
-      va = (Number(a.total) || 0) ? (Number(a.correct) || 0) / Number(a.total) : 0;
-      vb = (Number(b.total) || 0) ? (Number(b.correct) || 0) / Number(b.total) : 0;
-    } else if (key === "created_at") {
-      va = a.created_at ? new Date(a.created_at).getTime() : 0;
-      vb = b.created_at ? new Date(b.created_at).getTime() : 0;
-    } else {
-      va = String(a[key] || "").toLowerCase();
-      vb = String(b[key] || "").toLowerCase();
-    }
-    if (va < vb) return -1 * dir;
-    if (va > vb) return 1 * dir;
-    return 0;
-  });
-  return arr;
+  const keys = [];
+  if (adminScoreSort.key) keys.push({ key: adminScoreSort.key, dir: adminScoreSort.dir || "asc" });
+  if (adminScoreSort.key2 && adminScoreSort.key2 !== adminScoreSort.key) {
+    keys.push({ key: adminScoreSort.key2, dir: adminScoreSort.dir2 || "asc" });
+  }
+  if (!keys.length) keys.push({ key: "created_at", dir: "desc" });
+  return sortRowsGeneric(rows, keys);
 }
 
 function updateScoreSortIndicators() {
-  document.querySelectorAll("#scoresTable th.sortable").forEach(th => {
-    th.classList.remove("asc", "desc");
-    if (th.dataset.sort === adminScoreSort.key) th.classList.add(adminScoreSort.dir);
-  });
+  const table = $("scoresTable");
+  if (!table) return;
+  applySortHeaderUI(table, adminScoreSort);
 }
 
 function bindAdminScoreSorting() {
   if (window.__scoreSortBound) return;
   window.__scoreSortBound = true;
-  document.querySelectorAll("#scoresTable th.sortable").forEach(th => {
-    th.addEventListener("click", () => {
+  const table = $("scoresTable");
+  if (!table) return;
+  table.querySelectorAll("th.sortable").forEach(th => {
+    th.title = (th.title || th.textContent.trim()) + " — klik: sort utama · Ctrl+klik: sort kedua";
+    th.addEventListener("click", (e) => {
       const key = th.dataset.sort;
       if (!key) return;
-      if (adminScoreSort.key === key) {
+      const multi = !!(e.ctrlKey || e.metaKey);
+      if (multi && adminScoreSort.key && key !== adminScoreSort.key) {
+        if (adminScoreSort.key2 === key) adminScoreSort.dir2 = adminScoreSort.dir2 === "asc" ? "desc" : "asc";
+        else { adminScoreSort.key2 = key; adminScoreSort.dir2 = defaultSortDir(key); }
+      } else if (multi && key === adminScoreSort.key) {
         adminScoreSort.dir = adminScoreSort.dir === "asc" ? "desc" : "asc";
       } else {
-        adminScoreSort.key = key;
-        adminScoreSort.dir = (key === "name" || key === "subject" || key === "mode") ? "asc" : "desc";
+        if (adminScoreSort.key === key) adminScoreSort.dir = adminScoreSort.dir === "asc" ? "desc" : "asc";
+        else { adminScoreSort.key = key; adminScoreSort.dir = defaultSortDir(key); }
+        adminScoreSort.key2 = "";
+        adminScoreSort.dir2 = "asc";
       }
       renderAdminScoresTable(window.__adminScoresCache || []);
       updateScoreSortIndicators();
