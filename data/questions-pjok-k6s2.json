@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Gerak",
+    "q": "[PJOK-6-2] Gerakan berpindah tempat contohnya …",
+    "options": [
+      "Duduk diam",
+      "Berlari",
+      "Tidur",
+      "Menulis"
+    ],
+    "answer": 1,
+    "explain": "Berlari.",
+    "time_sec": 22,
+    "id": 1
+  },
+  {
+    "topic": "Pemanasan",
+    "q": "[PJOK-6-2] Sebelum olahraga sebaiknya …",
+    "options": [
+      "Langsung sprint",
+      "Pemanasan",
+      "Tidur dulu",
+      "Makan berat berlebih"
+    ],
+    "answer": 1,
+    "explain": "Pemanasan.",
+    "time_sec": 25,
+    "id": 2
+  },
+  {
+    "topic": "Kesehatan",
+    "q": "[PJOK-6-2] Minum air putih setelah olahraga bertujuan …",
+    "options": [
+      "Mengganti cairan tubuh",
+      "Menghilangkan otot",
+      "Menambah dehidrasi",
+      "Mengganti makan"
+    ],
+    "answer": 1,
+    "explain": "Ganti cairan.",
+    "time_sec": 32,
+    "id": 3
+  },
+  {
+    "topic": "Permainan",
+    "q": "[PJOK-6-2] Dalam permainan beregu, sikap penting …",
+    "options": [
+      "Hanya ingin menang sendiri",
+      "Kerja sama",
+      "Menyakiti lawan",
+      "Menolak aturan"
+    ],
+    "answer": 1,
+    "explain": "Kerja sama.",
+    "time_sec": 30,
+    "id": 4
+  },
+  {
+    "topic": "Keselamatan",
+    "q": "[PJOK-6-2] Di kolam renang, aturan penting …",
+    "options": [
+      "Lari di tepi kolam",
+      "Tidak berlari di area licin",
+      "Dorong teman ke air",
+      "Berenang sendiri tanpa izin saat badai"
+    ],
+    "answer": 1,
+    "explain": "Hindari lari di area licin.",
+    "time_sec": 35,
+    "id": 5
+  },
+  {
+    "topic": "Postur",
+    "q": "[PJOK-6-2] Duduk terlalu membungkuk lama dapat …",
+    "options": [
+      "Melatih tulang ideal",
+      "Mengganggu postur",
+      "Menambah tinggi cepat",
+      "Menguatkan mata"
+    ],
+    "answer": 1,
+    "explain": "Ganggu postur.",
+    "time_sec": 30,
+    "id": 6
+  },
+  {
+    "topic": "Nutrisi",
+    "q": "[PJOK-6-2] Sarapan sebelum aktivitas membantu …",
+    "options": [
+      "Mengantuk ekstrem",
+      "Memberi energi",
+      "Menghilangkan nafsu gerak",
+      "Mengganti tidur"
+    ],
+    "answer": 1,
+    "explain": "Energi.",
+    "time_sec": 30,
+    "id": 7
+  },
+  {
+    "topic": "Fair play",
+    "q": "[PJOK-6-2] Mengakui kekalahan dengan sportif termasuk …",
+    "options": [
+      "Menyerah total hidup",
+      "Jiwa sportivitas",
+      "Menipu skor",
+      "Membenci wasit"
+    ],
+    "answer": 1,
+    "explain": "Sportif.",
+    "time_sec": 30,
+    "id": 8
+  },
+  {
+    "topic": "Pernapasan",
+    "q": "[PJOK-6-2] Saat berlari, mengatur napas membantu …",
+    "options": [
+      "Cepat lelah",
+      "Ketahanan lebih baik",
+      "Berhenti mendadak wajib",
+      "Menahan napas terus"
+    ],
+    "answer": 1,
+    "explain": "Ketahanan.",
+    "time_sec": 31,
+    "id": 9
+  },
+  {
+    "topic": "Peregangan",
+    "q": "[PJOK-6-2] Pendinginan setelah olahraga bertujuan …",
+    "options": [
+      "Menaikkan detak ekstrem",
+      "Menurunkan intensitas secara bertahap",
+      "Melukai otot",
+      "Menghindari air"
+    ],
+    "answer": 1,
+    "explain": "Turunkan intensitas.",
+    "time_sec": 35,
+    "id": 10
+  },
+  {
+    "topic": "Kebersihan",
+    "q": "[PJOK-6-2] Mengganti pakaian basah keringat mencegah …",
+    "options": [
+      "Prestasi",
+      "Masalah kulit/tidak nyaman",
+      "Kekuatan",
+      "Kecepatan"
+    ],
+    "answer": 1,
+    "explain": "Higiene.",
+    "time_sec": 28,
+    "id": 11
+  },
+  {
+    "topic": "Aturan",
+    "q": "[PJOK-6-2] Mematuhi aturan permainan agar …",
+    "options": [
+      "Chaos",
+      "Adil dan aman",
+      "Menang curang",
+      "Wasit diabaikan"
+    ],
+    "answer": 1,
+    "explain": "Adil & aman.",
+    "time_sec": 25,
+    "id": 12
+  },
+  {
+    "topic": "Kelenturan",
+    "q": "[PJOK-6-2] Gerakan meregangkan otot secara perlahan melatih …",
+    "options": [
+      "Kelenturan",
+      "Hanya kecepatan maksimal",
+      "Hanya kekuatan angkat beban",
+      "Hanya tinggi badan"
+    ],
+    "answer": 0,
+    "explain": "Fleksibilitas.",
+    "time_sec": 35,
+    "id": 13
+  },
+  {
+    "topic": "Jantung",
+    "q": "[PJOK-6-2] Olahraga teratur baik untuk …",
+    "options": [
+      "Menurunkan kebugaran",
+      "Kesehatan jantung dan paru",
+      "Menghindari tidur",
+      "Menghapus nutrisi"
+    ],
+    "answer": 1,
+    "explain": "Kardiovaskular.",
+    "time_sec": 32,
+    "id": 14
+  },
+  {
+    "topic": "Cedera",
+    "q": "[PJOK-6-2] Jika pergelangan kaki terkilir ringan, pertolongan awal umum …",
+    "options": [
+      "Langsung dipaksa lari",
+      "Istirahat dan kompres sesuai panduan",
+      "Dipijat kasar tanpa ilmu",
+      "Dibiarkan bertanding"
+    ],
+    "answer": 1,
+    "explain": "RICE prinsip umum.",
+    "time_sec": 40,
+    "id": 15
+  },
+  {
+    "topic": "Kerja sama",
+    "q": "[PJOK-6-2] Passing bola ke teman yang posisi lebih baik menunjukkan …",
+    "options": [
+      "Ego tinggi",
+      "Kerja sama tim",
+      "Tak mau bermain",
+      "Melanggar"
+    ],
+    "answer": 1,
+    "explain": "Tim.",
+    "time_sec": 29,
+    "id": 16
+  },
+  {
+    "topic": "Disiplin",
+    "q": "[PJOK-6-2] Datang tepat waktu ke pelajaran PJOK termasuk …",
+    "options": [
+      "Disiplin",
+      "Pembiaran",
+      "Prestasi otomatis",
+      "Anti olahraga"
+    ],
+    "answer": 0,
+    "explain": "Disiplin.",
+    "time_sec": 29,
+    "id": 17
+  },
+  {
+    "topic": "Alat",
+    "q": "[PJOK-6-2] Memakai sepatu olahraga yang sesuai membantu …",
+    "options": [
+      "Cedera meningkat",
+      "Kenyamanan dan keamanan",
+      "Menghindari gerak",
+      "Mengganti pemanasan"
+    ],
+    "answer": 1,
+    "explain": "Aman & nyaman.",
+    "time_sec": 34,
+    "id": 18
+  },
+  {
+    "topic": "Hidrasi",
+    "q": "[PJOK-6-2] Tanda awal dehidrasi bisa berupa …",
+    "options": [
+      "Haus dan lelah berlebih",
+      "Energi melonjak tanpa sebab",
+      "Dingin ekstrem wajib",
+      "Tidak pernah haus"
+    ],
+    "answer": 0,
+    "explain": "Haus/lelah.",
+    "time_sec": 33,
+    "id": 19
+  },
+  {
+    "topic": "Permainan tradisional",
+    "q": "[PJOK-6-2] Contoh permainan tradisional Indonesia …",
+    "options": [
+      "Basket NBA murni",
+      "Congklak/engklek",
+      "Hoki es NHL",
+      "Baseball MLB saja"
+    ],
+    "answer": 1,
+    "explain": "Tradisional lokal.",
+    "time_sec": 27,
+    "id": 20
+  },
+  {
+    "topic": "Keseimbangan",
+    "q": "[PJOK-6-2] Berdiri dengan satu kaki melatih …",
+    "options": [
+      "Keseimbangan",
+      "Hanya kecepatan sprint",
+      "Hanya lemparan jauh",
+      "Hanya loncat tinggi wajib"
+    ],
+    "answer": 0,
+    "explain": "Balance.",
+    "time_sec": 30,
+    "id": 21
+  },
+  {
+    "topic": "Sikap tubuh",
+    "q": "[PJOK-6-2] Mengangkat benda berat sebaiknya …",
+    "options": [
+      "Membungkuk dengan punggung membulat kasar",
+      "Tekuk lutut, punggung relatif netral",
+      "Memutar pinggang mendadak",
+      "Menahan napas tanpa rencana"
+    ],
+    "answer": 1,
+    "explain": "Teknik aman.",
+    "time_sec": 38,
+    "id": 22
+  },
+  {
+    "topic": "Rekreasi",
+    "q": "[PJOK-6-2] Olahraga rekreasi bertujuan utama …",
+    "options": [
+      "Stres bertambah",
+      "Kebugaran dan kesenangan",
+      "Isolasi sosial",
+      "Menghindari teman"
+    ],
+    "answer": 1,
+    "explain": "Sehat & senang.",
+    "time_sec": 31,
+    "id": 23
+  },
+  {
+    "topic": "Wasit",
+    "q": "[PJOK-6-2] Menghargai keputusan wasit meski kecewa termasuk …",
+    "options": [
+      "Protes kasar",
+      "Sportivitas",
+      "Curang",
+      "Walkout"
+    ],
+    "answer": 1,
+    "explain": "Sportif.",
+    "time_sec": 26,
+    "id": 24
+  },
+  {
+    "topic": "Aktivitas harian",
+    "q": "[PJOK-6-2] Naik tangga daripada lift sesekali bermanfaat untuk …",
+    "options": [
+      "Menurunkan gerak",
+      "Menambah aktivitas fisik",
+      "Menghindari keringat sehat",
+      "Menghapus olahraga"
+    ],
+    "answer": 1,
+    "explain": "Lebih aktif.",
+    "time_sec": 36,
+    "id": 25
+  }
+]

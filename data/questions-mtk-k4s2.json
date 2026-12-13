@@ -1,175 +1,105 @@
 [
   {
     "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "q": "[K4S2] Kantin menjual 24 roti, terjual 15. Sisa roti di etalase …",
     "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
+      "8",
+      "9",
+      "10",
+      "7"
     ],
     "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
+    "explain": "24−15=9.",
+    "time_sec": 21,
     "id": 1
   },
   {
     "topic": "Pecahan",
-    "q": "Hasil dari 1/2 + 1/4 adalah …",
+    "q": "[K4S2] Dari 8 potong pizza sama besar, dimakan 2. Bagian yang dimakan …",
     "options": [
-      "1/6",
+      "1/2",
+      "1/4",
       "2/4",
-      "3/4",
-      "1/8"
+      "3/8"
     ],
-    "answer": 2,
-    "explain": "1/2=2/4; 2/4+1/4=3/4.",
-    "time_sec": 16,
+    "answer": 1,
+    "explain": "2/8=1/4.",
+    "time_sec": 22,
     "id": 2
   },
   {
-    "topic": "Desimal",
-    "q": "0,5 sama dengan pecahan …",
+    "topic": "Pengukuran",
+    "q": "[K4S2] Panjang meja 1 meter. Dalam centimeter sama dengan …",
     "options": [
-      "1/5",
-      "1/2",
-      "5/10 yang disederhanakan jadi 1/5",
-      "2/5"
+      "10 cm",
+      "100 cm",
+      "1000 cm",
+      "50 cm"
     ],
     "answer": 1,
-    "explain": "0,5 = 1/2.",
-    "time_sec": 20,
+    "explain": "1 m=100 cm.",
+    "time_sec": 21,
     "id": 3
   },
   {
-    "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "topic": "Bangun",
+    "q": "[K4S2] Kubus memiliki jumlah sisi datar …",
     "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
+      "4",
+      "6",
+      "8",
+      "12"
     ],
     "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
+    "explain": "Kubus punya 6 muka.",
+    "time_sec": 18,
     "id": 4
   },
   {
-    "topic": "Luas",
-    "q": "Luas persegi panjang panjang 8 cm dan lebar 5 cm adalah …",
+    "topic": "Data",
+    "q": "[K4S2] Nilai kuis: 7,8,8,9,8. Nilai yang paling sering muncul …",
     "options": [
-      "13 cm²",
-      "40 cm²",
-      "26 cm²",
-      "35 cm²"
+      "7",
+      "8",
+      "9",
+      "6"
     ],
     "answer": 1,
-    "explain": "L = p×l = 40 cm².",
-    "time_sec": 19,
+    "explain": "Modus=8.",
+    "time_sec": 18,
     "id": 5
   },
   {
     "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "q": "[K4S2] Harga pensil Rp2.000. Uang Rp10.000 dapat … pensil.",
     "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
+      "4",
+      "5",
+      "6",
+      "3"
     ],
     "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
+    "explain": "10000/2000=5.",
+    "time_sec": 17,
     "id": 6
   },
   {
-    "topic": "Data",
-    "q": "Nilai ulangan: 7, 8, 8, 9, 8. Modus data tersebut …",
+    "topic": "Perbandingan",
+    "q": "[K4S2] Rasio merah:biru = 2:3. Jika merah 6, biru …",
     "options": [
-      "7",
-      "8",
+      "6",
       "9",
-      "8,5"
+      "8",
+      "12"
     ],
     "answer": 1,
-    "explain": "Modus = nilai paling sering = 8.",
+    "explain": "2:3 = 6:9.",
     "time_sec": 18,
     "id": 7
   },
   {
-    "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
-    "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
-    ],
-    "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
-    "id": 8
-  },
-  {
-    "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
-    "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
-    ],
-    "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
-    "id": 9
-  },
-  {
-    "topic": "Pecahan",
-    "q": "Hasil dari 1/2 + 1/4 adalah …",
-    "options": [
-      "1/6",
-      "2/4",
-      "3/4",
-      "1/8"
-    ],
-    "answer": 2,
-    "explain": "1/2=2/4; 2/4+1/4=3/4.",
-    "time_sec": 16,
-    "id": 10
-  },
-  {
-    "topic": "Desimal",
-    "q": "0,5 sama dengan pecahan …",
-    "options": [
-      "1/5",
-      "1/2",
-      "5/10 yang disederhanakan jadi 1/5",
-      "2/5"
-    ],
-    "answer": 1,
-    "explain": "0,5 = 1/2.",
-    "time_sec": 20,
-    "id": 11
-  },
-  {
-    "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
-    "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
-    ],
-    "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
-    "id": 12
-  },
-  {
     "topic": "Luas",
-    "q": "Luas persegi panjang panjang 8 cm dan lebar 5 cm adalah …",
+    "q": "[K4S2] Persegi panjang 8 cm × 5 cm. Luasnya …",
     "options": [
       "13 cm²",
       "40 cm²",
@@ -177,176 +107,246 @@
       "35 cm²"
     ],
     "answer": 1,
-    "explain": "L = p×l = 40 cm².",
-    "time_sec": 19,
-    "id": 13
+    "explain": "8×5=40.",
+    "time_sec": 16,
+    "id": 8
+  },
+  {
+    "topic": "Bilangan",
+    "q": "[K4S2] Kubus rusuk 3 cm. Volumenya …",
+    "options": [
+      "9",
+      "18",
+      "27",
+      "12"
+    ],
+    "answer": 2,
+    "explain": "3³=27.",
+    "time_sec": 16,
+    "id": 9
   },
   {
     "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "q": "[K4S2] 25% dari 80 siswa ikut lomba. Jumlah peserta …",
     "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
+      "15",
+      "20",
+      "25",
+      "40"
     ],
     "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
+    "explain": "0,25×80=20.",
+    "time_sec": 19,
+    "id": 10
+  },
+  {
+    "topic": "Pola",
+    "q": "[K4S2] FPB 12 dan 18 adalah …",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "12"
+    ],
+    "answer": 1,
+    "explain": "FPB=6.",
+    "time_sec": 14,
+    "id": 11
+  },
+  {
+    "topic": "Pola",
+    "q": "[K4S2] KPK 4 dan 6 adalah …",
+    "options": [
+      "12",
+      "24",
+      "8",
+      "10"
+    ],
+    "answer": 0,
+    "explain": "KPK=12.",
+    "time_sec": 14,
+    "id": 12
+  },
+  {
+    "topic": "Desimal",
+    "q": "[K4S2] 0,5 sama dengan …",
+    "options": [
+      "1/5",
+      "1/2",
+      "2/5",
+      "1/4"
+    ],
+    "answer": 1,
+    "explain": "0,5=1/2.",
+    "time_sec": 14,
+    "id": 13
+  },
+  {
+    "topic": "Sudut",
+    "q": "[K4S2] Sudut siku-siku besarnya …",
+    "options": [
+      "45°",
+      "90°",
+      "180°",
+      "60°"
+    ],
+    "answer": 1,
+    "explain": "90°.",
+    "time_sec": 17,
     "id": 14
   },
   {
+    "topic": "Cerita",
+    "q": "[K4S2] Bus 40 kursi, terisi 28. Kursi kosong …",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "8"
+    ],
+    "answer": 1,
+    "explain": "40−28=12.",
+    "time_sec": 17,
+    "id": 15
+  },
+  {
     "topic": "Data",
-    "q": "Nilai ulangan: 7, 8, 8, 9, 8. Modus data tersebut …",
+    "q": "[K4S2] Rata-rata 6,8,10 adalah …",
     "options": [
       "7",
       "8",
       "9",
-      "8,5"
+      "6"
     ],
     "answer": 1,
-    "explain": "Modus = nilai paling sering = 8.",
-    "time_sec": 18,
-    "id": 15
-  },
-  {
-    "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
-    "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
-    ],
-    "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
+    "explain": "(6+8+10)/3=8.",
+    "time_sec": 16,
     "id": 16
   },
   {
-    "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
-    "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
-    ],
-    "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
-    "id": 17
-  },
-  {
     "topic": "Pecahan",
-    "q": "Hasil dari 1/2 + 1/4 adalah …",
+    "q": "[K4S2] 1/2 + 1/4 = …",
     "options": [
       "1/6",
-      "2/4",
+      "2/6",
       "3/4",
       "1/8"
     ],
     "answer": 2,
-    "explain": "1/2=2/4; 2/4+1/4=3/4.",
+    "explain": "2/4+1/4=3/4.",
+    "time_sec": 12,
+    "id": 17
+  },
+  {
+    "topic": "Cerita",
+    "q": "[K4S2] Tangki 120 L, terpakai 35%. Sisa air …",
+    "options": [
+      "42 L",
+      "78 L",
+      "85 L",
+      "70 L"
+    ],
+    "answer": 1,
+    "explain": "120−42=78.",
     "time_sec": 16,
     "id": 18
   },
   {
-    "topic": "Desimal",
-    "q": "0,5 sama dengan pecahan …",
+    "topic": "Posisi",
+    "q": "[K4S2] Titik di kanan atas peta menunjukkan arah …",
     "options": [
-      "1/5",
-      "1/2",
-      "5/10 yang disederhanakan jadi 1/5",
-      "2/5"
+      "Barat daya",
+      "Timur laut",
+      "Tenggara murni tanpa utara",
+      "Barat laut"
     ],
     "answer": 1,
-    "explain": "0,5 = 1/2.",
-    "time_sec": 20,
+    "explain": "Kanan atas ≈ timur laut.",
+    "time_sec": 29,
     "id": 19
   },
   {
-    "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "topic": "Pola",
+    "q": "[K4S2] Pola 5,10,15,20,… suku ke-5 …",
     "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
+      "20",
+      "25",
+      "30",
+      "15"
     ],
     "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
+    "explain": "25.",
+    "time_sec": 14,
     "id": 20
   },
   {
-    "topic": "Luas",
-    "q": "Luas persegi panjang panjang 8 cm dan lebar 5 cm adalah …",
+    "topic": "Cerita",
+    "q": "[K4S2] Diskon 10% untuk barang Rp50.000. Harga bayar …",
     "options": [
-      "13 cm²",
-      "40 cm²",
-      "26 cm²",
-      "35 cm²"
+      "Rp5.000",
+      "Rp45.000",
+      "Rp40.000",
+      "Rp55.000"
     ],
     "answer": 1,
-    "explain": "L = p×l = 40 cm².",
-    "time_sec": 19,
+    "explain": "50k−5k=45k.",
+    "time_sec": 17,
     "id": 21
   },
   {
-    "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "topic": "Bangun",
+    "q": "[K4S2] Segitiga memiliki jumlah sudut dalam …",
     "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
+      "90°",
+      "180°",
+      "360°",
+      "270°"
     ],
     "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
+    "explain": "180°.",
+    "time_sec": 19,
     "id": 22
   },
   {
-    "topic": "Data",
-    "q": "Nilai ulangan: 7, 8, 8, 9, 8. Modus data tersebut …",
+    "topic": "Pengukuran",
+    "q": "[K4S2] 2 jam sama dengan … menit.",
     "options": [
-      "7",
-      "8",
-      "9",
-      "8,5"
+      "60",
+      "90",
+      "120",
+      "100"
     ],
-    "answer": 1,
-    "explain": "Modus = nilai paling sering = 8.",
-    "time_sec": 18,
+    "answer": 2,
+    "explain": "2×60=120.",
+    "time_sec": 16,
     "id": 23
   },
   {
     "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "q": "[K4S2] 3 kotak berisi 12 pensil sama rata. Isi tiap kotak …",
     "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
+      "3",
+      "4",
+      "5",
+      "6"
     ],
     "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
+    "explain": "12÷3=4.",
+    "time_sec": 21,
     "id": 24
   },
   {
-    "topic": "Cerita",
-    "q": "Sebuah tangki berisi 120 liter. Dipakai 35% untuk menyiram. Sisa air …",
+    "topic": "Pemecahan",
+    "q": "[K4S2] Agar 17 menjadi bilangan genap terdekat lebih besar, ditambah …",
     "options": [
-      "42 liter",
-      "78 liter",
-      "85 liter",
-      "70 liter"
+      "1",
+      "2",
+      "0",
+      "3"
     ],
-    "answer": 1,
-    "explain": "35%×120=42; sisa 120−42=78.",
-    "time_sec": 25,
+    "answer": 0,
+    "explain": "17+1=18.",
+    "time_sec": 23,
     "id": 25
   }
 ]

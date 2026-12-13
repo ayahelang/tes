@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Sila",
+    "q": "[PP-8-1] Bunyi sila pertama Pancasila …",
+    "options": [
+      "Kemanusiaan yang adil dan beradab",
+      "Ketuhanan Yang Maha Esa",
+      "Persatuan Indonesia",
+      "Kerakyatan…"
+    ],
+    "answer": 1,
+    "explain": "Sila 1.",
+    "time_sec": 33,
+    "id": 1
+  },
+  {
+    "topic": "Pengamalan",
+    "q": "[PP-8-1] Membantu teman tanpa pilih suku termasuk sila …",
+    "options": [
+      "1",
+      "2",
+      "5 saja",
+      "Tidak terkait"
+    ],
+    "answer": 1,
+    "explain": "Sila ke-2.",
+    "time_sec": 23,
+    "id": 2
+  },
+  {
+    "topic": "Aturan",
+    "q": "[PP-8-1] Kelas perlu tata tertib agar …",
+    "options": [
+      "Siswa bertengkar",
+      "Kegiatan tertib dan nyaman",
+      "Tak perlu belajar",
+      "Guru absen"
+    ],
+    "answer": 1,
+    "explain": "Ketertiban bersama.",
+    "time_sec": 28,
+    "id": 3
+  },
+  {
+    "topic": "Kewajiban",
+    "q": "[PP-8-1] Kewajiban siswa di sekolah …",
+    "options": [
+      "Membolos",
+      "Belajar sungguh-sungguh",
+      "Merusak fasilitas",
+      "Menyontek"
+    ],
+    "answer": 1,
+    "explain": "Belajar.",
+    "time_sec": 26,
+    "id": 4
+  },
+  {
+    "topic": "Bhineka",
+    "q": "[PP-8-1] Makna Bhinneka Tunggal Ika …",
+    "options": [
+      "Berbeda-beda tetap satu",
+      "Semua harus identik",
+      "Tak boleh beda pendapat",
+      "Satu budaya saja"
+    ],
+    "answer": 0,
+    "explain": "Berbeda tetap satu.",
+    "time_sec": 32,
+    "id": 5
+  },
+  {
+    "topic": "Norma",
+    "q": "[PP-8-1] Mengucap maaf saat bersalah termasuk norma …",
+    "options": [
+      "Merugikan",
+      "Kesopanan",
+      "Boleh diabaikan",
+      "Pidana murni"
+    ],
+    "answer": 1,
+    "explain": "Kesopanan.",
+    "time_sec": 27,
+    "id": 6
+  },
+  {
+    "topic": "Musyawarah",
+    "q": "[PP-8-1] Musyawarah yang baik …",
+    "options": [
+      "Memaksa pendapat",
+      "Mendengar semua lalu sepakat adil",
+      "Mengundi tanpa usul",
+      "Ribut tanpa solusi"
+    ],
+    "answer": 1,
+    "explain": "Dengar & sepakat.",
+    "time_sec": 30,
+    "id": 7
+  },
+  {
+    "topic": "Lambang",
+    "q": "[PP-8-1] Garuda Pancasila adalah …",
+    "options": [
+      "Lagu wajib",
+      "Lambang negara",
+      "Ibu kota",
+      "Mata uang"
+    ],
+    "answer": 1,
+    "explain": "Lambang negara.",
+    "time_sec": 24,
+    "id": 8
+  },
+  {
+    "topic": "Pahlawan",
+    "q": "[PP-8-1] Menghormati pahlawan dengan cara …",
+    "options": [
+      "Melupakan sejarah",
+      "Belajar tekun & jaga persatuan",
+      "Mencoret monumen",
+      "Membuang buku sejarah"
+    ],
+    "answer": 1,
+    "explain": "Isi kemerdekaan.",
+    "time_sec": 32,
+    "id": 9
+  },
+  {
+    "topic": "Toleransi",
+    "q": "[PP-8-1] Teman beda agama. Sikap Pancasila …",
+    "options": [
+      "Mengolok",
+      "Menghormati dan berteman baik",
+      "Memaksa ibadah sama",
+      "Menghindari total"
+    ],
+    "answer": 1,
+    "explain": "Toleransi.",
+    "time_sec": 31,
+    "id": 10
+  },
+  {
+    "topic": "Hak",
+    "q": "[PP-8-1] Contoh hak anak di sekolah …",
+    "options": [
+      "Merusak meja",
+      "Mendapatkan pengajaran",
+      "Mengganggu ujian",
+      "Membolos bebas"
+    ],
+    "answer": 1,
+    "explain": "Hak pendidikan.",
+    "time_sec": 27,
+    "id": 11
+  },
+  {
+    "topic": "Tanggung jawab",
+    "q": "[PP-8-1] Membuang sampah pada tempatnya menunjukkan …",
+    "options": [
+      "Tak peduli",
+      "Tanggung jawab lingkungan",
+      "Hak mencemari",
+      "Kebebasan mutlak"
+    ],
+    "answer": 1,
+    "explain": "Tanggung jawab.",
+    "time_sec": 29,
+    "id": 12
+  },
+  {
+    "topic": "Sila 3",
+    "q": "[PP-8-1] Mengikuti upacara dengan khidmat termasuk semangat sila …",
+    "options": [
+      "Ke-1 saja",
+      "Ke-3 persatuan",
+      "Ke-5 hanya",
+      "Bukan Pancasila"
+    ],
+    "answer": 1,
+    "explain": "Persatuan.",
+    "time_sec": 29,
+    "id": 13
+  },
+  {
+    "topic": "Sila 4",
+    "q": "[PP-8-1] Memilih ketua kelas lewat voting damai mencerminkan sila …",
+    "options": [
+      "Ke-2",
+      "Ke-4",
+      "Ke-1 saja",
+      "Ke-3 saja"
+    ],
+    "answer": 1,
+    "explain": "Kerakyatan.",
+    "time_sec": 24,
+    "id": 14
+  },
+  {
+    "topic": "Sila 5",
+    "q": "[PP-8-1] Antre adil di kantin tanpa menyalip termasuk sila …",
+    "options": [
+      "Ke-5 keadilan",
+      "Ke-1 saja",
+      "Ke-3 saja",
+      "Bukan nilai Pancasila"
+    ],
+    "answer": 0,
+    "explain": "Keadilan sosial.",
+    "time_sec": 29,
+    "id": 15
+  },
+  {
+    "topic": "Aturan rumah",
+    "q": "[PP-8-1] Mematuhi jam belajar di rumah termasuk …",
+    "options": [
+      "Pembangkangan",
+      "Disiplin positif",
+      "Tak berguna",
+      "Hukuman saja"
+    ],
+    "answer": 1,
+    "explain": "Disiplin.",
+    "time_sec": 28,
+    "id": 16
+  },
+  {
+    "topic": "Keputusan",
+    "q": "[PP-8-1] Jika usul ditolak musyawarah, sikap baik …",
+    "options": [
+      "Marah dan keluar",
+      "Menerima hasil sepakat dengan legawa",
+      "Memaksa ulang",
+      "Membenci ketua"
+    ],
+    "answer": 1,
+    "explain": "Menghargai hasil.",
+    "time_sec": 33,
+    "id": 17
+  },
+  {
+    "topic": "Identitas",
+    "q": "[PP-8-1] Bahasa persatuan Indonesia ditetapkan dalam …",
+    "options": [
+      "Sumpah Pemuda",
+      "Proklamasi saja tanpa sumpah",
+      "Piagam Jakarta saja",
+      "Undang-undang baru 2020"
+    ],
+    "answer": 0,
+    "explain": "Sumpah Pemuda 1928.",
+    "time_sec": 34,
+    "id": 18
+  },
+  {
+    "topic": "Kerja sama",
+    "q": "[PP-8-1] Gotong royong membersihkan kelas adalah contoh …",
+    "options": [
+      "Individualisme",
+      "Kerja sama",
+      "Persaingan tidak sehat",
+      "Menghindari tugas"
+    ],
+    "answer": 1,
+    "explain": "Kerja sama.",
+    "time_sec": 30,
+    "id": 19
+  },
+  {
+    "topic": "Kebebasan",
+    "q": "[PP-8-1] Kebebasan berpendapat di kelas tetap harus …",
+    "options": [
+      "Menyinggung teman",
+      "Sopan dan tidak menyerang pribadi",
+      "Membentak guru",
+      "Menguasai forum terus"
+    ],
+    "answer": 1,
+    "explain": "Sopan.",
+    "time_sec": 33,
+    "id": 20
+  },
+  {
+    "topic": "Aturan lalu lintas",
+    "q": "[PP-8-1] Menyeberang di zebra cross saat lampu mengizinkan termasuk …",
+    "options": [
+      "Melanggar",
+      "Tertib dan selamat",
+      "Tak perlu",
+      "Membahayakan diri"
+    ],
+    "answer": 1,
+    "explain": "Tertib.",
+    "time_sec": 30,
+    "id": 21
+  },
+  {
+    "topic": "Keputusan bersama",
+    "q": "[PP-8-1] Hasil musyawarah kelas sebaiknya …",
+    "options": [
+      "Dilupakan",
+      "Dilaksanakan bersama",
+      "Hanya untuk ketua",
+      "Rahasia"
+    ],
+    "answer": 1,
+    "explain": "Dilaksanakan.",
+    "time_sec": 27,
+    "id": 22
+  },
+  {
+    "topic": "Menghargai",
+    "q": "[PP-8-1] Saat teman presentasi, sikap menghargai …",
+    "options": [
+      "Menertawakan kesalahan",
+      "Mendengarkan dan memberi masukan baik",
+      "Mengajak bicara sendiri",
+      "Keluar kelas"
+    ],
+    "answer": 1,
+    "explain": "Mendengarkan.",
+    "time_sec": 35,
+    "id": 23
+  },
+  {
+    "topic": "Keadilan",
+    "q": "[PP-8-1] Guru memberi giliran bicara merata. Nilai yang tampak …",
+    "options": [
+      "Parasail",
+      "Keadilan",
+      "Pembiaran",
+      "Diskriminasi"
+    ],
+    "answer": 1,
+    "explain": "Adil.",
+    "time_sec": 28,
+    "id": 24
+  },
+  {
+    "topic": "Cinta tanah air",
+    "q": "[PP-8-1] Memakai produk dalam negeri saat memungkinkan menunjukkan …",
+    "options": [
+      "Ketergantungan impor",
+      "Cinta tanah air",
+      "Anti kemajuan",
+      "Isolasi total"
+    ],
+    "answer": 1,
+    "explain": "Cinta tanah air.",
+    "time_sec": 33,
+    "id": 25
+  }
+]

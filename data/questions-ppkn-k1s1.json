@@ -1,352 +1,352 @@
 [
   {
     "topic": "Sila",
-    "q": "Bunyi sila pertama Pancasila adalah …",
+    "q": "[PP-1-1] Bunyi sila pertama Pancasila …",
     "options": [
       "Kemanusiaan yang adil dan beradab",
       "Ketuhanan Yang Maha Esa",
       "Persatuan Indonesia",
-      "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan"
+      "Kerakyatan…"
     ],
     "answer": 1,
-    "explain": "Sila 1: Ketuhanan Yang Maha Esa.",
-    "time_sec": 41,
+    "explain": "Sila 1.",
+    "time_sec": 33,
     "id": 1
   },
   {
-    "topic": "Sila",
-    "q": "Membantu teman yang kesulitan tanpa memandang suku adalah contoh pengamalan sila …",
+    "topic": "Pengamalan",
+    "q": "[PP-1-1] Membantu teman tanpa pilih suku termasuk sila …",
     "options": [
-      "Pertama",
-      "Kedua",
-      "Kelima saja",
-      "Tidak terkait Pancasila"
+      "1",
+      "2",
+      "5 saja",
+      "Tidak terkait"
     ],
     "answer": 1,
-    "explain": "Sila ke-2: kemanusiaan.",
-    "time_sec": 35,
+    "explain": "Sila ke-2.",
+    "time_sec": 23,
     "id": 2
   },
   {
     "topic": "Aturan",
-    "q": "Alasan kelas perlu tata tertib adalah …",
+    "q": "[PP-1-1] Kelas perlu tata tertib agar …",
     "options": [
-      "Agar siswa saling bertengkar",
-      "Agar kegiatan tertib dan nyaman bersama",
-      "Agar tidak perlu belajar",
-      "Agar guru tidak masuk kelas"
+      "Siswa bertengkar",
+      "Kegiatan tertib dan nyaman",
+      "Tak perlu belajar",
+      "Guru absen"
     ],
     "answer": 1,
-    "explain": "Tata tertib menjaga ketertiban bersama.",
-    "time_sec": 40,
+    "explain": "Ketertiban bersama.",
+    "time_sec": 28,
     "id": 3
   },
   {
-    "topic": "Hak kewajiban",
-    "q": "Contoh kewajiban siswa di sekolah …",
+    "topic": "Kewajiban",
+    "q": "[PP-1-1] Kewajiban siswa di sekolah …",
     "options": [
-      "Membolos jika bosan",
-      "Belajar dengan sungguh-sungguh",
+      "Membolos",
+      "Belajar sungguh-sungguh",
       "Merusak fasilitas",
-      "Mengganggu teman saat ujian"
+      "Menyontek"
     ],
     "answer": 1,
-    "explain": "Belajar adalah kewajiban siswa.",
-    "time_sec": 33,
+    "explain": "Belajar.",
+    "time_sec": 26,
     "id": 4
   },
   {
     "topic": "Bhineka",
-    "q": "Makna 'Bhinneka Tunggal Ika' secara sederhana …",
+    "q": "[PP-1-1] Makna Bhinneka Tunggal Ika …",
     "options": [
-      "Berbeda-beda tetapi tetap satu",
-      "Semua orang harus sama total",
-      "Tidak boleh berbeda pendapat",
-      "Hanya satu budaya yang benar"
+      "Berbeda-beda tetap satu",
+      "Semua harus identik",
+      "Tak boleh beda pendapat",
+      "Satu budaya saja"
     ],
     "answer": 0,
-    "explain": "Berbeda-beda tetap satu.",
-    "time_sec": 41,
+    "explain": "Berbeda tetap satu.",
+    "time_sec": 32,
     "id": 5
   },
   {
     "topic": "Norma",
-    "q": "Mengucapkan salam dan meminta maaf saat bersalah termasuk norma …",
+    "q": "[PP-1-1] Mengucap maaf saat bersalah termasuk norma …",
     "options": [
-      "Norma yang merugikan",
-      "Kesopanan/kesusilaan dalam pergaulan",
-      "Norma yang boleh diabaikan",
-      "Hukum pidana semata"
+      "Merugikan",
+      "Kesopanan",
+      "Boleh diabaikan",
+      "Pidana murni"
     ],
     "answer": 1,
-    "explain": "Kesopanan dalam interaksi sosial.",
-    "time_sec": 40,
+    "explain": "Kesopanan.",
+    "time_sec": 27,
     "id": 6
   },
   {
-    "topic": "Keputusan",
-    "q": "Cara musyawarah yang baik di kelas adalah …",
+    "topic": "Musyawarah",
+    "q": "[PP-1-1] Musyawarah yang baik …",
     "options": [
-      "Memaksa pendapat sendiri",
-      "Mendengarkan semua, mencari kesepakatan adil",
+      "Memaksa pendapat",
+      "Mendengar semua lalu sepakat adil",
       "Mengundi tanpa usul",
-      "Membiarkan ribut tanpa solusi"
+      "Ribut tanpa solusi"
     ],
     "answer": 1,
-    "explain": "Musyawarah = dengar & sepakat.",
-    "time_sec": 40,
+    "explain": "Dengar & sepakat.",
+    "time_sec": 30,
     "id": 7
   },
   {
-    "topic": "Simbol",
-    "q": "Garuda Pancasila merupakan …",
+    "topic": "Lambang",
+    "q": "[PP-1-1] Garuda Pancasila adalah …",
     "options": [
-      "Lagu wajib nasional",
-      "Lambang negara Indonesia",
-      "Ibu kota negara",
-      "Mata uang logam"
+      "Lagu wajib",
+      "Lambang negara",
+      "Ibu kota",
+      "Mata uang"
     ],
     "answer": 1,
-    "explain": "Garuda = lambang negara.",
-    "time_sec": 31,
+    "explain": "Lambang negara.",
+    "time_sec": 24,
     "id": 8
   },
   {
-    "topic": "Tokoh",
-    "q": "Sikap menghormati jasa pahlawan dapat ditunjukkan dengan …",
+    "topic": "Pahlawan",
+    "q": "[PP-1-1] Menghormati pahlawan dengan cara …",
     "options": [
       "Melupakan sejarah",
-      "Belajar tekun dan menjaga persatuan",
-      "Mencoret-coret monumen",
+      "Belajar tekun & jaga persatuan",
+      "Mencoret monumen",
       "Membuang buku sejarah"
     ],
     "answer": 1,
-    "explain": "Mengisi kemerdekaan dengan prestasi & persatuan.",
-    "time_sec": 39,
+    "explain": "Isi kemerdekaan.",
+    "time_sec": 32,
     "id": 9
   },
   {
-    "topic": "Keberagaman",
-    "q": "Di kelas ada teman beda agama. Sikap yang sesuai Pancasila …",
+    "topic": "Toleransi",
+    "q": "[PP-1-1] Teman beda agama. Sikap Pancasila …",
     "options": [
-      "Mengolok keyakinannya",
-      "Menghormati dan tetap berteman baik",
-      "Memaksa ikut ibadah kita",
-      "Menghindari sepenuhnya"
+      "Mengolok",
+      "Menghormati dan berteman baik",
+      "Memaksa ibadah sama",
+      "Menghindari total"
     ],
     "answer": 1,
-    "explain": "Toleransi = sila 1 & 2.",
-    "time_sec": 41,
+    "explain": "Toleransi.",
+    "time_sec": 31,
     "id": 10
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Hak",
+    "q": "[PP-1-1] Contoh hak anak di sekolah …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Merusak meja",
+      "Mendapatkan pengajaran",
+      "Mengganggu ujian",
+      "Membolos bebas"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Hak pendidikan.",
+    "time_sec": 27,
     "id": 11
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Tanggung jawab",
+    "q": "[PP-1-1] Membuang sampah pada tempatnya menunjukkan …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Tak peduli",
+      "Tanggung jawab lingkungan",
+      "Hak mencemari",
+      "Kebebasan mutlak"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Tanggung jawab.",
+    "time_sec": 29,
     "id": 12
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Sila 3",
+    "q": "[PP-1-1] Mengikuti upacara dengan khidmat termasuk semangat sila …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Ke-1 saja",
+      "Ke-3 persatuan",
+      "Ke-5 hanya",
+      "Bukan Pancasila"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Persatuan.",
+    "time_sec": 29,
     "id": 13
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Sila 4",
+    "q": "[PP-1-1] Memilih ketua kelas lewat voting damai mencerminkan sila …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Ke-2",
+      "Ke-4",
+      "Ke-1 saja",
+      "Ke-3 saja"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Kerakyatan.",
+    "time_sec": 24,
     "id": 14
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Sila 5",
+    "q": "[PP-1-1] Antre adil di kantin tanpa menyalip termasuk sila …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Ke-5 keadilan",
+      "Ke-1 saja",
+      "Ke-3 saja",
+      "Bukan nilai Pancasila"
     ],
-    "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "answer": 0,
+    "explain": "Keadilan sosial.",
+    "time_sec": 29,
     "id": 15
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Aturan rumah",
+    "q": "[PP-1-1] Mematuhi jam belajar di rumah termasuk …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Pembangkangan",
+      "Disiplin positif",
+      "Tak berguna",
+      "Hukuman saja"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Disiplin.",
+    "time_sec": 28,
     "id": 16
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Keputusan",
+    "q": "[PP-1-1] Jika usul ditolak musyawarah, sikap baik …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Marah dan keluar",
+      "Menerima hasil sepakat dengan legawa",
+      "Memaksa ulang",
+      "Membenci ketua"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Menghargai hasil.",
+    "time_sec": 33,
     "id": 17
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Identitas",
+    "q": "[PP-1-1] Bahasa persatuan Indonesia ditetapkan dalam …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Sumpah Pemuda",
+      "Proklamasi saja tanpa sumpah",
+      "Piagam Jakarta saja",
+      "Undang-undang baru 2020"
     ],
-    "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "answer": 0,
+    "explain": "Sumpah Pemuda 1928.",
+    "time_sec": 34,
     "id": 18
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Kerja sama",
+    "q": "[PP-1-1] Gotong royong membersihkan kelas adalah contoh …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Individualisme",
+      "Kerja sama",
+      "Persaingan tidak sehat",
+      "Menghindari tugas"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Kerja sama.",
+    "time_sec": 30,
     "id": 19
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Kebebasan",
+    "q": "[PP-1-1] Kebebasan berpendapat di kelas tetap harus …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Menyinggung teman",
+      "Sopan dan tidak menyerang pribadi",
+      "Membentak guru",
+      "Menguasai forum terus"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Sopan.",
+    "time_sec": 33,
     "id": 20
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Aturan lalu lintas",
+    "q": "[PP-1-1] Menyeberang di zebra cross saat lampu mengizinkan termasuk …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Melanggar",
+      "Tertib dan selamat",
+      "Tak perlu",
+      "Membahayakan diri"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Tertib.",
+    "time_sec": 30,
     "id": 21
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Keputusan bersama",
+    "q": "[PP-1-1] Hasil musyawarah kelas sebaiknya …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Dilupakan",
+      "Dilaksanakan bersama",
+      "Hanya untuk ketua",
+      "Rahasia"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Dilaksanakan.",
+    "time_sec": 27,
     "id": 22
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Menghargai",
+    "q": "[PP-1-1] Saat teman presentasi, sikap menghargai …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Menertawakan kesalahan",
+      "Mendengarkan dan memberi masukan baik",
+      "Mengajak bicara sendiri",
+      "Keluar kelas"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Mendengarkan.",
+    "time_sec": 35,
     "id": 23
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Keadilan",
+    "q": "[PP-1-1] Guru memberi giliran bicara merata. Nilai yang tampak …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Parasail",
+      "Keadilan",
+      "Pembiaran",
+      "Diskriminasi"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Adil.",
+    "time_sec": 28,
     "id": 24
   },
   {
-    "topic": "Pengamalan",
-    "q": "Membuang sampah pada tempatnya di lingkungan sekolah mencerminkan …",
+    "topic": "Cinta tanah air",
+    "q": "[PP-1-1] Memakai produk dalam negeri saat memungkinkan menunjukkan …",
     "options": [
-      "Ketidakpedulian",
-      "Tanggung jawab terhadap lingkungan bersama",
-      "Hak untuk mencemari",
-      "Kebebasan tanpa batas"
+      "Ketergantungan impor",
+      "Cinta tanah air",
+      "Anti kemajuan",
+      "Isolasi total"
     ],
     "answer": 1,
-    "explain": "Tanggung jawab menjaga lingkungan bersama.",
-    "time_sec": 39,
+    "explain": "Cinta tanah air.",
+    "time_sec": 33,
     "id": 25
   }
 ]

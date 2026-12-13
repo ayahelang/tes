@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Unsur",
+    "q": "[Seni-3-2] Garis, warna, dan bentuk termasuk …",
+    "options": [
+      "Unsur musik wajib",
+      "Unsur rupa",
+      "Unsur olahraga",
+      "Unsur kimia"
+    ],
+    "answer": 1,
+    "explain": "Rupa.",
+    "time_sec": 27,
+    "id": 1
+  },
+  {
+    "topic": "Warna",
+    "q": "[Seni-3-2] Merah + kuning menghasilkan …",
+    "options": [
+      "Hijau",
+      "Oranye",
+      "Ungu",
+      "Cokelat wajib"
+    ],
+    "answer": 1,
+    "explain": "Oranye.",
+    "time_sec": 22,
+    "id": 2
+  },
+  {
+    "topic": "Musik",
+    "q": "[Seni-3-2] Tinggi rendahnya bunyi disebut …",
+    "options": [
+      "Tempo",
+      "Nada",
+      "Volume hanya",
+      "Lirik"
+    ],
+    "answer": 1,
+    "explain": "Nada.",
+    "time_sec": 22,
+    "id": 3
+  },
+  {
+    "topic": "Tempo",
+    "q": "[Seni-3-2] Lagu yang dimainkan sangat cepat temponya …",
+    "options": [
+      "Lambat",
+      "Cepat",
+      "Tanpa irama",
+      "Hanya diam"
+    ],
+    "answer": 1,
+    "explain": "Cepat.",
+    "time_sec": 24,
+    "id": 4
+  },
+  {
+    "topic": "Alat musik",
+    "q": "[Seni-3-2] Gitar digolongkan alat musik …",
+    "options": [
+      "Tiup",
+      "Petik/senar",
+      "Pukul saja",
+      "Elektronik wajib"
+    ],
+    "answer": 1,
+    "explain": "Petik.",
+    "time_sec": 24,
+    "id": 5
+  },
+  {
+    "topic": "Tari",
+    "q": "[Seni-3-2] Gerakan tari yang mengikuti irama menunjukkan …",
+    "options": [
+      "Kesalahan",
+      "Kekompakan gerak dan musik",
+      "Tanpa pola",
+      "Acak total"
+    ],
+    "answer": 1,
+    "explain": "Selaras.",
+    "time_sec": 32,
+    "id": 6
+  },
+  {
+    "topic": "Ekspresi",
+    "q": "[Seni-3-2] Wajah sedih pada tokoh drama menyampaikan …",
+    "options": [
+      "Emosi tokoh",
+      "Kostum saja",
+      "Panggung kosong",
+      "Tiket"
+    ],
+    "answer": 0,
+    "explain": "Ekspresi.",
+    "time_sec": 27,
+    "id": 7
+  },
+  {
+    "topic": "Kerajinan",
+    "q": "[Seni-3-2] Membuat kolase dari kertas bekas termasuk …",
+    "options": [
+      "Mendaur ulang kreatif",
+      "Membuang sampah ke sungai",
+      "Menghindari seni",
+      "Menyalin ujian"
+    ],
+    "answer": 0,
+    "explain": "Kreatif & daur ulang.",
+    "time_sec": 32,
+    "id": 8
+  },
+  {
+    "topic": "Proporsi",
+    "q": "[Seni-3-2] Menggambar manusia dengan kepala sebesar badan menunjukkan …",
+    "options": [
+      "Proporsi realistis dewasa",
+      "Proporsi belum proporsional",
+      "Perspektif sempurna",
+      "Skala peta"
+    ],
+    "answer": 1,
+    "explain": "Belum proporsional.",
+    "time_sec": 37,
+    "id": 9
+  },
+  {
+    "topic": "Gelap terang",
+    "q": "[Seni-3-2] Bagian gambar yang lebih gelap memberi kesan …",
+    "options": [
+      "Volume/kedalaman",
+      "Hanya kosong",
+      "Hanya teks",
+      "Hanya bingkai"
+    ],
+    "answer": 0,
+    "explain": "Kedalaman.",
+    "time_sec": 28,
+    "id": 10
+  },
+  {
+    "topic": "Motif",
+    "q": "[Seni-3-2] Pola yang diulang pada kain batik disebut …",
+    "options": [
+      "Motif",
+      "Novel",
+      "Skrip drama",
+      "Partitur wajib"
+    ],
+    "answer": 0,
+    "explain": "Motif.",
+    "time_sec": 24,
+    "id": 11
+  },
+  {
+    "topic": "Apresiasi",
+    "q": "[Seni-3-2] Menghargai karya teman meski berbeda gaya termasuk …",
+    "options": [
+      "Apresiasi",
+      "Menjiplak",
+      "Mengolok",
+      "Menghapus karya"
+    ],
+    "answer": 0,
+    "explain": "Apresiasi.",
+    "time_sec": 28,
+    "id": 12
+  },
+  {
+    "topic": "Teater",
+    "q": "[Seni-3-2] Naskah yang dimainkan di panggung termasuk karya …",
+    "options": [
+      "Teater/drama",
+      "Lukisan diam",
+      "Patung batu",
+      "Foto statis saja"
+    ],
+    "answer": 0,
+    "explain": "Drama.",
+    "time_sec": 28,
+    "id": 13
+  },
+  {
+    "topic": "Bunyi",
+    "q": "[Seni-3-2] Bunyi yang teratur dan enak didengar disebut …",
+    "options": [
+      "Bising",
+      "Musik/nada terorganisir",
+      "Hanya teriakan",
+      "Hanya diam"
+    ],
+    "answer": 1,
+    "explain": "Musik.",
+    "time_sec": 29,
+    "id": 14
+  },
+  {
+    "topic": "Warna dingin",
+    "q": "[Seni-3-2] Contoh warna dingin …",
+    "options": [
+      "Merah menyala",
+      "Biru",
+      "Oranye panas",
+      "Kuning terang saja"
+    ],
+    "answer": 1,
+    "explain": "Biru.",
+    "time_sec": 24,
+    "id": 15
+  },
+  {
+    "topic": "Kreativitas",
+    "q": "[Seni-3-2] Membuat karya dari bahan sederhana menunjukkan …",
+    "options": [
+      "Ketergantungan alat mahal",
+      "Kreativitas",
+      "Menyalin tanpa ide",
+      "Menghindari praktik"
+    ],
+    "answer": 1,
+    "explain": "Kreatif.",
+    "time_sec": 34,
+    "id": 16
+  },
+  {
+    "topic": "Gerak dasar",
+    "q": "[Seni-3-2] Tingkat gerak tari yang rendah berada …",
+    "options": [
+      "Dekat lantai",
+      "Sangat tinggi di udara saja",
+      "Hanya duduk di luar panggung",
+      "Tanpa gerak"
+    ],
+    "answer": 0,
+    "explain": "Level rendah.",
+    "time_sec": 32,
+    "id": 17
+  },
+  {
+    "topic": "Media",
+    "q": "[Seni-3-2] Cat air biasa dipakai pada …",
+    "options": [
+      "Kanvas minyak wajib saja",
+      "Kertas gambar sesuai media",
+      "Besi panas",
+      "Kaca mobil"
+    ],
+    "answer": 1,
+    "explain": "Kertas.",
+    "time_sec": 29,
+    "id": 18
+  },
+  {
+    "topic": "Iringan",
+    "q": "[Seni-3-2] Tari tanpa iringan musik sama sekali cenderung …",
+    "options": [
+      "Lebih mudah dinilai tempo",
+      "Kehilangan panduan tempo/irama",
+      "Wajib lebih baik",
+      "Tidak perlu latihan"
+    ],
+    "answer": 1,
+    "explain": "Irama penting.",
+    "time_sec": 38,
+    "id": 19
+  },
+  {
+    "topic": "Bentuk 3D",
+    "q": "[Seni-3-2] Karya yang memiliki volume dan dapat dilihat dari banyak sisi …",
+    "options": [
+      "Sketsa 2D datar",
+      "Patung/karya 3D",
+      "Teks puisi",
+      "Notasi musik saja"
+    ],
+    "answer": 1,
+    "explain": "3D.",
+    "time_sec": 33,
+    "id": 20
+  },
+  {
+    "topic": "Improvisasi",
+    "q": "[Seni-3-2] Gerakan spontan sesuai irama disebut …",
+    "options": [
+      "Improvisasi",
+      "Menyalin koreografi tetap tanpa ubah",
+      "Membaca skor wajib",
+      "Diam total"
+    ],
+    "answer": 0,
+    "explain": "Improvisasi.",
+    "time_sec": 33,
+    "id": 21
+  },
+  {
+    "topic": "Kritik ramah",
+    "q": "[Seni-3-2] Memberi saran karya seni yang baik …",
+    "options": [
+      "Menyerang pribadi",
+      "Membahas karya dengan alasan jelas",
+      "Mengabaikan",
+      "Menyuruh berhenti berkarya"
+    ],
+    "answer": 1,
+    "explain": "Saran berdasar karya.",
+    "time_sec": 34,
+    "id": 22
+  },
+  {
+    "topic": "Budaya",
+    "q": "[Seni-3-2] Mempelajari tari daerah membantu …",
+    "options": [
+      "Menghapus budaya",
+      "Memahami warisan budaya",
+      "Menghindari tradisi",
+      "Menyeragamkan dunia"
+    ],
+    "answer": 1,
+    "explain": "Warisan.",
+    "time_sec": 34,
+    "id": 23
+  },
+  {
+    "topic": "Komposisi",
+    "q": "[Seni-3-2] Menata objek gambar agar seimbang disebut memperhatikan …",
+    "options": [
+      "Komposisi",
+      "Hanya warna wajib",
+      "Hanya judul",
+      "Hanya bingkai mahal"
+    ],
+    "answer": 0,
+    "explain": "Komposisi.",
+    "time_sec": 32,
+    "id": 24
+  },
+  {
+    "topic": "Paduan",
+    "q": "[Seni-3-2] Menyanyi bersama dengan suara selaras disebut …",
+    "options": [
+      "Solo wajib",
+      "Paduan suara/harmoni",
+      "Monolog",
+      "Debat"
+    ],
+    "answer": 1,
+    "explain": "Paduan.",
+    "time_sec": 28,
+    "id": 25
+  }
+]
